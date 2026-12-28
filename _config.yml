@@ -198,3 +198,6 @@ plugins:
 # FIN DE CONFIGURACIÓN
 # NOTICIAS DE GUINEA ECUATORIAL™
 # ==========================================================
+# HOJA DE ESTILOS EDITORIAL GLOBAL
+site-css:
+  - "/assets/css/custom-styles.css"
