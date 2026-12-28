@@ -463,8 +463,6 @@ a:hover {
 
 /* 13. IDENTIDAD DE ENLACES Y JERARQUÍA TIPOGRÁFICA */
 
-/* Color general de los enlaces */
-
 a,
 a:visited {
   color: #174F78;
@@ -477,8 +475,6 @@ a:focus {
   text-decoration: underline;
 }
 
-/* El texto ordinario conserva su color propio */
-
 body,
 p,
 li,
@@ -489,8 +485,6 @@ blockquote,
   color: #263238;
 }
 
-/* Títulos y encabezados */
-
 h1,
 h2,
 h3,
@@ -499,8 +493,6 @@ h5,
 h6 {
   color: #102A43;
 }
-
-/* Enlaces dentro de los títulos */
 
 h1 a,
 h2 a,
@@ -526,8 +518,6 @@ h6 a:hover,
   text-decoration: underline;
 }
 
-/* Botón de noticia principal */
-
 .news-feature-button,
 .news-feature-button:visited {
   color: #FFFFFF;
@@ -539,53 +529,13 @@ h6 a:hover,
   text-decoration: none;
 }
 
-/* Enlaces dentro de bloques destacados */
-
 blockquote a {
   color: #174F78;
   font-weight: 700;
 }
 
 /* ==========================================================
-   FIN DE LA IDENTIDAD DE ENLACES
-   ========================================================== */
-
-/* ==========================================================
-   FIN DEL SISTEMA DE DISEÑO EDITORIAL
-   ========================================================== */
-
-/* ==========================================================
-   BANDERA NACIONAL EN LA CABECERA EDITORIAL
-   ========================================================== */
-
-.news-national-flag-link {
-  display: block;
-  width: fit-content;
-  margin: 0 auto 18px;
-  line-height: 0;
-}
-
-.news-national-flag {
-  display: block;
-  width: 112px;
-  max-width: 30vw;
-  height: auto;
-  margin: 0 auto;
-  border: 1px solid #DCE2E8;
-  box-shadow: 0 3px 12px rgba(16, 42, 67, 0.12);
-}
-
-.news-national-flag-link:hover {
-  opacity: 0.92;
-}
-
-@media (max-width: 600px) {
-  .news-national-flag {
-    width: 88px;
-  }
-
-/* ==========================================================
-   CORRECCIÓN DEFINITIVA DEL TAMAÑO DE LA BANDERA
+   14. BANDERA NACIONAL EN LA CABECERA EDITORIAL
    ========================================================== */
 
 .header-section .news-national-flag-link {
@@ -609,6 +559,12 @@ blockquote a {
   object-fit: contain !important;
   margin: 0 auto !important;
   padding: 0 !important;
+  border: 1px solid #DCE2E8;
+  box-shadow: 0 3px 12px rgba(16, 42, 67, 0.12);
+}
+
+.header-section .news-national-flag-link:hover {
+  opacity: 0.92;
 }
 
 @media (max-width: 600px) {
@@ -624,7 +580,6 @@ blockquote a {
   }
 }
 
-  .news-national-flag-link {
-    margin-bottom: 14px;
-  }
-}
+/* ==========================================================
+   FIN DEL SISTEMA DE DISEÑO EDITORIAL
+   ========================================================== */
