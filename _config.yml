@@ -1,12 +1,11 @@
+
 # ==========================================================
 # NOTICIAS DE GUINEA ECUATORIAL™
 # CONFIGURACIÓN EDITORIAL Y TÉCNICA
 # ARQUITECTURA GENERAL DEL MEDIO
 # ==========================================================
 
-# ----------------------------------------------------------
 # 1. IDENTIDAD DEL SITIO
-# ----------------------------------------------------------
 
 title: "Noticias de Guinea Ecuatorial™"
 author: "Javier Clemente Engonga Avomo"
@@ -18,9 +17,7 @@ baseurl: ""
 lang: "es"
 timezone: "Africa/Malabo"
 
-# ----------------------------------------------------------
 # 2. NAVEGACIÓN EDITORIAL PRINCIPAL
-# ----------------------------------------------------------
 
 navbar-links:
   Inicio: "/"
@@ -32,21 +29,18 @@ navbar-links:
   Biblioteca: "/biblioteca/"
   Sobre el medio: "/sobre-el-medio/"
   Políticas editoriales: "/politicas-editoriales/"
-
   África:
     - "Portada de África": "/africa/"
     - "Política africana": "/africa/politica/"
     - "Integración continental": "/africa/integracion/"
     - "Economía y desarrollo": "/africa/economia-desarrollo/"
     - "Relaciones internacionales": "/africa/relaciones-internacionales/"
-
   Economía:
     - "Portada de Economía": "/economia/"
     - "Comercio": "/economia/comercio/"
     - "Empresas e inversiones": "/economia/empresas-inversiones/"
     - "Finanzas y mercados": "/economia/finanzas-mercados/"
     - "Diversificación económica": "/economia/diversificacion/"
-
   Análisis:
     - "Portada de Análisis": "/analisis/"
     - "Política y gestión pública": "/analisis/gestion-publica/"
@@ -55,41 +49,32 @@ navbar-links:
     - "Investigación": "/investigacion/"
     - "Informes especiales": "/investigacion/informes-especiales/"
     - "Documentación": "/investigacion/documentacion/"
-
   Tecnología:
     - "Portada de Tecnología": "/tecnologia/"
     - "Inteligencia artificial": "/tecnologia/inteligencia-artificial/"
     - "Economía digital": "/tecnologia/economia-digital/"
     - "Innovación": "/tecnologia/innovacion/"
     - "Transformación institucional": "/tecnologia/transformacion-institucional/"
-
   Biblioteca:
     - "Biblioteca Digital": "/biblioteca/"
     - "Libros": "/biblioteca/libros/"
     - "Ensayos": "/biblioteca/ensayos/"
     - "Documentos": "/biblioteca/documentos/"
-
   Sobre el medio: "/sobre-el-medio/"
 
-# ----------------------------------------------------------
 # 3. IDENTIDAD VISUAL Y LOGOTIPO
-# ----------------------------------------------------------
 
 # Incorporaremos el logotipo definitivo posteriormente.
 # avatar: "/assets/img/logo-noticias.png"
 
-# ----------------------------------------------------------
 # 4. REDES Y DISTRIBUCIÓN
-# ----------------------------------------------------------
 
 social-network-links:
   rss: true
 
 rss-description: "Noticias de Guinea Ecuatorial™ | Información, actualidad, análisis, investigación y documentación."
 
-# ----------------------------------------------------------
 # 5. COMPARTICIÓN DE PUBLICACIONES
-# ----------------------------------------------------------
 
 share-links-active:
   twitter: true
@@ -98,9 +83,7 @@ share-links-active:
   reddit: false
   vk: false
 
-# ----------------------------------------------------------
 # 6. CONFIGURACIÓN EDITORIAL
-# ----------------------------------------------------------
 
 url-pretty: "engavo.github.io"
 
@@ -118,57 +101,41 @@ edit_page_button: false
 
 navbar-var-length: true
 
-# ----------------------------------------------------------
 # 7. POSICIONAMIENTO Y PALABRAS CLAVE
-# ----------------------------------------------------------
 
 keywords: "Noticias de Guinea Ecuatorial, Guinea Ecuatorial, África, actualidad, política, economía, sociedad, instituciones, investigación, análisis, comercio, inversiones, tecnología, transformación digital, documentación"
 
-# ----------------------------------------------------------
 # 8. IDENTIDAD VISUAL INSTITUCIONAL
-# ----------------------------------------------------------
 
-# Fondo general
 page-col: "#FFFFFF"
 
-# Texto
 text-col: "#263238"
 
-# Enlaces
 link-col: "#A47B32"
 hover-col: "#183A52"
 
-# Barra de navegación
 navbar-col: "#102A43"
 navbar-text-col: "#FFFFFF"
 navbar-border-col: "#D2AD65"
 
-# Pie de página
 footer-col: "#102A43"
 footer-text-col: "#FFFFFF"
 footer-link-col: "#E2C17A"
 footer-hover-col: "#FFFFFF"
 
-# Color de navegador móvil
 mobile-theme-col: "#102A43"
 
-# ----------------------------------------------------------
 # 9. ANALÍTICA
-# ----------------------------------------------------------
 
 # Activaremos los identificadores cuando corresponda.
 # gtag: "G-XXXXXXXXXX"
 # gtm: "GTM-XXXXXXXX"
 
-# ----------------------------------------------------------
 # 10. COMENTARIOS
-# ----------------------------------------------------------
 
 # No se activa ningún proveedor externo por ahora.
 
-# ----------------------------------------------------------
 # 11. FORMATO Y PUBLICACIÓN
-# ----------------------------------------------------------
 
 date_format: "%d/%m/%Y"
 
@@ -180,16 +147,12 @@ permalink: /:year/:month/:day/:title/
 
 paginate: 10
 
-# ----------------------------------------------------------
 # 12. CONFIGURACIÓN MARKDOWN
-# ----------------------------------------------------------
 
 kramdown:
   input: GFM
 
-# ----------------------------------------------------------
 # 13. PLANTILLAS PREDETERMINADAS
-# ----------------------------------------------------------
 
 defaults:
 
@@ -209,9 +172,7 @@ defaults:
       layout: "page"
       comments: false
 
-# ----------------------------------------------------------
 # 14. ARCHIVOS EXCLUIDOS DE PUBLICACIÓN
-# ----------------------------------------------------------
 
 exclude:
   - CHANGELOG.md
@@ -222,9 +183,12 @@ exclude:
   - screenshot.png
   - docs/
 
-# ----------------------------------------------------------
-# 15. COMPLEMENTOS JEKYLL
-# ----------------------------------------------------------
+# 15. HOJAS DE ESTILO Y RECURSOS GLOBALES
+
+site-css:
+  - "/assets/css/custom-styles.css"
+
+# 16. COMPLEMENTOS JEKYLL
 
 plugins:
   - jekyll-paginate
