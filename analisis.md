@@ -77,7 +77,8 @@ permalink: /analisis/
           <p class="news-card-description">
             Evaluación de políticas gubernamentales, administración pública, ejecución de programas, gestión de recursos y resultados institucionales.
           </p>
-          <a class="news-card-link" href="{{ '/analisis/gestion-publica/' | relative_url }}">Explorar análisis →</a>
+          <a class="news-card-link" href="{{ '/analisis/gestion-publica/' | relative_url }}">Explorar política y gestión pública →</a>
+          <a class="news-card-link" href="{{ '/analisis/politicas-publicas/' | relative_url }}">Explorar políticas públicas →</a>
         </div>
       </article>
 
@@ -98,7 +99,7 @@ permalink: /analisis/
           <p class="news-card-description">
             Estructuras institucionales, capacidad administrativa, funcionamiento de los servicios públicos, responsabilidades y mecanismos de evaluación.
           </p>
-          <a class="news-card-link" href="{{ '/analisis/gobernanza/' | relative_url }}">Explorar análisis →</a>
+          <a class="news-card-link" href="{{ '/analisis/gobernanza/' | relative_url }}">Explorar gobernanza y administración →</a>
         </div>
       </article>
 
