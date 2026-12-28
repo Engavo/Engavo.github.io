@@ -173,6 +173,7 @@ permalink: /africa/
   <!-- 04. SECCIONES PRINCIPALES DE ÁFRICA -->
 
   <section class="news-section" id="secciones-principales-africa">
+
     <div class="news-section-heading">
       <h2>Secciones principales de África</h2>
       <p>
@@ -182,11 +183,11 @@ permalink: /africa/
       </p>
     </div>
 
-    <div class="news-grid">
+    <div class="news-sections-vertical">
 
       <!-- 01. ECONOMÍA Y DESARROLLO -->
 
-      <article class="news-card" id="seccion-economia-desarrollo">
+      <article class="news-card news-section-horizontal" id="seccion-economia-desarrollo">
         <a class="news-card-image-link" href="{{ '/africa/economia-desarrollo/' | relative_url }}">
           <img
             class="news-card-image"
@@ -194,8 +195,9 @@ permalink: /africa/
             alt="Economía, producción e infraestructuras africanas. Imagen ilustrativa."
             loading="lazy">
         </a>
+
         <div class="news-card-content">
-          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <div class="news-card-type">SECCIÓN PRINCIPAL 01</div>
           <h3 class="news-card-title">Economía y desarrollo</h3>
           <p class="news-card-description">
             Producción, inversión, industrialización, diversificación
@@ -210,7 +212,7 @@ permalink: /africa/
 
       <!-- 02. INTEGRACIÓN CONTINENTAL -->
 
-      <article class="news-card" id="seccion-integracion">
+      <article class="news-card news-section-horizontal" id="seccion-integracion">
         <a class="news-card-image-link" href="{{ '/africa/integracion/' | relative_url }}">
           <img
             class="news-card-image"
@@ -218,8 +220,9 @@ permalink: /africa/
             alt="Cooperación e integración entre países africanos. Imagen ilustrativa."
             loading="lazy">
         </a>
+
         <div class="news-card-content">
-          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <div class="news-card-type">SECCIÓN PRINCIPAL 02</div>
           <h3 class="news-card-title">Integración continental</h3>
           <p class="news-card-description">
             Unión Africana, comunidades regionales, cooperación
@@ -234,7 +237,7 @@ permalink: /africa/
 
       <!-- 03. POLÍTICA E INSTITUCIONES -->
 
-      <article class="news-card" id="seccion-politica">
+      <article class="news-card news-section-horizontal" id="seccion-politica">
         <a class="news-card-image-link" href="{{ '/africa/politica/' | relative_url }}">
           <img
             class="news-card-image"
@@ -242,8 +245,9 @@ permalink: /africa/
             alt="Instituciones y arquitectura política africana. Imagen ilustrativa."
             loading="lazy">
         </a>
+
         <div class="news-card-content">
-          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <div class="news-card-type">SECCIÓN PRINCIPAL 03</div>
           <h3 class="news-card-title">Política e instituciones</h3>
           <p class="news-card-description">
             Estados, gobiernos, instituciones nacionales,
@@ -258,7 +262,7 @@ permalink: /africa/
 
       <!-- 04. COMERCIO Y RELACIONES INTERNACIONALES -->
 
-      <article class="news-card" id="seccion-relaciones-internacionales">
+      <article class="news-card news-section-horizontal" id="seccion-relaciones-internacionales">
         <a class="news-card-image-link" href="{{ '/africa/relaciones-internacionales/' | relative_url }}">
           <img
             class="news-card-image"
@@ -266,8 +270,9 @@ permalink: /africa/
             alt="Comercio internacional y conexiones económicas de África. Imagen ilustrativa."
             loading="lazy">
         </a>
+
         <div class="news-card-content">
-          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <div class="news-card-type">SECCIÓN PRINCIPAL 04</div>
           <h3 class="news-card-title">Comercio y relaciones internacionales</h3>
           <p class="news-card-description">
             Diplomacia, relaciones comerciales, acuerdos
