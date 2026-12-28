@@ -1,92 +1,200 @@
 # ==========================================================
 # NOTICIAS DE GUINEA ECUATORIAL™
 # CONFIGURACIÓN EDITORIAL Y TÉCNICA
+# ARQUITECTURA GENERAL DEL MEDIO
 # ==========================================================
 
-# IDENTIDAD DEL SITIO
+# ----------------------------------------------------------
+# 1. IDENTIDAD DEL SITIO
+# ----------------------------------------------------------
+
 title: "Noticias de Guinea Ecuatorial™"
 author: "Javier Clemente Engonga Avomo"
-description: "Medio de comunicación, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo."
+
+description: "Medio de comunicación independiente dedicado a la información, el análisis, la investigación y la documentación sobre Guinea Ecuatorial, África y el mundo."
+
 url: "https://engavo.github.io"
 baseurl: ""
 lang: "es"
 timezone: "Africa/Malabo"
 
-# NAVEGACIÓN PRINCIPAL
+# ----------------------------------------------------------
+# 2. NAVEGACIÓN EDITORIAL PRINCIPAL
+# ----------------------------------------------------------
+
 navbar-links:
+
   Inicio: "/"
-  Guinea Ecuatorial: "/guinea-ecuatorial/"
+
+  Guinea Ecuatorial:
+    - "Portada de Guinea Ecuatorial": "/guinea-ecuatorial/"
+    - "Política e instituciones": "/guinea-ecuatorial/politica-instituciones/"
+    - "Sociedad y cultura": "/guinea-ecuatorial/sociedad-cultura/"
+    - "Economía nacional": "/guinea-ecuatorial/economia/"
+    - "Administración pública": "/guinea-ecuatorial/administracion-publica/"
+    - "Territorio y desarrollo": "/guinea-ecuatorial/territorio-desarrollo/"
+
+  África:
+    - "Portada de África": "/africa/"
+    - "Política africana": "/africa/politica/"
+    - "Integración continental": "/africa/integracion/"
+    - "Economía y desarrollo": "/africa/economia-desarrollo/"
+    - "Relaciones internacionales": "/africa/relaciones-internacionales/"
+
+  Economía:
+    - "Portada de Economía": "/economia/"
+    - "Comercio": "/economia/comercio/"
+    - "Empresas e inversiones": "/economia/empresas-inversiones/"
+    - "Finanzas y mercados": "/economia/finanzas-mercados/"
+    - "Diversificación económica": "/economia/diversificacion/"
+
+  Análisis:
+    - "Portada de Análisis": "/analisis/"
+    - "Política y gestión pública": "/analisis/gestion-publica/"
+    - "Políticas públicas": "/analisis/politicas-publicas/"
+    - "Gobernanza y administración": "/analisis/gobernanza/"
+    - "Investigación": "/investigacion/"
+    - "Informes especiales": "/investigacion/informes-especiales/"
+    - "Documentación": "/investigacion/documentacion/"
+
+  Tecnología:
+    - "Portada de Tecnología": "/tecnologia/"
+    - "Inteligencia artificial": "/tecnologia/inteligencia-artificial/"
+    - "Economía digital": "/tecnologia/economia-digital/"
+    - "Innovación": "/tecnologia/innovacion/"
+    - "Transformación institucional": "/tecnologia/transformacion-institucional/"
+
+  Biblioteca:
+    - "Biblioteca Digital": "/biblioteca/"
+    - "Libros": "/biblioteca/libros/"
+    - "Ensayos": "/biblioteca/ensayos/"
+    - "Documentos": "/biblioteca/documentos/"
+
   Sobre el medio: "/sobre-el-medio/"
 
-# LOGOTIPO
+# ----------------------------------------------------------
+# 3. IDENTIDAD VISUAL Y LOGOTIPO
+# ----------------------------------------------------------
+
+# Incorporaremos el logotipo definitivo posteriormente.
 # avatar: "/assets/img/logo-noticias.png"
 
-# REDES Y DISTRIBUCIÓN
+# ----------------------------------------------------------
+# 4. REDES Y DISTRIBUCIÓN
+# ----------------------------------------------------------
+
 social-network-links:
   rss: true
 
-rss-description: "Noticias de Guinea Ecuatorial™ | Actualidad, análisis, investigación y documentación."
+rss-description: "Noticias de Guinea Ecuatorial™ | Información, actualidad, análisis, investigación y documentación."
 
-# COMPARTICIÓN DE ARTÍCULOS
+# ----------------------------------------------------------
+# 5. COMPARTICIÓN DE PUBLICACIONES
+# ----------------------------------------------------------
+
 share-links-active:
   twitter: true
   facebook: true
   linkedin: true
-  vk: false
   reddit: false
+  vk: false
 
-# CONFIGURACIÓN EDITORIAL
+# ----------------------------------------------------------
+# 6. CONFIGURACIÓN EDITORIAL
+# ----------------------------------------------------------
+
 url-pretty: "engavo.github.io"
+
 title-on-all-pages: true
+
 excerpt_length: 55
+
 feed_show_excerpt: true
+
 feed_show_tags: true
+
 post_search: true
+
 edit_page_button: false
+
 navbar-var-length: true
 
-# PALABRAS CLAVE
-keywords: "Guinea Ecuatorial, noticias de Guinea Ecuatorial, actualidad, política, economía, sociedad, África, investigación, análisis, Plan Guinea, República Digital"
+# ----------------------------------------------------------
+# 7. POSICIONAMIENTO Y PALABRAS CLAVE
+# ----------------------------------------------------------
 
-# IDENTIDAD VISUAL
+keywords: "Noticias de Guinea Ecuatorial, Guinea Ecuatorial, África, actualidad, política, economía, sociedad, instituciones, investigación, análisis, comercio, inversiones, tecnología, transformación digital, documentación"
+
+# ----------------------------------------------------------
+# 8. IDENTIDAD VISUAL INSTITUCIONAL
+# ----------------------------------------------------------
+
+# Fondo general
 page-col: "#FFFFFF"
+
+# Texto
 text-col: "#263238"
+
+# Enlaces
 link-col: "#A47B32"
 hover-col: "#183A52"
 
+# Barra de navegación
 navbar-col: "#102A43"
 navbar-text-col: "#FFFFFF"
 navbar-border-col: "#D2AD65"
 
+# Pie de página
 footer-col: "#102A43"
 footer-text-col: "#FFFFFF"
 footer-link-col: "#E2C17A"
 footer-hover-col: "#FFFFFF"
 
+# Color de navegador móvil
 mobile-theme-col: "#102A43"
 
-# ANALÍTICA
+# ----------------------------------------------------------
+# 9. ANALÍTICA
+# ----------------------------------------------------------
+
+# Activaremos los identificadores cuando corresponda.
 # gtag: "G-XXXXXXXXXX"
 # gtm: "GTM-XXXXXXXX"
 
-# COMENTARIOS
-# Sin proveedor externo por ahora.
+# ----------------------------------------------------------
+# 10. COMENTARIOS
+# ----------------------------------------------------------
 
-# FORMATO DE FECHAS
+# No se activa ningún proveedor externo por ahora.
+
+# ----------------------------------------------------------
+# 11. FORMATO Y PUBLICACIÓN
+# ----------------------------------------------------------
+
 date_format: "%d/%m/%Y"
 
-# CONFIGURACIÓN TÉCNICA JEKYLL
 markdown: kramdown
+
 highlighter: rouge
+
 permalink: /:year/:month/:day/:title/
 
 paginate: 10
 
+# ----------------------------------------------------------
+# 12. CONFIGURACIÓN MARKDOWN
+# ----------------------------------------------------------
+
 kramdown:
   input: GFM
 
-# PLANTILLAS PREDETERMINADAS
+# ----------------------------------------------------------
+# 13. PLANTILLAS PREDETERMINADAS
+# ----------------------------------------------------------
+
 defaults:
+
+  # Publicaciones periodísticas
   - scope:
       path: ""
       type: "posts"
@@ -95,12 +203,17 @@ defaults:
       comments: false
       social-share: true
 
+  # Páginas editoriales e institucionales
   - scope:
       path: ""
     values:
       layout: "page"
+      comments: false
 
-# ARCHIVOS EXCLUIDOS
+# ----------------------------------------------------------
+# 14. ARCHIVOS EXCLUIDOS DE PUBLICACIÓN
+# ----------------------------------------------------------
+
 exclude:
   - CHANGELOG.md
   - Gemfile
@@ -110,9 +223,15 @@ exclude:
   - screenshot.png
   - docs/
 
-# COMPLEMENTOS
+# ----------------------------------------------------------
+# 15. COMPLEMENTOS JEKYLL
+# ----------------------------------------------------------
+
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
 
+# ==========================================================
 # FIN DE CONFIGURACIÓN
+# NOTICIAS DE GUINEA ECUATORIAL™
+# ==========================================================
