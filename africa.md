@@ -263,7 +263,7 @@ permalink: /africa/
 
     <div class="news-grid">
 
-      <article class="news-card">
+      <article class="news-card" id="politica-e-instituciones">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Política e instituciones
@@ -273,10 +273,13 @@ permalink: /africa/
             continentales, gobernanza, administración pública
             y procesos políticos de los Estados africanos.
           </p>
+          <a class="news-card-link" href="#politica-e-instituciones">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="integracion-continental">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Integración continental
@@ -286,10 +289,13 @@ permalink: /africa/
             entre Estados, libre circulación, mercados comunes
             y proyectos de convergencia continental.
           </p>
+          <a class="news-card-link" href="#integracion-continental">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="economia-y-desarrollo">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Economía y desarrollo
@@ -299,10 +305,13 @@ permalink: /africa/
             industrialización, comercio, inversiones,
             infraestructuras y desarrollo empresarial.
           </p>
+          <a class="news-card-link" href="#economia-y-desarrollo">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="comercio-relaciones-internacionales">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Comercio y relaciones internacionales
@@ -312,10 +321,13 @@ permalink: /africa/
             cooperación bilateral y multilateral y participación
             de África en la economía mundial.
           </p>
+          <a class="news-card-link" href="#comercio-relaciones-internacionales">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="recursos-naturales">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Recursos naturales y soberanía económica
@@ -325,10 +337,13 @@ permalink: /africa/
             transformación industrial y generación de valor
             dentro de las economías africanas.
           </p>
+          <a class="news-card-link" href="#recursos-naturales">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="sociedad-juventud-poblacion">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Sociedad, juventud y población
@@ -338,10 +353,13 @@ permalink: /africa/
             condiciones de vida y participación de las
             nuevas generaciones.
           </p>
+          <a class="news-card-link" href="#sociedad-juventud-poblacion">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="ciencia-tecnologia-innovacion">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Ciencia, tecnología e innovación
@@ -351,10 +369,13 @@ permalink: /africa/
             telecomunicaciones, investigación científica,
             emprendimiento e infraestructuras tecnológicas.
           </p>
+          <a class="news-card-link" href="#ciencia-tecnologia-innovacion">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="seguridad-paz-estabilidad">
         <div class="news-card-content">
           <h3 class="news-card-title">
             Seguridad, paz y estabilidad
@@ -364,10 +385,13 @@ permalink: /africa/
             institucional, prevención de conflictos y
             resolución de controversias.
           </p>
+          <a class="news-card-link" href="#seguridad-paz-estabilidad">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
-      <article class="news-card">
+      <article class="news-card" id="africa-y-el-mundo">
         <div class="news-card-content">
           <h3 class="news-card-title">
             África y el mundo
@@ -377,6 +401,9 @@ permalink: /africa/
             inversiones, cooperación internacional y
             posicionamiento geopolítico del continente.
           </p>
+          <a class="news-card-link" href="#africa-y-el-mundo">
+            ACCEDER A LA SECCIÓN →
+          </a>
         </div>
       </article>
 
