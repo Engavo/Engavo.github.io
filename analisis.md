@@ -1,81 +1,82 @@
 ---
 layout: page
 title: Análisis
-subtitle: Pensamiento crítico, evaluación institucional, investigación y propuestas
+subtitle: Política, instituciones, gestión pública y evaluación de los procesos nacionales e internacionales.
 permalink: /analisis/
 ---
 
-<div class="news-home">
+Comprender la actualidad exige ir más allá de la descripción de los acontecimientos. También es necesario examinar sus antecedentes, identificar los factores que los determinan, evaluar sus consecuencias y considerar las posibles alternativas.
 
-<section>
-<h2>Análisis</h2>
+Noticias de Guinea Ecuatorial™ desarrolla esta sección como un espacio de análisis sobre los procesos políticos, institucionales, económicos y sociales que afectan a Guinea Ecuatorial, África y el mundo.
 
-<p>Sección dedicada al análisis de la realidad política, económica, institucional y social, mediante la evaluación de hechos, decisiones, políticas públicas y resultados de la gestión de los asuntos colectivos.</p>
+Aquí se reúnen artículos de opinión, análisis estratégicos, estudios y reflexiones fundamentadas sobre asuntos de interés público.
 
-<p>Desarrollamos una perspectiva independiente basada en la investigación, la argumentación, la documentación y la elaboración de alternativas. Nuestro propósito es contribuir a una comprensión más profunda de los problemas y de las oportunidades de desarrollo de Guinea Ecuatorial, África y el mundo.</p>
-</section>
+---
 
-<hr>
+## Ámbitos de análisis
 
-<section>
-<h2>Áreas de análisis</h2>
+### Política e instituciones
 
-<h3>Política y gestión pública</h3>
-<p>Evaluación de la gestión gubernamental, decisiones públicas, resultados institucionales, prioridades nacionales y desempeño de las administraciones.</p>
-<p><a href="/analisis/gestion-publica/">Acceder a Política y gestión pública →</a></p>
+Análisis de los sistemas políticos, las instituciones del Estado, la organización del poder, los procesos de decisión y las relaciones institucionales.
 
-<h3>Políticas públicas</h3>
-<p>Diseño, aplicación y evaluación de políticas públicas en economía, educación, sanidad, infraestructuras, empleo, tecnología y desarrollo social.</p>
-<p><a href="/analisis/politicas-publicas/">Acceder a Políticas públicas →</a></p>
+### Gobierno y gestión pública
 
-<h3>Gobernanza y administración</h3>
-<p>Instituciones, organización del Estado, administración pública, transparencia, eficiencia institucional, responsabilidad y calidad de los servicios públicos.</p>
-<p><a href="/analisis/gobernanza/">Acceder a Gobernanza y administración →</a></p>
-</section>
+Evaluación de políticas gubernamentales, administración pública, ejecución de programas, gestión de recursos y resultados institucionales.
 
-<hr>
+### Economía y políticas económicas
 
-<section>
-<h2>Investigación y documentación</h2>
+Análisis de modelos económicos, presupuestos, políticas fiscales, inversión pública y privada, diversificación y desarrollo productivo.
 
-<h3>Investigación</h3>
-<p>Estudios, investigaciones propias, análisis temáticos y trabajos de documentación sobre cuestiones de interés nacional, africano e internacional.</p>
-<p><a href="/investigacion/">Acceder a Investigación →</a></p>
+### Gobernanza y organización del Estado
 
-<h3>Informes especiales</h3>
-<p>Informes monográficos, evaluaciones sectoriales, diagnósticos institucionales y documentos de análisis estratégico.</p>
-<p><a href="/investigacion/informes-especiales/">Acceder a Informes especiales →</a></p>
+Estructuras institucionales, capacidad administrativa, funcionamiento de los servicios públicos, responsabilidades y mecanismos de evaluación.
 
-<h3>Documentación</h3>
-<p>Fuentes documentales, legislación, estadísticas, referencias institucionales, publicaciones y materiales relevantes para el estudio de la realidad pública.</p>
-<p><a href="/investigacion/documentacion/">Acceder a Documentación →</a></p>
-</section>
+### Relaciones internacionales y geopolítica
 
-<hr>
+Relaciones entre Estados, diplomacia, cooperación internacional, competencia económica, posicionamiento estratégico y transformación del orden internacional.
 
-<section>
-<h2>Independencia intelectual y evaluación de la gestión pública</h2>
+### Sociedad y desarrollo humano
 
-<p>Nuestra actividad no se dirige contra personas ni depende de la existencia de adversarios. Se fundamenta en cuestionar y evaluar los resultados de la gestión pública, confrontándolos con las necesidades del país y desarrollando alternativas desde una infraestructura intelectual y editorial propia.</p>
+Educación, juventud, empleo, población, movilidad social, cultura y condiciones que determinan las oportunidades de desarrollo.
 
-<p>El Gobierno es objeto de evaluación por razón de sus responsabilidades públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.</p>
+### Pensamiento estratégico y alternativas
 
-<p>El análisis independiente exige criterio, rigor argumentativo, responsabilidad documental y libertad para examinar las decisiones y sus consecuencias.</p>
-</section>
+Modelos de desarrollo, planificación nacional, propuestas institucionales, escenarios de transformación y soluciones para problemas complejos.
 
-<hr>
+### África y transformación continental
 
-<section>
-<h2>Conocimiento, investigación y propuestas</h2>
+Integración africana, soberanía económica, desarrollo regional, cooperación continental y perspectivas de futuro para los Estados africanos.
 
-<p>Esta sección reunirá artículos de análisis, investigaciones, ensayos, informes, evaluaciones, documentos y propuestas orientados a ampliar el conocimiento y contribuir al debate sobre los desafíos nacionales e internacionales.</p>
-</section>
+---
 
-<hr>
+## Método de análisis
 
-<footer style="text-align:center; color:#FFFFFF; background:#102A43; padding:22px;">
-<p style="color:#FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
-<p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
-</footer>
+El análisis debe distinguir entre hechos comprobables, interpretaciones, opiniones y propuestas.
 
-</div>
+Por ello, nuestro trabajo presta atención a los antecedentes de cada asunto, las responsabilidades de los actores implicados, los resultados observables y las consecuencias de las decisiones adoptadas.
+
+La evaluación de la gestión pública no se fundamenta en afinidades personales ni en posiciones predeterminadas. Se fundamenta en la relación entre las responsabilidades asumidas, las decisiones ejecutadas y los resultados obtenidos.
+
+Cuando se plantean alternativas, estas deben procurar identificar tanto sus objetivos como las condiciones necesarias para su aplicación.
+
+---
+
+## Independencia de criterio
+
+Nuestra actividad no se dirige contra personas ni depende de la existencia de adversarios. Se fundamenta en cuestionar y evaluar los resultados de la gestión pública, confrontándolos con las necesidades del país y desarrollando alternativas desde una infraestructura intelectual y editorial propia.
+
+**El Gobierno es objeto de evaluación por razón de sus responsabilidades públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.**
+
+---
+
+## Publicaciones de Análisis
+
+Este espacio reúne artículos, estudios, ensayos y reflexiones sobre los procesos que determinan la realidad nacional, africana e internacional.
+
+Las publicaciones de esta sección buscan contribuir al debate fundamentado, la comprensión de los problemas y la elaboración de alternativas.
+
+---
+
+**Noticias de Guinea Ecuatorial™**
+
+*Información. Análisis. Investigación. Documentación.*
