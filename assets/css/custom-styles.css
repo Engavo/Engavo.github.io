@@ -454,6 +454,102 @@ a:hover {
 }
 
 /* ==========================================================
+   12. IDENTIDAD DE ENLACES Y JERARQUÍA TIPOGRÁFICA
+   ========================================================== */
+
+/* Color general de los enlaces */
+
+a,
+a:visited {
+  color: #174F78;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #A47B32;
+  text-decoration: underline;
+}
+
+/* El texto ordinario conserva su color propio */
+
+body,
+p,
+li,
+blockquote,
+.news-feature-description,
+.news-card-description,
+.news-article-body {
+  color: #263238;
+}
+
+/* Títulos y encabezados */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #102A43;
+}
+
+/* Enlaces dentro de los títulos */
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a,
+.news-feature-title a,
+.news-card-title a {
+  color: #174F78;
+  text-decoration: none;
+}
+
+h1 a:hover,
+h2 a:hover,
+h3 a:hover,
+h4 a:hover,
+h5 a:hover,
+h6 a:hover,
+.news-feature-title a:hover,
+.news-card-title a:hover {
+  color: #A47B32;
+  text-decoration: underline;
+}
+
+/* Enlaces de navegación y botones */
+
+.news-feature-button,
+.news-card-link {
+  color: #FFFFFF;
+}
+
+.news-feature-button:visited,
+.news-card-link:visited {
+  color: #FFFFFF;
+}
+
+.news-feature-button:hover,
+.news-card-link:hover {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* Enlaces dentro de bloques destacados */
+
+blockquote a {
+  color: #174F78;
+  font-weight: 700;
+}
+
+/* ==========================================================
+   FIN DE LA IDENTIDAD DE ENLACES
+   ========================================================== */
+
+/* ==========================================================
    FIN DEL SISTEMA DE DISEÑO EDITORIAL
    ========================================================== */
 ```
