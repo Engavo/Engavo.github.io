@@ -7,99 +7,153 @@ permalink: /aviso-legal/
 
 # Aviso legal
 
-El presente Aviso legal establece las condiciones generales de acceso y utilización del sitio web **Noticias de Guinea Ecuatorial™**, así como la información relativa a su identidad y actividad editorial.
+El presente Aviso legal establece las condiciones generales de acceso, navegación y utilización del sitio web **Noticias de Guinea Ecuatorial™**, así como la información disponible sobre su identidad, titularidad y actividad editorial.
 
-El acceso y la navegación por este sitio implican el conocimiento de las condiciones descritas en esta página.
+El acceso y la utilización del sitio implican el conocimiento de las condiciones recogidas en este documento, sin perjuicio de los derechos que correspondan a los usuarios conforme a la legislación aplicable.
 
 ## 1. Identificación del sitio
 
 - **Nombre del medio:** Noticias de Guinea Ecuatorial™.
-- **Sitio web:** https://engavo.github.io/
-- **Actividad:** información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.
-- **Titular o entidad responsable:** pendiente de identificación jurídica definitiva.
+- **Sitio web:** https://noticiasdeguineaecuatorial.com/
+- **Actividad editorial:** información, periodismo, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el contexto internacional.
+- **Titular o entidad jurídicamente responsable:** pendiente de identificación formal.
 - **Domicilio de contacto:** pendiente de publicación.
 - **Correo electrónico oficial:** pendiente de habilitación.
-- **Datos registrales y fiscales:** se incorporarán cuando corresponda y se encuentren formalmente establecidos.
+- **Datos registrales y fiscales:** se incorporarán cuando exista una entidad jurídicamente constituida y dichos datos resulten aplicables.
 
-La identificación editorial del medio no debe confundirse con la personalidad jurídica de una sociedad o entidad. Cualquier información sobre una entidad titular se publicará una vez que esté debidamente constituida y acreditada.
+La identidad editorial de Noticias de Guinea Ecuatorial™ debe distinguirse de la personalidad jurídica de cualquier sociedad, asociación u otra entidad. La utilización de la denominación del medio no implica, por sí misma, la existencia de una persona jurídica independiente.
 
-## 2. Objeto y actividad
+Cualquier información relativa a la titularidad jurídica, representación o domicilio legal se publicará cuando haya sido formalmente determinada y pueda acreditarse.
 
-Noticias de Guinea Ecuatorial™ es una plataforma digital destinada a la publicación y organización de contenidos informativos, periodísticos, analíticos, documentales y de investigación.
+## 2. Objeto y actividad editorial
 
-Su actividad comprende, entre otras materias:
+Noticias de Guinea Ecuatorial™ es un medio digital destinado a la publicación, organización y difusión de contenidos informativos, periodísticos, analíticos, documentales y de investigación.
 
-- Guinea Ecuatorial.
-- África y sus procesos de integración.
-- Economía, comercio e inversiones.
-- Política e instituciones.
-- Sociedad, educación y cultura.
+Su cobertura comprende, entre otras, las siguientes materias:
+
+- Guinea Ecuatorial y sus procesos nacionales.
+- África, integración continental y relaciones entre Estados.
+- Economía, comercio, empresas e inversiones.
+- Política, instituciones y administración pública.
+- Sociedad, educación, cultura y población.
 - Ciencia, tecnología e innovación.
-- Relaciones internacionales.
-- Investigación y documentación.
+- Relaciones internacionales y geopolítica.
+- Investigación, documentación y producción intelectual.
 
-## 3. Condiciones de acceso
+El medio desarrolla su actividad mediante la publicación de noticias, artículos, análisis, investigaciones, informes, documentos y otros materiales editoriales.
 
-El usuario se compromete a utilizar este sitio de forma responsable y conforme a la legislación que resulte aplicable.
+## 3. Condiciones generales de acceso y utilización
 
-Queda prohibido utilizar el sitio para actividades ilícitas, interferir deliberadamente en su funcionamiento o realizar acciones que puedan perjudicar su seguridad, integridad o disponibilidad.
+Los usuarios se comprometen a acceder y utilizar el sitio de manera responsable, respetando la legislación aplicable y los derechos de terceros.
 
-El titular del sitio podrá adoptar medidas razonables para proteger su funcionamiento y sus contenidos.
+Queda prohibido:
 
-## 4. Propiedad intelectual
+- Utilizar el sitio para desarrollar actividades ilícitas.
+- Intentar acceder sin autorización a sistemas, recursos o áreas restringidas.
+- Interferir deliberadamente en el funcionamiento, la seguridad o la disponibilidad del sitio.
+- Introducir código malicioso o realizar acciones destinadas a perjudicar su infraestructura.
+- Utilizar los contenidos de manera que vulnere derechos de propiedad intelectual o cualquier otro derecho legítimo.
 
-Salvo que se indique expresamente lo contrario, los textos, artículos, análisis, documentos originales, elementos gráficos, identidad editorial y demás materiales propios publicados en este sitio están sujetos a los derechos de propiedad intelectual que correspondan.
+El responsable del sitio podrá adoptar medidas razonables y proporcionadas para proteger la integridad, seguridad y continuidad de sus recursos digitales.
 
-La consulta de los contenidos no concede al usuario derechos de explotación, reproducción o distribución comercial.
+## 4. Propiedad intelectual e industrial
 
-Se permite citar fragmentos razonables con identificación de la fuente y enlace a la publicación original, respetando los derechos de terceros y la legislación aplicable.
+Salvo indicación expresa en contrario, los textos, artículos, investigaciones, análisis, documentos originales, elementos gráficos, diseños, signos distintivos e identidad editorial publicados en este sitio están protegidos por los derechos de propiedad intelectual e industrial que resulten aplicables.
 
-Los materiales de terceros conservan sus respectivas titularidades y condiciones de utilización.
+La consulta de los contenidos no supone la cesión ni la transferencia de derechos de explotación, reproducción, distribución, transformación o comunicación pública.
 
-## 5. Responsabilidad sobre los contenidos
+Se permite la cita de fragmentos razonables de los contenidos con fines informativos, académicos o de investigación, siempre que:
 
-El medio procurará ofrecer información rigurosa, contextualizada y verificable.
+- Se identifique claramente a Noticias de Guinea Ecuatorial™ como fuente.
+- Se incluya, cuando sea posible, un enlace a la publicación original.
+- Se respete la integridad del contenido citado.
+- Se cumplan los límites y condiciones establecidos por la legislación aplicable.
 
-No obstante, la información puede estar sujeta a cambios, actualizaciones, errores involuntarios o limitaciones documentales.
+La reproducción sustancial, distribución comercial, modificación o utilización sistemática de materiales propios requerirá la autorización correspondiente, salvo que exista una excepción legal aplicable.
 
-Las opiniones y análisis deberán distinguirse de los hechos informativos y no representan necesariamente la posición de las personas o instituciones mencionadas.
+Los contenidos, fotografías, documentos, marcas y demás materiales pertenecientes a terceros conservan sus respectivas titularidades y condiciones de utilización.
 
-La publicación de una información no constituye por sí misma asesoramiento jurídico, financiero, médico o profesional.
+## 5. Responsabilidad editorial y contenidos
 
-## 6. Enlaces externos
+Noticias de Guinea Ecuatorial™ procurará desarrollar una actividad editorial basada en el rigor informativo, la contextualización, la documentación y la verificación de los contenidos.
 
-Este sitio podrá incorporar enlaces a páginas web, documentos y recursos gestionados por terceros.
+En el ejercicio de esta actividad se procurará distinguir entre:
 
-Los enlaces se ofrecen como referencias o recursos de consulta. Noticias de Guinea Ecuatorial™ no controla necesariamente sus contenidos, disponibilidad, políticas de privacidad o condiciones de utilización.
+- **Información:** contenidos relativos a hechos y acontecimientos.
+- **Análisis:** interpretación razonada de hechos, datos y procesos.
+- **Opinión:** valoraciones y posiciones expresadas por sus autores.
+- **Investigación:** trabajos desarrollados mediante fuentes, documentación y procedimientos de análisis.
 
-La inclusión de un enlace no implica respaldo institucional ni asociación con el titular del recurso enlazado.
+Los contenidos podrán actualizarse, corregirse o ampliarse cuando aparezcan nuevos elementos documentales, se detecten errores o resulte necesario mejorar su precisión.
 
-## 7. Disponibilidad y seguridad
+La información publicada puede estar sujeta a cambios, limitaciones documentales o circunstancias posteriores que alteren su contexto.
 
-Se procurará mantener el sitio disponible y operativo. Sin embargo, no se garantiza que el acceso sea ininterrumpido ni que esté libre de incidencias técnicas.
+Las opiniones expresadas por colaboradores o autores deberán identificarse como tales y no implican necesariamente la posición de las personas, instituciones u organizaciones mencionadas.
 
-Podrán realizarse tareas de mantenimiento, actualización o reorganización de contenidos cuando resulte necesario.
+Los contenidos publicados tienen carácter informativo, editorial o documental. No constituyen, por sí mismos, asesoramiento jurídico, financiero, médico ni profesional individualizado.
 
-## 8. Protección de datos
+Estas disposiciones no excluyen las responsabilidades que legalmente puedan corresponder al titular del sitio.
 
-El tratamiento de datos personales, si se habilitan formularios u otros mecanismos de comunicación, deberá ajustarse a la política de privacidad correspondiente y a la legislación aplicable.
+## 6. Enlaces y recursos externos
 
-Hasta que se publique dicha política y se habiliten canales específicos, se recomienda no enviar documentación confidencial ni datos personales sensibles a través de medios no autorizados.
+El sitio podrá incorporar enlaces a páginas web, publicaciones, documentos, bases de datos y otros recursos gestionados por terceros.
 
-## 9. Modificaciones
+Estos enlaces se ofrecen como referencias o instrumentos complementarios de consulta.
 
-El presente Aviso legal podrá actualizarse para reflejar cambios en la estructura del sitio, su titularidad, sus servicios o las disposiciones legales aplicables.
+Noticias de Guinea Ecuatorial™ no controla necesariamente los contenidos, la disponibilidad, las políticas de privacidad, las condiciones de utilización ni las prácticas de seguridad de los sitios externos.
 
-Las modificaciones se publicarán en esta misma página.
+La inclusión de un enlace no supone necesariamente respaldo institucional, relación comercial, asociación o adhesión a las posiciones de su titular.
 
-## 10. Legislación aplicable
+El usuario deberá consultar las condiciones y políticas aplicables a cada recurso externo.
 
-La determinación de la legislación aplicable y de la jurisdicción competente dependerá de la identidad jurídica del titular, de su domicilio y de las circunstancias de cada relación jurídica.
+## 7. Disponibilidad, mantenimiento y seguridad
 
-Esta información deberá completarse cuando se establezca formalmente la entidad responsable del sitio.
+Se procurará mantener el sitio disponible y operativo mediante las medidas técnicas razonables que correspondan.
 
-## 11. Contacto
+No obstante, pueden producirse interrupciones, incidencias, errores de acceso o limitaciones derivadas de tareas de mantenimiento, actualizaciones, modificaciones técnicas o circunstancias ajenas al control del responsable.
 
-Para comunicaciones relacionadas con el funcionamiento del sitio, sus contenidos o cuestiones editoriales, puede consultarse la página de [Contacto](/contacto/).
+El sitio podrá experimentar reorganizaciones, modificaciones de estructura, cambios de dirección o actualizaciones de sus contenidos y servicios.
 
-Los datos de identificación jurídica y los canales oficiales de comunicación se incorporarán cuando estén formalmente establecidos.
+Cuando resulte necesario, podrán adoptarse medidas destinadas a preservar la seguridad y la integridad de la infraestructura digital.
+
+## 8. Protección de datos personales
+
+El tratamiento de datos personales que pudiera producirse mediante formularios, canales de comunicación u otros mecanismos habilitados deberá ajustarse a la normativa de protección de datos que resulte aplicable.
+
+Cuando se habiliten mecanismos específicos de recogida de información personal, se facilitará la información correspondiente sobre la identidad del responsable, las finalidades del tratamiento, su fundamento jurídico, los destinatarios, los plazos de conservación y los derechos de los interesados.
+
+Hasta que se publiquen las condiciones correspondientes y se habiliten canales oficiales de comunicación, se recomienda no remitir documentación confidencial ni datos personales sensibles a través de medios no autorizados.
+
+La información detallada sobre el tratamiento de datos deberá recogerse en una Política de privacidad independiente.
+
+## 9. Modificaciones del Aviso legal
+
+El presente Aviso legal podrá ser revisado y actualizado para reflejar cambios en:
+
+- La titularidad o estructura jurídica del medio.
+- La organización y actividad editorial.
+- La infraestructura y los servicios digitales.
+- Los mecanismos de comunicación con los usuarios.
+- La legislación y las disposiciones aplicables.
+
+Las modificaciones se publicarán en esta misma página, indicando la fecha de actualización cuando corresponda.
+
+## 10. Legislación aplicable y jurisdicción
+
+La legislación aplicable y la jurisdicción competente se determinarán atendiendo a la identidad jurídica del titular, su domicilio, la naturaleza de la actividad desarrollada y las circunstancias de cada relación jurídica.
+
+Dado que la identificación jurídica definitiva del responsable del sitio está pendiente de formalización, esta sección deberá completarse cuando se establezcan los datos correspondientes.
+
+En ningún caso esta previsión pretende excluir normas imperativas ni derechos que resulten aplicables a los usuarios.
+
+## 11. Contacto y comunicaciones
+
+Para comunicaciones relacionadas con el funcionamiento del sitio, sus contenidos, publicaciones o cuestiones editoriales, puede consultarse la página de [Contacto](/contacto/).
+
+Los datos de identificación jurídica, el domicilio y los canales oficiales de comunicación se incorporarán cuando estén formalmente establecidos.
+
+---
+
+**Noticias de Guinea Ecuatorial™**
+
+Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.
