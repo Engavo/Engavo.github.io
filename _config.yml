@@ -23,7 +23,6 @@ timezone: "Africa/Malabo"
 # ----------------------------------------------------------
 
 navbar-links:
-
   Inicio: "/"
   Guinea Ecuatorial: "/guinea-ecuatorial/"
   África: "/africa/"
