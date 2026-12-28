@@ -1,7 +1,6 @@
 # ==========================================================
 # NOTICIAS DE GUINEA ECUATORIAL™
 # CONFIGURACIÓN EDITORIAL Y TÉCNICA
-# ARQUITECTURA GENERAL DEL MEDIO
 # ==========================================================
 
 # 1. IDENTIDAD DEL SITIO
@@ -16,7 +15,7 @@ baseurl: ""
 lang: "es"
 timezone: "Africa/Malabo"
 
-# 2. NAVEGACIÓN EDITORIAL PRINCIPAL
+# 2. NAVEGACIÓN PRINCIPAL
 
 navbar-links:
   Inicio: "/"
@@ -28,38 +27,6 @@ navbar-links:
   Biblioteca: "/biblioteca/"
   Sobre el medio: "/sobre-el-medio/"
   Políticas editoriales: "/politicas-editoriales/"
-  África:
-    - "Portada de África": "/africa/"
-    - "Política africana": "/africa/politica/"
-    - "Integración continental": "/africa/integracion/"
-    - "Economía y desarrollo": "/africa/economia-desarrollo/"
-    - "Relaciones internacionales": "/africa/relaciones-internacionales/"
-  Economía:
-    - "Portada de Economía": "/economia/"
-    - "Comercio": "/economia/comercio/"
-    - "Empresas e inversiones": "/economia/empresas-inversiones/"
-    - "Finanzas y mercados": "/economia/finanzas-mercados/"
-    - "Diversificación económica": "/economia/diversificacion/"
-  Análisis:
-    - "Portada de Análisis": "/analisis/"
-    - "Política y gestión pública": "/analisis/gestion-publica/"
-    - "Políticas públicas": "/analisis/politicas-publicas/"
-    - "Gobernanza y administración": "/analisis/gobernanza/"
-    - "Investigación": "/investigacion/"
-    - "Informes especiales": "/investigacion/informes-especiales/"
-    - "Documentación": "/investigacion/documentacion/"
-  Tecnología:
-    - "Portada de Tecnología": "/tecnologia/"
-    - "Inteligencia artificial": "/tecnologia/inteligencia-artificial/"
-    - "Economía digital": "/tecnologia/economia-digital/"
-    - "Innovación": "/tecnologia/innovacion/"
-    - "Transformación institucional": "/tecnologia/transformacion-institucional/"
-  Biblioteca:
-    - "Biblioteca Digital": "/biblioteca/"
-    - "Libros": "/biblioteca/libros/"
-    - "Ensayos": "/biblioteca/ensayos/"
-    - "Documentos": "/biblioteca/documentos/"
-  Sobre el medio: "/sobre-el-medio/"
 
 # 3. IDENTIDAD VISUAL Y LOGOTIPO
 
@@ -91,7 +58,6 @@ title-on-all-pages: true
 excerpt_length: 55
 
 feed_show_excerpt: true
-
 feed_show_tags: true
 
 post_search: true
@@ -107,7 +73,6 @@ keywords: "Noticias de Guinea Ecuatorial, Guinea Ecuatorial, África, actualidad
 # 8. IDENTIDAD VISUAL INSTITUCIONAL
 
 page-col: "#FFFFFF"
-
 text-col: "#263238"
 
 link-col: "#A47B32"
@@ -139,7 +104,6 @@ mobile-theme-col: "#102A43"
 date_format: "%d/%m/%Y"
 
 markdown: kramdown
-
 highlighter: rouge
 
 permalink: /:year/:month/:day/:title/
@@ -182,7 +146,7 @@ exclude:
   - screenshot.png
   - docs/
 
-# 15. HOJAS DE ESTILO Y RECURSOS GLOBALES
+# 15. HOJA DE ESTILOS EDITORIAL GLOBAL
 
 site-css:
   - "/assets/css/custom-styles.css"
@@ -197,6 +161,3 @@ plugins:
 # FIN DE CONFIGURACIÓN
 # NOTICIAS DE GUINEA ECUATORIAL™
 # ==========================================================
-# HOJA DE ESTILOS EDITORIAL GLOBAL
-site-css:
-  - "/assets/css/custom-styles.css"
