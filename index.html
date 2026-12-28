@@ -1,126 +1,126 @@
 ---
-layout: page
-title: Noticias de Guinea Ecuatorial™
-subtitle: Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.
----
 
-<div class="news-home">
+\<div class="news-home">
 
-  <section style="margin-bottom: 45px;">
-    <h2>Actualidad y conocimiento para comprender nuestra realidad</h2>
+&#x20; \<section style="margin-bottom: 45px;">     \<h2>Actualidad y conocimiento para comprender nuestra realidad\</h2>
 
-    <p>
-      Noticias de Guinea Ecuatorial™ es un medio independiente dedicado a informar,
-      investigar, analizar y documentar los acontecimientos que afectan a Guinea
-      Ecuatorial, África y el mundo.
-    </p>
+```
+<p>
+  Noticias de Guinea Ecuatorial™ es un medio independiente dedicado a informar,
+  investigar, analizar y documentar los acontecimientos que afectan a Guinea
+  Ecuatorial, África y el mundo.
+</p>
 
-    <p>
-      Nuestra labor combina información, seguimiento institucional, análisis
-      económico, investigación y reflexión sobre los procesos que determinan
-      el presente y el futuro de nuestras sociedades.
-    </p>
-  </section>
+<p>
+  Nuestra labor combina información, seguimiento institucional, análisis
+  económico, investigación y reflexión sobre los procesos que determinan
+  el presente y el futuro de nuestras sociedades.
+</p>
+```
 
-  <hr>
+&#x20; \</section>
 
-  <section style="margin-top: 35px; margin-bottom: 45px;">
-    <h2>Últimas publicaciones</h2>
+&#x20; \<hr>
 
-    {% assign publicaciones = site.posts %}
+&#x20; \<section style="margin-top: 35px; margin-bottom: 45px;">     \<h2>Últimas publicaciones\</h2>
 
-    {% if publicaciones.size > 0 %}
+```
+{% assign publicaciones = site.posts %}
 
-      {% for post in publicaciones limit:10 %}
+{% if publicaciones.size > 0 %}
 
-        <article style="margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #e5e5e5;">
+  {% for post in publicaciones limit:10 %}
 
-          <p style="font-size: 0.85em; color: #777;">
-            {{ post.date | date: "%d/%m/%Y" }}
-          </p>
+    <article style="margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #e5e5e5;">
 
-          <h3>
-            <a href="{{ post.url | relative_url }}">
-              {{ post.title }}
-            </a>
-          </h3>
+      <p style="font-size: 0.85em; color: #777;">
+        {{ post.date | date: "%d/%m/%Y" }}
+      </p>
 
-          {% if post.subtitle %}
-            <p><strong>{{ post.subtitle }}</strong></p>
-          {% endif %}
+      <h3>
+        <a href="{{ post.url | relative_url }}">
+          {{ post.title }}
+        </a>
+      </h3>
 
-          <p>
-            {{ post.excerpt | strip_html | truncate: 250 }}
-          </p>
+      {% if post.subtitle %}
+        <p><strong>{{ post.subtitle }}</strong></p>
+      {% endif %}
 
-          <p>
-            <a href="{{ post.url | relative_url }}">
-              Leer publicación completa →
-            </a>
-          </p>
+      <p>
+        {{ post.excerpt | strip_html | truncate: 250 }}
+      </p>
 
-        </article>
+      <p>
+        <a href="{{ post.url | relative_url }}">
+          Leer publicación completa →
+        </a>
+      </p>
 
-      {% endfor %}
+    </article>
 
-    {% else %}
+  {% endfor %}
 
-      <p>Próximamente publicaremos nuevos contenidos.</p>
+{% else %}
 
-    {% endif %}
+  <p>Próximamente publicaremos nuevos contenidos.</p>
 
-  </section>
+{% endif %}
+```
 
-  <hr>
+&#x20; \</section>
 
-  <section style="margin-top: 35px; margin-bottom: 45px;">
-    <h2>Áreas de cobertura</h2>
+&#x20; \<hr>
 
-    <h3>Guinea Ecuatorial</h3>
-    <p>Actualidad nacional, instituciones, sociedad, administración pública y desarrollo.</p>
+&#x20; \<section style="margin-top: 35px; margin-bottom: 45px;">     \<h2>Áreas de cobertura\</h2>
 
-    <h3>África</h3>
-    <p>Política africana, integración continental, relaciones internacionales y desarrollo.</p>
+```
+<h3>Guinea Ecuatorial</h3>
+<p>Actualidad nacional, instituciones, sociedad, administración pública y desarrollo.</p>
 
-    <h3>Economía y negocios</h3>
-    <p>Comercio, inversiones, empresas, finanzas y diversificación económica.</p>
+<h3>África</h3>
+<p>Política africana, integración continental, relaciones internacionales y desarrollo.</p>
 
-    <h3>Política y gestión pública</h3>
-    <p>Instituciones, políticas públicas, evaluación de resultados y alternativas.</p>
+<h3>Economía y negocios</h3>
+<p>Comercio, inversiones, empresas, finanzas y diversificación económica.</p>
 
-    <h3>Investigación y documentación</h3>
-    <p>Investigaciones, informes, documentos y materiales de consulta.</p>
+<h3>Política y gestión pública</h3>
+<p>Instituciones, políticas públicas, evaluación de resultados y alternativas.</p>
 
-    <h3>Tecnología y transformación digital</h3>
-    <p>Innovación, inteligencia artificial, economía digital e infraestructuras tecnológicas.</p>
-  </section>
+<h3>Investigación y documentación</h3>
+<p>Investigaciones, informes, documentos y materiales de consulta.</p>
 
-  <hr>
+<h3>Tecnología y transformación digital</h3>
+<p>Innovación, inteligencia artificial, economía digital e infraestructuras tecnológicas.</p>
+```
 
-  <section style="margin-top: 35px; margin-bottom: 45px;">
-    <h2>Nuestra perspectiva</h2>
+&#x20; \</section>
 
-    <p>
-      El Gobierno es objeto de evaluación por razón de sus responsabilidades
-      públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.
-    </p>
+&#x20; \<hr>
 
-    <p>
-      Trabajamos desde una infraestructura intelectual y editorial propia,
-      con independencia de criterio y vocación de contribuir al conocimiento
-      y al desarrollo nacional.
-    </p>
+&#x20; \<section style="margin-top: 35px; margin-bottom: 45px;">     \<h2>Nuestra perspectiva\</h2>
 
-    <p>
-      <a href="{{ '/sobre-el-medio/' | relative_url }}">
-        Conoce nuestra identidad editorial y nuestros principios →
-      </a>
-    </p>
-  </section>
+```
+<p>
+  El Gobierno es objeto de evaluación por razón de sus responsabilidades
+  públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.
+</p>
 
-  <footer style="margin-top: 35px; text-align: center; color: #FFFFFF; background: #102A43; padding: 22px;">
-    <p style="color: #FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
-    <p style="color: #FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
-  </footer>
+<p>
+  Trabajamos desde una infraestructura intelectual y editorial propia,
+  con independencia de criterio y vocación de contribuir al conocimiento
+  y al desarrollo nacional.
+</p>
 
-</div>
+<p>
+  <a href="{{ '/sobre-el-medio/' | relative_url }}">
+    Conoce nuestra identidad editorial y nuestros principios →
+  </a>
+</p>
+```
+
+&#x20; \</section>
+
+&#x20; \<footer style="margin-top: 35px; text-align: center; color: #FFFFFF; background: #102A43; padding: 22px;">     \<p style="color: #FFFFFF;">\<strong>Noticias de Guinea Ecuatorial™\</strong>\</p>     \<p style="color: #FFFFFF;">Información. Análisis. Investigación. Documentación.\</p>   \</footer>
+
+\</div>
