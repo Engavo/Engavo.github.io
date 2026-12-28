@@ -368,50 +368,109 @@ permalink: /analisis/economia-politicas-economicas/
     {% endif %}
   </section>
 
-  <!-- 11. NAVEGACIÓN RELACIONADA -->
+  <!-- 11. NAVEGACIÓN A LAS OCHO ÁREAS DE ANÁLISIS -->
 
   <section class="news-section">
     <div class="news-section-heading">
       <h2>Otras áreas de análisis</h2>
-      <p>Consulta las secciones especializadas relacionadas.</p>
+      <p>Accede directamente a las ocho áreas que integran el espacio de Análisis de Noticias de Guinea Ecuatorial™.</p>
     </div>
 
     <div class="news-grid">
 
       <article class="news-card">
         <div class="news-card-content">
-          <h3 class="news-card-title">Política y gestión pública</h3>
+          <span class="news-card-type">01 · POLÍTICA</span>
+          <h3 class="news-card-title">Política e instituciones</h3>
           <p class="news-card-description">
-            Decisiones gubernamentales, administración pública y resultados institucionales.
+            Sistemas políticos, instituciones del Estado, organización institucional y procesos políticos.
           </p>
-          <a class="news-card-link" href="{{ '/analisis/gestion-publica/' | relative_url }}">Explorar esta sección →</a>
+          <a class="news-card-link" href="{{ '/analisis/politica-instituciones/' | relative_url }}">Acceder a Política e instituciones →</a>
         </div>
       </article>
 
       <article class="news-card">
         <div class="news-card-content">
-          <h3 class="news-card-title">Políticas públicas</h3>
+          <span class="news-card-type">02 · GESTIÓN PÚBLICA</span>
+          <h3 class="news-card-title">Gobierno y gestión pública</h3>
           <p class="news-card-description">
-            Diseño, implementación y evaluación de las intervenciones públicas.
+            Decisiones gubernamentales, administración pública, gestión institucional y evaluación de resultados.
           </p>
-          <a class="news-card-link" href="{{ '/analisis/politicas-publicas/' | relative_url }}">Explorar esta sección →</a>
+          <a class="news-card-link" href="{{ '/analisis/gestion-publica/' | relative_url }}">Acceder a Gobierno y gestión pública →</a>
+          <a class="news-card-link" href="{{ '/analisis/politicas-publicas/' | relative_url }}">Consultar también Políticas públicas →</a>
         </div>
       </article>
 
       <article class="news-card">
         <div class="news-card-content">
-          <h3 class="news-card-title">Gobernanza y administración</h3>
+          <span class="news-card-type">03 · ECONOMÍA</span>
+          <h3 class="news-card-title">Economía y políticas económicas</h3>
           <p class="news-card-description">
-            Organización institucional, capacidad administrativa y calidad de la gestión.
+            Modelos económicos, políticas fiscales, monetarias, comerciales y estrategias de transformación productiva.
           </p>
-          <a class="news-card-link" href="{{ '/analisis/gobernanza/' | relative_url }}">Explorar esta sección →</a>
+          <a class="news-card-link" href="{{ '/analisis/economia-politicas-economicas/' | relative_url }}">Acceder a Economía y políticas económicas →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">04 · GOBERNANZA</span>
+          <h3 class="news-card-title">Gobernanza y organización del Estado</h3>
+          <p class="news-card-description">
+            Organización del Estado, capacidad administrativa, calidad institucional y mecanismos de gobernanza.
+          </p>
+          <a class="news-card-link" href="{{ '/analisis/gobernanza/' | relative_url }}">Acceder a Gobernanza y administración →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">05 · GEOPOLÍTICA</span>
+          <h3 class="news-card-title">Relaciones internacionales y geopolítica</h3>
+          <p class="news-card-description">
+            Relaciones entre Estados, geopolítica, diplomacia, cooperación y transformación del orden internacional.
+          </p>
+          <a class="news-card-link" href="{{ '/analisis/relaciones-internacionales-geopolitica/' | relative_url }}">Acceder a Relaciones internacionales y geopolítica →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">06 · SOCIEDAD</span>
+          <h3 class="news-card-title">Sociedad y desarrollo humano</h3>
+          <p class="news-card-description">
+            Población, educación, empleo, desigualdad, bienestar, cultura y desarrollo humano.
+          </p>
+          <a class="news-card-link" href="{{ '/analisis/sociedad-desarrollo-humano/' | relative_url }}">Acceder a Sociedad y desarrollo humano →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">07 · PENSAMIENTO ESTRATÉGICO</span>
+          <h3 class="news-card-title">Pensamiento estratégico y alternativas</h3>
+          <p class="news-card-description">
+            Diagnóstico de problemas, formulación de alternativas, planificación estratégica y propuestas de transformación.
+          </p>
+          <a class="news-card-link" href="{{ '/analisis/pensamiento-estrategico-alternativas/' | relative_url }}">Acceder a Pensamiento estratégico y alternativas →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">08 · ÁFRICA</span>
+          <h3 class="news-card-title">África y transformación continental</h3>
+          <p class="news-card-description">
+            Integración africana, desarrollo continental, soberanía económica y transformación política y social.
+          </p>
+          <a class="news-card-link" href="{{ '/analisis/africa-transformacion-continental/' | relative_url }}">Acceder a África y transformación continental →</a>
         </div>
       </article>
 
     </div>
 
     <p>
-      <a class="news-card-link" href="{{ '/analisis/' | relative_url }}">Volver a todos los ámbitos de análisis →</a>
+      <a class="news-card-link" href="{{ '/analisis/' | relative_url }}">Volver al espacio principal de Análisis →</a>
     </p>
   </section>
 
