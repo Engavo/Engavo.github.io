@@ -2,9 +2,31 @@
 layout: post
 title: "Juventud y futuro: el desarrollo de un país comienza por las oportunidades que ofrece a sus nuevas generaciones"
 subtitle: "Educación, empleo, emprendimiento y participación: las condiciones que determinan el futuro de Guinea Ecuatorial."
-date: 2026-12-28 00:01:00 +0100
-categories: [Guinea Ecuatorial, Sociedad]
-tags: [juventud, futuro, educación, empleo, emprendimiento, desarrollo nacional]
+date: 2026-12-28 09:00:00 +0100
+
+section: "guinea-ecuatorial"
+content_type: "analisis"
+featured: true
+
+categories:
+  - Guinea Ecuatorial
+  - Sociedad
+
+tags:
+  - juventud
+  - futuro
+  - educación
+  - empleo
+  - emprendimiento
+  - desarrollo nacional
+
+image: ""
+image_alt: ""
+image_caption: ""
+image_credit: ""
+
+author: ""
+video_url: ""
 ---
 
 La juventud representa una de las principales capacidades de desarrollo de cualquier país. En ella se encuentran conocimientos por adquirir, talento por desarrollar, iniciativas por impulsar y generaciones que, con el tiempo, asumirán responsabilidades económicas, profesionales, sociales e institucionales.
