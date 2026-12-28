@@ -1,3 +1,4 @@
+
 ---
 layout: page
 title: África
@@ -16,8 +17,8 @@ permalink: /africa/
       <div class="news-feature-image-link">
         <img
           class="news-feature-image"
-          src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}"
-          alt="Entorno urbano africano. Imagen ilustrativa."
+          src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
+          alt="África y su conexión con el mundo. Imagen editorial ilustrativa."
           loading="eager">
       </div>
 
@@ -38,8 +39,7 @@ permalink: /africa/
         </p>
 
         <p class="news-feature-caption">
-          Imagen ilustrativa. No corresponde a un acontecimiento
-          documental específico.
+          Imagen editorial ilustrativa.
         </p>
 
       </div>
@@ -80,7 +80,7 @@ permalink: /africa/
 
             <img
               class="news-feature-image"
-              src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}"
+              src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
               alt="Imagen ilustrativa de África."
               loading="lazy">
 
@@ -183,7 +183,7 @@ permalink: /africa/
 
                 <img
                   class="news-card-image"
-                  src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}"
+                  src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
                   alt="Imagen ilustrativa de África."
                   loading="lazy">
 
@@ -263,147 +263,290 @@ permalink: /africa/
 
     <div class="news-grid">
 
+      <!-- 01. POLÍTICA E INSTITUCIONES -->
+
       <article class="news-card" id="politica-e-instituciones">
+
+        <a class="news-card-image-link" href="#politica-e-instituciones">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-politica-instituciones.jpg' | relative_url }}"
+            alt="Arquitectura institucional africana. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Política e instituciones
           </h3>
+
           <p class="news-card-description">
             Gobiernos, instituciones nacionales, organizaciones
             continentales, gobernanza, administración pública
             y procesos políticos de los Estados africanos.
           </p>
+
           <a class="news-card-link" href="#politica-e-instituciones">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 02. INTEGRACIÓN CONTINENTAL -->
+
       <article class="news-card" id="integracion-continental">
+
+        <a class="news-card-image-link" href="#integracion-continental">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-integracion-continental.jpg' | relative_url }}"
+            alt="Cooperación e integración entre países africanos. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Integración continental
           </h3>
+
           <p class="news-card-description">
             Unión Africana, integración regional, cooperación
             entre Estados, libre circulación, mercados comunes
             y proyectos de convergencia continental.
           </p>
+
           <a class="news-card-link" href="#integracion-continental">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 03. ECONOMÍA Y DESARROLLO -->
+
       <article class="news-card" id="economia-y-desarrollo">
+
+        <a class="news-card-image-link" href="#economia-y-desarrollo">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-economia-desarrollo.jpg' | relative_url }}"
+            alt="Infraestructuras y actividad económica africana. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Economía y desarrollo
           </h3>
+
           <p class="news-card-description">
             Crecimiento económico, diversificación productiva,
             industrialización, comercio, inversiones,
             infraestructuras y desarrollo empresarial.
           </p>
+
           <a class="news-card-link" href="#economia-y-desarrollo">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 04. COMERCIO Y RELACIONES INTERNACIONALES -->
+
       <article class="news-card" id="comercio-relaciones-internacionales">
+
+        <a class="news-card-image-link" href="#comercio-relaciones-internacionales">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-comercio-internacional.jpg' | relative_url }}"
+            alt="Puerto comercial y conexiones internacionales. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Comercio y relaciones internacionales
           </h3>
+
           <p class="news-card-description">
             Relaciones comerciales, acuerdos económicos,
             cooperación bilateral y multilateral y participación
             de África en la economía mundial.
           </p>
+
           <a class="news-card-link" href="#comercio-relaciones-internacionales">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 05. RECURSOS NATURALES -->
+
       <article class="news-card" id="recursos-naturales">
+
+        <a class="news-card-image-link" href="#recursos-naturales">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-recursos-naturales.jpg' | relative_url }}"
+            alt="Recursos naturales y transformación productiva africana. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Recursos naturales y soberanía económica
           </h3>
+
           <p class="news-card-description">
             Energía, minería, agricultura, materias primas,
             transformación industrial y generación de valor
             dentro de las economías africanas.
           </p>
+
           <a class="news-card-link" href="#recursos-naturales">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 06. SOCIEDAD, JUVENTUD Y POBLACIÓN -->
+
       <article class="news-card" id="sociedad-juventud-poblacion">
+
+        <a class="news-card-image-link" href="#sociedad-juventud-poblacion">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-sociedad-juventud.jpg' | relative_url }}"
+            alt="Juventud y sociedad africana contemporánea. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Sociedad, juventud y población
           </h3>
+
           <p class="news-card-description">
             Demografía, educación, empleo, movilidad, cultura,
             condiciones de vida y participación de las
             nuevas generaciones.
           </p>
+
           <a class="news-card-link" href="#sociedad-juventud-poblacion">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 07. CIENCIA, TECNOLOGÍA E INNOVACIÓN -->
+
       <article class="news-card" id="ciencia-tecnologia-innovacion">
+
+        <a class="news-card-image-link" href="#ciencia-tecnologia-innovacion">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-ciencia-tecnologia.jpg' | relative_url }}"
+            alt="Investigación científica e innovación tecnológica africana. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Ciencia, tecnología e innovación
           </h3>
+
           <p class="news-card-description">
             Inteligencia artificial, transformación digital,
             telecomunicaciones, investigación científica,
             emprendimiento e infraestructuras tecnológicas.
           </p>
+
           <a class="news-card-link" href="#ciencia-tecnologia-innovacion">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 08. SEGURIDAD, PAZ Y ESTABILIDAD -->
+
       <article class="news-card" id="seguridad-paz-estabilidad">
+
+        <a class="news-card-image-link" href="#seguridad-paz-estabilidad">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-seguridad-paz.jpg' | relative_url }}"
+            alt="Diálogo y cooperación institucional por la paz en África. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             Seguridad, paz y estabilidad
           </h3>
+
           <p class="news-card-description">
             Procesos de paz, cooperación regional, estabilidad
             institucional, prevención de conflictos y
             resolución de controversias.
           </p>
+
           <a class="news-card-link" href="#seguridad-paz-estabilidad">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
+
+      <!-- 09. ÁFRICA Y EL MUNDO -->
+
       <article class="news-card" id="africa-y-el-mundo">
+
+        <a class="news-card-image-link" href="#africa-y-el-mundo">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
+            alt="África y sus relaciones internacionales. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
+
           <h3 class="news-card-title">
             África y el mundo
           </h3>
+
           <p class="news-card-description">
             Relaciones con Europa, Asia y América, diplomacia,
             inversiones, cooperación internacional y
             posicionamiento geopolítico del continente.
           </p>
+
           <a class="news-card-link" href="#africa-y-el-mundo">
             ACCEDER A LA SECCIÓN →
           </a>
+
         </div>
       </article>
 
@@ -412,7 +555,7 @@ permalink: /africa/
   </section>
 
 
-  <!-- 05. ANÁLISIS Y PERSPECTIVA CONTINENTAL -->
+  <!-- 05. ANÁLISIS E INVESTIGACIÓN -->
 
   <section class="news-section">
 
@@ -422,7 +565,18 @@ permalink: /africa/
 
     <div class="news-grid-two">
 
-      <article class="news-card">
+      <!-- 10. ANÁLISIS -->
+
+      <article class="news-card" id="analisis-africa">
+
+        <a class="news-card-image-link" href="#analisis-africa">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-analisis-investigacion.jpg' | relative_url }}"
+            alt="Investigadores analizando información sobre África. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
 
           <div class="news-card-type">
@@ -439,10 +593,26 @@ permalink: /africa/
             la evolución de África.
           </p>
 
+          <a class="news-card-link" href="#analisis-africa">
+            ACCEDER A LA SECCIÓN →
+          </a>
+
         </div>
       </article>
 
-      <article class="news-card">
+
+      <!-- 11. INVESTIGACIÓN Y DOCUMENTACIÓN -->
+
+      <article class="news-card" id="investigacion-africa">
+
+        <a class="news-card-image-link" href="#investigacion-africa">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-documentacion-conocimiento.jpg' | relative_url }}"
+            alt="Biblioteca y centro de documentación africano. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+
         <div class="news-card-content">
 
           <div class="news-card-type">
@@ -459,6 +629,10 @@ permalink: /africa/
             acontecimientos y comprender sus implicaciones.
           </p>
 
+          <a class="news-card-link" href="#investigacion-africa">
+            ACCEDER A LA SECCIÓN →
+          </a>
+
         </div>
       </article>
 
@@ -469,13 +643,22 @@ permalink: /africa/
 
   <!-- 06. MULTIMEDIA -->
 
-  <section class="news-section">
+  <section class="news-section" id="multimedia-africa">
 
     <div class="news-section-heading">
       <h2>África en imágenes y vídeos</h2>
     </div>
 
     <div class="news-card">
+
+      <a class="news-card-image-link" href="#multimedia-africa">
+        <img
+          class="news-card-image"
+          src="{{ '/assets/img/africa-multimedia.jpg' | relative_url }}"
+          alt="Producción audiovisual y periodismo en África. Imagen ilustrativa."
+          loading="lazy">
+      </a>
+
       <div class="news-card-content">
 
         <h3 class="news-card-title">
@@ -493,6 +676,10 @@ permalink: /africa/
           Se incorporarán materiales con identificación
           de autoría, fecha, procedencia y contexto.
         </p>
+
+        <a class="news-card-link" href="#multimedia-africa">
+          ACCEDER A LA SECCIÓN →
+        </a>
 
       </div>
     </div>
@@ -540,13 +727,22 @@ permalink: /africa/
 
   <!-- 08. ARCHIVO PERIODÍSTICO -->
 
-  <section class="news-section">
+  <section class="news-section" id="archivo-africa">
 
     <div class="news-section-heading">
       <h2>Archivo periodístico</h2>
     </div>
 
     <div class="news-card">
+
+      <a class="news-card-image-link" href="#archivo-africa">
+        <img
+          class="news-card-image"
+          src="{{ '/assets/img/africa-archivo-periodistico.jpg' | relative_url }}"
+          alt="Archivo digital y hemeroteca periodística. Imagen ilustrativa."
+          loading="lazy">
+      </a>
+
       <div class="news-card-content">
 
         <h3 class="news-card-title">
@@ -563,6 +759,10 @@ permalink: /africa/
           El archivo se ampliará con cada nueva publicación
           clasificada en esta sección.
         </p>
+
+        <a class="news-card-link" href="#archivo-africa">
+          ACCEDER A LA SECCIÓN →
+        </a>
 
       </div>
     </div>
