@@ -170,7 +170,120 @@ permalink: /africa/
     {% endif %}
   </section>
 
-  <!-- 04. ÁREAS DE COBERTURA -->
+  <!-- 04. SECCIONES PRINCIPALES DE ÁFRICA -->
+
+  <section class="news-section" id="secciones-principales-africa">
+    <div class="news-section-heading">
+      <h2>Secciones principales de África</h2>
+      <p>
+        Cuatro grandes áreas editoriales que organizan la cobertura
+        especializada de los procesos políticos, económicos,
+        institucionales y comerciales del continente.
+      </p>
+    </div>
+
+    <div class="news-grid">
+
+      <!-- 01. ECONOMÍA Y DESARROLLO -->
+
+      <article class="news-card" id="seccion-economia-desarrollo">
+        <a class="news-card-image-link" href="{{ '/africa/economia-desarrollo/' | relative_url }}">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
+            alt="Economía, producción e infraestructuras africanas. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+        <div class="news-card-content">
+          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <h3 class="news-card-title">Economía y desarrollo</h3>
+          <p class="news-card-description">
+            Producción, inversión, industrialización, diversificación
+            económica, infraestructuras, mercados y desarrollo
+            empresarial en África.
+          </p>
+          <a class="news-card-link" href="{{ '/africa/economia-desarrollo/' | relative_url }}">
+            ACCEDER A ECONOMÍA Y DESARROLLO →
+          </a>
+        </div>
+      </article>
+
+      <!-- 02. INTEGRACIÓN CONTINENTAL -->
+
+      <article class="news-card" id="seccion-integracion">
+        <a class="news-card-image-link" href="{{ '/africa/integracion/' | relative_url }}">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/INTEGRACI%C3%93N%20CONTINENTAL.png' | relative_url }}"
+            alt="Cooperación e integración entre países africanos. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+        <div class="news-card-content">
+          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <h3 class="news-card-title">Integración continental</h3>
+          <p class="news-card-description">
+            Unión Africana, comunidades regionales, cooperación
+            entre Estados, integración económica, libre circulación
+            y convergencia continental.
+          </p>
+          <a class="news-card-link" href="{{ '/africa/integracion/' | relative_url }}">
+            ACCEDER A INTEGRACIÓN CONTINENTAL →
+          </a>
+        </div>
+      </article>
+
+      <!-- 03. POLÍTICA E INSTITUCIONES -->
+
+      <article class="news-card" id="seccion-politica">
+        <a class="news-card-image-link" href="{{ '/africa/politica/' | relative_url }}">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
+            alt="Instituciones y arquitectura política africana. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+        <div class="news-card-content">
+          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <h3 class="news-card-title">Política e instituciones</h3>
+          <p class="news-card-description">
+            Estados, gobiernos, instituciones nacionales,
+            gobernanza, administración pública y procesos
+            políticos del continente.
+          </p>
+          <a class="news-card-link" href="{{ '/africa/politica/' | relative_url }}">
+            ACCEDER A POLÍTICA E INSTITUCIONES →
+          </a>
+        </div>
+      </article>
+
+      <!-- 04. COMERCIO Y RELACIONES INTERNACIONALES -->
+
+      <article class="news-card" id="seccion-relaciones-internacionales">
+        <a class="news-card-image-link" href="{{ '/africa/relaciones-internacionales/' | relative_url }}">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/COMERCIO%20Y%20RELACIONES%20INTERNACIONALES.png' | relative_url }}"
+            alt="Comercio internacional y conexiones económicas de África. Imagen ilustrativa."
+            loading="lazy">
+        </a>
+        <div class="news-card-content">
+          <div class="news-card-type">SECCIÓN PRINCIPAL</div>
+          <h3 class="news-card-title">Comercio y relaciones internacionales</h3>
+          <p class="news-card-description">
+            Diplomacia, relaciones comerciales, acuerdos
+            internacionales, cooperación bilateral y multilateral
+            y posicionamiento de África en la economía mundial.
+          </p>
+          <a class="news-card-link" href="{{ '/africa/relaciones-internacionales/' | relative_url }}">
+            ACCEDER A COMERCIO Y RELACIONES INTERNACIONALES →
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 05. ÁREAS DE COBERTURA -->
 
   <section class="news-section">
     <div class="news-section-heading">
@@ -389,7 +502,7 @@ permalink: /africa/
     </div>
   </section>
 
-  <!-- 05. ANÁLISIS E INVESTIGACIÓN -->
+  <!-- 06. ANÁLISIS E INVESTIGACIÓN -->
 
   <section class="news-section">
     <div class="news-section-heading">
@@ -445,7 +558,7 @@ permalink: /africa/
     </div>
   </section>
 
-  <!-- 06. MULTIMEDIA -->
+  <!-- 07. MULTIMEDIA -->
 
   <section class="news-section" id="multimedia-africa">
     <div class="news-section-heading">
@@ -479,7 +592,7 @@ permalink: /africa/
     </div>
   </section>
 
-  <!-- 07. PERSPECTIVA CONTINENTAL -->
+  <!-- 08. PERSPECTIVA CONTINENTAL -->
 
   <section class="news-section">
     <div class="news-section-heading">
@@ -512,7 +625,7 @@ permalink: /africa/
     </div>
   </section>
 
-  <!-- 08. ARCHIVO PERIODÍSTICO -->
+  <!-- 09. ARCHIVO PERIODÍSTICO -->
 
   <section class="news-section" id="archivo-africa">
     <div class="news-section-heading">
