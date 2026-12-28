@@ -1,6 +1,6 @@
 # ==========================================================
 # NOTICIAS DE GUINEA ECUATORIAL™
-# Configuración editorial y técnica
+# CONFIGURACIÓN EDITORIAL Y TÉCNICA
 # ==========================================================
 
 # IDENTIDAD DEL SITIO
@@ -12,9 +12,10 @@ baseurl: ""
 lang: "es"
 timezone: "Africa/Malabo"
 
-# NAVEGACIÓN
+# NAVEGACIÓN PRINCIPAL
 navbar-links:
   Inicio: "/"
+  Guinea Ecuatorial: "/guinea-ecuatorial/"
   Sobre el medio: "/sobre-el-medio/"
 
 # LOGOTIPO
@@ -99,7 +100,7 @@ defaults:
     values:
       layout: "page"
 
-# ARCHIVOS EXCLUIDOS DE LA PUBLICACIÓN
+# ARCHIVOS EXCLUIDOS
 exclude:
   - CHANGELOG.md
   - Gemfile
