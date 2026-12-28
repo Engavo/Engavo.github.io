@@ -1,117 +1,88 @@
 ---
 layout: page
 title: Investigación
-subtitle: Estudios, investigación independiente y documentación especializada
+subtitle: Estudios, informes, análisis documental y trabajos de investigación sobre Guinea Ecuatorial, África y el mundo.
 permalink: /investigacion/
 ---
 
-<div class="news-home">
+# Investigación y documentación
 
-<section>
-<h2>Investigación</h2>
+La investigación constituye una de las líneas fundamentales de Noticias de Guinea Ecuatorial™. Su finalidad es contribuir a una comprensión más profunda de la realidad nacional, africana e internacional mediante el estudio de hechos, procesos, instituciones, políticas públicas y transformaciones económicas y sociales.
 
-<p>Sección dedicada a la investigación, el estudio sistemático y la documentación de cuestiones relevantes para Guinea Ecuatorial, África y el contexto internacional.</p>
+Este espacio está destinado a organizar y presentar trabajos de investigación, informes, estudios documentales y análisis elaborados a partir de información contrastable y fuentes identificables.
 
-<p>Desarrollamos un espacio para examinar problemas, contrastar información, estudiar procesos económicos, políticos, sociales e institucionales y producir conocimiento basado en fuentes, evidencias y análisis.</p>
+## Objetivos
 
-<p>La investigación permite ir más allá de la actualidad inmediata: identificar causas, comprender relaciones, examinar consecuencias y aportar elementos que contribuyan a interpretar la realidad y formular alternativas.</p>
-</section>
+- Documentar acontecimientos y procesos relevantes para Guinea Ecuatorial.
+- Examinar la evolución de las instituciones y de la gestión pública.
+- Analizar las estructuras económicas, comerciales y productivas.
+- Estudiar las oportunidades y los obstáculos para la diversificación económica.
+- Investigar las transformaciones sociales, educativas, científicas y tecnológicas.
+- Situar la realidad de Guinea Ecuatorial en el contexto africano e internacional.
+- Facilitar el acceso a información y documentación de interés público.
 
-<hr>
+## Líneas de investigación
 
-<section>
-<h2>Líneas de investigación</h2>
+### Guinea Ecuatorial
 
-<h3>Investigación política e institucional</h3>
-<p>Estudio de las instituciones, los sistemas políticos, la organización del Estado, los procesos de decisión y la evolución de la administración pública.</p>
+Instituciones, administración pública, políticas nacionales, desarrollo territorial, educación, sociedad, historia y evolución del país.
 
-<h3>Investigación económica</h3>
-<p>Análisis de estructuras productivas, comercio, inversión, finanzas, mercados, recursos naturales, diversificación económica y modelos de desarrollo.</p>
+### Economía y desarrollo
 
-<h3>Investigación social y demográfica</h3>
-<p>Estudios sobre población, empleo, educación, sanidad, vivienda, condiciones de vida, desigualdad, movilidad social y transformaciones demográficas.</p>
+Finanzas públicas, comercio, inversión, actividad empresarial, empleo, recursos naturales, industrialización, diversificación económica y desarrollo productivo.
 
-<h3>Investigación africana e internacional</h3>
-<p>Estudio de procesos de integración africana, relaciones internacionales, cooperación, geopolítica, comercio exterior y experiencias de desarrollo comparado.</p>
+### África y relaciones internacionales
 
-<h3>Investigación científica y tecnológica</h3>
-<p>Inteligencia artificial, innovación, transformación digital, nuevas tecnologías, infraestructura de datos y aplicaciones tecnológicas al desarrollo económico e institucional.</p>
+Integración regional, cooperación, comercio africano, relaciones económicas internacionales, geopolítica y transformación de las instituciones continentales.
 
-<h3>Investigación histórica y documental</h3>
-<p>Estudio de acontecimientos, procesos históricos, fuentes documentales, archivos, legislación, publicaciones y evolución de las instituciones y sociedades.</p>
+### Ciencia, tecnología e innovación
 
-<h3>Investigación estratégica y prospectiva</h3>
-<p>Identificación de tendencias, escenarios futuros, riesgos, oportunidades y alternativas para la planificación y el desarrollo nacional y africano.</p>
-</section>
+Inteligencia artificial, digitalización, infraestructuras tecnológicas, innovación empresarial, economía digital y nuevas formas de organización social y económica.
 
-<hr>
+### Sociedad y desarrollo humano
 
-<section>
-<h2>Informes especiales</h2>
+Juventud, formación, cultura, empleo, emprendimiento, movilidad social, participación ciudadana y perspectivas de futuro.
 
-<p>Espacio destinado a investigaciones monográficas, informes sectoriales, diagnósticos, estudios comparativos y evaluaciones sobre asuntos de especial relevancia.</p>
+## Metodología de trabajo
 
-<p>Los informes especiales permitirán desarrollar temas que requieren mayor profundidad, reunir diferentes fuentes y presentar conclusiones estructuradas.</p>
+Los trabajos de investigación procurarán seguir criterios de rigor documental, claridad argumentativa y diferenciación entre hechos, interpretaciones y propuestas.
 
-<p><a href="/investigacion/informes-especiales/">Acceder a Informes especiales →</a></p>
-</section>
+La metodología contempla:
 
-<hr>
+1. Delimitación del tema y de las preguntas de investigación.
+2. Identificación y consulta de fuentes documentales.
+3. Contraste de datos, declaraciones y antecedentes.
+4. Análisis de los factores institucionales, económicos y sociales relacionados con el asunto.
+5. Elaboración de conclusiones y, cuando corresponda, propuestas.
+6. Identificación de las fuentes utilizadas y de las limitaciones de la investigación.
 
-<section>
-<h2>Documentación</h2>
+## Fuentes y documentación
 
-<p>Espacio dedicado a reunir y organizar materiales documentales de interés: legislación, estadísticas, informes institucionales, publicaciones, estudios, referencias y fuentes para la investigación.</p>
+Los trabajos podrán utilizar, según la naturaleza de cada investigación:
 
-<p>La documentación constituye una base esencial para la verificación de hechos, el análisis histórico y el seguimiento de los procesos públicos.</p>
+- Legislación y documentos oficiales.
+- Estadísticas e informes institucionales.
+- Publicaciones de organismos internacionales.
+- Estudios académicos y científicos.
+- Documentación histórica y archivos.
+- Información empresarial y económica.
+- Entrevistas y testimonios identificables.
+- Fuentes periodísticas y documentación pública.
 
-<p><a href="/investigacion/documentacion/">Acceder a Documentación →</a></p>
-</section>
+La utilización de una fuente no implica necesariamente que Noticias de Guinea Ecuatorial™ comparta todas sus interpretaciones o conclusiones.
 
-<hr>
+## Verificación y responsabilidad
 
-<section>
-<h2>Metodología y rigor documental</h2>
+La investigación exige distinguir entre información confirmada, datos pendientes de contraste, hipótesis y opiniones.
 
-<p>La investigación exige distinguir entre hechos comprobados, datos disponibles, interpretaciones, hipótesis y opiniones. Cada afirmación debe examinarse en función de la calidad de sus fuentes y de la evidencia que la sustenta.</p>
+Cuando la documentación disponible sea insuficiente, esa limitación deberá indicarse. Las conclusiones no deben exceder lo que las fuentes permiten sostener.
 
-<p>Nuestro enfoque contempla:</p>
+El medio procurará corregir los errores documentales que sean identificados y ofrecer las aclaraciones pertinentes cuando resulte necesario.
 
-<ul>
-<li>Identificación precisa del objeto de investigación.</li>
-<li>Consulta y contraste de fuentes documentales.</li>
-<li>Examen de datos, estadísticas y antecedentes.</li>
-<li>Análisis de causas, relaciones y consecuencias.</li>
-<li>Comparación de experiencias y modelos.</li>
-<li>Presentación de resultados, conclusiones y limitaciones.</li>
-</ul>
+## Publicaciones de investigación
 
-<p>La transparencia metodológica y la distinción entre evidencia e interpretación son fundamentales para preservar la credibilidad de los trabajos publicados.</p>
-</section>
+En este espacio se incorporarán progresivamente los trabajos que puedan ser publicados y organizados por temática.
 
-<hr>
+Cada publicación podrá incluir su título, fecha, objeto de estudio, resumen, fuentes documentales y conclusiones principales.
 
-<section>
-<h2>Investigación y conocimiento público</h2>
-
-<p>La investigación contribuye al desarrollo cuando transforma información dispersa en conocimiento organizado y accesible. Su utilidad no reside únicamente en describir los problemas, sino también en mejorar su comprensión y aportar elementos para tomar decisiones fundamentadas.</p>
-
-<p>Esta sección reunirá investigaciones propias, trabajos especializados, análisis documentales, estudios comparativos y contribuciones relevantes para el conocimiento de Guinea Ecuatorial, África y el mundo.</p>
-</section>
-
-<hr>
-
-<section>
-<h2>Actualidad e investigaciones</h2>
-
-<p>Este espacio recogerá nuevos estudios, investigaciones, informes, documentos y publicaciones relacionadas con nuestras líneas de trabajo.</p>
-</section>
-
-<hr>
-
-<footer style="text-align:center; color:#FFFFFF; background:#102A43; padding:22px;">
-<p style="color:#FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
-<p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
-</footer>
-
-</div>
+**La investigación no consiste únicamente en describir lo que sucede. También consiste en comprender por qué sucede, qué consecuencias produce y qué alternativas pueden construirse.**
