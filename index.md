@@ -1,8 +1,7 @@
-
 ---
 layout: page
-title: Noticias de Guinea Ecuatorial™
-subtitle: Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.
+title: "Noticias de Guinea Ecuatorial™"
+subtitle: "Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo."
 ---
 
 ## Actualidad y conocimiento para comprender nuestra realidad
@@ -56,8 +55,6 @@ Instituciones, políticas públicas, gestión gubernamental, evaluación de resu
 ### Investigación y documentación
 
 Investigaciones, informes, documentos, antecedentes y materiales de consulta sobre Guinea Ecuatorial y su entorno.
-
-[Acceder a Investigación →](https://engavo.github.io/investigacion/)
 
 ### Tecnología y transformación digital
 
