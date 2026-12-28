@@ -25,14 +25,14 @@ timezone: "Africa/Malabo"
 navbar-links:
 
   Inicio: "/"
-
-  Guinea Ecuatorial:
-    - "Portada de Guinea Ecuatorial": "/guinea-ecuatorial/"
-    - "Política e instituciones": "/guinea-ecuatorial/politica-instituciones/"
-    - "Sociedad y cultura": "/guinea-ecuatorial/sociedad-cultura/"
-    - "Economía nacional": "/guinea-ecuatorial/economia/"
-    - "Administración pública": "/guinea-ecuatorial/administracion-publica/"
-    - "Territorio y desarrollo": "/guinea-ecuatorial/territorio-desarrollo/"
+  Guinea Ecuatorial: "/guinea-ecuatorial/"
+  África: "/africa/"
+  Economía: "/economia/"
+  Análisis: "/analisis/"
+  Tecnología: "/tecnologia/"
+  Biblioteca: "/biblioteca/"
+  Sobre el medio: "/sobre-el-medio/"
+  Políticas editoriales: "/politicas-editoriales/"
 
   África:
     - "Portada de África": "/africa/"
