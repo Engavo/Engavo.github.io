@@ -1,4 +1,9 @@
 ---
+layout: page
+title: Tecnología
+subtitle: Innovación, inteligencia artificial, economía digital e infraestructuras tecnológicas.
+permalink: /tecnologia/
+---
 
 La tecnología está transformando la economía, las instituciones, la producción de conocimiento y las relaciones entre las sociedades.
 
