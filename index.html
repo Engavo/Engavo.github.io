@@ -25,35 +25,74 @@ subtitle: Información, análisis, investigación y documentación sobre Guinea 
   <hr>
 
   <section style="margin-top: 35px; margin-bottom: 45px;">
+    <h2>Últimas publicaciones</h2>
+
+    {% assign publicaciones = site.posts %}
+
+    {% if publicaciones.size > 0 %}
+
+      {% for post in publicaciones limit:10 %}
+
+        <article style="margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #e5e5e5;">
+
+          <p style="font-size: 0.85em; color: #777;">
+            {{ post.date | date: "%d/%m/%Y" }}
+          </p>
+
+          <h3>
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title }}
+            </a>
+          </h3>
+
+          {% if post.subtitle %}
+            <p><strong>{{ post.subtitle }}</strong></p>
+          {% endif %}
+
+          <p>
+            {{ post.excerpt | strip_html | truncate: 250 }}
+          </p>
+
+          <p>
+            <a href="{{ post.url | relative_url }}">
+              Leer publicación completa →
+            </a>
+          </p>
+
+        </article>
+
+      {% endfor %}
+
+    {% else %}
+
+      <p>Próximamente publicaremos nuevos contenidos.</p>
+
+    {% endif %}
+
+  </section>
+
+  <hr>
+
+  <section style="margin-top: 35px; margin-bottom: 45px;">
     <h2>Áreas de cobertura</h2>
 
-    <div style="margin-top: 30px;">
+    <h3>Guinea Ecuatorial</h3>
+    <p>Actualidad nacional, instituciones, sociedad, administración pública y desarrollo.</p>
 
-      <h3>Guinea Ecuatorial</h3>
-      <p>Actualidad nacional, instituciones, sociedad, administración pública,
-      acontecimientos y asuntos de interés general.</p>
+    <h3>África</h3>
+    <p>Política africana, integración continental, relaciones internacionales y desarrollo.</p>
 
-      <h3>África</h3>
-      <p>Política africana, integración continental, relaciones entre Estados,
-      desarrollo, cooperación y soberanía.</p>
+    <h3>Economía y negocios</h3>
+    <p>Comercio, inversiones, empresas, finanzas y diversificación económica.</p>
 
-      <h3>Economía y negocios</h3>
-      <p>Comercio, inversiones, actividad empresarial, finanzas,
-      diversificación económica y oportunidades de desarrollo.</p>
+    <h3>Política y gestión pública</h3>
+    <p>Instituciones, políticas públicas, evaluación de resultados y alternativas.</p>
 
-      <h3>Política y gestión pública</h3>
-      <p>Instituciones, políticas públicas, gestión gubernamental,
-      evaluación de resultados y alternativas.</p>
+    <h3>Investigación y documentación</h3>
+    <p>Investigaciones, informes, documentos y materiales de consulta.</p>
 
-      <h3>Investigación y documentación</h3>
-      <p>Investigaciones, informes, documentos, antecedentes y materiales
-      de consulta sobre Guinea Ecuatorial y su entorno.</p>
-
-      <h3>Tecnología y transformación digital</h3>
-      <p>Innovación, inteligencia artificial, economía digital,
-      infraestructuras tecnológicas y transformación institucional.</p>
-
-    </div>
+    <h3>Tecnología y transformación digital</h3>
+    <p>Innovación, inteligencia artificial, economía digital e infraestructuras tecnológicas.</p>
   </section>
 
   <hr>
@@ -79,25 +118,9 @@ subtitle: Información, análisis, investigación y documentación sobre Guinea 
     </p>
   </section>
 
-  <hr>
-
-  <section style="margin-top: 35px; margin-bottom: 45px;">
-    <h2>Publicaciones</h2>
-
-    <p>
-      Este espacio estará dedicado a las noticias, investigaciones,
-      artículos de análisis y documentos publicados por nuestro medio.
-    </p>
-  </section>
-
-  <hr>
-
-<footer style="margin-top: 35px; text-align: center; color: #FFFFFF;">
-
-  <p style="color: #FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
-
-  <p style="color: #FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
-
-</footer>
+  <footer style="margin-top: 35px; text-align: center; color: #FFFFFF; background: #102A43; padding: 22px;">
+    <p style="color: #FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
+    <p style="color: #FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
+  </footer>
 
 </div>
