@@ -1,59 +1,85 @@
 ---
-layout: page
-title: Tecnología
-subtitle: Inteligencia artificial, innovación y transformación digital
-permalink: /tecnologia/
+
+La tecnología está transformando la economía, las instituciones, la producción de conocimiento y las relaciones entre las sociedades.
+
+Noticias de Guinea Ecuatorial™ aborda estos procesos desde una perspectiva informativa y analítica, prestando atención a las innovaciones que están modificando la actividad económica, los servicios, la administración pública y las posibilidades de desarrollo de Guinea Ecuatorial, África y el mundo.
+
+Esta sección reúne noticias, investigaciones, análisis y documentación sobre ciencia, tecnología y transformación digital.
+
 ---
 
-<div class="news-home">
+## Ámbitos de cobertura
 
-<section>
-<h2>Tecnología: innovación y transformación de nuestro tiempo</h2>
+### Inteligencia artificial
 
-<p>Un espacio dedicado a informar, analizar e investigar los avances tecnológicos y su impacto en la economía, la sociedad, las instituciones y las relaciones internacionales.</p>
+Desarrollo y aplicación de sistemas de inteligencia artificial, automatización, modelos generativos, investigación, aplicaciones empresariales y repercusiones sociales.
 
-<p>Prestamos especial atención a la inteligencia artificial, la economía digital, la innovación empresarial y las nuevas infraestructuras tecnológicas que están transformando África y el mundo.</p>
-</section>
+### Transformación digital
 
-<hr>
+Digitalización de empresas, instituciones y servicios; modernización de procesos, plataformas digitales y nuevos modelos de organización.
 
-<section>
-<h2>Áreas de cobertura</h2>
+### Economía digital
 
-<h3>Inteligencia artificial</h3>
-<p>Desarrollo de la inteligencia artificial, modelos tecnológicos, automatización, robótica, aplicaciones empresariales y nuevas capacidades digitales.</p>
+Comercio electrónico, servicios digitales, plataformas tecnológicas, pagos electrónicos, mercados digitales y nuevas actividades económicas.
 
-<h3>Economía digital</h3>
-<p>Comercio electrónico, plataformas digitales, fintech, pagos electrónicos, activos digitales, conectividad y nuevos modelos de negocio.</p>
+### Infraestructuras tecnológicas
 
-<h3>Innovación</h3>
-<p>Investigación y desarrollo, emprendimiento tecnológico, transferencia de tecnología, nuevas soluciones y ecosistemas de innovación.</p>
+Telecomunicaciones, conectividad, centros de datos, computación en la nube, redes, sistemas de información y servicios digitales.
 
-<h3>Transformación institucional</h3>
-<p>Digitalización administrativa, infraestructuras públicas digitales, identidad digital, interoperabilidad, gestión de datos y modernización de los servicios institucionales.</p>
-</section>
+### Ciencia e investigación
 
-<hr>
+Investigación científica, desarrollo tecnológico, innovación aplicada, universidades, laboratorios y cooperación científica.
 
-<section>
-<h2>Perspectiva tecnológica africana</h2>
+### Tecnología empresarial
 
-<p>La transformación tecnológica de África requiere capacidad propia, inversión, formación, infraestructuras y cooperación internacional. La tecnología debe entenderse también como un instrumento de productividad, autonomía económica y desarrollo institucional.</p>
-</section>
+Software, soluciones empresariales, automatización de procesos, sistemas de gestión, innovación industrial y herramientas para mejorar la productividad.
 
-<hr>
+### Gobierno digital
 
-<section>
-<h2>Actualidad e investigación tecnológica</h2>
+Servicios públicos digitales, identidad digital, interoperabilidad, administración electrónica, gestión de datos y modernización institucional.
 
-<p>Este espacio reunirá noticias, análisis, investigaciones y documentación sobre los avances tecnológicos, sus aplicaciones y sus consecuencias para África y el mundo.</p>
-</section>
+### Ciberseguridad y protección de datos
 
-<hr>
+Seguridad informática, protección de infraestructuras digitales, privacidad, gestión de riesgos y confianza en los servicios tecnológicos.
 
-<footer style="text-align:center; color:#FFFFFF; background:#102A43; padding:22px;">
-<p style="color:#FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
-<p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
-</footer>
+### Educación y capacidades digitales
 
-</div>
+Alfabetización digital, formación tecnológica, programación, competencias profesionales y preparación de nuevas generaciones.
+
+### Tecnología en África
+
+Ecosistemas tecnológicos africanos, emprendimiento digital, innovación local, cooperación internacional y desarrollo de infraestructuras continentales.
+
+---
+
+## Tecnología y desarrollo nacional
+
+La transformación digital no consiste únicamente en incorporar dispositivos o utilizar aplicaciones. Requiere desarrollar infraestructuras, capacidades profesionales, sistemas de información y modelos de organización que permitan convertir la tecnología en resultados económicos y sociales.
+
+Para Guinea Ecuatorial y otros países africanos, este proceso representa una oportunidad para ampliar servicios, mejorar la productividad, desarrollar empresas y participar en nuevos mercados.
+
+Sin embargo, aprovechar estas posibilidades exige conectividad, inversión, formación, seguridad tecnológica y capacidad para desarrollar soluciones adaptadas a las necesidades locales.
+
+La tecnología debe ser entendida como una herramienta de creación de capacidades, no solamente como un producto de consumo.
+
+---
+
+## Innovación y futuro
+
+La inteligencia artificial, la automatización, la robótica, la biotecnología y las nuevas infraestructuras digitales están abriendo posibilidades que transformarán numerosos sectores.
+
+El seguimiento de estas innovaciones debe considerar tanto sus oportunidades como sus limitaciones, riesgos y consecuencias económicas, sociales e institucionales.
+
+Nuestro interés es documentar estos cambios y examinar cómo pueden contribuir al desarrollo de Guinea Ecuatorial, África y el mundo.
+
+---
+
+## Publicaciones de Tecnología
+
+En este espacio se reunirán noticias, investigaciones, análisis y documentos sobre innovación, ciencia, inteligencia artificial, economía digital y transformación tecnológica.
+
+---
+
+**Noticias de Guinea Ecuatorial™**
+
+*Información. Análisis. Investigación. Documentación.*
