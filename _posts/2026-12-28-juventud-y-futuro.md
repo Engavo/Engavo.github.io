@@ -2,7 +2,7 @@
 layout: post
 title: "Juventud y futuro: el desarrollo de un país comienza por las oportunidades que ofrece a sus nuevas generaciones"
 subtitle: "Educación, empleo, emprendimiento y participación: las condiciones que determinan el futuro de Guinea Ecuatorial."
-date: 2026-12-28 09:00:00 +0100
+date: 2026-12-28 00:01:00 +0100
 categories: [Guinea Ecuatorial, Sociedad]
 tags: [juventud, futuro, educación, empleo, emprendimiento, desarrollo nacional]
 ---
