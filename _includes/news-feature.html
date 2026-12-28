@@ -1,0 +1,59 @@
+{% assign article = include.post %}
+{% assign article_description = article.subtitle | default: article.excerpt | strip_html | normalize_whitespace | truncate: 240 %}
+
+<section class="news-feature">
+
+  {% if article.image and article.image != "" %}
+    <a class="news-feature-image-link" href="{{ article.url | relative_url }}">
+      <img
+        class="news-feature-image"
+        src="{{ article.image | relative_url }}"
+        alt="{{ article.image_alt | default: article.title | escape }}"
+        loading="eager"
+      >
+    </a>
+  {% endif %}
+
+  <div class="news-feature-content">
+
+    <div class="news-feature-label">
+      PUBLICACIÓN DESTACADA
+      {% if article.content_type %}
+        · {{ article.content_type | replace: "-", " " | capitalize }}
+      {% endif %}
+    </div>
+
+    <div class="news-feature-date">
+      <time datetime="{{ article.date | date_to_xmlschema }}">
+        {{ article.date | date: "%d de %B de %Y" }}
+      </time>
+    </div>
+
+    <h2 class="news-feature-title">
+      <a href="{{ article.url | relative_url }}">
+        {{ article.title | escape }}
+      </a>
+    </h2>
+
+    {% if article_description and article_description != "" %}
+      <p class="news-feature-description">
+        {{ article_description | escape }}
+      </p>
+    {% endif %}
+
+    {% if article.image_caption and article.image_caption != "" %}
+      <p class="news-feature-caption">
+        {{ article.image_caption | escape }}
+        {% if article.image_credit and article.image_credit != "" %}
+          · Crédito: {{ article.image_credit | escape }}
+        {% endif %}
+      </p>
+    {% endif %}
+
+    <a class="news-feature-button" href="{{ article.url | relative_url }}">
+      LEER LA PUBLICACIÓN COMPLETA →
+    </a>
+
+  </div>
+
+</section>
