@@ -1,4 +1,3 @@
-```css
 /* ==========================================================
    NOTICIAS DE GUINEA ECUATORIAL™
    SISTEMA DE DISEÑO EDITORIAL
@@ -276,20 +275,29 @@ a:hover {
   font-size: 0.8rem;
 }
 
+/* 6. ENLACES DE ACCESO A LAS SECCIONES */
+
 .news-card-link {
+  display: inline-block;
   align-self: flex-start;
   margin-top: 12px;
-  color: var(--news-navy);
+  color: #174F78;
   font-size: 0.78rem;
   font-weight: 800;
   text-decoration: none;
 }
 
-.news-card-link:hover {
-  color: var(--news-gold);
+.news-card-link:visited {
+  color: #174F78;
 }
 
-/* 6. CUADRÍCULAS EDITORIALES */
+.news-card-link:hover,
+.news-card-link:focus {
+  color: #A47B32;
+  text-decoration: underline;
+}
+
+/* 7. CUADRÍCULAS EDITORIALES */
 
 .news-grid {
   display: grid;
@@ -303,7 +311,7 @@ a:hover {
   gap: 24px;
 }
 
-/* 7. ARTÍCULOS Y LECTURA */
+/* 8. ARTÍCULOS Y LECTURA */
 
 .news-article {
   width: min(100% - 40px, var(--news-reading-width));
@@ -364,7 +372,7 @@ a:hover {
   color: var(--news-navy);
 }
 
-/* 8. FOTOGRAFÍA Y CRÉDITOS */
+/* 9. FOTOGRAFÍA Y CRÉDITOS */
 
 .news-image {
   margin: 28px 0;
@@ -383,7 +391,7 @@ a:hover {
   line-height: 1.5;
 }
 
-/* 9. SEPARADORES */
+/* 10. SEPARADORES */
 
 .news-divider {
   height: 1px;
@@ -392,7 +400,7 @@ a:hover {
   background: var(--news-border);
 }
 
-/* 10. RESPONSIVE: TABLETAS */
+/* 11. RESPONSIVE: TABLETAS */
 
 @media (max-width: 900px) {
   .news-feature {
@@ -405,7 +413,7 @@ a:hover {
   }
 }
 
-/* 11. RESPONSIVE: MÓVILES */
+/* 12. RESPONSIVE: MÓVILES */
 
 @media (max-width: 600px) {
   .news-container {
@@ -453,9 +461,7 @@ a:hover {
   }
 }
 
-/* ==========================================================
-   12. IDENTIDAD DE ENLACES Y JERARQUÍA TIPOGRÁFICA
-   ========================================================== */
+/* 13. IDENTIDAD DE ENLACES Y JERARQUÍA TIPOGRÁFICA */
 
 /* Color general de los enlaces */
 
@@ -520,20 +526,15 @@ h6 a:hover,
   text-decoration: underline;
 }
 
-/* Enlaces de navegación y botones */
+/* Botón de noticia principal */
 
 .news-feature-button,
-.news-card-link {
-  color: #FFFFFF;
-}
-
-.news-feature-button:visited,
-.news-card-link:visited {
+.news-feature-button:visited {
   color: #FFFFFF;
 }
 
 .news-feature-button:hover,
-.news-card-link:hover {
+.news-feature-button:focus {
   color: #FFFFFF;
   text-decoration: none;
 }
@@ -552,4 +553,3 @@ blockquote a {
 /* ==========================================================
    FIN DEL SISTEMA DE DISEÑO EDITORIAL
    ========================================================== */
-```
