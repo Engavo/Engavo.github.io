@@ -1,47 +1,47 @@
 ---
-layout: page
-title: Economía
-subtitle: Comercio, inversión, actividad empresarial y transformación económica
-permalink: /economia/
----
 
-<div style="max-width: 100%;">
+\<div class="news-home">
 
-<h2>Economía: información, análisis y desarrollo productivo</h2>
+\<section> \<h2>Economía\</h2>
 
-<p>La sección de Economía aborda los acontecimientos, las políticas, las actividades empresariales y los procesos que condicionan el desarrollo económico de Guinea Ecuatorial, África y el entorno internacional.</p>
+\<p>Sección dedicada a la información, investigación y análisis de la actividad económica, los mercados, el comercio, las empresas, las inversiones y los procesos de transformación productiva.\</p>
 
-<p>Ofrecemos información y análisis sobre comercio, inversión, empresas, mercados, diversificación productiva y oportunidades económicas.</p>
+\<p>Abordamos la economía desde una perspectiva nacional, africana e internacional, prestando atención a las políticas económicas, las oportunidades empresariales, la competitividad, la financiación y las condiciones que favorecen el desarrollo de actividades productivas.\</p> \</section>
 
-<hr>
+\<hr>
 
-<h2>Áreas de cobertura</h2>
+\<section> \<h2>Áreas de cobertura\</h2>
 
-<h3>Comercio</h3>
-<p>Comercio nacional e internacional, intercambios comerciales, mercados, distribución, importaciones, exportaciones y políticas comerciales.</p>
+\<h3>Comercio\</h3> \<p>Comercio nacional e internacional, importaciones, exportaciones, mercados, distribución, logística, acuerdos comerciales y actividad empresarial.\</p> \<p>\<a href="/economia/comercio/">Acceder a Comercio →\</a>\</p>
 
-<h3>Empresas e inversiones</h3>
-<p>Actividad empresarial, inversión privada, emprendimiento, proyectos productivos, financiación y oportunidades de negocio.</p>
+\<h3>Empresas e inversiones\</h3> \<p>Actividad empresarial, emprendimiento, inversión nacional y extranjera, financiación de proyectos, oportunidades de negocio y desarrollo del sector privado.\</p> \<p>\<a href="/economia/empresas-inversiones/">Acceder a Empresas e inversiones →\</a>\</p>
 
-<h3>Finanzas y mercados</h3>
-<p>Sistemas financieros, banca, crédito, mercados, financiación empresarial y evolución de los principales indicadores económicos.</p>
+\<h3>Finanzas y mercados\</h3> \<p>Sistema financiero, banca, crédito, mercados de capitales, política monetaria, presupuestos, fiscalidad y evolución de los principales indicadores económicos.\</p> \<p>\<a href="/economia/finanzas-mercados/">Acceder a Finanzas y mercados →\</a>\</p>
 
-<h3>Diversificación económica</h3>
-<p>Transformación productiva, industrialización, agricultura, economía azul, turismo, energía, recursos naturales y nuevas actividades económicas.</p>
+\<h3>Diversificación económica\</h3>
+\<p>Transformación productiva, industrialización, agricultura, energía, turismo, economía digital, contenido local y desarrollo de nuevos sectores económicos.\</p>
+\<p>\<a href="/economia/diversificacion/">Acceder a Diversificación económica →\</a>\</p>
+\</section>
 
-<hr>
+\<hr>
 
-<h2>Perspectiva económica</h2>
+\<section>
+\<h2>Perspectiva económica\</h2>
 
-<p>La economía se analiza desde su relación con la producción, el empleo, la inversión, la capacidad empresarial y el bienestar de la población. Prestamos especial atención a las oportunidades de transformación y al aprovechamiento sostenible de los recursos.</p>
+\<p>La información económica requiere observar no solamente los indicadores de crecimiento, sino también la capacidad de las economías para generar empleo, ampliar su base productiva, fortalecer sus empresas y mejorar las condiciones de vida de la población.\</p>
 
-<h2>Actualidad económica</h2>
+\<p>La competitividad, la inversión productiva, la calidad institucional, la innovación y la diversificación constituyen dimensiones esenciales para comprender la evolución económica de los países.\</p> \</section>
 
-<p>Información, investigaciones, análisis y documentación sobre la evolución de la economía nacional, africana e internacional.</p>
+\<hr>
 
-</div>
+\<section>
+\<h2>Actualidad económica\</h2>
 
-<div style="margin-top:40px; padding:22px; background:#102A43; color:#ffffff; text-align:center;">
-<strong>NOTICIAS DE GUINEA ECUATORIAL™</strong><br>
-Información · Análisis · Investigación · Documentación
-</div>
+\<p>Esta sección reunirá noticias, reportajes, análisis, investigaciones, informes, estadísticas y documentación sobre la actividad económica nacional e internacional.\</p>
+\</section>
+
+\<hr>
+
+\<footer style="text-align\:center; color:#FFFFFF; background:#102A43; padding:22px;"> \<p style="color:#FFFFFF;">\<strong>Noticias de Guinea Ecuatorial™\</strong>\</p> \<p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.\</p> \</footer>
+
+\</div>
