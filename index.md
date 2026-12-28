@@ -6,9 +6,53 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
 <div class="news-container">
 
-  <!-- PRESENTACIÓN EDITORIAL -->
+  <!-- 01. APERTURA EDITORIAL -->
 
   <section class="news-section">
+
+    <div class="news-feature">
+
+      <div class="news-feature-image-link">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
+          alt="Entorno urbano de Guinea Ecuatorial. Imagen editorial ilustrativa."
+          loading="eager">
+      </div>
+
+      <div class="news-feature-content">
+
+        <div class="news-feature-label">
+          PERIÓDICO DIGITAL · EDICIÓN INFORMATIVA
+        </div>
+
+        <h2 class="news-feature-title">
+          La actualidad, explicada con perspectiva
+        </h2>
+
+        <p class="news-feature-description">
+          Información, análisis, investigación y documentación
+          sobre Guinea Ecuatorial, África y el mundo.
+          Una mirada independiente a los acontecimientos,
+          las instituciones y los procesos que determinan
+          nuestro presente y nuestro futuro.
+        </p>
+
+        <p class="news-feature-caption">
+          Noticias de Guinea Ecuatorial™ · Información y conocimiento.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 02. PRESENTACIÓN EDITORIAL -->
+
+  <section class="news-section">
+
     <div class="news-section-heading">
       <h2>Actualidad y conocimiento para comprender nuestra realidad</h2>
     </div>
@@ -24,106 +68,121 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
       análisis económico, investigación y reflexión sobre los procesos
       que determinan el presente y el futuro de nuestras sociedades.
     </p>
+
   </section>
 
   <hr class="news-divider">
 
-  <!-- PUBLICACIÓN DESTACADA -->
+
+  <!-- 03. PUBLICACIÓN DESTACADA -->
 
   {% assign featured_post = site.posts.first %}
 
   {% if featured_post %}
 
-  <section class="news-section">
+    <section class="news-section">
 
-    <div class="news-section-heading">
-      <h2>Publicación destacada</h2>
-    </div>
+      <div class="news-section-heading">
+        <h2>Publicación destacada</h2>
+      </div>
 
-    <section class="news-feature">
+      <article class="news-feature">
 
-      <a class="news-feature-image-link"
-         href="{{ featured_post.url | relative_url }}">
-
-        <img
-          class="news-feature-image"
-          src="{{ '/assets/img/juventud-y-futuro-ilustrativa.jpg' | relative_url }}"
-          alt="Estudiantes trabajando en un aula. Imagen ilustrativa."
-          loading="eager"
-        >
-
-      </a>
-
-      <div class="news-feature-content">
-
-        <div class="news-feature-label">
-          ACTUALIDAD EDITORIAL ·
-          {{ featured_post.content_type | default: "Publicación" | replace: "-", " " | capitalize }}
-        </div>
-
-        <div class="news-feature-date">
-          <time datetime="{{ featured_post.date | date_to_xmlschema }}">
-            {{ featured_post.date | date: "%d/%m/%Y" }}
-          </time>
-        </div>
-
-        <h2 class="news-feature-title">
-          <a href="{{ featured_post.url | relative_url }}">
-            {{ featured_post.title | escape }}
-          </a>
-        </h2>
-
-        {% assign featured_description = featured_post.subtitle | default: featured_post.excerpt | strip_html | normalize_whitespace | truncate: 260 %}
-
-        <p class="news-feature-description">
-          {{ featured_description | escape }}
-        </p>
-
-        <p class="news-feature-caption">
-          Imagen ilustrativa. No corresponde a un acontecimiento
-          documental específico.
-        </p>
-
-        <a class="news-feature-button"
+        <a class="news-feature-image-link"
            href="{{ featured_post.url | relative_url }}">
-          LEER LA PUBLICACIÓN COMPLETA →
+
+          {% if featured_post.image and featured_post.image != "" %}
+
+            <img
+              class="news-feature-image"
+              src="{{ featured_post.image | relative_url }}"
+              alt="{{ featured_post.image_alt | default: featured_post.title }}"
+              loading="lazy">
+
+          {% else %}
+
+            <img
+              class="news-feature-image"
+              src="{{ '/assets/img/juventud-y-futuro-ilustrativa.jpg' | relative_url }}"
+              alt="Estudiantes trabajando en un aula. Imagen ilustrativa."
+              loading="lazy">
+
+          {% endif %}
+
         </a>
+
+        <div class="news-feature-content">
+
+          <div class="news-feature-label">
+            ACTUALIDAD EDITORIAL ·
+            {{ featured_post.content_type | default: "Publicación" | replace: "-", " " | capitalize }}
+          </div>
+
+          <div class="news-feature-date">
+            <time datetime="{{ featured_post.date | date_to_xmlschema }}">
+              {{ featured_post.date | date: "%d/%m/%Y" }}
+            </time>
+          </div>
+
+          <h2 class="news-feature-title">
+            <a href="{{ featured_post.url | relative_url }}">
+              {{ featured_post.title | escape }}
+            </a>
+          </h2>
+
+          {% assign featured_description = featured_post.subtitle | default: featured_post.excerpt | strip_html | normalize_whitespace | truncate: 260 %}
+
+          <p class="news-feature-description">
+            {{ featured_description | escape }}
+          </p>
+
+          <p class="news-feature-caption">
+            Imagen ilustrativa. No corresponde a un acontecimiento
+            documental específico.
+          </p>
+
+          <a class="news-feature-button"
+             href="{{ featured_post.url | relative_url }}">
+            LEER LA PUBLICACIÓN COMPLETA →
+          </a>
+
+        </div>
+
+      </article>
+
+    </section>
+
+  {% endif %}
+
+  <hr class="news-divider">
+
+
+  <!-- 04. ÚLTIMAS PUBLICACIONES -->
+
+  {% if site.posts.size > 1 %}
+
+    <section class="news-section">
+
+      <div class="news-section-heading">
+        <h2>Últimas publicaciones</h2>
+      </div>
+
+      <div class="news-grid">
+
+        {% for post in site.posts offset:1 limit:6 %}
+          {% include news-card.html post=post %}
+        {% endfor %}
 
       </div>
 
     </section>
 
-  </section>
+    <hr class="news-divider">
 
   {% endif %}
 
-  <hr class="news-divider">
 
-  <!-- ÚLTIMAS PUBLICACIONES -->
-
-  {% if site.posts.size > 1 %}
-
-  <section class="news-section">
-
-    <div class="news-section-heading">
-      <h2>Últimas publicaciones</h2>
-    </div>
-
-    <div class="news-grid">
-
-      {% for post in site.posts offset:1 limit:6 %}
-        {% include news-card.html post=post %}
-      {% endfor %}
-
-    </div>
-
-  </section>
-
-  <hr class="news-divider">
-
-  {% endif %}
-
-  <!-- ÁREAS DE COBERTURA -->
+  <!-- 05. ÁREAS DE COBERTURA -->
 
   <section class="news-section">
 
@@ -140,10 +199,11 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
         <a class="news-card-image-link"
            href="{{ '/guinea-ecuatorial/' | relative_url }}">
 
-          <img class="news-card-image"
-               src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
-               alt="Entorno urbano y litoral de una ciudad africana."
-               loading="lazy">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
+            alt="Entorno urbano y litoral de Guinea Ecuatorial."
+            loading="lazy">
 
         </a>
 
@@ -167,7 +227,9 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
+
 
       <!-- ÁFRICA -->
 
@@ -176,10 +238,11 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
         <a class="news-card-image-link"
            href="{{ '/africa/' | relative_url }}">
 
-          <img class="news-card-image"
-               src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}"
-               alt="Avenida y actividad urbana en una ciudad africana."
-               loading="lazy">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}"
+            alt="Avenida y actividad urbana en una ciudad africana."
+            loading="lazy">
 
         </a>
 
@@ -201,19 +264,22 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
 
-      <!-- ECONOMÍA -->
+
+      <!-- ECONOMÍA Y NEGOCIOS -->
 
       <article class="news-card">
 
         <a class="news-card-image-link"
            href="{{ '/economia/' | relative_url }}">
 
-          <img class="news-card-image"
-               src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-               alt="Comerciantes utilizando herramientas digitales."
-               loading="lazy">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
+            alt="Comercio y actividad económica."
+            loading="lazy">
 
         </a>
 
@@ -237,7 +303,9 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
+
 
       <!-- POLÍTICA Y GESTIÓN PÚBLICA -->
 
@@ -246,10 +314,11 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
         <a class="news-card-image-link"
            href="{{ '/analisis/' | relative_url }}">
 
-          <img class="news-card-image"
-               src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-               alt="Edificio institucional de arquitectura contemporánea."
-               loading="lazy">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
+            alt="Edificio institucional de arquitectura contemporánea."
+            loading="lazy">
 
         </a>
 
@@ -272,7 +341,9 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
+
 
       <!-- INVESTIGACIÓN Y DOCUMENTACIÓN -->
 
@@ -281,10 +352,11 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
         <a class="news-card-image-link"
            href="{{ '/investigacion/' | relative_url }}">
 
-          <img class="news-card-image"
-               src="{{ '/assets/img/investigacion-documentacion.jpg' | relative_url }}"
-               alt="Investigador consultando mapas y documentación."
-               loading="lazy">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/investigacion-documentacion.jpg' | relative_url }}"
+            alt="Investigación, consulta y documentación."
+            loading="lazy">
 
         </a>
 
@@ -308,19 +380,22 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
 
-      <!-- TECNOLOGÍA -->
+
+      <!-- TECNOLOGÍA Y TRANSFORMACIÓN DIGITAL -->
 
       <article class="news-card">
 
         <a class="news-card-image-link"
            href="{{ '/tecnologia/' | relative_url }}">
 
-          <img class="news-card-image"
-               src="{{ '/assets/img/tecnologia-innovacion.jpg' | relative_url }}"
-               alt="Profesionales africanos trabajando con tecnología digital."
-               loading="lazy">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/tecnologia-innovacion.jpg' | relative_url }}"
+            alt="Tecnología, innovación y transformación digital."
+            loading="lazy">
 
         </a>
 
@@ -343,6 +418,7 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
 
     </div>
@@ -351,27 +427,33 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
   <hr class="news-divider">
 
-  <!-- BIBLIOTECA Y PERSPECTIVA -->
+
+  <!-- 06. BIBLIOTECA Y PERSPECTIVA EDITORIAL -->
 
   <section class="news-section">
 
     <div class="news-grid-two">
+
+      <!-- BIBLIOTECA -->
 
       <article class="news-card">
 
         <a class="news-card-image-link"
            href="{{ '/biblioteca/' | relative_url }}">
 
-          <img class="news-card-image"
-               src="{{ '/assets/img/investigacion-documentacion.jpg' | relative_url }}"
-               alt="Materiales de consulta e investigación."
-               loading="lazy">
+          <img
+            class="news-card-image"
+            src="{{ '/assets/img/investigacion-documentacion.jpg' | relative_url }}"
+            alt="Materiales de consulta e investigación."
+            loading="lazy">
 
         </a>
 
         <div class="news-card-content">
 
-          <h2 class="news-card-title">Biblioteca</h2>
+          <h2 class="news-card-title">
+            Biblioteca
+          </h2>
 
           <p class="news-card-description">
             Libros, ensayos, documentos y materiales de consulta
@@ -384,13 +466,19 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
+
+
+      <!-- PERSPECTIVA EDITORIAL -->
 
       <article class="news-card">
 
         <div class="news-card-content">
 
-          <h2 class="news-card-title">Nuestra perspectiva</h2>
+          <h2 class="news-card-title">
+            Nuestra perspectiva
+          </h2>
 
           <blockquote>
             <strong>
@@ -412,6 +500,7 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
           </a>
 
         </div>
+
       </article>
 
     </div>
@@ -419,6 +508,7 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
   </section>
 
 </div>
+
 
 <hr class="news-divider">
 
