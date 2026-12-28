@@ -5,227 +5,320 @@ subtitle: Decisiones gubernamentales, evaluación institucional y resultados de 
 permalink: /analisis/gestion-publica/
 ---
 
-<div class="news-home">
+<div class="news-container">
 
-<!-- APERTURA EDITORIAL -->
+  <!-- 01. APERTURA EDITORIAL -->
 
-<section style="margin-bottom:35px;">
-  <img
-    src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-    alt="Instituciones y gestión pública"
-    style="width:100%; max-height:440px; object-fit:cover; display:block;">
+  <section class="news-section">
+    <div class="news-feature">
+      <div class="news-feature-image-link">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
+          alt="Instituciones y gestión pública">
+      </div>
 
-  <h2 style="margin-top:25px;">Política y gestión pública</h2>
-
-  <p>Análisis de las decisiones políticas, las actuaciones gubernamentales y los resultados de la gestión de los asuntos públicos.</p>
-</section>
-
-<hr>
-
-<!-- PRESENTACIÓN -->
-
-<section>
-  <h2>Las instituciones, sus responsabilidades y sus resultados</h2>
-
-  <p>Examinamos las prioridades nacionales, los programas gubernamentales, la ejecución de las políticas, el funcionamiento de las instituciones y la correspondencia entre los compromisos públicos, los recursos disponibles y los resultados obtenidos.</p>
-
-  <p>La gestión pública debe entenderse como una responsabilidad institucional cuyo desempeño puede y debe analizarse mediante información, documentación, indicadores y resultados verificables.</p>
-</section>
-
-<hr>
-
-<!-- ACTUALIDAD -->
-
-<section>
-  <h2>Actualidad y evaluación de la gestión pública</h2>
-
-  {% assign public_management_posts = site.posts | where: "section", "gestion-publica" %}
-
-  {% if public_management_posts.size > 0 %}
-
-    {% for post in public_management_posts limit:6 %}
-
-      <article style="margin-bottom:28px; padding-bottom:20px; border-bottom:1px solid #DCE2E8;">
-
-        {% if post.image and post.image != "" %}
-          <img
-            src="{{ post.image | relative_url }}"
-            alt="{{ post.image_alt | default: post.title }}"
-            style="width:100%; max-height:300px; object-fit:cover;">
-        {% endif %}
-
-        <h3>
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </h3>
-
-        {% if post.subtitle %}
-          <p>{{ post.subtitle }}</p>
-        {% endif %}
-
-        <p>
-          <a href="{{ post.url | relative_url }}">LEER PUBLICACIÓN →</a>
+      <div class="news-feature-content">
+        <span class="news-card-type">POLÍTICA Y GESTIÓN PÚBLICA</span>
+        <h2 class="news-feature-title">Las decisiones públicas y sus resultados</h2>
+        <p class="news-feature-description">
+          Análisis de las decisiones políticas, las actuaciones gubernamentales y los resultados de la gestión de los asuntos públicos.
         </p>
+      </div>
+    </div>
+  </section>
 
+  <!-- 02. PRESENTACIÓN -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Las instituciones, sus responsabilidades y sus resultados</h2>
+    </div>
+
+    <p>
+      Examinamos las prioridades nacionales, los programas gubernamentales, la ejecución de las políticas, el funcionamiento de las instituciones y la correspondencia entre los compromisos públicos, los recursos disponibles y los resultados obtenidos.
+    </p>
+
+    <p>
+      La gestión pública debe entenderse como una responsabilidad institucional cuyo desempeño puede y debe analizarse mediante información, documentación, indicadores y resultados verificables.
+    </p>
+  </section>
+
+  <!-- 03. ACTUALIDAD -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Actualidad y evaluación de la gestión pública</h2>
+      <p>Noticias, análisis y documentación sobre las actuaciones de las instituciones públicas.</p>
+    </div>
+
+    {% assign public_management_posts = site.posts | where: "section", "gestion-publica" | sort: "date" | reverse %}
+
+    {% if public_management_posts.size > 0 %}
+      <div class="news-grid">
+        {% for post in public_management_posts limit: 9 %}
+          <article class="news-card">
+
+            {% if post.image and post.image != "" %}
+              <a class="news-card-image-link" href="{{ post.url | relative_url }}">
+                <img
+                  class="news-card-image"
+                  src="{{ post.image | relative_url }}"
+                  alt="{{ post.image_alt | default: post.title }}">
+              </a>
+            {% endif %}
+
+            <div class="news-card-content">
+              <span class="news-card-type">{{ post.content_type | default: "GESTIÓN PÚBLICA" }}</span>
+
+              <h3 class="news-card-title">
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+              </h3>
+
+              <p class="news-card-description">
+                {{ post.subtitle | default: post.excerpt | strip_html | truncate: 180 }}
+              </p>
+
+              <a class="news-card-link" href="{{ post.url | relative_url }}">Leer publicación</a>
+            </div>
+
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p>
+        Este espacio reunirá noticias, análisis, investigaciones, evaluaciones, informes y documentación sobre decisiones gubernamentales, políticas institucionales y resultados de la administración pública nacional e internacional.
+      </p>
+
+      <p>
+        Las publicaciones se incorporarán conforme se desarrolle la actividad informativa, analítica y documental de esta área.
+      </p>
+    {% endif %}
+  </section>
+
+  <!-- 04. ÁREAS DE ANÁLISIS -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Áreas de análisis</h2>
+      <p>Siete dimensiones para examinar las responsabilidades y los resultados de la gestión pública.</p>
+    </div>
+
+    <div class="news-grid">
+
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">01 · GOBIERNO</span>
+          <h3 class="news-card-title">Gestión gubernamental</h3>
+          <p class="news-card-description">
+            Programas de gobierno, prioridades políticas, decisiones ejecutivas, coordinación institucional y cumplimiento de objetivos públicos.
+          </p>
+          <a class="news-card-link" href="#evaluacion-institucional">Acceder al análisis</a>
+        </div>
       </article>
 
-    {% endfor %}
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">02 · RESULTADOS</span>
+          <h3 class="news-card-title">Evaluación de resultados</h3>
+          <p class="news-card-description">
+            Resultados de la gestión pública, indicadores de desempeño, cumplimiento de compromisos, eficiencia del gasto y efectos de las decisiones gubernamentales.
+          </p>
+          <a class="news-card-link" href="#evaluacion-institucional">Acceder al análisis</a>
+        </div>
+      </article>
 
-  {% else %}
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">03 · ADMINISTRACIÓN</span>
+          <h3 class="news-card-title">Administración del Estado</h3>
+          <p class="news-card-description">
+            Organización administrativa, competencias institucionales, funcionamiento de los órganos públicos, coordinación entre administraciones y prestación de servicios.
+          </p>
+          <a class="news-card-link" href="#evaluacion-institucional">Acceder al análisis</a>
+        </div>
+      </article>
 
-    <p>Este espacio reunirá noticias, análisis, investigaciones, evaluaciones, informes y documentación sobre decisiones gubernamentales, políticas institucionales y resultados de la administración pública nacional e internacional.</p>
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">04 · FINANZAS PÚBLICAS</span>
+          <h3 class="news-card-title">Presupuesto y gestión de recursos públicos</h3>
+          <p class="news-card-description">
+            Asignación presupuestaria, ejecución del gasto, inversión pública, gestión de recursos nacionales, planificación financiera y rendición de cuentas.
+          </p>
+          <a class="news-card-link" href="#evaluacion-institucional">Acceder al análisis</a>
+        </div>
+      </article>
 
-    <p>Las publicaciones se incorporarán conforme se desarrolle la actividad informativa, analítica y documental de esta área.</p>
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">05 · PLANIFICACIÓN</span>
+          <h3 class="news-card-title">Decisiones y prioridades nacionales</h3>
+          <p class="news-card-description">
+            Agendas gubernamentales, planificación estratégica, políticas sectoriales, prioridades de desarrollo y respuesta institucional a las necesidades del país.
+          </p>
+          <a class="news-card-link" href="#evaluacion-institucional">Acceder al análisis</a>
+        </div>
+      </article>
 
-  {% endif %}
-</section>
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">06 · RESPONSABILIDAD</span>
+          <h3 class="news-card-title">Responsabilidad y transparencia institucional</h3>
+          <p class="news-card-description">
+            Responsabilidad pública, acceso a la información, mecanismos de supervisión, integridad institucional y evaluación de la actuación administrativa.
+          </p>
+          <a class="news-card-link" href="#evaluacion-institucional">Acceder al análisis</a>
+        </div>
+      </article>
 
-<hr>
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">07 · SECTORES PÚBLICOS</span>
+          <h3 class="news-card-title">Resultados sectoriales</h3>
+          <p class="news-card-description">
+            Evaluación de la gestión pública en economía, educación, sanidad, infraestructuras, energía, agricultura, comercio, tecnología y desarrollo social.
+          </p>
+          <a class="news-card-link" href="#evaluacion-institucional">Acceder al análisis</a>
+        </div>
+      </article>
 
-<!-- ÁREAS DE ANÁLISIS -->
+    </div>
+  </section>
 
-<section>
-  <h2>Áreas de análisis</h2>
+  <!-- 05. CRITERIOS DE EVALUACIÓN -->
 
-  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px;">
+  <section class="news-section" id="evaluacion-institucional">
+    <div class="news-section-heading">
+      <h2>Evaluar la gestión pública</h2>
+    </div>
 
-    <article id="gestion-gubernamental">
-      <img
-        src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-        alt="Gestión gubernamental"
-        style="width:100%; height:190px; object-fit:cover;">
-      <h3>Gestión gubernamental</h3>
-      <p>Programas de gobierno, prioridades políticas, decisiones ejecutivas, coordinación institucional y cumplimiento de objetivos públicos.</p>
-      <a href="#evaluacion-institucional">ACCEDER AL ANÁLISIS →</a>
-    </article>
+    <div class="news-feature">
+      <div class="news-feature-image-link">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
+          alt="Evaluación del desarrollo y los resultados de la gestión pública">
+      </div>
 
-    <article id="evaluacion-resultados">
-      <img
-        src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}"
-        alt="Evaluación de resultados de la gestión pública"
-        style="width:100%; height:190px; object-fit:cover;">
-      <h3>Evaluación de resultados</h3>
-      <p>Resultados de la gestión pública, indicadores de desempeño, cumplimiento de compromisos, eficiencia del gasto y efectos de las decisiones gubernamentales.</p>
-      <a href="#evaluacion-institucional">ACCEDER AL ANÁLISIS →</a>
-    </article>
+      <div class="news-feature-content">
+        <h3 class="news-feature-title">Responsabilidades, recursos y resultados verificables</h3>
+        <p class="news-feature-description">
+          La evaluación institucional permite identificar avances, dificultades, deficiencias y oportunidades de mejora.
+        </p>
+      </div>
+    </div>
 
-    <article id="administracion-estado">
-      <img
-        src="{{ '/assets/img/POLÍTICA E INSTITUCIONES.png' | relative_url }}"
-        alt="Administración del Estado"
-        style="width:100%; height:190px; object-fit:cover;">
-      <h3>Administración del Estado</h3>
-      <p>Organización administrativa, competencias institucionales, funcionamiento de los órganos públicos, coordinación entre administraciones y prestación de servicios.</p>
-      <a href="#evaluacion-institucional">ACCEDER AL ANÁLISIS →</a>
-    </article>
+    <p>
+      La gestión pública debe examinarse a partir de sus responsabilidades, objetivos, recursos utilizados y resultados verificables.
+    </p>
 
-    <article id="presupuesto-recursos">
-      <img
-        src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}"
-        alt="Presupuesto y gestión de recursos públicos"
-        style="width:100%; height:190px; object-fit:cover;">
-      <h3>Presupuesto y gestión de recursos públicos</h3>
-      <p>Asignación presupuestaria, ejecución del gasto, inversión pública, gestión de recursos nacionales, planificación financiera y rendición de cuentas.</p>
-      <a href="#evaluacion-institucional">ACCEDER AL ANÁLISIS →</a>
-    </article>
+    <p>
+      El análisis de las políticas y actuaciones gubernamentales no depende de afinidades personales ni de posiciones partidistas. Su fundamento es el interés público, la evidencia disponible y la correspondencia entre la acción institucional y las necesidades de la sociedad.
+    </p>
 
-    <article id="prioridades-nacionales">
-      <img
-        src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
-        alt="Decisiones y prioridades nacionales"
-        style="width:100%; height:190px; object-fit:cover;">
-      <h3>Decisiones y prioridades nacionales</h3>
-      <p>Agendas gubernamentales, planificación estratégica, políticas sectoriales, prioridades de desarrollo y respuesta institucional a las necesidades del país.</p>
-      <a href="#evaluacion-institucional">ACCEDER AL ANÁLISIS →</a>
-    </article>
+    <p>La evaluación puede considerar, entre otros, los siguientes criterios:</p>
 
-    <article id="transparencia-institucional">
-      <img
-        src="{{ '/assets/img/DOCUMENTACIÓN Y CONOCIMIENTO.png' | relative_url }}"
-        alt="Responsabilidad y transparencia institucional"
-        style="width:100%; height:190px; object-fit:cover;">
-      <h3>Responsabilidad y transparencia institucional</h3>
-      <p>Responsabilidad pública, acceso a la información, mecanismos de supervisión, integridad institucional y evaluación de la actuación administrativa.</p>
-      <a href="#evaluacion-institucional">ACCEDER AL ANÁLISIS →</a>
-    </article>
+    <ul>
+      <li>Correspondencia entre los objetivos anunciados y las actuaciones ejecutadas.</li>
+      <li>Disponibilidad y utilización de los recursos públicos.</li>
+      <li>Grado de cumplimiento de los programas y compromisos institucionales.</li>
+      <li>Calidad, cobertura y continuidad de los servicios públicos.</li>
+      <li>Resultados económicos y sociales de las decisiones adoptadas.</li>
+      <li>Transparencia, responsabilidad y capacidad de rendición de cuentas.</li>
+      <li>Identificación de problemas y medidas correctoras.</li>
+    </ul>
 
-    <article id="resultados-sectoriales">
-      <img
-        src="{{ '/assets/img/investigacion-documentacion.jpg' | relative_url }}"
-        alt="Evaluación sectorial de la gestión pública"
-        style="width:100%; height:190px; object-fit:cover;">
-      <h3>Resultados sectoriales</h3>
-      <p>Evaluación de la gestión pública en economía, educación, sanidad, infraestructuras, energía, agricultura, comercio, tecnología y desarrollo social.</p>
-      <a href="#evaluacion-institucional">ACCEDER AL ANÁLISIS →</a>
-    </article>
+    <blockquote>
+      <p>
+        <strong>El Gobierno es objeto de evaluación por razón de sus responsabilidades públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.</strong>
+      </p>
+    </blockquote>
+  </section>
 
-  </div>
-</section>
+  <!-- 06. MULTIMEDIA -->
 
-<hr>
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Gestión pública en imágenes y vídeos</h2>
+    </div>
 
-<!-- CRITERIOS DE EVALUACIÓN -->
+    <img
+      class="news-feature-image"
+      src="{{ '/assets/img/%C3%81FRICA%20EN%20IM%C3%81GENES%20Y%20V%C3%8DDEOS.png' | relative_url }}"
+      alt="Instituciones y gestión pública en imágenes y vídeos">
 
-<section id="evaluacion-institucional">
-  <h2>Evaluar la gestión pública</h2>
+    <p>
+      Espacio destinado a contenidos audiovisuales sobre actuaciones institucionales, programas públicos, infraestructuras, servicios, comparecencias y acontecimientos relacionados con la administración pública.
+    </p>
+  </section>
 
-  <p>La gestión pública debe examinarse a partir de sus responsabilidades, objetivos, recursos utilizados y resultados verificables. La evaluación institucional permite identificar avances, dificultades, deficiencias y oportunidades de mejora.</p>
+  <!-- 07. DOCUMENTACIÓN Y ARCHIVO -->
 
-  <p>El análisis de las políticas y actuaciones gubernamentales no depende de afinidades personales ni de posiciones partidistas. Su fundamento es el interés público, la evidencia disponible y la correspondencia entre la acción institucional y las necesidades de la sociedad.</p>
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Documentación y archivo institucional</h2>
+    </div>
 
-  <blockquote>
-    <p><strong>El Gobierno es objeto de evaluación por razón de sus responsabilidades públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.</strong></p>
-  </blockquote>
-</section>
+    <img
+      class="news-feature-image"
+      src="{{ '/assets/img/DOCUMENTACI%C3%93N%20Y%20CONOCIMIENTO.png' | relative_url }}"
+      alt="Documentación y archivo institucional">
 
-<hr>
+    <p>
+      Repositorio editorial de presupuestos, informes de ejecución, leyes, decretos, planes nacionales, estadísticas oficiales, auditorías, evaluaciones y documentos de interés público.
+    </p>
 
-<!-- MULTIMEDIA -->
+    <p>
+      La documentación permitirá contrastar los compromisos institucionales con las decisiones adoptadas y los resultados disponibles.
+    </p>
+  </section>
 
-<section id="multimedia-gestion-publica">
-  <h2>Gestión pública en imágenes y vídeos</h2>
+  <!-- 08. PERSPECTIVA EDITORIAL -->
 
-  <img
-    src="{{ '/assets/img/ÁFRICA EN IMÁGENES Y VÍDEOS.png' | relative_url }}"
-    alt="Instituciones y gestión pública en imágenes y vídeos"
-    style="width:100%; max-height:340px; object-fit:cover;">
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Perspectiva editorial</h2>
+    </div>
 
-  <p>Espacio destinado a contenidos audiovisuales sobre actuaciones institucionales, programas públicos, infraestructuras, servicios, comparecencias y acontecimientos relacionados con la administración pública.</p>
-</section>
+    <p>
+      Nuestra actividad no se dirige contra personas ni depende de la existencia de adversarios. Se fundamenta en cuestionar y evaluar los resultados de la gestión pública, confrontándolos con las necesidades del país y desarrollando alternativas desde una infraestructura intelectual y editorial propia.
+    </p>
 
-<hr>
+    <p>
+      La evaluación de la gestión pública es una herramienta de conocimiento, responsabilidad institucional y mejora de las condiciones de vida de la sociedad.
+    </p>
 
-<!-- DOCUMENTACIÓN -->
+    <p>
+      El análisis editorial distingue entre hechos documentados, declaraciones, alegaciones, interpretaciones y valoraciones. Cuando la información disponible no permite establecer una conclusión, esa limitación debe hacerse explícita.
+    </p>
+  </section>
 
-<section id="archivo-gestion-publica">
-  <h2>Documentación y archivo institucional</h2>
+  <!-- 09. NAVEGACIÓN -->
 
-  <img
-    src="{{ '/assets/img/DOCUMENTACIÓN Y CONOCIMIENTO.png' | relative_url }}"
-    alt="Documentación y archivo institucional"
-    style="width:100%; max-height:300px; object-fit:cover;">
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Más análisis sobre las instituciones y las políticas públicas</h2>
+    </div>
 
-  <p>Repositorio editorial de presupuestos, informes de ejecución, leyes, decretos, planes nacionales, estadísticas oficiales, auditorías, evaluaciones y documentos de interés público.</p>
+    <p>
+      <a href="{{ '/analisis/' | relative_url }}">← Volver a Análisis</a>
+    </p>
 
-  <p>La documentación permitirá contrastar los compromisos institucionales con las decisiones adoptadas y los resultados disponibles.</p>
-</section>
+    <p>
+      <a href="{{ '/analisis/gobernanza/' | relative_url }}">Consultar Gobernanza y administración →</a>
+    </p>
 
-<hr>
+    <p>
+      <a href="{{ '/analisis/politicas-publicas/' | relative_url }}">Consultar Políticas públicas →</a>
+    </p>
+  </section>
 
-<!-- PERSPECTIVA EDITORIAL -->
+  <!-- 10. CIERRE EDITORIAL -->
 
-<section>
-  <h2>Perspectiva editorial</h2>
-
-  <p>Nuestra actividad no se dirige contra personas ni depende de la existencia de adversarios. Se fundamenta en cuestionar y evaluar los resultados de la gestión pública, confrontándolos con las necesidades del país y desarrollando alternativas desde una infraestructura intelectual y editorial propia.</p>
-
-  <p>La evaluación de la gestión pública es una herramienta de conocimiento, responsabilidad institucional y mejora de las condiciones de vida de la sociedad.</p>
-</section>
-
-<hr>
-
-<footer style="text-align:center; color:#FFFFFF; background:#102A43; padding:22px;">
-  <p style="color:#FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
-  <p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
-</footer>
+  <footer class="news-footer" style="text-align:center;">
+    <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
+    <p>Información. Análisis. Investigación. Documentación.</p>
+  </footer>
 
 </div>
