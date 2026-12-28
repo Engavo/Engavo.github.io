@@ -584,6 +584,46 @@ blockquote a {
     width: 88px;
   }
 
+/* ==========================================================
+   CORRECCIÓN DEFINITIVA DEL TAMAÑO DE LA BANDERA
+   ========================================================== */
+
+.header-section .news-national-flag-link {
+  display: block !important;
+  width: 76px !important;
+  max-width: 76px !important;
+  height: auto !important;
+  margin: 0 auto 12px !important;
+  padding: 0 !important;
+  line-height: 0 !important;
+  overflow: hidden !important;
+}
+
+.header-section img.news-national-flag {
+  display: block !important;
+  width: 76px !important;
+  min-width: 0 !important;
+  max-width: 76px !important;
+  height: auto !important;
+  max-height: 52px !important;
+  object-fit: contain !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+@media (max-width: 600px) {
+  .header-section .news-national-flag-link {
+    width: 64px !important;
+    max-width: 64px !important;
+  }
+
+  .header-section img.news-national-flag {
+    width: 64px !important;
+    max-width: 64px !important;
+    max-height: 44px !important;
+  }
+}
+
   .news-national-flag-link {
     margin-bottom: 14px;
   }
