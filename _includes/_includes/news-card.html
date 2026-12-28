@@ -1,0 +1,56 @@
+{% assign article = include.post %}
+{% assign article_description = article.subtitle | default: article.excerpt | strip_html | normalize_whitespace | truncate: 180 %}
+
+<article class="news-card">
+
+  {% if article.image and article.image != "" %}
+    <a class="news-card-image-link" href="{{ article.url | relative_url }}">
+      <img
+        class="news-card-image"
+        src="{{ article.image | relative_url }}"
+        alt="{{ article.image_alt | default: article.title | escape }}"
+        loading="lazy"
+      >
+    </a>
+  {% endif %}
+
+  <div class="news-card-content">
+
+    <div class="news-card-meta">
+      {% if article.content_type %}
+        <span class="news-card-type">
+          {{ article.content_type | replace: "-", " " | capitalize }}
+        </span>
+      {% endif %}
+
+      {% if article.date %}
+        <time datetime="{{ article.date | date_to_xmlschema }}">
+          {{ article.date | date: "%d/%m/%Y" }}
+        </time>
+      {% endif %}
+    </div>
+
+    <h3 class="news-card-title">
+      <a href="{{ article.url | relative_url }}">
+        {{ article.title | escape }}
+      </a>
+    </h3>
+
+    {% if article_description and article_description != "" %}
+      <p class="news-card-description">
+        {{ article_description | escape }}
+      </p>
+    {% endif %}
+
+    {% if article.author and article.author != "" %}
+      <p class="news-card-author">
+        Por {{ article.author | escape }}
+      </p>
+    {% endif %}
+
+    <a class="news-card-link" href="{{ article.url | relative_url }}">
+      LEER PUBLICACIÓN →
+    </a>
+
+  </div>
+</article>
