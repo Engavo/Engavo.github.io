@@ -1,47 +1,80 @@
 ---
+layout: page
+title: Economía
+subtitle: Actividad económica, comercio, inversiones, empresas, finanzas y diversificación productiva.
+permalink: /economia/
+---
 
-\<div class="news-home">
+La economía constituye uno de los principales fundamentos de la transformación y el desarrollo de Guinea Ecuatorial, de África y de las sociedades contemporáneas.
 
-\<section> \<h2>Economía\</h2>
+Noticias de Guinea Ecuatorial™ aborda la actividad económica desde una perspectiva informativa y analítica, prestando atención a las políticas económicas, las estructuras productivas, el comercio, las inversiones, las empresas y los procesos que determinan la generación de riqueza.
 
-\<p>Sección dedicada a la información, investigación y análisis de la actividad económica, los mercados, el comercio, las empresas, las inversiones y los procesos de transformación productiva.\</p>
+Esta sección reúne noticias, investigaciones, análisis y documentación sobre la economía nacional, africana e internacional.
 
-\<p>Abordamos la economía desde una perspectiva nacional, africana e internacional, prestando atención a las políticas económicas, las oportunidades empresariales, la competitividad, la financiación y las condiciones que favorecen el desarrollo de actividades productivas.\</p> \</section>
+---
 
-\<hr>
+## Ámbitos de cobertura
 
-\<section> \<h2>Áreas de cobertura\</h2>
+### Economía nacional
 
-\<h3>Comercio\</h3> \<p>Comercio nacional e internacional, importaciones, exportaciones, mercados, distribución, logística, acuerdos comerciales y actividad empresarial.\</p> \<p>\<a href="/economia/comercio/">Acceder a Comercio →\</a>\</p>
+Evolución de la economía de Guinea Ecuatorial, actividad productiva, indicadores económicos, políticas económicas, finanzas públicas y perspectivas de desarrollo.
 
-\<h3>Empresas e inversiones\</h3> \<p>Actividad empresarial, emprendimiento, inversión nacional y extranjera, financiación de proyectos, oportunidades de negocio y desarrollo del sector privado.\</p> \<p>\<a href="/economia/empresas-inversiones/">Acceder a Empresas e inversiones →\</a>\</p>
+### Comercio nacional e internacional
 
-\<h3>Finanzas y mercados\</h3> \<p>Sistema financiero, banca, crédito, mercados de capitales, política monetaria, presupuestos, fiscalidad y evolución de los principales indicadores económicos.\</p> \<p>\<a href="/economia/finanzas-mercados/">Acceder a Finanzas y mercados →\</a>\</p>
+Comercio interior, importaciones, exportaciones, mercados, distribución, logística, acuerdos comerciales y relaciones económicas internacionales.
 
-\<h3>Diversificación económica\</h3>
-\<p>Transformación productiva, industrialización, agricultura, energía, turismo, economía digital, contenido local y desarrollo de nuevos sectores económicos.\</p>
-\<p>\<a href="/economia/diversificacion/">Acceder a Diversificación económica →\</a>\</p>
-\</section>
+### Empresas y actividad empresarial
 
-\<hr>
+Empresas públicas y privadas, emprendimiento, pequeñas y medianas empresas, inversión productiva, competitividad y desarrollo del tejido empresarial.
 
-\<section>
-\<h2>Perspectiva económica\</h2>
+### Inversiones y financiación
 
-\<p>La información económica requiere observar no solamente los indicadores de crecimiento, sino también la capacidad de las economías para generar empleo, ampliar su base productiva, fortalecer sus empresas y mejorar las condiciones de vida de la población.\</p>
+Inversión nacional y extranjera, financiación empresarial, instrumentos financieros, proyectos de inversión, asociaciones público-privadas y oportunidades de negocio.
 
-\<p>La competitividad, la inversión productiva, la calidad institucional, la innovación y la diversificación constituyen dimensiones esenciales para comprender la evolución económica de los países.\</p> \</section>
+### Finanzas públicas y fiscalidad
 
-\<hr>
+Presupuestos públicos, ingresos y gastos del Estado, fiscalidad, deuda pública, transparencia presupuestaria y sostenibilidad financiera.
 
-\<section>
-\<h2>Actualidad económica\</h2>
+### Diversificación económica
 
-\<p>Esta sección reunirá noticias, reportajes, análisis, investigaciones, informes, estadísticas y documentación sobre la actividad económica nacional e internacional.\</p>
-\</section>
+Agricultura, pesca, industria, transformación de materias primas, turismo, servicios, economía creativa y nuevas actividades productivas.
 
-\<hr>
+### Energía y recursos naturales
 
-\<footer style="text-align\:center; color:#FFFFFF; background:#102A43; padding:22px;"> \<p style="color:#FFFFFF;">\<strong>Noticias de Guinea Ecuatorial™\</strong>\</p> \<p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.\</p> \</footer>
+Petróleo, gas, electricidad, minería, recursos naturales, transición energética y oportunidades de transformación industrial.
 
-\</div>
+### Empleo y desarrollo empresarial
+
+Mercado laboral, formación profesional, productividad, empleo juvenil, capacitación y condiciones para la creación y consolidación de empresas.
+
+### Economía digital e innovación
+
+Comercio electrónico, servicios digitales, inteligencia artificial, tecnologías financieras, plataformas empresariales y nuevas formas de actividad económica.
+
+### Economía africana e internacional
+
+Mercados africanos, integración económica continental, relaciones comerciales internacionales, tendencias globales y evolución de las principales economías.
+
+---
+
+## Perspectiva económica
+
+El desarrollo económico no debe medirse exclusivamente por el volumen de recursos disponibles o por el crecimiento de determinados sectores. También importa la capacidad de una economía para generar actividad productiva, empleo, empresas competitivas, conocimiento y oportunidades sostenibles.
+
+La diversificación económica requiere condiciones que permitan invertir, producir, transformar materias primas, comercializar bienes y servicios y ampliar el acceso a los mercados.
+
+La evaluación de las políticas económicas debe considerar sus resultados concretos y su contribución a la economía real y al bienestar de la población.
+
+---
+
+## Publicaciones de Economía
+
+En este espacio se reunirán noticias, investigaciones, análisis y documentos relacionados con la actividad económica, los mercados, las empresas, las inversiones y las transformaciones productivas.
+
+Cada publicación buscará aportar información, contexto y elementos de análisis para comprender los procesos económicos y sus consecuencias.
+
+---
+
+**Noticias de Guinea Ecuatorial™**
+
+*Información. Análisis. Investigación. Documentación.*
