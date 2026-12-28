@@ -1,59 +1,127 @@
 ---
 layout: page
 title: Sobre el medio
-subtitle: Identidad, propósito e independencia editorial
+subtitle: Identidad, misión, principios editoriales y compromiso con Guinea Ecuatorial, África y el mundo.
 permalink: /sobre-el-medio/
 ---
 
-# Noticias de Guinea Ecuatorial™
-
-**Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.**
-
 ## Nuestra identidad
 
-Noticias de Guinea Ecuatorial™ es un medio de comunicación independiente dedicado a la información, el análisis, la investigación y la documentación de los acontecimientos, las instituciones, la realidad social, económica y política de Guinea Ecuatorial, así como de los procesos que afectan al continente africano y al contexto internacional.
+**Noticias de Guinea Ecuatorial™** es un medio independiente de información, análisis, investigación y documentación dedicado a Guinea Ecuatorial, África y el mundo.
 
-Su actividad se desarrolla desde una infraestructura intelectual y editorial propia, con vocación de contribuir al conocimiento, la comprensión de la realidad nacional y el debate sobre las alternativas de desarrollo del país.
+Su actividad editorial está orientada a informar sobre los acontecimientos de interés público, examinar los procesos que determinan la realidad nacional e internacional, documentar hechos y antecedentes y contribuir a una mejor comprensión de los asuntos económicos, políticos, sociales, institucionales y tecnológicos.
+
+No concebimos la información únicamente como transmisión de acontecimientos. También consideramos fundamental proporcionar contexto, conservar documentación y desarrollar análisis que permitan comprender las causas, las consecuencias y las implicaciones de los procesos que afectan a nuestras sociedades.
+
+---
 
 ## Nuestra misión
 
-Contribuir a que Guinea Ecuatorial disponga de más información, más documentación y más elementos de análisis para comprender su realidad y evaluar sus posibilidades de transformación.
+Nuestra misión es contribuir al conocimiento de la realidad de Guinea Ecuatorial, África y el mundo mediante una actividad editorial independiente, rigurosa y orientada al interés público.
 
-Nuestra labor comprende:
+Para ello desarrollamos cuatro líneas fundamentales:
 
-- Información sobre acontecimientos nacionales e internacionales.
-- Análisis de políticas públicas, gestión institucional y resultados gubernamentales.
-- Investigación y documentación de asuntos de interés público.
-- Seguimiento de la economía, el comercio, las inversiones y el desarrollo empresarial.
-- Reflexión sobre innovación, tecnología, transformación digital y soberanía económica.
-- Observación de los acontecimientos africanos y de las relaciones internacionales.
+- **Información:** seguimiento y comunicación de acontecimientos nacionales, africanos e internacionales.
+- **Análisis:** estudio de los procesos políticos, económicos, sociales e institucionales.
+- **Investigación:** examen de asuntos de interés público, antecedentes, decisiones y resultados.
+- **Documentación:** recopilación y organización de materiales, informes, publicaciones y fuentes de consulta.
 
-## Independencia intelectual y editorial
+---
 
-Nuestra actividad no critica a nadie. Se limita a cuestionar y evaluar los resultados de la gestión gubernamental, confrontándolos con las necesidades del país y desarrollando alternativas desde una infraestructura intelectual y editorial propia.
+## Nuestra visión
 
-No nos oponemos a personas, instituciones ni a quienes no se consideran nuestros oponentes. No necesitamos adversarios para desarrollar nuestro trabajo.
+Aspiramos a consolidar una infraestructura editorial y documental capaz de contribuir al conocimiento de Guinea Ecuatorial y de África, ampliar el acceso a información relevante y preservar materiales de interés para las generaciones presentes y futuras.
 
-El Gobierno es objeto de evaluación por razón de sus responsabilidades públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.
+Entendemos el conocimiento como una capacidad estratégica para el desarrollo de las sociedades.
 
-La independencia editorial implica mantener una perspectiva propia, examinar los asuntos por su contenido y relevancia y no subordinar el trabajo informativo a la defensa de intereses particulares.
+Una sociedad necesita información para comprender su presente, documentación para conservar su memoria y análisis para examinar sus posibilidades de futuro.
 
-## Una perspectiva nacional e internacional
+---
 
-Guinea Ecuatorial constituye nuestro principal ámbito de atención. Sin embargo, entendemos que su presente y su futuro no pueden analizarse al margen de África y del mundo.
+## Principios editoriales
 
-Por ello, abordamos también los procesos económicos, políticos, tecnológicos, comerciales y geoestratégicos internacionales que pueden tener consecuencias para el país y para el continente africano.
+### Independencia de criterio
 
-## Nuestro compromiso
+Nuestra actividad editorial no depende de la defensa de personas, grupos o intereses particulares. Los asuntos de interés público se examinan atendiendo a su relevancia, sus antecedentes y sus consecuencias.
 
-Apostamos por la documentación, el análisis razonado, la investigación y la difusión del conocimiento como instrumentos de comprensión y transformación.
+### Compromiso nacional
 
-No entendemos la información únicamente como transmisión de acontecimientos, sino también como una herramienta para identificar problemas, examinar resultados, contrastar perspectivas y formular alternativas.
+Guinea Ecuatorial constituye nuestro principal ámbito de compromiso editorial. La atención a sus instituciones, su sociedad, su economía y su desarrollo orienta una parte esencial de nuestro trabajo.
+
+### Rigor informativo
+
+Procuramos distinguir los hechos comprobables, las declaraciones atribuidas, las interpretaciones, las opiniones y las hipótesis. No presentamos como hechos confirmados aquellos datos que no cuentan con verificación suficiente.
+
+### Contexto y profundidad
+
+Los acontecimientos deben comprenderse teniendo en cuenta sus antecedentes, las circunstancias en las que se producen y sus posibles consecuencias.
+
+### Responsabilidad editorial
+
+La información debe tratarse con responsabilidad, evitando afirmaciones infundadas, manipulaciones y conclusiones que no estén respaldadas por los elementos disponibles.
+
+### Pluralidad y pensamiento crítico
+
+El conocimiento se fortalece mediante el examen de distintas perspectivas, la contrastación de argumentos y la posibilidad de cuestionar las interpretaciones existentes.
+
+### Memoria y documentación
+
+Consideramos importante preservar documentos, antecedentes y materiales que permitan comprender la evolución de las instituciones y de la sociedad.
+
+---
+
+## Nuestra relación con el poder y las instituciones
+
+El seguimiento de las instituciones públicas forma parte de nuestra responsabilidad editorial.
+
+Las decisiones gubernamentales, las políticas públicas y la gestión de los recursos colectivos pueden y deben examinarse atendiendo a las responsabilidades institucionales y a sus resultados.
+
+Nuestra actividad no se dirige contra personas ni depende de la existencia de adversarios. Se fundamenta en cuestionar y evaluar los resultados de la gestión pública, confrontándolos con las necesidades del país y desarrollando alternativas desde una infraestructura intelectual y editorial propia.
+
+**El Gobierno es objeto de evaluación por razón de sus responsabilidades públicas; Guinea Ecuatorial es el objeto de nuestro compromiso.**
+
+---
+
+## Ámbito de actuación
+
+Nuestra cobertura comprende tres grandes espacios:
+
+### Guinea Ecuatorial
+
+Actualidad nacional, instituciones, sociedad, economía, administración pública, cultura, educación y desarrollo.
+
+### África
+
+Política continental, integración regional, relaciones internacionales, economía, cooperación, soberanía y transformación de los Estados africanos.
+
+### Mundo
+
+Acontecimientos internacionales, economía global, geopolítica, ciencia, tecnología y procesos que influyen en el desarrollo de las sociedades.
+
+---
+
+## Una infraestructura editorial y documental
+
+Noticias de Guinea Ecuatorial™ desarrolla su actividad mediante una plataforma digital organizada en diferentes áreas temáticas.
+
+Esta estructura permite reunir publicaciones, organizar contenidos, facilitar la consulta de materiales y construir progresivamente un archivo editorial.
+
+El proyecto contempla la integración de información, análisis, investigación y documentación en un entorno digital propio, con vocación de continuidad y desarrollo.
+
+---
+
+## Compromiso con los lectores
+
+Consideramos que los lectores tienen derecho a recibir información tratada con responsabilidad, acceder a diferentes perspectivas y disponer de elementos que les permitan formar sus propios criterios.
+
+Nuestro compromiso consiste en contribuir a ese proceso mediante publicaciones que aporten información, contexto, conocimiento y documentación.
+
+---
+
+## Identidad institucional
 
 **Noticias de Guinea Ecuatorial™**
 
 Información. Análisis. Investigación. Documentación.
 
----
-
-**Fundador y director editorial:** Javier Clemente Engonga Avomo.
+Guinea Ecuatorial · África · Mundo
