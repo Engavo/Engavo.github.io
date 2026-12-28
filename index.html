@@ -28,41 +28,30 @@ subtitle: Información, análisis, investigación y documentación sobre Guinea 
   <section style="margin-top: 35px; margin-bottom: 45px;">
     <h2>Últimas publicaciones</h2>
 
-    {% assign publicaciones = site.posts %}
+    <article style="margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #e5e5e5;">
 
-    {% if publicaciones.size > 0 %}
+      <p style="font-size: 0.85em; color: #777;">
+        28/12/2026
+      </p>
 
-      {% for post in publicaciones limit:10 %}
+      <h3>
+        <a href="/2026/12/28/juventud-y-futuro/">
+          Juventud y futuro: el desarrollo de un país comienza por las oportunidades que ofrece a sus nuevas generaciones
+        </a>
+      </h3>
 
-        <article style="margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #e5e5e5;">
+      <p>
+        Educación, empleo, emprendimiento y participación: las condiciones
+        que determinan el futuro de Guinea Ecuatorial.
+      </p>
 
-          <p style="font-size: 0.85em; color: #777;">
-            {{ post.date | date: "%d/%m/%Y" }}
-          </p>
+      <p>
+        <a href="/2026/12/28/juventud-y-futuro/">
+          Leer publicación completa →
+        </a>
+      </p>
 
-          <h3>
-            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-          </h3>
-
-          {% if post.subtitle %}
-            <p><strong>{{ post.subtitle }}</strong></p>
-          {% endif %}
-
-          <p>{{ post.excerpt | strip_html | truncate: 250 }}</p>
-
-          <p>
-            <a href="{{ post.url | relative_url }}">Leer publicación completa →</a>
-          </p>
-
-        </article>
-
-      {% endfor %}
-
-    {% else %}
-
-      <p>Próximamente publicaremos nuevos contenidos.</p>
-
-    {% endif %}
+    </article>
   </section>
 
   <hr>
@@ -106,7 +95,7 @@ subtitle: Información, análisis, investigación y documentación sobre Guinea 
     </p>
 
     <p>
-      <a href="{{ '/sobre-el-medio/' | relative_url }}">
+      <a href="/sobre-el-medio/">
         Conoce nuestra identidad editorial y nuestros principios →
       </a>
     </p>
