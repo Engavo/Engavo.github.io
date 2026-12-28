@@ -10,9 +10,7 @@ permalink: /africa/
   <!-- 01. APERTURA EDITORIAL -->
 
   <section class="news-section">
-
     <div class="news-feature">
-
       <div class="news-feature-image-link">
         <img
           class="news-feature-image"
@@ -22,31 +20,17 @@ permalink: /africa/
       </div>
 
       <div class="news-feature-content">
-
-        <div class="news-feature-label">
-          INFORMACIÓN CONTINENTAL
-        </div>
-
-        <h2 class="news-feature-title">
-          África: actualidad, transformación y futuro continental
-        </h2>
-
+        <div class="news-feature-label">INFORMACIÓN CONTINENTAL</div>
+        <h2 class="news-feature-title">África: actualidad, transformación y futuro continental</h2>
         <p class="news-feature-description">
           Política, integración, economía, comercio, instituciones,
           sociedad y tecnología. Una mirada amplia a los procesos
           que determinan el presente y el futuro de África.
         </p>
-
-        <p class="news-feature-caption">
-          Imagen editorial ilustrativa.
-        </p>
-
+        <p class="news-feature-caption">Imagen editorial ilustrativa.</p>
       </div>
-
     </div>
-
   </section>
-
 
   <!-- 02. NOTICIA PRINCIPAL -->
 
@@ -55,104 +39,68 @@ permalink: /africa/
   {% assign africa_lead = africa_featured | first %}
 
   <section class="news-section">
-
     <div class="news-section-heading">
       <h2>Noticia principal</h2>
     </div>
 
     {% if africa_lead %}
-
       <article class="news-feature">
-
-        <a class="news-feature-image-link"
-           href="{{ africa_lead.url | relative_url }}">
-
+        <a class="news-feature-image-link" href="{{ africa_lead.url | relative_url }}">
           {% if africa_lead.image and africa_lead.image != "" %}
-
             <img
               class="news-feature-image"
               src="{{ africa_lead.image | relative_url }}"
               alt="{{ africa_lead.image_alt | default: africa_lead.title }}"
               loading="lazy">
-
           {% else %}
-
             <img
               class="news-feature-image"
               src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
               alt="Imagen ilustrativa de África."
               loading="lazy">
-
           {% endif %}
-
         </a>
 
         <div class="news-feature-content">
-
           <div class="news-feature-label">
             {{ africa_lead.content_type | default: "ACTUALIDAD" }}
           </div>
-
           <div class="news-feature-date">
             {{ africa_lead.date | date: "%d/%m/%Y" }}
           </div>
-
           <h2 class="news-feature-title">
-            <a href="{{ africa_lead.url | relative_url }}">
-              {{ africa_lead.title }}
-            </a>
+            <a href="{{ africa_lead.url | relative_url }}">{{ africa_lead.title }}</a>
           </h2>
-
           <p class="news-feature-description">
             {{ africa_lead.subtitle | default: africa_lead.excerpt | strip_html | truncate: 240 }}
           </p>
-
-          <a class="news-feature-button"
-             href="{{ africa_lead.url | relative_url }}">
+          <a class="news-feature-button" href="{{ africa_lead.url | relative_url }}">
             LEER LA PUBLICACIÓN COMPLETA →
           </a>
-
         </div>
-
       </article>
-
     {% else %}
-
       <div class="news-card">
         <div class="news-card-content">
-
-          <div class="news-feature-label">
-            ESPACIO EDITORIAL
-          </div>
-
-          <h3 class="news-card-title">
-            La actualidad africana, en seguimiento
-          </h3>
-
+          <div class="news-feature-label">ESPACIO EDITORIAL</div>
+          <h3 class="news-card-title">La actualidad africana, en seguimiento</h3>
           <p class="news-card-description">
             Este espacio destacará las principales noticias,
             acontecimientos y procesos del continente a medida
             que sean investigados, verificados y publicados
             por nuestra redacción.
           </p>
-
           <p class="news-card-author">
-            No hay todavía una noticia principal publicada
-            en esta sección.
+            No hay todavía una noticia principal publicada en esta sección.
           </p>
-
         </div>
       </div>
-
     {% endif %}
-
   </section>
-
 
   <!-- 03. ACTUALIDAD Y PUBLICACIONES -->
 
   <section class="news-section" id="publicaciones">
-
     <div class="news-section-heading">
       <h2>Actualidad africana</h2>
     </div>
@@ -160,102 +108,71 @@ permalink: /africa/
     {% assign africa_regular_posts = africa_posts | where_exp: "post", "post.featured != true" %}
 
     {% if africa_regular_posts.size > 0 %}
-
       <div class="news-grid">
-
         {% for post in africa_regular_posts limit:6 %}
-
           <article class="news-card">
-
-            <a class="news-card-image-link"
-               href="{{ post.url | relative_url }}">
-
+            <a class="news-card-image-link" href="{{ post.url | relative_url }}">
               {% if post.image and post.image != "" %}
-
                 <img
                   class="news-card-image"
                   src="{{ post.image | relative_url }}"
                   alt="{{ post.image_alt | default: post.title }}"
                   loading="lazy">
-
               {% else %}
-
                 <img
                   class="news-card-image"
                   src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
                   alt="Imagen ilustrativa de África."
                   loading="lazy">
-
               {% endif %}
-
             </a>
 
             <div class="news-card-content">
-
               <div class="news-card-meta">
                 <span class="news-card-type">
                   {{ post.content_type | default: "ACTUALIDAD" }}
                 </span>
-                <span>
-                  {{ post.date | date: "%d/%m/%Y" }}
-                </span>
+                <span>{{ post.date | date: "%d/%m/%Y" }}</span>
               </div>
 
               <h3 class="news-card-title">
-                <a href="{{ post.url | relative_url }}">
-                  {{ post.title }}
-                </a>
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
               </h3>
 
               <p class="news-card-description">
                 {{ post.subtitle | default: post.excerpt | strip_html | truncate: 150 }}
               </p>
 
-              <a class="news-card-link"
-                 href="{{ post.url | relative_url }}">
+              <a class="news-card-link" href="{{ post.url | relative_url }}">
                 LEER PUBLICACIÓN →
               </a>
-
             </div>
-
           </article>
-
         {% endfor %}
-
       </div>
-
     {% else %}
-
       <div class="news-card">
         <div class="news-card-content">
-
           <h3 class="news-card-title">
             Próximamente: información y noticias del continente
           </h3>
-
           <p class="news-card-description">
             Aquí aparecerán las publicaciones de actualidad,
             información institucional, economía, sociedad y
             acontecimientos relevantes de los países africanos.
           </p>
-
           <p class="news-card-author">
             Las noticias se incorporarán una vez documentadas
             y verificadas editorialmente.
           </p>
-
         </div>
       </div>
-
     {% endif %}
-
   </section>
-
 
   <!-- 04. ÁREAS DE COBERTURA -->
 
   <section class="news-section">
-
     <div class="news-section-heading">
       <h2>Áreas de cobertura</h2>
     </div>
@@ -265,135 +182,98 @@ permalink: /africa/
       <!-- 01. POLÍTICA E INSTITUCIONES -->
 
       <article class="news-card" id="politica-e-instituciones">
-
-        <a class="news-card-image-link" href="#politica-e-instituciones">
+        <a class="news-card-image-link" href="{{ '/africa/politica/' | relative_url }}">
           <img
             class="news-card-image"
             src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
             alt="Arquitectura institucional africana. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Política e instituciones
-          </h3>
-
+          <h3 class="news-card-title">Política e instituciones</h3>
           <p class="news-card-description">
             Gobiernos, instituciones nacionales, organizaciones
             continentales, gobernanza, administración pública
             y procesos políticos de los Estados africanos.
           </p>
-
-          <a class="news-card-link" href="#politica-e-instituciones">
+          <a class="news-card-link" href="{{ '/africa/politica/' | relative_url }}">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 02. INTEGRACIÓN CONTINENTAL -->
 
       <article class="news-card" id="integracion-continental">
-
-        <a class="news-card-image-link" href="#integracion-continental">
+        <a class="news-card-image-link" href="{{ '/africa/integracion/' | relative_url }}">
           <img
             class="news-card-image"
             src="{{ '/assets/img/INTEGRACI%C3%93N%20CONTINENTAL.png' | relative_url }}"
             alt="Cooperación e integración entre países africanos. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Integración continental
-          </h3>
-
+          <h3 class="news-card-title">Integración continental</h3>
           <p class="news-card-description">
             Unión Africana, integración regional, cooperación
             entre Estados, libre circulación, mercados comunes
             y proyectos de convergencia continental.
           </p>
-
-          <a class="news-card-link" href="#integracion-continental">
+          <a class="news-card-link" href="{{ '/africa/integracion/' | relative_url }}">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 03. ECONOMÍA Y DESARROLLO -->
 
       <article class="news-card" id="economia-y-desarrollo">
-
-        <a class="news-card-image-link" href="#economia-y-desarrollo">
+        <a class="news-card-image-link" href="{{ '/africa/economia-desarrollo/' | relative_url }}">
           <img
             class="news-card-image"
             src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
             alt="Infraestructuras y actividad económica africana. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Economía y desarrollo
-          </h3>
-
+          <h3 class="news-card-title">Economía y desarrollo</h3>
           <p class="news-card-description">
             Crecimiento económico, diversificación productiva,
             industrialización, comercio, inversiones,
             infraestructuras y desarrollo empresarial.
           </p>
-
-          <a class="news-card-link" href="#economia-y-desarrollo">
+          <a class="news-card-link" href="{{ '/africa/economia-desarrollo/' | relative_url }}">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 04. COMERCIO Y RELACIONES INTERNACIONALES -->
 
       <article class="news-card" id="comercio-relaciones-internacionales">
-
-        <a class="news-card-image-link" href="#comercio-relaciones-internacionales">
+        <a class="news-card-image-link" href="{{ '/africa/relaciones-internacionales/' | relative_url }}">
           <img
             class="news-card-image"
             src="{{ '/assets/img/COMERCIO%20Y%20RELACIONES%20INTERNACIONALES.png' | relative_url }}"
             alt="Puerto comercial y conexiones internacionales. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Comercio y relaciones internacionales
-          </h3>
-
+          <h3 class="news-card-title">Comercio y relaciones internacionales</h3>
           <p class="news-card-description">
             Relaciones comerciales, acuerdos económicos,
             cooperación bilateral y multilateral y participación
             de África en la economía mundial.
           </p>
-
-          <a class="news-card-link" href="#comercio-relaciones-internacionales">
+          <a class="news-card-link" href="{{ '/africa/relaciones-internacionales/' | relative_url }}">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 05. RECURSOS NATURALES -->
 
       <article class="news-card" id="recursos-naturales">
-
         <a class="news-card-image-link" href="#recursos-naturales">
           <img
             class="news-card-image"
@@ -401,31 +281,22 @@ permalink: /africa/
             alt="Recursos naturales y transformación productiva africana. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Recursos naturales y soberanía económica
-          </h3>
-
+          <h3 class="news-card-title">Recursos naturales y soberanía económica</h3>
           <p class="news-card-description">
             Energía, minería, agricultura, materias primas,
             transformación industrial y generación de valor
             dentro de las economías africanas.
           </p>
-
           <a class="news-card-link" href="#recursos-naturales">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 06. SOCIEDAD, JUVENTUD Y POBLACIÓN -->
 
       <article class="news-card" id="sociedad-juventud-poblacion">
-
         <a class="news-card-image-link" href="#sociedad-juventud-poblacion">
           <img
             class="news-card-image"
@@ -433,31 +304,22 @@ permalink: /africa/
             alt="Juventud y sociedad africana contemporánea. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Sociedad, juventud y población
-          </h3>
-
+          <h3 class="news-card-title">Sociedad, juventud y población</h3>
           <p class="news-card-description">
             Demografía, educación, empleo, movilidad, cultura,
             condiciones de vida y participación de las
             nuevas generaciones.
           </p>
-
           <a class="news-card-link" href="#sociedad-juventud-poblacion">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 07. CIENCIA, TECNOLOGÍA E INNOVACIÓN -->
 
       <article class="news-card" id="ciencia-tecnologia-innovacion">
-
         <a class="news-card-image-link" href="#ciencia-tecnologia-innovacion">
           <img
             class="news-card-image"
@@ -465,31 +327,22 @@ permalink: /africa/
             alt="Investigación científica e innovación tecnológica africana. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Ciencia, tecnología e innovación
-          </h3>
-
+          <h3 class="news-card-title">Ciencia, tecnología e innovación</h3>
           <p class="news-card-description">
             Inteligencia artificial, transformación digital,
             telecomunicaciones, investigación científica,
             emprendimiento e infraestructuras tecnológicas.
           </p>
-
           <a class="news-card-link" href="#ciencia-tecnologia-innovacion">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 08. SEGURIDAD, PAZ Y ESTABILIDAD -->
 
       <article class="news-card" id="seguridad-paz-estabilidad">
-
         <a class="news-card-image-link" href="#seguridad-paz-estabilidad">
           <img
             class="news-card-image"
@@ -497,31 +350,22 @@ permalink: /africa/
             alt="Diálogo y cooperación institucional por la paz en África. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            Seguridad, paz y estabilidad
-          </h3>
-
+          <h3 class="news-card-title">Seguridad, paz y estabilidad</h3>
           <p class="news-card-description">
             Procesos de paz, cooperación regional, estabilidad
             institucional, prevención de conflictos y
             resolución de controversias.
           </p>
-
           <a class="news-card-link" href="#seguridad-paz-estabilidad">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
-
 
       <!-- 09. ÁFRICA Y EL MUNDO -->
 
       <article class="news-card" id="africa-y-el-mundo">
-
         <a class="news-card-image-link" href="#africa-y-el-mundo">
           <img
             class="news-card-image"
@@ -529,45 +373,32 @@ permalink: /africa/
             alt="África y sus relaciones internacionales. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <h3 class="news-card-title">
-            África y el mundo
-          </h3>
-
+          <h3 class="news-card-title">África y el mundo</h3>
           <p class="news-card-description">
             Relaciones con Europa, Asia y América, diplomacia,
             inversiones, cooperación internacional y
             posicionamiento geopolítico del continente.
           </p>
-
           <a class="news-card-link" href="#africa-y-el-mundo">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
 
     </div>
-
   </section>
-
 
   <!-- 05. ANÁLISIS E INVESTIGACIÓN -->
 
   <section class="news-section">
-
     <div class="news-section-heading">
       <h2>Análisis e investigación</h2>
     </div>
 
     <div class="news-grid-two">
 
-      <!-- 10. ANÁLISIS -->
-
       <article class="news-card" id="analisis-africa">
-
         <a class="news-card-image-link" href="#analisis-africa">
           <img
             class="news-card-image"
@@ -575,35 +406,21 @@ permalink: /africa/
             alt="Investigadores analizando información sobre África. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <div class="news-card-type">
-            ANÁLISIS
-          </div>
-
-          <h3 class="news-card-title">
-            Más allá de la actualidad
-          </h3>
-
+          <div class="news-card-type">ANÁLISIS</div>
+          <h3 class="news-card-title">Más allá de la actualidad</h3>
           <p class="news-card-description">
             Análisis de los procesos políticos, económicos,
             institucionales y sociales que influyen en
             la evolución de África.
           </p>
-
           <a class="news-card-link" href="#analisis-africa">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
 
-
-      <!-- 11. INVESTIGACIÓN Y DOCUMENTACIÓN -->
-
       <article class="news-card" id="investigacion-africa">
-
         <a class="news-card-image-link" href="#investigacion-africa">
           <img
             class="news-card-image"
@@ -611,45 +428,31 @@ permalink: /africa/
             alt="Biblioteca y centro de documentación africano. Imagen ilustrativa."
             loading="lazy">
         </a>
-
         <div class="news-card-content">
-
-          <div class="news-card-type">
-            INVESTIGACIÓN
-          </div>
-
-          <h3 class="news-card-title">
-            Documentación y conocimiento
-          </h3>
-
+          <div class="news-card-type">INVESTIGACIÓN</div>
+          <h3 class="news-card-title">Documentación y conocimiento</h3>
           <p class="news-card-description">
             Informes, investigaciones, documentos, antecedentes
             y materiales que permiten contextualizar los
             acontecimientos y comprender sus implicaciones.
           </p>
-
           <a class="news-card-link" href="#investigacion-africa">
             ACCEDER A LA SECCIÓN →
           </a>
-
         </div>
       </article>
 
     </div>
-
   </section>
-
 
   <!-- 06. MULTIMEDIA -->
 
   <section class="news-section" id="multimedia-africa">
-
     <div class="news-section-heading">
       <h2>África en imágenes y vídeos</h2>
     </div>
 
     <div class="news-card">
-
       <a class="news-card-image-link" href="#multimedia-africa">
         <img
           class="news-card-image"
@@ -657,45 +460,33 @@ permalink: /africa/
           alt="Producción audiovisual y periodismo en África. Imagen ilustrativa."
           loading="lazy">
       </a>
-
       <div class="news-card-content">
-
-        <h3 class="news-card-title">
-          Reportajes audiovisuales y fotogalerías
-        </h3>
-
+        <h3 class="news-card-title">Reportajes audiovisuales y fotogalerías</h3>
         <p class="news-card-description">
           Este espacio estará dedicado a reportajes fotográficos,
           entrevistas, vídeos, testimonios y documentación
           audiovisual sobre los acontecimientos y realidades
           del continente africano.
         </p>
-
         <p class="news-card-author">
           Se incorporarán materiales con identificación
           de autoría, fecha, procedencia y contexto.
         </p>
-
         <a class="news-card-link" href="#multimedia-africa">
           ACCEDER A LA SECCIÓN →
         </a>
-
       </div>
     </div>
-
   </section>
-
 
   <!-- 07. PERSPECTIVA CONTINENTAL -->
 
   <section class="news-section">
-
     <div class="news-section-heading">
       <h2>Perspectiva continental</h2>
     </div>
 
     <div class="news-article-body">
-
       <p>
         El desarrollo de África no depende únicamente de sus
         recursos naturales o de su potencial demográfico.
@@ -718,22 +509,17 @@ permalink: /africa/
         de análisis internacional, sino también como protagonista
         de sus propias transformaciones.
       </blockquote>
-
     </div>
-
   </section>
-
 
   <!-- 08. ARCHIVO PERIODÍSTICO -->
 
   <section class="news-section" id="archivo-africa">
-
     <div class="news-section-heading">
       <h2>Archivo periodístico</h2>
     </div>
 
     <div class="news-card">
-
       <a class="news-card-image-link" href="#archivo-africa">
         <img
           class="news-card-image"
@@ -741,31 +527,22 @@ permalink: /africa/
           alt="Archivo digital y hemeroteca periodística. Imagen ilustrativa."
           loading="lazy">
       </a>
-
       <div class="news-card-content">
-
-        <h3 class="news-card-title">
-          Publicaciones sobre África
-        </h3>
-
+        <h3 class="news-card-title">Publicaciones sobre África</h3>
         <p class="news-card-description">
           Noticias, análisis, investigaciones y documentos
           organizados para facilitar la consulta y el seguimiento
           de los acontecimientos del continente.
         </p>
-
         <p class="news-card-author">
           El archivo se ampliará con cada nueva publicación
           clasificada en esta sección.
         </p>
-
         <a class="news-card-link" href="#archivo-africa">
           ACCEDER A LA SECCIÓN →
         </a>
-
       </div>
     </div>
-
   </section>
 
 </div>
