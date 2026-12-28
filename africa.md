@@ -1,58 +1,77 @@
+
 ---
 layout: page
 title: África
-subtitle: Política, economía, integración continental y relaciones internacionales.
+subtitle: Política africana, integración continental, economía, cooperación y desarrollo.
 permalink: /africa/
 ---
 
-<div class="news-home">
+África es un espacio de transformación política, económica, social y tecnológica cuya evolución influye directamente en el futuro de sus Estados y de sus poblaciones.
 
-<section>
-<h2>África: actualidad, conocimiento y perspectiva continental</h2>
+Noticias de Guinea Ecuatorial™ aborda la actualidad africana desde una perspectiva continental, prestando atención a las relaciones entre países, los procesos de integración, las dinámicas económicas y los desafíos que condicionan el desarrollo del continente.
 
-<p>Un espacio dedicado a informar, analizar e investigar los acontecimientos que configuran la realidad política, económica, social e institucional del continente africano.</p>
+Esta sección reúne información, análisis, investigaciones y documentación sobre África y su relación con el resto del mundo.
 
-<p>Abordamos los procesos de integración, las relaciones entre Estados, el desarrollo económico, la cooperación internacional y los desafíos estratégicos de África en el contexto mundial.</p>
-</section>
+---
 
-<hr>
+## Ámbitos de cobertura
 
-<section>
-<h2>Áreas de cobertura</h2>
+### Política e instituciones africanas
 
-<h3>Política africana</h3>
-<p>Gobiernos, instituciones, procesos políticos, elecciones, diplomacia y acontecimientos nacionales de los países africanos.</p>
+Evolución política de los Estados africanos, instituciones nacionales, organizaciones continentales, gobernanza, administración pública y procesos institucionales.
 
-<h3>Integración continental</h3>
-<p>Unión Africana, integración regional, cooperación entre países, instituciones continentales y construcción de espacios comunes.</p>
+### Integración continental
 
-<h3>Economía y desarrollo</h3>
-<p>Industrialización, comercio, inversiones, infraestructuras, recursos naturales, mercados y transformación productiva.</p>
+Unión Africana, integración regional, cooperación entre Estados, libre circulación, mercados comunes y proyectos de convergencia continental.
 
-<h3>Relaciones internacionales</h3>
-<p>Relaciones de África con Europa, Asia, América y otras regiones; alianzas estratégicas, cooperación y geopolítica.</p>
+### Economía y desarrollo
 
-</section>
+Crecimiento económico, diversificación productiva, industrialización, comercio, inversiones, infraestructuras y transformación de las economías africanas.
 
-<hr>
+### Comercio y relaciones internacionales
 
-<section>
-<h2>Perspectiva africana</h2>
-<p>África debe ser comprendida desde sus propias realidades, capacidades, intereses y aspiraciones. El análisis continental exige observar tanto los acontecimientos nacionales como las relaciones económicas, políticas y estratégicas que conectan a sus países.</p>
-</section>
+Relaciones comerciales entre países africanos y sus socios internacionales, acuerdos económicos, cooperación bilateral y multilateral y participación de África en la economía mundial.
 
-<hr>
+### Recursos naturales y soberanía económica
 
-<section>
-<h2>Actualidad de África</h2>
-<p>Este espacio reunirá las noticias, investigaciones, entrevistas y análisis relacionados con el continente africano.</p>
-</section>
+Gestión de recursos naturales, materias primas, energía, minería, agricultura, transformación industrial y capacidad de los Estados para generar valor dentro de sus economías.
 
-<hr>
+### Sociedad, juventud y población
 
-<footer style="text-align:center; color:#FFFFFF; background:#102A43; padding:22px;">
-<p style="color:#FFFFFF;"><strong>Noticias de Guinea Ecuatorial™</strong></p>
-<p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
-</footer>
+Demografía, educación, empleo, movilidad, cultura, juventud, condiciones de vida y participación de las nuevas generaciones en el desarrollo africano.
 
-</div>
+### Ciencia, tecnología e innovación
+
+Transformación digital, inteligencia artificial, telecomunicaciones, investigación científica, emprendimiento tecnológico e infraestructuras digitales.
+
+### Seguridad, paz y estabilidad
+
+Procesos de paz, cooperación regional, estabilidad institucional, prevención de conflictos y mecanismos africanos de resolución de controversias.
+
+### África y el mundo
+
+Relaciones de África con Europa, Asia, América y otras regiones; diplomacia, inversiones, cooperación internacional y posicionamiento geopolítico del continente.
+
+---
+
+## Perspectiva continental
+
+El desarrollo de África no depende únicamente de sus recursos naturales o de su potencial demográfico. También está relacionado con la capacidad de sus Estados para desarrollar instituciones eficaces, ampliar sus estructuras productivas, fortalecer sus mercados y generar conocimiento.
+
+La integración continental debe traducirse en oportunidades económicas, infraestructuras compartidas, cooperación efectiva y una mayor capacidad de participación en las decisiones que afectan al futuro del continente.
+
+África necesita ser comprendida no solamente como objeto de análisis internacional, sino también como protagonista de sus propias transformaciones.
+
+---
+
+## Publicaciones sobre África
+
+En este espacio se reunirán noticias, investigaciones, análisis y documentos relacionados con los acontecimientos y procesos que afectan al continente africano.
+
+Cada publicación contribuirá a contextualizar la actualidad, examinar sus implicaciones y documentar las transformaciones políticas, económicas y sociales de África.
+
+---
+
+**Noticias de Guinea Ecuatorial™**
+
+*Información. Análisis. Investigación. Documentación.*
