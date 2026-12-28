@@ -553,3 +553,38 @@ blockquote a {
 /* ==========================================================
    FIN DEL SISTEMA DE DISEÑO EDITORIAL
    ========================================================== */
+
+/* ==========================================================
+   BANDERA NACIONAL EN LA CABECERA EDITORIAL
+   ========================================================== */
+
+.news-national-flag-link {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 18px;
+  line-height: 0;
+}
+
+.news-national-flag {
+  display: block;
+  width: 112px;
+  max-width: 30vw;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #DCE2E8;
+  box-shadow: 0 3px 12px rgba(16, 42, 67, 0.12);
+}
+
+.news-national-flag-link:hover {
+  opacity: 0.92;
+}
+
+@media (max-width: 600px) {
+  .news-national-flag {
+    width: 88px;
+  }
+
+  .news-national-flag-link {
+    margin-bottom: 14px;
+  }
+}
