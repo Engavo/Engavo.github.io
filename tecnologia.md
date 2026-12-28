@@ -5,86 +5,388 @@ subtitle: Innovación, inteligencia artificial, economía digital e infraestruct
 permalink: /tecnologia/
 ---
 
-La tecnología está transformando la economía, las instituciones, la producción de conocimiento y las relaciones entre las sociedades.
+<div class="news-container">
 
-Noticias de Guinea Ecuatorial™ aborda estos procesos desde una perspectiva informativa y analítica, prestando atención a las innovaciones que están modificando la actividad económica, los servicios, la administración pública y las posibilidades de desarrollo de Guinea Ecuatorial, África y el mundo.
+  <!-- 01. APERTURA EDITORIAL -->
 
-Esta sección reúne noticias, investigaciones, análisis y documentación sobre ciencia, tecnología y transformación digital.
+  <section class="news-section">
+    <div class="news-feature">
 
----
+      <div class="news-feature-image-link">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/CIENCIA%2C%20TECNOLOG%C3%8DA%20E%20INNOVACI%C3%93N.png' | relative_url }}"
+          alt="Ciencia, tecnología e innovación">
+      </div>
 
-## Ámbitos de cobertura
+      <div class="news-feature-content">
+        <span class="news-card-type">TECNOLOGÍA E INNOVACIÓN</span>
+        <h2 class="news-feature-title">La transformación tecnológica y las nuevas posibilidades de desarrollo</h2>
+        <p class="news-feature-description">
+          Información, investigación y análisis sobre inteligencia artificial, ciencia, infraestructuras digitales, innovación y economía tecnológica en Guinea Ecuatorial, África y el mundo.
+        </p>
+      </div>
 
-### Inteligencia artificial
+    </div>
+  </section>
 
-Desarrollo y aplicación de sistemas de inteligencia artificial, automatización, modelos generativos, investigación, aplicaciones empresariales y repercusiones sociales.
+  <!-- 02. PRESENTACIÓN EDITORIAL -->
 
-### Transformación digital
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Tecnología</h2>
+    </div>
 
-Digitalización de empresas, instituciones y servicios; modernización de procesos, plataformas digitales y nuevos modelos de organización.
+    <p>
+      La tecnología está transformando la economía, las instituciones, la producción de conocimiento y las relaciones entre las sociedades.
+    </p>
 
-### Economía digital
+    <p>
+      Noticias de Guinea Ecuatorial™ aborda estos procesos desde una perspectiva informativa y analítica, prestando atención a las innovaciones que están modificando la actividad económica, los servicios, la administración pública y las posibilidades de desarrollo de Guinea Ecuatorial, África y el mundo.
+    </p>
 
-Comercio electrónico, servicios digitales, plataformas tecnológicas, pagos electrónicos, mercados digitales y nuevas actividades económicas.
+    <p>
+      Esta sección reúne noticias, investigaciones, análisis y documentación sobre ciencia, tecnología y transformación digital.
+    </p>
+  </section>
 
-### Infraestructuras tecnológicas
+  <!-- 03. ACTUALIDAD TECNOLÓGICA -->
 
-Telecomunicaciones, conectividad, centros de datos, computación en la nube, redes, sistemas de información y servicios digitales.
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Actualidad tecnológica</h2>
+      <p>Noticias y novedades sobre ciencia, innovación y transformación digital.</p>
+    </div>
 
-### Ciencia e investigación
+    {% assign tecnologia_posts = site.posts | where: "section", "tecnologia" | sort: "date" | reverse %}
 
-Investigación científica, desarrollo tecnológico, innovación aplicada, universidades, laboratorios y cooperación científica.
+    {% if tecnologia_posts.size > 0 %}
+      <div class="news-grid">
+        {% for post in tecnologia_posts limit: 6 %}
+          <article class="news-card">
 
-### Tecnología empresarial
+            {% if post.image %}
+              <a class="news-card-image-link" href="{{ post.url | relative_url }}">
+                <img
+                  class="news-card-image"
+                  src="{{ post.image | relative_url }}"
+                  alt="{{ post.image_alt | default: post.title }}">
+              </a>
+            {% endif %}
 
-Software, soluciones empresariales, automatización de procesos, sistemas de gestión, innovación industrial y herramientas para mejorar la productividad.
+            <div class="news-card-content">
+              <span class="news-card-type">{{ post.content_type | default: "TECNOLOGÍA" }}</span>
+              <h3 class="news-card-title">
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+              </h3>
+              <p class="news-card-description">
+                {{ post.subtitle | default: post.excerpt | strip_html | truncate: 180 }}
+              </p>
+              <a class="news-card-link" href="{{ post.url | relative_url }}">Leer publicación</a>
+            </div>
 
-### Gobierno digital
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p>
+        En este espacio se incorporarán las últimas noticias sobre inteligencia artificial, ciencia, innovación, telecomunicaciones, economía digital y transformación tecnológica.
+      </p>
+    {% endif %}
+  </section>
 
-Servicios públicos digitales, identidad digital, interoperabilidad, administración electrónica, gestión de datos y modernización institucional.
+  <!-- 04. ÁMBITOS DE COBERTURA -->
 
-### Ciberseguridad y protección de datos
+  <section class="news-section" id="ambitos-tecnologia">
+    <div class="news-section-heading">
+      <h2>Ámbitos de cobertura</h2>
+      <p>Diez áreas para comprender la evolución tecnológica y sus aplicaciones.</p>
+    </div>
 
-Seguridad informática, protección de infraestructuras digitales, privacidad, gestión de riesgos y confianza en los servicios tecnológicos.
+    <div class="news-grid">
 
-### Educación y capacidades digitales
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">INTELIGENCIA ARTIFICIAL</span>
+          <h3 class="news-card-title">Inteligencia artificial</h3>
+          <p class="news-card-description">
+            Desarrollo y aplicación de sistemas de inteligencia artificial, automatización, modelos generativos, investigación, aplicaciones empresariales y repercusiones sociales.
+          </p>
+        </div>
+      </article>
 
-Alfabetización digital, formación tecnológica, programación, competencias profesionales y preparación de nuevas generaciones.
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">TRANSFORMACIÓN DIGITAL</span>
+          <h3 class="news-card-title">Transformación digital</h3>
+          <p class="news-card-description">
+            Digitalización de empresas, instituciones y servicios; modernización de procesos, plataformas digitales y nuevos modelos de organización.
+          </p>
+        </div>
+      </article>
 
-### Tecnología en África
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">ECONOMÍA DIGITAL</span>
+          <h3 class="news-card-title">Economía digital</h3>
+          <p class="news-card-description">
+            Comercio electrónico, servicios digitales, plataformas tecnológicas, pagos electrónicos, mercados digitales y nuevas actividades económicas.
+          </p>
+        </div>
+      </article>
 
-Ecosistemas tecnológicos africanos, emprendimiento digital, innovación local, cooperación internacional y desarrollo de infraestructuras continentales.
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">INFRAESTRUCTURAS</span>
+          <h3 class="news-card-title">Infraestructuras tecnológicas</h3>
+          <p class="news-card-description">
+            Telecomunicaciones, conectividad, centros de datos, computación en la nube, redes, sistemas de información y servicios digitales.
+          </p>
+        </div>
+      </article>
 
----
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">CIENCIA E INVESTIGACIÓN</span>
+          <h3 class="news-card-title">Ciencia e investigación</h3>
+          <p class="news-card-description">
+            Investigación científica, desarrollo tecnológico, innovación aplicada, universidades, laboratorios y cooperación científica.
+          </p>
+        </div>
+      </article>
 
-## Tecnología y desarrollo nacional
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">INNOVACIÓN EMPRESARIAL</span>
+          <h3 class="news-card-title">Tecnología empresarial</h3>
+          <p class="news-card-description">
+            Software, soluciones empresariales, automatización de procesos, sistemas de gestión, innovación industrial y herramientas para mejorar la productividad.
+          </p>
+        </div>
+      </article>
 
-La transformación digital no consiste únicamente en incorporar dispositivos o utilizar aplicaciones. Requiere desarrollar infraestructuras, capacidades profesionales, sistemas de información y modelos de organización que permitan convertir la tecnología en resultados económicos y sociales.
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">INSTITUCIONES DIGITALES</span>
+          <h3 class="news-card-title">Gobierno digital</h3>
+          <p class="news-card-description">
+            Servicios públicos digitales, identidad digital, interoperabilidad, administración electrónica, gestión de datos y modernización institucional.
+          </p>
+        </div>
+      </article>
 
-Para Guinea Ecuatorial y otros países africanos, este proceso representa una oportunidad para ampliar servicios, mejorar la productividad, desarrollar empresas y participar en nuevos mercados.
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">SEGURIDAD DIGITAL</span>
+          <h3 class="news-card-title">Ciberseguridad y protección de datos</h3>
+          <p class="news-card-description">
+            Seguridad informática, protección de infraestructuras digitales, privacidad, gestión de riesgos y confianza en los servicios tecnológicos.
+          </p>
+        </div>
+      </article>
 
-Sin embargo, aprovechar estas posibilidades exige conectividad, inversión, formación, seguridad tecnológica y capacidad para desarrollar soluciones adaptadas a las necesidades locales.
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">FORMACIÓN Y CAPACIDADES</span>
+          <h3 class="news-card-title">Educación y capacidades digitales</h3>
+          <p class="news-card-description">
+            Alfabetización digital, formación tecnológica, programación, competencias profesionales y preparación de nuevas generaciones.
+          </p>
+        </div>
+      </article>
 
-La tecnología debe ser entendida como una herramienta de creación de capacidades, no solamente como un producto de consumo.
+      <article class="news-card">
+        <div class="news-card-content">
+          <span class="news-card-type">ECOSISTEMA CONTINENTAL</span>
+          <h3 class="news-card-title">Tecnología en África</h3>
+          <p class="news-card-description">
+            Ecosistemas tecnológicos africanos, emprendimiento digital, innovación local, cooperación internacional y desarrollo de infraestructuras continentales.
+          </p>
+        </div>
+      </article>
 
----
+    </div>
+  </section>
 
-## Innovación y futuro
+  <!-- 05. TECNOLOGÍA Y DESARROLLO NACIONAL -->
 
-La inteligencia artificial, la automatización, la robótica, la biotecnología y las nuevas infraestructuras digitales están abriendo posibilidades que transformarán numerosos sectores.
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Tecnología y desarrollo nacional</h2>
+    </div>
 
-El seguimiento de estas innovaciones debe considerar tanto sus oportunidades como sus limitaciones, riesgos y consecuencias económicas, sociales e institucionales.
+    <div class="news-feature">
 
-Nuestro interés es documentar estos cambios y examinar cómo pueden contribuir al desarrollo de Guinea Ecuatorial, África y el mundo.
+      <div class="news-feature-image-link">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/tecnologia-innovacion.jpg' | relative_url }}"
+          alt="Tecnología e innovación aplicada al desarrollo">
+      </div>
 
----
+      <div class="news-feature-content">
+        <h3 class="news-feature-title">Convertir la tecnología en capacidades productivas e institucionales</h3>
+        <p class="news-feature-description">
+          La transformación digital no consiste únicamente en incorporar dispositivos o utilizar aplicaciones. Requiere desarrollar infraestructuras, capacidades profesionales, sistemas de información y modelos de organización que permitan convertir la tecnología en resultados económicos y sociales.
+        </p>
+      </div>
 
-## Publicaciones de Tecnología
+    </div>
 
-En este espacio se reunirán noticias, investigaciones, análisis y documentos sobre innovación, ciencia, inteligencia artificial, economía digital y transformación tecnológica.
+    <p>
+      Para Guinea Ecuatorial y otros países africanos, este proceso representa una oportunidad para ampliar servicios, mejorar la productividad, desarrollar empresas y participar en nuevos mercados.
+    </p>
 
----
+    <p>
+      Sin embargo, aprovechar estas posibilidades exige conectividad, inversión, formación, seguridad tecnológica y capacidad para desarrollar soluciones adaptadas a las necesidades locales.
+    </p>
 
-**Noticias de Guinea Ecuatorial™**
+    <p>
+      La tecnología debe ser entendida como una herramienta de creación de capacidades, no solamente como un producto de consumo.
+    </p>
+  </section>
 
-*Información. Análisis. Investigación. Documentación.*
+  <!-- 06. INNOVACIÓN Y FUTURO -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Innovación y futuro</h2>
+    </div>
+
+    <p>
+      La inteligencia artificial, la automatización, la robótica, la biotecnología y las nuevas infraestructuras digitales están abriendo posibilidades que transformarán numerosos sectores.
+    </p>
+
+    <p>
+      El seguimiento de estas innovaciones debe considerar tanto sus oportunidades como sus limitaciones, riesgos y consecuencias económicas, sociales e institucionales.
+    </p>
+
+    <p>
+      Nuestro interés es documentar estos cambios y examinar cómo pueden contribuir al desarrollo de Guinea Ecuatorial, África y el mundo.
+    </p>
+  </section>
+
+  <!-- 07. INVESTIGACIÓN Y ANÁLISIS -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Investigación y análisis tecnológico</h2>
+      <p>Estudios sobre los efectos y las aplicaciones de la innovación.</p>
+    </div>
+
+    <p>
+      La cobertura tecnológica no se limita al anuncio de nuevos productos o avances. También comprende el estudio de sus fundamentos, modelos de negocio, condiciones de implementación, repercusiones y posibilidades de adaptación.
+    </p>
+
+    <p>
+      Se prestará atención a la relación entre tecnología, productividad, empleo, educación, soberanía de datos, competitividad empresarial y capacidad institucional.
+    </p>
+
+    {% assign tecnologia_analisis = site.posts | where: "section", "tecnologia" | where: "content_type", "analisis" | sort: "date" | reverse %}
+
+    {% if tecnologia_analisis.size > 0 %}
+      <div class="news-grid">
+        {% for post in tecnologia_analisis limit: 3 %}
+          <article class="news-card">
+            <div class="news-card-content">
+              <span class="news-card-type">ANÁLISIS</span>
+              <h3 class="news-card-title">
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+              </h3>
+              <p class="news-card-description">
+                {{ post.subtitle | default: post.excerpt | strip_html | truncate: 170 }}
+              </p>
+              <a class="news-card-link" href="{{ post.url | relative_url }}">Leer análisis</a>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </section>
+
+  <!-- 08. PUBLICACIONES DE TECNOLOGÍA -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Publicaciones de Tecnología</h2>
+      <p>Noticias, investigaciones, análisis y documentos especializados.</p>
+    </div>
+
+    {% assign tecnologia_publicaciones = site.posts | where: "section", "tecnologia" | sort: "date" | reverse %}
+
+    {% if tecnologia_publicaciones.size > 0 %}
+      <div class="news-grid">
+        {% for post in tecnologia_publicaciones limit: 9 %}
+          <article class="news-card">
+
+            {% if post.image %}
+              <a class="news-card-image-link" href="{{ post.url | relative_url }}">
+                <img
+                  class="news-card-image"
+                  src="{{ post.image | relative_url }}"
+                  alt="{{ post.image_alt | default: post.title }}">
+              </a>
+            {% endif %}
+
+            <div class="news-card-content">
+              <span class="news-card-type">{{ post.content_type | default: "TECNOLOGÍA" }}</span>
+              <h3 class="news-card-title">
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+              </h3>
+              <p class="news-card-description">
+                {{ post.subtitle | default: post.excerpt | strip_html | truncate: 180 }}
+              </p>
+              <a class="news-card-link" href="{{ post.url | relative_url }}">Leer publicación</a>
+            </div>
+
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p>
+        En este espacio se reunirán noticias, investigaciones, análisis y documentos sobre innovación, ciencia, inteligencia artificial, economía digital y transformación tecnológica.
+      </p>
+    {% endif %}
+  </section>
+
+  <!-- 09. ARCHIVO TECNOLÓGICO -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Archivo de tecnología e innovación</h2>
+      <p>Memoria organizada de la evolución tecnológica.</p>
+    </div>
+
+    <p>
+      Las publicaciones de esta sección contribuirán a documentar los avances científicos, los cambios tecnológicos, las iniciativas empresariales y la transformación digital en Guinea Ecuatorial, África y el mundo.
+    </p>
+
+    <p>
+      El archivo permitirá consultar antecedentes, seguir tendencias y relacionar acontecimientos con sus contextos económicos, sociales e institucionales.
+    </p>
+  </section>
+
+  <!-- 10. PERSPECTIVA EDITORIAL -->
+
+  <section class="news-section">
+    <div class="news-section-heading">
+      <h2>Tecnología, conocimiento y desarrollo</h2>
+    </div>
+
+    <p>
+      Noticias de Guinea Ecuatorial™ aborda la tecnología como un factor de transformación económica, científica e institucional. La cobertura combina actualidad, análisis, investigación y documentación para examinar tanto los avances como las condiciones necesarias para aprovecharlos.
+    </p>
+
+    <p>
+      El objetivo es contribuir a una comprensión rigurosa de los cambios tecnológicos y de las oportunidades que pueden generar para Guinea Ecuatorial, África y el mundo.
+    </p>
+  </section>
+
+  <!-- 11. CIERRE EDITORIAL -->
+
+  <footer class="news-footer" style="text-align:center;">
+    <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
+    <p>Información. Análisis. Investigación. Documentación.</p>
+  </footer>
+
+</div>
