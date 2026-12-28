@@ -16,7 +16,7 @@ permalink: /africa/
       <div class="news-feature-image-link">
         <img
           class="news-feature-image"
-          src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
+          src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
           alt="África y su conexión con el mundo. Imagen editorial ilustrativa."
           loading="eager">
       </div>
@@ -79,7 +79,7 @@ permalink: /africa/
 
             <img
               class="news-feature-image"
-              src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
+              src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
               alt="Imagen ilustrativa de África."
               loading="lazy">
 
@@ -182,7 +182,7 @@ permalink: /africa/
 
                 <img
                   class="news-card-image"
-                  src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
+                  src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
                   alt="Imagen ilustrativa de África."
                   loading="lazy">
 
@@ -269,7 +269,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#politica-e-instituciones">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-politica-instituciones.jpg' | relative_url }}"
+            src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
             alt="Arquitectura institucional africana. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -301,7 +301,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#integracion-continental">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-integracion-continental.jpg' | relative_url }}"
+            src="{{ '/assets/img/INTEGRACI%C3%93N%20CONTINENTAL.png' | relative_url }}"
             alt="Cooperación e integración entre países africanos. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -333,7 +333,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#economia-y-desarrollo">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-economia-desarrollo.jpg' | relative_url }}"
+            src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
             alt="Infraestructuras y actividad económica africana. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -365,7 +365,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#comercio-relaciones-internacionales">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-comercio-internacional.jpg' | relative_url }}"
+            src="{{ '/assets/img/COMERCIO%20Y%20RELACIONES%20INTERNACIONALES.png' | relative_url }}"
             alt="Puerto comercial y conexiones internacionales. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -397,7 +397,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#recursos-naturales">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-recursos-naturales.jpg' | relative_url }}"
+            src="{{ '/assets/img/RECURSOS%20NATURALES%20Y%20SOBERAN%C3%8DA%20ECON%C3%93MICA.png' | relative_url }}"
             alt="Recursos naturales y transformación productiva africana. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -429,7 +429,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#sociedad-juventud-poblacion">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-sociedad-juventud.jpg' | relative_url }}"
+            src="{{ '/assets/img/SOCIEDAD%2C%20JUVENTUD%20Y%20POBLACI%C3%93N.png' | relative_url }}"
             alt="Juventud y sociedad africana contemporánea. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -461,7 +461,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#ciencia-tecnologia-innovacion">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-ciencia-tecnologia.jpg' | relative_url }}"
+            src="{{ '/assets/img/CIENCIA%2C%20TECNOLOG%C3%8DA%20E%20INNOVACI%C3%93N.png' | relative_url }}"
             alt="Investigación científica e innovación tecnológica africana. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -493,7 +493,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#seguridad-paz-estabilidad">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-seguridad-paz.jpg' | relative_url }}"
+            src="{{ '/assets/img/SEGURIDAD%2C%20PAZ%20Y%20ESTABILIDAD.png' | relative_url }}"
             alt="Diálogo y cooperación institucional por la paz en África. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -525,7 +525,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#africa-y-el-mundo">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-africa-mundo.jpg' | relative_url }}"
+            src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
             alt="África y sus relaciones internacionales. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -571,7 +571,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#analisis-africa">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-analisis-investigacion.jpg' | relative_url }}"
+            src="{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}"
             alt="Investigadores analizando información sobre África. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -607,7 +607,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#investigacion-africa">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/africa-documentacion-conocimiento.jpg' | relative_url }}"
+            src="{{ '/assets/img/DOCUMENTACI%C3%93N%20Y%20CONOCIMIENTO.png' | relative_url }}"
             alt="Biblioteca y centro de documentación africano. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -653,7 +653,7 @@ permalink: /africa/
       <a class="news-card-image-link" href="#multimedia-africa">
         <img
           class="news-card-image"
-          src="{{ '/assets/img/africa-multimedia.jpg' | relative_url }}"
+          src="{{ '/assets/img/%C3%81FRICA%20EN%20IM%C3%81GENES%20Y%20V%C3%8DDEOS.png' | relative_url }}"
           alt="Producción audiovisual y periodismo en África. Imagen ilustrativa."
           loading="lazy">
       </a>
@@ -737,7 +737,7 @@ permalink: /africa/
       <a class="news-card-image-link" href="#archivo-africa">
         <img
           class="news-card-image"
-          src="{{ '/assets/img/africa-archivo-periodistico.jpg' | relative_url }}"
+          src="{{ '/assets/img/ARCHIVO%20PERIOD%C3%8DSTICO.png' | relative_url }}"
           alt="Archivo digital y hemeroteca periodística. Imagen ilustrativa."
           loading="lazy">
       </a>
