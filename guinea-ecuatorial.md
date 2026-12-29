@@ -33,16 +33,19 @@ permalink: /guinea-ecuatorial/
 
       <article class="news-feature">
 
-        {% if noticia_principal.image != blank %}
-          <a class="news-feature-image-link"
-             href="{{ noticia_principal.url | relative_url }}">
-            <img
-              class="news-feature-image"
-              src="{{ noticia_principal.image | relative_url }}"
-              alt="{{ noticia_principal.image_alt | default: noticia_principal.title }}"
-              loading="eager">
-          </a>
-        {% endif %}
+        <a class="news-feature-image-link"
+           href="{{ noticia_principal.url | relative_url }}"
+           style="display:block; width:100%; overflow:hidden;">
+
+          <img
+            class="news-feature-image"
+            src="{{ '/assets/img/juventud-y-futuro.png' | relative_url }}"
+            alt="Jóvenes de Guinea Ecuatorial, educación, formación y oportunidades de desarrollo"
+            loading="eager"
+            fetchpriority="high"
+            style="display:block; width:100%; height:auto; min-height:280px; aspect-ratio:16/10; object-fit:cover;">
+
+        </a>
 
         <div class="news-feature-content">
 
