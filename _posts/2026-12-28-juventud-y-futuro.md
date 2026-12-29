@@ -26,7 +26,7 @@ image_alt: "Jóvenes de Guinea Ecuatorial, educación, formación y oportunidade
 image_caption: "Juventud y futuro: educación, empleo, emprendimiento y participación."
 image_credit: "Noticias de Guinea Ecuatorial™"
 
-author: ""
+author: "Noticias de Guinea Ecuatorial™"
 video_url: ""
 ---
 
