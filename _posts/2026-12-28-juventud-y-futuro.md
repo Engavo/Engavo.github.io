@@ -21,10 +21,10 @@ tags:
   - emprendimiento
   - desarrollo nacional
 
-image: ""
-image_alt: ""
-image_caption: ""
-image_credit: ""
+image: "/assets/img/juventud-y-futuro.png"
+image_alt: "Jóvenes de Guinea Ecuatorial, educación, formación y oportunidades de desarrollo"
+image_caption: "Juventud y futuro: educación, empleo, emprendimiento y participación."
+image_credit: "Noticias de Guinea Ecuatorial™"
 
 author: ""
 video_url: ""
