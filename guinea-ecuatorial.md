@@ -67,7 +67,10 @@ permalink: /guinea-ecuatorial/
 
             {% if post.image %}
               <a class="news-card-image-link" href="{{ post.url | relative_url }}">
-                <img class="news-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title }}">
+                <img
+                  class="news-card-image"
+                  src="{{ post.image | relative_url }}"
+                  alt="{{ post.image_alt | default: post.title }}">
               </a>
             {% endif %}
 
@@ -92,145 +95,137 @@ permalink: /guinea-ecuatorial/
     {% endif %}
   </section>
 
-  <!-- 04. ÁMBITOS DE COBERTURA -->
+  <!-- 04. ÁMBITOS DE COBERTURA: PRESENTACIÓN VERTICAL -->
 
   <section class="news-section" id="ambitos-cobertura-guinea">
+
     <div class="news-section-heading">
       <h2>Ámbitos de cobertura</h2>
-      <p>Las principales áreas de información, análisis e investigación sobre Guinea Ecuatorial.</p>
+      <p>
+        Cinco áreas temáticas organizan la información, el análisis y la investigación sobre Guinea Ecuatorial.
+      </p>
     </div>
 
-    <div class="news-grid">
+    <!-- 01. ADMINISTRACIÓN PÚBLICA -->
 
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/guinea-ecuatorial/politica-instituciones/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
-               alt="Política e instituciones">
+    <article class="news-feature">
+
+      <a class="news-feature-image-link" href="{{ '/guinea-ecuatorial/administracion-publica/' | relative_url }}">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
+          alt="Administración pública e instituciones de Guinea Ecuatorial">
+      </a>
+
+      <div class="news-feature-content">
+        <span class="news-card-type">ADMINISTRACIÓN E INSTITUCIONES</span>
+        <h3 class="news-feature-title">Administración pública</h3>
+        <p class="news-feature-description">
+          Información y análisis sobre la organización administrativa del Estado, los organismos públicos, los servicios institucionales, la gestión administrativa y las políticas públicas.
+        </p>
+        <a class="news-card-link" href="{{ '/guinea-ecuatorial/administracion-publica/' | relative_url }}">
+          Acceder a la sección
         </a>
-        <div class="news-card-content">
-          <span class="news-card-type">ESTADO E INSTITUCIONES</span>
-          <h3 class="news-card-title">Política e instituciones</h3>
-          <p class="news-card-description">
-            Seguimiento de las instituciones nacionales, actividad pública, decisiones gubernamentales, administración y organización del Estado.
-          </p>
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/politica-instituciones/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
+      </div>
 
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/guinea-ecuatorial/sociedad-ciudadania/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/SOCIEDAD%2C%20JUVENTUD%20Y%20POBLACI%C3%93N.png' | relative_url }}"
-               alt="Sociedad y ciudadanía">
+    </article>
+
+    <!-- 02. ECONOMÍA -->
+
+    <article class="news-feature">
+
+      <a class="news-feature-image-link" href="{{ '/guinea-ecuatorial/economia/' | relative_url }}">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
+          alt="Economía y desarrollo de Guinea Ecuatorial">
+      </a>
+
+      <div class="news-feature-content">
+        <span class="news-card-type">ACTIVIDAD ECONÓMICA</span>
+        <h3 class="news-feature-title">Economía</h3>
+        <p class="news-feature-description">
+          Seguimiento de la actividad económica nacional, producción, comercio, inversiones, empresas, empleo, finanzas públicas, recursos y diversificación económica.
+        </p>
+        <a class="news-card-link" href="{{ '/guinea-ecuatorial/economia/' | relative_url }}">
+          Acceder a la sección
         </a>
-        <div class="news-card-content">
-          <span class="news-card-type">SOCIEDAD</span>
-          <h3 class="news-card-title">Sociedad y ciudadanía</h3>
-          <p class="news-card-description">
-            Acontecimientos sociales, educación, cultura, juventud, población, derechos ciudadanos y condiciones de vida.
-          </p>
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/sociedad-ciudadania/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
+      </div>
 
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/economia/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
-               alt="Economía nacional">
+    </article>
+
+    <!-- 03. POLÍTICA E INSTITUCIONES -->
+
+    <article class="news-feature">
+
+      <a class="news-feature-image-link" href="{{ '/guinea-ecuatorial/politica-instituciones/' | relative_url }}">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
+          alt="Política e instituciones de Guinea Ecuatorial">
+      </a>
+
+      <div class="news-feature-content">
+        <span class="news-card-type">POLÍTICA Y ESTADO</span>
+        <h3 class="news-feature-title">Política e instituciones</h3>
+        <p class="news-feature-description">
+          Información sobre la vida política nacional, las instituciones del Estado, las decisiones gubernamentales, la organización institucional y los procesos políticos.
+        </p>
+        <a class="news-card-link" href="{{ '/guinea-ecuatorial/politica-instituciones/' | relative_url }}">
+          Acceder a la sección
         </a>
-        <div class="news-card-content">
-          <span class="news-card-type">ACTIVIDAD ECONÓMICA</span>
-          <h3 class="news-card-title">Economía nacional</h3>
-          <p class="news-card-description">
-            Actividad económica, finanzas públicas, comercio, inversiones, empresas, empleo, producción y diversificación económica.
-          </p>
-          <a class="news-card-link" href="{{ '/economia/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
+      </div>
 
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/guinea-ecuatorial/administracion-gestion-publica/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-               alt="Administración y gestión pública">
+    </article>
+
+    <!-- 04. SOCIEDAD Y CULTURA -->
+
+    <article class="news-feature">
+
+      <a class="news-feature-image-link" href="{{ '/guinea-ecuatorial/sociedad-cultura/' | relative_url }}">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/SOCIEDAD%2C%20JUVENTUD%20Y%20POBLACI%C3%93N.png' | relative_url }}"
+          alt="Sociedad, cultura y población de Guinea Ecuatorial">
+      </a>
+
+      <div class="news-feature-content">
+        <span class="news-card-type">SOCIEDAD Y CULTURA</span>
+        <h3 class="news-feature-title">Sociedad y cultura</h3>
+        <p class="news-feature-description">
+          Acontecimientos sociales, educación, juventud, población, cultura, patrimonio, identidad nacional, lenguas, derechos ciudadanos y condiciones de vida.
+        </p>
+        <a class="news-card-link" href="{{ '/guinea-ecuatorial/sociedad-cultura/' | relative_url }}">
+          Acceder a la sección
         </a>
-        <div class="news-card-content">
-          <span class="news-card-type">GESTIÓN INSTITUCIONAL</span>
-          <h3 class="news-card-title">Administración y gestión pública</h3>
-          <p class="news-card-description">
-            Políticas públicas, servicios, gestión administrativa, evaluación de resultados, responsabilidades institucionales y propuestas de mejora.
-          </p>
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/administracion-gestion-publica/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
+      </div>
 
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/guinea-ecuatorial/territorio-infraestructuras/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
-               alt="Territorio e infraestructuras">
+    </article>
+
+    <!-- 05. TERRITORIO Y DESARROLLO -->
+
+    <article class="news-feature">
+
+      <a class="news-feature-image-link" href="{{ '/guinea-ecuatorial/territorio-desarrollo/' | relative_url }}">
+        <img
+          class="news-feature-image"
+          src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
+          alt="Territorio, infraestructuras y desarrollo nacional de Guinea Ecuatorial">
+      </a>
+
+      <div class="news-feature-content">
+        <span class="news-card-type">TERRITORIO Y DESARROLLO</span>
+        <h3 class="news-feature-title">Territorio y desarrollo</h3>
+        <p class="news-feature-description">
+          Infraestructuras, energía, transporte, comunicaciones, ordenación territorial, desarrollo local y transformación de las distintas regiones del país.
+        </p>
+        <a class="news-card-link" href="{{ '/guinea-ecuatorial/territorio-desarrollo/' | relative_url }}">
+          Acceder a la sección
         </a>
-        <div class="news-card-content">
-          <span class="news-card-type">TERRITORIO Y DESARROLLO</span>
-          <h3 class="news-card-title">Territorio e infraestructuras</h3>
-          <p class="news-card-description">
-            Infraestructuras, energía, transporte, comunicaciones, desarrollo local y transformación de las distintas regiones del país.
-          </p>
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/territorio-infraestructuras/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
+      </div>
 
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/guinea-ecuatorial/educacion-ciencia-conocimiento/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/CIENCIA%2C%20TECNOLOG%C3%8DA%20E%20INNOVACI%C3%93N.png' | relative_url }}"
-               alt="Educación, ciencia y conocimiento">
-        </a>
-        <div class="news-card-content">
-          <span class="news-card-type">CONOCIMIENTO</span>
-          <h3 class="news-card-title">Educación, ciencia y conocimiento</h3>
-          <p class="news-card-description">
-            Sistema educativo, formación profesional, investigación, desarrollo científico, universidades y generación de capacidades nacionales.
-          </p>
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/educacion-ciencia-conocimiento/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
+    </article>
 
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/guinea-ecuatorial/cultura-identidad/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/DOCUMENTACI%C3%93N%20Y%20CONOCIMIENTO.png' | relative_url }}"
-               alt="Cultura e identidad nacional">
-        </a>
-        <div class="news-card-content">
-          <span class="news-card-type">CULTURA Y PATRIMONIO</span>
-          <h3 class="news-card-title">Cultura e identidad nacional</h3>
-          <p class="news-card-description">
-            Patrimonio cultural, historia, literatura, lenguas, expresiones artísticas y manifestaciones de la diversidad cultural del país.
-          </p>
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/cultura-identidad/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
-
-      <article class="news-card">
-        <a class="news-card-image-link" href="{{ '/guinea-ecuatorial/investigacion-documentacion/' | relative_url }}">
-          <img class="news-card-image"
-               src="{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}"
-               alt="Investigación y documentación">
-        </a>
-        <div class="news-card-content">
-          <span class="news-card-type">INVESTIGACIÓN</span>
-          <h3 class="news-card-title">Investigación y documentación</h3>
-          <p class="news-card-description">
-            Informes, investigaciones, antecedentes, documentos y materiales de referencia sobre asuntos de interés nacional.
-          </p>
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/investigacion-documentacion/' | relative_url }}">Acceder a la sección</a>
-        </div>
-      </article>
-
-    </div>
   </section>
 
   <!-- 05. ANÁLISIS E INVESTIGACIÓN -->
@@ -299,7 +294,10 @@ permalink: /guinea-ecuatorial/
 
             {% if post.image %}
               <a class="news-card-image-link" href="{{ post.url | relative_url }}">
-                <img class="news-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title }}">
+                <img
+                  class="news-card-image"
+                  src="{{ post.image | relative_url }}"
+                  alt="{{ post.image_alt | default: post.title }}">
               </a>
             {% endif %}
 
@@ -329,10 +327,13 @@ permalink: /guinea-ecuatorial/
   <section class="news-section">
     <div class="news-section-heading">
       <h2>Guinea Ecuatorial en imágenes y vídeos</h2>
-      <p>Un espacio para documentar el territorio, la sociedad, las instituciones y los acontecimientos nacionales.</p>
+      <p>
+        Un espacio para documentar el territorio, la sociedad, las instituciones y los acontecimientos nacionales.
+      </p>
     </div>
 
     <div class="news-feature">
+
       <div class="news-feature-image-link">
         <img
           class="news-feature-image"
@@ -346,6 +347,7 @@ permalink: /guinea-ecuatorial/
           Fotografías, vídeos y materiales visuales para contextualizar los acontecimientos y documentar la realidad nacional.
         </p>
       </div>
+
     </div>
   </section>
 
