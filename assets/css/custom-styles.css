@@ -1,3 +1,4 @@
+
 /* ==========================================================
    NOTICIAS DE GUINEA ECUATORIAL™
    SISTEMA DE DISEÑO EDITORIAL
@@ -11,24 +12,19 @@
   --news-navy-light: #183A52;
   --news-gold: #A47B32;
   --news-gold-light: #D2AD65;
-
   --news-white: #FFFFFF;
   --news-paper: #F7F8FA;
   --news-light: #EEF1F4;
   --news-border: #DCE2E8;
-
   --news-text: #263238;
   --news-muted: #667580;
-
   --news-width: 1200px;
   --news-reading-width: 780px;
-
   --news-space-xs: 8px;
   --news-space-sm: 16px;
   --news-space-md: 24px;
   --news-space-lg: 40px;
   --news-space-xl: 64px;
-
   --news-shadow: 0 5px 20px rgba(16, 42, 67, 0.08);
 }
 
@@ -53,8 +49,16 @@ a {
   transition: color 0.2s ease;
 }
 
-a:hover {
+a,
+a:visited {
+  color: #174F78;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
   color: var(--news-gold);
+  text-decoration: underline;
 }
 
 /* 3. CONTENEDORES EDITORIALES */
@@ -96,7 +100,7 @@ a:hover {
   background: var(--news-gold);
 }
 
-/* 4. NOTICIA PRINCIPAL */
+/* 4. NOTICIA PRINCIPAL: ESTILO GENERAL */
 
 .news-feature {
   display: grid;
@@ -275,8 +279,6 @@ a:hover {
   font-size: 0.8rem;
 }
 
-/* 6. ENLACES DE ACCESO A LAS SECCIONES */
-
 .news-card-link {
   display: inline-block;
   align-self: flex-start;
@@ -293,11 +295,11 @@ a:hover {
 
 .news-card-link:hover,
 .news-card-link:focus {
-  color: #A47B32;
+  color: var(--news-gold);
   text-decoration: underline;
 }
 
-/* 7. CUADRÍCULAS EDITORIALES */
+/* 6. CUADRÍCULAS EDITORIALES */
 
 .news-grid {
   display: grid;
@@ -311,7 +313,7 @@ a:hover {
   gap: 24px;
 }
 
-/* 8. ARTÍCULOS Y LECTURA */
+/* 7. ARTÍCULOS Y LECTURA */
 
 .news-article {
   width: min(100% - 40px, var(--news-reading-width));
@@ -372,7 +374,7 @@ a:hover {
   color: var(--news-navy);
 }
 
-/* 9. FOTOGRAFÍA Y CRÉDITOS */
+/* 8. FOTOGRAFÍA Y CRÉDITOS */
 
 .news-image {
   margin: 28px 0;
@@ -391,7 +393,7 @@ a:hover {
   line-height: 1.5;
 }
 
-/* 10. SEPARADORES */
+/* 9. SEPARADORES */
 
 .news-divider {
   height: 1px;
@@ -400,80 +402,7 @@ a:hover {
   background: var(--news-border);
 }
 
-/* 11. RESPONSIVE: TABLETAS */
-
-@media (max-width: 900px) {
-  .news-feature {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
-
-  .news-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* 12. RESPONSIVE: MÓVILES */
-
-@media (max-width: 600px) {
-  .news-container {
-    width: min(100% - 28px, var(--news-width));
-  }
-
-  .news-section {
-    margin-top: 42px;
-    margin-bottom: 42px;
-  }
-
-  .news-section-heading h2 {
-    font-size: 1.25rem;
-  }
-
-  .news-feature {
-    margin-top: 22px;
-    gap: 18px;
-  }
-
-  .news-feature-title {
-    font-size: 1.75rem;
-  }
-
-  .news-grid,
-  .news-grid-two {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .news-card-content {
-    padding: 16px;
-  }
-
-  .news-article {
-    width: min(100% - 30px, var(--news-reading-width));
-  }
-
-  .news-article-title {
-    font-size: 2rem;
-  }
-
-  .news-article-body {
-    font-size: 1rem;
-  }
-}
-
-/* 13. IDENTIDAD DE ENLACES Y JERARQUÍA TIPOGRÁFICA */
-
-a,
-a:visited {
-  color: #174F78;
-  text-decoration: none;
-}
-
-a:hover,
-a:focus {
-  color: #A47B32;
-  text-decoration: underline;
-}
+/* 10. JERARQUÍA TIPOGRÁFICA */
 
 body,
 p,
@@ -482,7 +411,7 @@ blockquote,
 .news-feature-description,
 .news-card-description,
 .news-article-body {
-  color: #263238;
+  color: var(--news-text);
 }
 
 h1,
@@ -491,7 +420,7 @@ h3,
 h4,
 h5,
 h6 {
-  color: #102A43;
+  color: var(--news-navy);
 }
 
 h1 a,
@@ -514,18 +443,18 @@ h5 a:hover,
 h6 a:hover,
 .news-feature-title a:hover,
 .news-card-title a:hover {
-  color: #A47B32;
+  color: var(--news-gold);
   text-decoration: underline;
 }
 
 .news-feature-button,
 .news-feature-button:visited {
-  color: #FFFFFF;
+  color: var(--news-white);
 }
 
 .news-feature-button:hover,
 .news-feature-button:focus {
-  color: #FFFFFF;
+  color: var(--news-white);
   text-decoration: none;
 }
 
@@ -534,9 +463,7 @@ blockquote a {
   font-weight: 700;
 }
 
-/* ==========================================================
-   14. BANDERA NACIONAL EN LA CABECERA EDITORIAL
-   ========================================================== */
+/* 11. BANDERA NACIONAL EN LA CABECERA */
 
 .header-section .news-national-flag-link {
   display: block !important;
@@ -559,7 +486,7 @@ blockquote a {
   object-fit: contain !important;
   margin: 0 auto !important;
   padding: 0 !important;
-  border: 1px solid #DCE2E8;
+  border: 1px solid var(--news-border);
   box-shadow: 0 3px 12px rgba(16, 42, 67, 0.12);
 }
 
@@ -567,23 +494,7 @@ blockquote a {
   opacity: 0.92;
 }
 
-@media (max-width: 600px) {
-  .header-section .news-national-flag-link {
-    width: 64px !important;
-    max-width: 64px !important;
-  }
-
-  .header-section img.news-national-flag {
-    width: 64px !important;
-    max-width: 64px !important;
-    max-height: 44px !important;
-  }
-}
-
-/* ==========================================================
-   15. SECCIONES PRINCIPALES DE ÁFRICA
-   PRESENTACIÓN VERTICAL Y TARJETAS HORIZONTALES
-   ========================================================== */
+/* 12. SECCIONES PRINCIPALES DE ÁFRICA */
 
 #secciones-principales-africa .news-sections-vertical {
   display: grid;
@@ -643,25 +554,209 @@ blockquote a {
   font-weight: 700;
 }
 
-/* 16. PRESENTACIÓN DE SECCIONES PRINCIPALES EN MÓVILES */
+/* ==========================================================
+   13. NOTICIA PRINCIPAL
+   PORTADA DE GUINEA ECUATORIAL
+   FOTOGRAFÍA CENTRAL, AMPLIA Y CENTRADA
+   ========================================================== */
 
-@media (max-width: 700px) {
+/* La segunda sección contiene "Noticia principal".
+   La imagen se presenta encima del titular y del texto. */
+
+.news-container > .news-section:nth-of-type(2) > .news-feature {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 1100px !important;
+  margin: 32px auto 56px !important;
+  padding: 0 0 36px !important;
+  gap: 0 !important;
+  border-bottom: 1px solid var(--news-border);
+}
+
+/* Marco de la fotografía */
+
+.news-container > .news-section:nth-of-type(2) > .news-feature
+.news-feature-image-link {
+  display: block !important;
+  width: 100% !important;
+  max-width: 1100px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto 28px !important;
+  overflow: hidden !important;
+  background: var(--news-light);
+}
+
+/* Fotografía central */
+
+.news-container > .news-section:nth-of-type(2) > .news-feature
+.news-feature-image {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 620px !important;
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 0 auto !important;
+}
+
+/* Texto debajo de la fotografía */
+
+.news-container > .news-section:nth-of-type(2) > .news-feature
+.news-feature-content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  max-width: 900px !important;
+  margin: 0 auto !important;
+  padding: 0 12px !important;
+  min-width: 0 !important;
+}
+
+/* Titular principal */
+
+.news-container > .news-section:nth-of-type(2) > .news-feature
+.news-feature-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  margin: 12px 0 18px;
+}
+
+/* Descripción */
+
+.news-container > .news-section:nth-of-type(2) > .news-feature
+.news-feature-description {
+  font-size: 1.08rem;
+  line-height: 1.75;
+  max-width: 850px;
+}
+
+/* ==========================================================
+   14. RESPONSIVE: TABLETAS
+   ========================================================== */
+
+@media (max-width: 900px) {
+  .news-feature {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   #secciones-principales-africa .news-section-horizontal {
     grid-template-columns: 1fr;
   }
 
-  #secciones-principales-africa .news-section-horizontal .news-card-image-link {
+  #secciones-principales-africa .news-section-horizontal
+  .news-card-image-link {
     min-height: 0;
     height: auto;
   }
 
-  #secciones-principales-africa .news-section-horizontal .news-card-image {
+  #secciones-principales-africa .news-section-horizontal
+  .news-card-image {
     min-height: 0;
     height: auto;
     aspect-ratio: 16 / 9;
   }
+}
 
-  #secciones-principales-africa .news-section-horizontal .news-card-content {
+/* ==========================================================
+   15. RESPONSIVE: MÓVILES
+   ========================================================== */
+
+@media (max-width: 600px) {
+  .news-container {
+    width: min(100% - 28px, var(--news-width));
+  }
+
+  .news-section {
+    margin-top: 42px;
+    margin-bottom: 42px;
+  }
+
+  .news-section-heading h2 {
+    font-size: 1.25rem;
+  }
+
+  .news-grid,
+  .news-grid-two {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .news-card-content {
+    padding: 16px;
+  }
+
+  .news-article {
+    width: min(100% - 30px, var(--news-reading-width));
+  }
+
+  .news-article-title {
+    font-size: 2rem;
+  }
+
+  .news-article-body {
+    font-size: 1rem;
+  }
+
+  .news-feature-title {
+    font-size: 1.75rem;
+  }
+
+  .header-section .news-national-flag-link {
+    width: 64px !important;
+    max-width: 64px !important;
+  }
+
+  .header-section img.news-national-flag {
+    width: 64px !important;
+    max-width: 64px !important;
+    max-height: 44px !important;
+  }
+
+  /* Noticia principal en móvil */
+
+  .news-container > .news-section:nth-of-type(2) > .news-feature {
+    width: 100% !important;
+    margin: 22px auto 40px !important;
+    gap: 0 !important;
+  }
+
+  .news-container > .news-section:nth-of-type(2) > .news-feature
+  .news-feature-image-link {
+    width: 100% !important;
+    margin-bottom: 20px !important;
+  }
+
+  .news-container > .news-section:nth-of-type(2) > .news-feature
+  .news-feature-image {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+
+  .news-container > .news-section:nth-of-type(2) > .news-feature
+  .news-feature-content {
+    padding: 0 4px !important;
+  }
+
+  .news-container > .news-section:nth-of-type(2) > .news-feature
+  .news-feature-title {
+    font-size: 1.85rem;
+  }
+
+  #secciones-principales-africa .news-section-horizontal
+  .news-card-content {
     padding: 20px;
   }
 }
