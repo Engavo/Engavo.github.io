@@ -8,41 +8,27 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
   <!-- 01. APERTURA EDITORIAL -->
 
-  <section class="news-section">
+  <section class="news-section" id="apertura-editorial">
 
-    <div class="news-feature">
+    <div class="news-home-intro">
 
-      <div class="news-feature-image-link">
-        <img
-          class="news-feature-image"
-          src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
-          alt="Entorno urbano de Guinea Ecuatorial. Imagen editorial ilustrativa."
-          loading="eager">
-      </div>
+      <span class="news-card-type">
+        PERIÓDICO DIGITAL · EDICIÓN INFORMATIVA
+      </span>
 
-      <div class="news-feature-content">
+      <h2>La actualidad, explicada con perspectiva</h2>
 
-        <div class="news-feature-label">
-          PERIÓDICO DIGITAL · EDICIÓN INFORMATIVA
-        </div>
+      <p>
+        Información, análisis, investigación y documentación
+        sobre Guinea Ecuatorial, África y el mundo.
+        Una mirada independiente a los acontecimientos,
+        las instituciones y los procesos que determinan
+        nuestro presente y nuestro futuro.
+      </p>
 
-        <h2 class="news-feature-title">
-          La actualidad, explicada con perspectiva
-        </h2>
-
-        <p class="news-feature-description">
-          Información, análisis, investigación y documentación
-          sobre Guinea Ecuatorial, África y el mundo.
-          Una mirada independiente a los acontecimientos,
-          las instituciones y los procesos que determinan
-          nuestro presente y nuestro futuro.
-        </p>
-
-        <p class="news-feature-caption">
-          Noticias de Guinea Ecuatorial™ · Información y conocimiento.
-        </p>
-
-      </div>
+      <p class="news-feature-caption">
+        Noticias de Guinea Ecuatorial™ · Información y conocimiento.
+      </p>
 
     </div>
 
@@ -74,55 +60,48 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
   <hr class="news-divider">
 
 
-  <!-- 03. PUBLICACIÓN DESTACADA -->
+  <!-- 03. PUBLICACIÓN PRINCIPAL DE PORTADA -->
 
-  {% assign featured_post = site.posts.first %}
+  {% assign featured_post = site.posts | where: "featured", true | first %}
 
   {% if featured_post %}
 
-    <section class="news-section">
+    <section class="news-section" id="portada-principal">
 
       <div class="news-section-heading">
-        <h2>Publicación destacada</h2>
+        <h2>Noticia principal</h2>
       </div>
 
       <article class="news-feature">
 
-        <a class="news-feature-image-link"
-           href="{{ featured_post.url | relative_url }}">
+        {% if featured_post.image != blank %}
 
-          {% if featured_post.image and featured_post.image != "" %}
+          <a class="news-feature-image-link"
+             href="{{ featured_post.url | relative_url }}">
 
             <img
               class="news-feature-image"
               src="{{ featured_post.image | relative_url }}"
               alt="{{ featured_post.image_alt | default: featured_post.title }}"
-              loading="lazy">
+              loading="eager"
+              fetchpriority="high">
 
-          {% else %}
+          </a>
 
-            <img
-              class="news-feature-image"
-              src="{{ '/assets/img/juventud-y-futuro-ilustrativa.jpg' | relative_url }}"
-              alt="Estudiantes trabajando en un aula. Imagen ilustrativa."
-              loading="lazy">
-
-          {% endif %}
-
-        </a>
+        {% endif %}
 
         <div class="news-feature-content">
 
-          <div class="news-feature-label">
-            ACTUALIDAD EDITORIAL ·
-            {{ featured_post.content_type | default: "Publicación" | replace: "-", " " | capitalize }}
-          </div>
+          <span class="news-card-type">
+            PORTADA ·
+            {{ featured_post.content_type | default: "Actualidad" | replace: "-", " " | capitalize }}
+          </span>
 
-          <div class="news-feature-date">
+          <p class="news-card-date">
             <time datetime="{{ featured_post.date | date_to_xmlschema }}">
               {{ featured_post.date | date: "%d/%m/%Y" }}
             </time>
-          </div>
+          </p>
 
           <h2 class="news-feature-title">
             <a href="{{ featured_post.url | relative_url }}">
@@ -136,10 +115,21 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
             {{ featured_description | escape }}
           </p>
 
-          <p class="news-feature-caption">
-            Imagen ilustrativa. No corresponde a un acontecimiento
-            documental específico.
-          </p>
+          {% if featured_post.image_caption != blank %}
+
+            <p class="news-feature-caption">
+              {{ featured_post.image_caption }}
+            </p>
+
+          {% endif %}
+
+          {% if featured_post.image_credit != blank %}
+
+            <p class="news-feature-caption">
+              Imagen: {{ featured_post.image_credit }}
+            </p>
+
+          {% endif %}
 
           <a class="news-feature-button"
              href="{{ featured_post.url | relative_url }}">
@@ -152,6 +142,21 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
     </section>
 
+  {% else %}
+
+    <section class="news-section" id="portada-principal">
+
+      <div class="news-section-heading">
+        <h2>Noticia principal</h2>
+      </div>
+
+      <p>
+        La publicación principal aparecerá aquí cuando exista
+        un artículo marcado como destacado.
+      </p>
+
+    </section>
+
   {% endif %}
 
   <hr class="news-divider">
@@ -159,7 +164,9 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
   <!-- 04. ÚLTIMAS PUBLICACIONES -->
 
-  {% if site.posts.size > 1 %}
+  {% assign publicaciones_recientes = site.posts | where_exp: "post", "post.featured != true" %}
+
+  {% if publicaciones_recientes.size > 0 %}
 
     <section class="news-section">
 
@@ -169,8 +176,10 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
       <div class="news-grid">
 
-        {% for post in site.posts offset:1 limit:6 %}
+        {% for post in publicaciones_recientes limit:6 %}
+
           {% include news-card.html post=post %}
+
         {% endfor %}
 
       </div>
