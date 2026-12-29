@@ -111,7 +111,7 @@ image_credit: "Imagen ilustrativa para Noticias de Guinea Ecuatorial™"
 
 <div class="article-heading">
 
-# Guinea Ecuatorial ante el desafío de transformar sus recursos en una economía productiva y diversificada
+Guinea Ecuatorial ante el desafío de transformar sus recursos en una economía productiva y diversificada
 
 <p class="article-subtitle">
 La transformación económica exige superar la dependencia de los recursos extractivos, fortalecer la producción nacional y crear empresas capaces de generar valor añadido, empleo y oportunidades sostenibles.
