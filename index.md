@@ -6,71 +6,13 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
 <div class="news-container">
 
-  <!-- 01. APERTURA EDITORIAL -->
-
-  <section class="news-section" id="apertura-editorial">
-
-    <div class="news-home-intro">
-
-      <span class="news-card-type">
-        PERIÓDICO DIGITAL · EDICIÓN INFORMATIVA
-      </span>
-
-      <h2>La actualidad, explicada con perspectiva</h2>
-
-      <p>
-        Información, análisis, investigación y documentación
-        sobre Guinea Ecuatorial, África y el mundo.
-        Una mirada independiente a los acontecimientos,
-        las instituciones y los procesos que determinan
-        nuestro presente y nuestro futuro.
-      </p>
-
-      <p class="news-feature-caption">
-        Noticias de Guinea Ecuatorial™ · Información y conocimiento.
-      </p>
-
-    </div>
-
-  </section>
-
-
-  <!-- 02. PRESENTACIÓN EDITORIAL -->
-
-  <section class="news-section">
-
-    <div class="news-section-heading">
-      <h2>Actualidad y conocimiento para comprender nuestra realidad</h2>
-    </div>
-
-    <p>
-      Noticias de Guinea Ecuatorial™ es un medio independiente dedicado a
-      informar, investigar, analizar y documentar los acontecimientos que
-      afectan a Guinea Ecuatorial, África y el mundo.
-    </p>
-
-    <p>
-      Nuestra labor combina información, seguimiento institucional,
-      análisis económico, investigación y reflexión sobre los procesos
-      que determinan el presente y el futuro de nuestras sociedades.
-    </p>
-
-  </section>
-
-  <hr class="news-divider">
-
-
-  <!-- 03. NOTICIA PRINCIPAL DE PORTADA -->
+  <!-- 01. NOTICIA PRINCIPAL DE PORTADA -->
 
   {% assign featured_post = site.posts | where: "featured", true | first %}
 
   {% if featured_post %}
 
     <section class="news-section" id="portada-principal">
-
-      <div class="news-section-heading">
-        <h2>Noticia principal</h2>
-      </div>
 
       <article class="news-feature">
 
@@ -89,7 +31,7 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
         <div class="news-feature-content">
 
           <span class="news-card-type">
-            PORTADA · ACTUALIDAD NACIONAL
+            NOTICIA PRINCIPAL · GUINEA ECUATORIAL
           </span>
 
           <p class="news-card-date">
@@ -98,11 +40,11 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
             </time>
           </p>
 
-          <h2 class="news-feature-title">
+          <h1 class="news-feature-title">
             <a href="{{ featured_post.url | relative_url }}">
               {{ featured_post.title | escape }}
             </a>
-          </h2>
+          </h1>
 
           {% assign featured_description = featured_post.subtitle | default: featured_post.excerpt | strip_html | normalize_whitespace | truncate: 260 %}
 
@@ -133,10 +75,6 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
     <section class="news-section" id="portada-principal">
 
-      <div class="news-section-heading">
-        <h2>Noticia principal</h2>
-      </div>
-
       <p>
         No hay ninguna publicación marcada como destacada.
       </p>
@@ -144,6 +82,61 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
     </section>
 
   {% endif %}
+
+
+  <hr class="news-divider">
+
+
+  <!-- 02. APERTURA EDITORIAL -->
+
+  <section class="news-section" id="apertura-editorial">
+
+    <div class="news-home-intro">
+
+      <span class="news-card-type">
+        PERIÓDICO DIGITAL · EDICIÓN INFORMATIVA
+      </span>
+
+      <h2>La actualidad, explicada con perspectiva</h2>
+
+      <p>
+        Información, análisis, investigación y documentación
+        sobre Guinea Ecuatorial, África y el mundo.
+        Una mirada independiente a los acontecimientos,
+        las instituciones y los procesos que determinan
+        nuestro presente y nuestro futuro.
+      </p>
+
+      <p class="news-feature-caption">
+        Noticias de Guinea Ecuatorial™ · Información y conocimiento.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- 03. PRESENTACIÓN EDITORIAL -->
+
+  <section class="news-section">
+
+    <div class="news-section-heading">
+      <h2>Actualidad y conocimiento para comprender nuestra realidad</h2>
+    </div>
+
+    <p>
+      Noticias de Guinea Ecuatorial™ es un medio independiente dedicado a
+      informar, investigar, analizar y documentar los acontecimientos que
+      afectan a Guinea Ecuatorial, África y el mundo.
+    </p>
+
+    <p>
+      Nuestra labor combina información, seguimiento institucional,
+      análisis económico, investigación y reflexión sobre los procesos
+      que determinan el presente y el futuro de nuestras sociedades.
+    </p>
+
+  </section>
 
   <hr class="news-divider">
 
