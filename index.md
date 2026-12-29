@@ -60,7 +60,7 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
   <hr class="news-divider">
 
 
-  <!-- 03. PUBLICACIÓN PRINCIPAL DE PORTADA -->
+  <!-- 03. NOTICIA PRINCIPAL DE PORTADA -->
 
   {% assign featured_post = site.posts | where: "featured", true | first %}
 
@@ -74,27 +74,22 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
       <article class="news-feature">
 
-        {% if featured_post.image != blank %}
+        <a class="news-feature-image-link"
+           href="{{ featured_post.url | relative_url }}">
 
-          <a class="news-feature-image-link"
-             href="{{ featured_post.url | relative_url }}">
+          <img
+            class="news-feature-image"
+            src="{{ '/assets/img/juventud-y-futuro.png' | relative_url }}"
+            alt="Juventud y futuro: educación, formación y oportunidades de desarrollo."
+            loading="eager"
+            fetchpriority="high">
 
-            <img
-              class="news-feature-image"
-              src="{{ featured_post.image | relative_url }}"
-              alt="{{ featured_post.image_alt | default: featured_post.title }}"
-              loading="eager"
-              fetchpriority="high">
-
-          </a>
-
-        {% endif %}
+        </a>
 
         <div class="news-feature-content">
 
           <span class="news-card-type">
-            PORTADA ·
-            {{ featured_post.content_type | default: "Actualidad" | replace: "-", " " | capitalize }}
+            PORTADA · ACTUALIDAD NACIONAL
           </span>
 
           <p class="news-card-date">
@@ -115,21 +110,13 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
             {{ featured_description | escape }}
           </p>
 
-          {% if featured_post.image_caption != blank %}
+          <p class="news-feature-caption">
+            Juventud y futuro: educación, empleo, emprendimiento y participación.
+          </p>
 
-            <p class="news-feature-caption">
-              {{ featured_post.image_caption }}
-            </p>
-
-          {% endif %}
-
-          {% if featured_post.image_credit != blank %}
-
-            <p class="news-feature-caption">
-              Imagen: {{ featured_post.image_credit }}
-            </p>
-
-          {% endif %}
+          <p class="news-feature-caption">
+            Imagen: Noticias de Guinea Ecuatorial™
+          </p>
 
           <a class="news-feature-button"
              href="{{ featured_post.url | relative_url }}">
@@ -151,8 +138,7 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
       </div>
 
       <p>
-        La publicación principal aparecerá aquí cuando exista
-        un artículo marcado como destacado.
+        No hay ninguna publicación marcada como destacada.
       </p>
 
     </section>
