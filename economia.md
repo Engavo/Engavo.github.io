@@ -16,7 +16,7 @@ permalink: /economia/
 
   <!-- 01. PORTADA ECONÓMICA Y PUBLICACIÓN DESTACADA -->
 
-  <section class="news-section">
+  <section class="news-section economy-main-feature">
 
     <div class="news-section-heading">
       <h2>Actualidad económica</h2>
@@ -24,85 +24,103 @@ permalink: /economia/
 
     {% if economia_destacada %}
 
-      <article class="news-feature">
+      <!-- IMAGEN PRINCIPAL CENTRADA Y A TODO EL ANCHO -->
 
-        <a class="news-feature-image-link" href="{{ economia_destacada.url | relative_url }}">
+      <div style="width:100%; max-width:1200px; margin:0 auto 28px auto; text-align:center;">
+
+        <a href="{{ economia_destacada.url | relative_url }}" style="display:block; width:100%;">
 
           {% if economia_destacada.image and economia_destacada.image != "" %}
+
             <img
-              class="news-feature-image"
               src="{{ economia_destacada.image | relative_url }}"
               alt="{{ economia_destacada.image_alt | default: economia_destacada.title }}"
-              loading="eager">
+              style="display:block; width:100%; max-width:1200px; height:auto; aspect-ratio:16 / 9; object-fit:cover; object-position:center; margin:0 auto;"
+              loading="eager"
+              fetchpriority="high">
+
           {% else %}
+
             <img
-              class="news-feature-image"
-              src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-              alt="Economía, comercio y actividad productiva"
-              loading="eager">
+              src="{{ '/assets/img/guinea-ecuatorial-economia-diversificada-portada.png' | relative_url }}"
+              alt="Transformación de los recursos naturales en una economía productiva y diversificada en Guinea Ecuatorial"
+              style="display:block; width:100%; max-width:1200px; height:auto; aspect-ratio:16 / 9; object-fit:cover; object-position:center; margin:0 auto;"
+              loading="eager"
+              fetchpriority="high">
+
           {% endif %}
 
         </a>
 
-        <div class="news-feature-content">
+      </div>
 
-          <div class="news-feature-label">ECONOMÍA · DIVERSIFICACIÓN PRODUCTIVA</div>
+      <!-- TITULAR, FECHA Y ENTRADILLA -->
 
-          <div class="news-feature-date">
-            {{ economia_destacada.date | date: "%d/%m/%Y" }}
-          </div>
+      <div class="news-feature-content" style="max-width:1050px; margin:0 auto;">
 
-          <h1 class="news-feature-title">
-            <a href="{{ economia_destacada.url | relative_url }}">
-              {{ economia_destacada.title }}
-            </a>
-          </h1>
-
-          {% if economia_destacada.subtitle %}
-            <p class="news-feature-description">
-              {{ economia_destacada.subtitle }}
-            </p>
-          {% elsif economia_destacada.excerpt %}
-            <p class="news-feature-description">
-              {{ economia_destacada.excerpt | strip_html | truncate: 250 }}
-            </p>
-          {% endif %}
-
-          <a class="news-feature-button" href="{{ economia_destacada.url | relative_url }}">
-            LEER ARTÍCULO COMPLETO →
-          </a>
-
+        <div class="news-feature-label">
+          ECONOMÍA · DIVERSIFICACIÓN PRODUCTIVA
         </div>
 
-      </article>
+        <div class="news-feature-date">
+          {{ economia_destacada.date | date: "%d/%m/%Y" }}
+        </div>
+
+        <h1 class="news-feature-title">
+          <a href="{{ economia_destacada.url | relative_url }}">
+            {{ economia_destacada.title }}
+          </a>
+        </h1>
+
+        {% if economia_destacada.subtitle %}
+
+          <p class="news-feature-description">
+            {{ economia_destacada.subtitle }}
+          </p>
+
+        {% elsif economia_destacada.excerpt %}
+
+          <p class="news-feature-description">
+            {{ economia_destacada.excerpt | strip_html | truncate: 250 }}
+          </p>
+
+        {% endif %}
+
+        <a class="news-feature-button" href="{{ economia_destacada.url | relative_url }}">
+          LEER ARTÍCULO COMPLETO →
+        </a>
+
+      </div>
 
     {% else %}
 
-      <article class="news-feature">
+      <!-- PORTADA EDITORIAL SIN PUBLICACIONES -->
 
-        <div class="news-feature-image-link">
-          <img
-            class="news-feature-image"
-            src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-            alt="Economía, comercio y actividad productiva"
-            loading="eager">
+      <div style="width:100%; max-width:1200px; margin:0 auto 28px auto;">
+
+        <img
+          src="{{ '/assets/img/guinea-ecuatorial-economia-diversificada-portada.png' | relative_url }}"
+          alt="Economía, producción y diversificación económica de Guinea Ecuatorial"
+          style="display:block; width:100%; height:auto; aspect-ratio:16 / 9; object-fit:cover; object-position:center; margin:0 auto;"
+          loading="eager">
+
+      </div>
+
+      <div class="news-feature-content">
+
+        <div class="news-feature-label">
+          ECONOMÍA · EMPRESAS · DESARROLLO
         </div>
 
-        <div class="news-feature-content">
+        <h2 class="news-feature-title">
+          Economía, producción y transformación: las bases del desarrollo.
+        </h2>
 
-          <div class="news-feature-label">ECONOMÍA · EMPRESAS · DESARROLLO</div>
+        <p class="news-feature-description">
+          Información, análisis e investigación sobre la actividad económica de Guinea Ecuatorial, África y el mundo. Una mirada a los mercados, el comercio, las inversiones, las empresas, las finanzas y los procesos de diversificación productiva.
+        </p>
 
-          <h2 class="news-feature-title">
-            Economía, producción y transformación: las bases del desarrollo.
-          </h2>
-
-          <p class="news-feature-description">
-            Información, análisis e investigación sobre la actividad económica de Guinea Ecuatorial, África y el mundo. Una mirada a los mercados, el comercio, las inversiones, las empresas, las finanzas y los procesos de diversificación productiva.
-          </p>
-
-        </div>
-
-      </article>
+      </div>
 
     {% endif %}
 
@@ -458,17 +476,21 @@ permalink: /economia/
             <a class="news-card-image-link" href="{{ post.url | relative_url }}">
 
               {% if post.image and post.image != "" %}
+
                 <img
                   class="news-card-image"
                   src="{{ post.image | relative_url }}"
                   alt="{{ post.image_alt | default: post.title }}"
                   loading="lazy">
+
               {% else %}
+
                 <img
                   class="news-card-image"
                   src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
                   alt="Economía y actividad productiva"
                   loading="lazy">
+
               {% endif %}
 
             </a>
@@ -487,13 +509,17 @@ permalink: /economia/
               </h3>
 
               {% if post.subtitle %}
+
                 <p class="news-card-description">
                   {{ post.subtitle }}
                 </p>
+
               {% elsif post.excerpt %}
+
                 <p class="news-card-description">
                   {{ post.excerpt | strip_html | truncate: 150 }}
                 </p>
+
               {% endif %}
 
               <a class="news-card-link" href="{{ post.url | relative_url }}">
