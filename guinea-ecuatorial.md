@@ -7,6 +7,9 @@ permalink: /guinea-ecuatorial/
 
 <div class="news-container">
 
+  {% assign noticias_nacionales = site.posts | where: "section", "guinea-ecuatorial" %}
+  {% assign noticia_principal = noticias_nacionales | where: "featured", true | first %}
+
   <!-- 01. CABECERA EDITORIAL -->
 
   <section class="news-section">
@@ -26,19 +29,18 @@ permalink: /guinea-ecuatorial/
       <h2>Noticia principal</h2>
     </div>
 
-    {% assign noticias_nacionales = site.posts | where: "section", "guinea-ecuatorial" %}
-    {% assign noticia_principal = noticias_nacionales | where: "featured", true | first %}
-
     {% if noticia_principal %}
 
       <article class="news-feature">
 
-        {% if noticia_principal.image %}
-          <a class="news-feature-image-link" href="{{ noticia_principal.url | relative_url }}">
+        {% if noticia_principal.image != blank %}
+          <a class="news-feature-image-link"
+             href="{{ noticia_principal.url | relative_url }}">
             <img
               class="news-feature-image"
               src="{{ noticia_principal.image | relative_url }}"
-              alt="{{ noticia_principal.image_alt | default: noticia_principal.title }}">
+              alt="{{ noticia_principal.image_alt | default: noticia_principal.title }}"
+              loading="eager">
           </a>
         {% endif %}
 
@@ -62,19 +64,20 @@ permalink: /guinea-ecuatorial/
             {{ noticia_principal.subtitle | default: noticia_principal.excerpt | strip_html | truncate: 260 }}
           </p>
 
-          {% if noticia_principal.image_caption %}
+          {% if noticia_principal.image_caption != blank %}
             <p class="news-card-description">
               {{ noticia_principal.image_caption }}
             </p>
           {% endif %}
 
-          {% if noticia_principal.image_credit %}
+          {% if noticia_principal.image_credit != blank %}
             <p class="news-card-description">
               Imagen: {{ noticia_principal.image_credit }}
             </p>
           {% endif %}
 
-          <a class="news-card-link" href="{{ noticia_principal.url | relative_url }}">
+          <a class="news-card-link"
+             href="{{ noticia_principal.url | relative_url }}">
             Leer noticia completa
           </a>
 
@@ -110,12 +113,13 @@ permalink: /guinea-ecuatorial/
 
           <article class="news-card">
 
-            {% if post.image %}
+            {% if post.image != blank %}
               <a class="news-card-image-link" href="{{ post.url | relative_url }}">
                 <img
                   class="news-card-image"
                   src="{{ post.image | relative_url }}"
-                  alt="{{ post.image_alt | default: post.title }}">
+                  alt="{{ post.image_alt | default: post.title }}"
+                  loading="lazy">
               </a>
             {% endif %}
 
@@ -178,7 +182,8 @@ permalink: /guinea-ecuatorial/
         <img
           class="news-feature-image"
           src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-          alt="Administración pública e instituciones de Guinea Ecuatorial">
+          alt="Administración pública e instituciones de Guinea Ecuatorial"
+          loading="lazy">
       </a>
 
       <div class="news-feature-content">
@@ -208,7 +213,8 @@ permalink: /guinea-ecuatorial/
         <img
           class="news-feature-image"
           src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
-          alt="Economía y desarrollo de Guinea Ecuatorial">
+          alt="Economía y desarrollo de Guinea Ecuatorial"
+          loading="lazy">
       </a>
 
       <div class="news-feature-content">
@@ -238,7 +244,8 @@ permalink: /guinea-ecuatorial/
         <img
           class="news-feature-image"
           src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
-          alt="Política e instituciones de Guinea Ecuatorial">
+          alt="Política e instituciones de Guinea Ecuatorial"
+          loading="lazy">
       </a>
 
       <div class="news-feature-content">
@@ -268,7 +275,8 @@ permalink: /guinea-ecuatorial/
         <img
           class="news-feature-image"
           src="{{ '/assets/img/SOCIEDAD%2C%20JUVENTUD%20Y%20POBLACI%C3%93N.png' | relative_url }}"
-          alt="Sociedad, juventud y cultura de Guinea Ecuatorial">
+          alt="Sociedad, juventud y cultura de Guinea Ecuatorial"
+          loading="lazy">
       </a>
 
       <div class="news-feature-content">
@@ -298,7 +306,8 @@ permalink: /guinea-ecuatorial/
         <img
           class="news-feature-image"
           src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
-          alt="Territorio, infraestructuras y desarrollo de Guinea Ecuatorial">
+          alt="Territorio, infraestructuras y desarrollo de Guinea Ecuatorial"
+          loading="lazy">
       </a>
 
       <div class="news-feature-content">
@@ -341,12 +350,13 @@ permalink: /guinea-ecuatorial/
 
           <article class="news-card">
 
-            {% if post.image %}
+            {% if post.image != blank %}
               <a class="news-card-image-link" href="{{ post.url | relative_url }}">
                 <img
                   class="news-card-image"
                   src="{{ post.image | relative_url }}"
-                  alt="{{ post.image_alt | default: post.title }}">
+                  alt="{{ post.image_alt | default: post.title }}"
+                  loading="lazy">
               </a>
             {% endif %}
 
