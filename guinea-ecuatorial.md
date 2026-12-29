@@ -23,7 +23,7 @@ permalink: /guinea-ecuatorial/
 
   <!-- 02. NOTICIA PRINCIPAL DESTACADA -->
 
-  <section class="news-section">
+  <section class="news-section" id="noticia-principal">
 
     <div class="news-section-heading">
       <h2>Noticia principal</h2>
@@ -34,16 +34,14 @@ permalink: /guinea-ecuatorial/
       <article class="news-feature">
 
         <a class="news-feature-image-link"
-           href="{{ noticia_principal.url | relative_url }}"
-           style="display:block; width:100%; overflow:hidden;">
+           href="{{ noticia_principal.url | relative_url }}">
 
           <img
             class="news-feature-image"
             src="{{ '/assets/img/juventud-y-futuro.png' | relative_url }}"
             alt="Jóvenes de Guinea Ecuatorial, educación, formación y oportunidades de desarrollo"
             loading="eager"
-            fetchpriority="high"
-            style="display:block; width:100%; height:auto; min-height:280px; aspect-ratio:16/10; object-fit:cover;">
+            fetchpriority="high">
 
         </a>
 
