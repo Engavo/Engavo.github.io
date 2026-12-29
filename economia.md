@@ -5,37 +5,106 @@ subtitle: Actividad económica, comercio, inversiones, empresas, finanzas y dive
 permalink: /economia/
 ---
 
+{% assign economia_posts = site.posts | where: "section", "economia" | sort: "date" | reverse %}
+{% assign economia_destacada = economia_posts | where: "featured", true | first %}
+{% if economia_destacada == nil %}
+  {% assign economia_destacada = economia_posts | first %}
+{% endif %}
+{% assign economia_posts_restantes = economia_posts | where_exp: "post", "post.url != economia_destacada.url" %}
+
 <div class="news-container">
 
-  <!-- 01. APERTURA EDITORIAL -->
+  <!-- 01. PORTADA ECONÓMICA Y PUBLICACIÓN DESTACADA -->
 
   <section class="news-section">
 
-    <div class="news-feature">
-
-      <div class="news-feature-image-link">
-        <img
-          class="news-feature-image"
-          src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-          alt="Actividad económica, comercio y desarrollo productivo"
-          loading="eager">
-      </div>
-
-      <div class="news-feature-content">
-
-        <div class="news-feature-label">ECONOMÍA · EMPRESAS · DESARROLLO</div>
-
-        <h2 class="news-feature-title">
-          Economía, producción y transformación: las bases del desarrollo.
-        </h2>
-
-        <p class="news-feature-description">
-          Información, análisis e investigación sobre la actividad económica de Guinea Ecuatorial, África y el mundo. Una mirada a los mercados, el comercio, las inversiones, las empresas, las finanzas y los procesos de diversificación productiva.
-        </p>
-
-      </div>
-
+    <div class="news-section-heading">
+      <h2>Actualidad económica</h2>
     </div>
+
+    {% if economia_destacada %}
+
+      <article class="news-feature">
+
+        <a class="news-feature-image-link" href="{{ economia_destacada.url | relative_url }}">
+
+          {% if economia_destacada.image and economia_destacada.image != "" %}
+            <img
+              class="news-feature-image"
+              src="{{ economia_destacada.image | relative_url }}"
+              alt="{{ economia_destacada.image_alt | default: economia_destacada.title }}"
+              loading="eager">
+          {% else %}
+            <img
+              class="news-feature-image"
+              src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
+              alt="Economía, comercio y actividad productiva"
+              loading="eager">
+          {% endif %}
+
+        </a>
+
+        <div class="news-feature-content">
+
+          <div class="news-feature-label">ECONOMÍA · DIVERSIFICACIÓN PRODUCTIVA</div>
+
+          <div class="news-feature-date">
+            {{ economia_destacada.date | date: "%d/%m/%Y" }}
+          </div>
+
+          <h1 class="news-feature-title">
+            <a href="{{ economia_destacada.url | relative_url }}">
+              {{ economia_destacada.title }}
+            </a>
+          </h1>
+
+          {% if economia_destacada.subtitle %}
+            <p class="news-feature-description">
+              {{ economia_destacada.subtitle }}
+            </p>
+          {% elsif economia_destacada.excerpt %}
+            <p class="news-feature-description">
+              {{ economia_destacada.excerpt | strip_html | truncate: 250 }}
+            </p>
+          {% endif %}
+
+          <a class="news-feature-button" href="{{ economia_destacada.url | relative_url }}">
+            LEER ARTÍCULO COMPLETO →
+          </a>
+
+        </div>
+
+      </article>
+
+    {% else %}
+
+      <article class="news-feature">
+
+        <div class="news-feature-image-link">
+          <img
+            class="news-feature-image"
+            src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
+            alt="Economía, comercio y actividad productiva"
+            loading="eager">
+        </div>
+
+        <div class="news-feature-content">
+
+          <div class="news-feature-label">ECONOMÍA · EMPRESAS · DESARROLLO</div>
+
+          <h2 class="news-feature-title">
+            Economía, producción y transformación: las bases del desarrollo.
+          </h2>
+
+          <p class="news-feature-description">
+            Información, análisis e investigación sobre la actividad económica de Guinea Ecuatorial, África y el mundo. Una mirada a los mercados, el comercio, las inversiones, las empresas, las finanzas y los procesos de diversificación productiva.
+          </p>
+
+        </div>
+
+      </article>
+
+    {% endif %}
 
   </section>
 
@@ -63,106 +132,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 03. PUBLICACIÓN ECONÓMICA DESTACADA -->
-
-  {% assign economia_posts = site.posts | where: "section", "economia" | sort: "date" | reverse %}
-
-  <section class="news-section">
-
-    <div class="news-section-heading">
-      <h2>Actualidad económica</h2>
-    </div>
-
-    {% assign economia_destacada = economia_posts | first %}
-
-    {% if economia_destacada %}
-
-      <article class="news-feature">
-
-        <a class="news-feature-image-link" href="{{ economia_destacada.url | relative_url }}">
-
-          {% if economia_destacada.image and economia_destacada.image != "" %}
-            <img
-              class="news-feature-image"
-              src="{{ economia_destacada.image | relative_url }}"
-              alt="{{ economia_destacada.image_alt | default: economia_destacada.title }}"
-              loading="lazy">
-          {% else %}
-            <img
-              class="news-feature-image"
-              src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-              alt="Actividad económica y desarrollo productivo"
-              loading="lazy">
-          {% endif %}
-
-        </a>
-
-        <div class="news-feature-content">
-
-          <div class="news-feature-label">PUBLICACIÓN DESTACADA</div>
-
-          <div class="news-feature-date">
-            {{ economia_destacada.date | date: "%d/%m/%Y" }}
-          </div>
-
-          <h2 class="news-feature-title">
-            <a href="{{ economia_destacada.url | relative_url }}">
-              {{ economia_destacada.title }}
-            </a>
-          </h2>
-
-          {% if economia_destacada.subtitle %}
-            <p class="news-feature-description">
-              {{ economia_destacada.subtitle }}
-            </p>
-          {% elsif economia_destacada.excerpt %}
-            <p class="news-feature-description">
-              {{ economia_destacada.excerpt | strip_html | truncate: 220 }}
-            </p>
-          {% endif %}
-
-          <a class="news-feature-button" href="{{ economia_destacada.url | relative_url }}">
-            LEER PUBLICACIÓN →
-          </a>
-
-        </div>
-
-      </article>
-
-    {% else %}
-
-      <article class="news-feature">
-
-        <div class="news-feature-image-link">
-          <img
-            class="news-feature-image"
-            src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-            alt="Economía, comercio y actividad productiva"
-            loading="lazy">
-        </div>
-
-        <div class="news-feature-content">
-
-          <div class="news-feature-label">ESPACIO EDITORIAL</div>
-
-          <h2 class="news-feature-title">
-            Economía, mercados y oportunidades de desarrollo.
-          </h2>
-
-          <p class="news-feature-description">
-            En este espacio se publicarán los principales acontecimientos, investigaciones y análisis relacionados con la economía nacional, africana e internacional.
-          </p>
-
-        </div>
-
-      </article>
-
-    {% endif %}
-
-  </section>
-
-
-  <!-- 04. SECCIONES PRINCIPALES DE ECONOMÍA -->
+  <!-- 03. SECCIONES PRINCIPALES DE ECONOMÍA -->
 
   <section class="news-section" id="secciones-principales-economia">
 
@@ -329,7 +299,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 05. ÁMBITOS DE COBERTURA -->
+  <!-- 04. ÁMBITOS DE COBERTURA -->
 
   <section class="news-section" id="ambitos-economia">
 
@@ -444,7 +414,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 06. ANÁLISIS E INVESTIGACIÓN ECONÓMICA -->
+  <!-- 05. ANÁLISIS E INVESTIGACIÓN ECONÓMICA -->
 
   <section class="news-section" id="analisis-economico">
 
@@ -467,7 +437,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 07. ÚLTIMAS PUBLICACIONES -->
+  <!-- 06. ÚLTIMAS PUBLICACIONES -->
 
   <section class="news-section" id="publicaciones-economia">
 
@@ -475,7 +445,7 @@ permalink: /economia/
       <h2>Últimas publicaciones de Economía</h2>
     </div>
 
-    {% assign economia_recientes = economia_posts | slice: 0, 6 %}
+    {% assign economia_recientes = economia_posts_restantes | slice: 0, 6 %}
 
     {% if economia_recientes.size > 0 %}
 
@@ -541,7 +511,7 @@ permalink: /economia/
     {% else %}
 
       <p>
-        Las publicaciones económicas aparecerán aquí a medida que se incorporen noticias, investigaciones y análisis clasificados en esta sección.
+        Todavía no hay otras publicaciones económicas. Los nuevos artículos aparecerán aquí a medida que se incorporen noticias, investigaciones y análisis clasificados en esta sección.
       </p>
 
     {% endif %}
@@ -549,7 +519,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 08. MULTIMEDIA -->
+  <!-- 07. MULTIMEDIA -->
 
   <section class="news-section" id="multimedia-economia">
 
@@ -568,7 +538,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 09. PERSPECTIVA ECONÓMICA -->
+  <!-- 08. PERSPECTIVA ECONÓMICA -->
 
   <section class="news-section" id="perspectiva-economica">
 
@@ -595,7 +565,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 10. ARCHIVO ECONÓMICO -->
+  <!-- 09. ARCHIVO ECONÓMICO -->
 
   <section class="news-section" id="archivo-economia">
 
@@ -614,7 +584,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 11. IDENTIDAD EDITORIAL -->
+  <!-- 10. IDENTIDAD EDITORIAL -->
 
   <section class="news-section">
 
@@ -633,7 +603,7 @@ permalink: /economia/
   </section>
 
 
-  <!-- 12. CIERRE EDITORIAL -->
+  <!-- 11. CIERRE EDITORIAL -->
 
   <div class="news-divider"></div>
 
