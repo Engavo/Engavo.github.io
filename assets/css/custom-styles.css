@@ -11,19 +11,23 @@
   --news-navy-light: #183A52;
   --news-gold: #A47B32;
   --news-gold-light: #D2AD65;
+
   --news-white: #FFFFFF;
   --news-paper: #F7F8FA;
   --news-light: #EEF1F4;
   --news-border: #DCE2E8;
   --news-text: #263238;
   --news-muted: #667580;
+
   --news-width: 1200px;
   --news-reading-width: 780px;
+
   --news-space-xs: 8px;
   --news-space-sm: 16px;
   --news-space-md: 24px;
   --news-space-lg: 40px;
   --news-space-xl: 64px;
+
   --news-shadow: 0 5px 20px rgba(16, 42, 67, 0.08);
 }
 
@@ -48,16 +52,8 @@ a {
   transition: color 0.2s ease;
 }
 
-a,
-a:visited {
-  color: #174F78;
-  text-decoration: none;
-}
-
-a:hover,
-a:focus {
+a:hover {
   color: var(--news-gold);
-  text-decoration: underline;
 }
 
 /* 3. CONTENEDORES EDITORIALES */
@@ -99,7 +95,7 @@ a:focus {
   background: var(--news-gold);
 }
 
-/* 4. NOTICIA PRINCIPAL: ESTILO GENERAL */
+/* 4. NOTICIA PRINCIPAL */
 
 .news-feature {
   display: grid;
@@ -278,6 +274,8 @@ a:focus {
   font-size: 0.8rem;
 }
 
+/* 6. ENLACES DE ACCESO A LAS SECCIONES */
+
 .news-card-link {
   display: inline-block;
   align-self: flex-start;
@@ -294,11 +292,11 @@ a:focus {
 
 .news-card-link:hover,
 .news-card-link:focus {
-  color: var(--news-gold);
+  color: #A47B32;
   text-decoration: underline;
 }
 
-/* 6. CUADRÍCULAS EDITORIALES */
+/* 7. CUADRÍCULAS EDITORIALES */
 
 .news-grid {
   display: grid;
@@ -312,7 +310,7 @@ a:focus {
   gap: 24px;
 }
 
-/* 7. ARTÍCULOS Y LECTURA */
+/* 8. ARTÍCULOS Y LECTURA */
 
 .news-article {
   width: min(100% - 40px, var(--news-reading-width));
@@ -373,7 +371,7 @@ a:focus {
   color: var(--news-navy);
 }
 
-/* 8. FOTOGRAFÍA Y CRÉDITOS */
+/* 9. FOTOGRAFÍA Y CRÉDITOS */
 
 .news-image {
   margin: 28px 0;
@@ -392,7 +390,7 @@ a:focus {
   line-height: 1.5;
 }
 
-/* 9. SEPARADORES */
+/* 10. SEPARADORES */
 
 .news-divider {
   height: 1px;
@@ -401,7 +399,80 @@ a:focus {
   background: var(--news-border);
 }
 
-/* 10. JERARQUÍA TIPOGRÁFICA */
+/* 11. RESPONSIVE: TABLETAS */
+
+@media (max-width: 900px) {
+  .news-feature {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 12. RESPONSIVE: MÓVILES */
+
+@media (max-width: 600px) {
+  .news-container {
+    width: min(100% - 28px, var(--news-width));
+  }
+
+  .news-section {
+    margin-top: 42px;
+    margin-bottom: 42px;
+  }
+
+  .news-section-heading h2 {
+    font-size: 1.25rem;
+  }
+
+  .news-feature {
+    margin-top: 22px;
+    gap: 18px;
+  }
+
+  .news-feature-title {
+    font-size: 1.75rem;
+  }
+
+  .news-grid,
+  .news-grid-two {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .news-card-content {
+    padding: 16px;
+  }
+
+  .news-article {
+    width: min(100% - 30px, var(--news-reading-width));
+  }
+
+  .news-article-title {
+    font-size: 2rem;
+  }
+
+  .news-article-body {
+    font-size: 1rem;
+  }
+}
+
+/* 13. IDENTIDAD DE ENLACES Y JERARQUÍA TIPOGRÁFICA */
+
+a,
+a:visited {
+  color: #174F78;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #A47B32;
+  text-decoration: underline;
+}
 
 body,
 p,
@@ -410,7 +481,7 @@ blockquote,
 .news-feature-description,
 .news-card-description,
 .news-article-body {
-  color: var(--news-text);
+  color: #263238;
 }
 
 h1,
@@ -419,7 +490,7 @@ h3,
 h4,
 h5,
 h6 {
-  color: var(--news-navy);
+  color: #102A43;
 }
 
 h1 a,
@@ -442,18 +513,18 @@ h5 a:hover,
 h6 a:hover,
 .news-feature-title a:hover,
 .news-card-title a:hover {
-  color: var(--news-gold);
+  color: #A47B32;
   text-decoration: underline;
 }
 
 .news-feature-button,
 .news-feature-button:visited {
-  color: var(--news-white);
+  color: #FFFFFF;
 }
 
 .news-feature-button:hover,
 .news-feature-button:focus {
-  color: var(--news-white);
+  color: #FFFFFF;
   text-decoration: none;
 }
 
@@ -462,7 +533,9 @@ blockquote a {
   font-weight: 700;
 }
 
-/* 11. BANDERA NACIONAL EN LA CABECERA */
+/* ==========================================================
+   14. BANDERA NACIONAL EN LA CABECERA EDITORIAL
+   ========================================================== */
 
 .header-section .news-national-flag-link {
   display: block !important;
@@ -485,7 +558,7 @@ blockquote a {
   object-fit: contain !important;
   margin: 0 auto !important;
   padding: 0 !important;
-  border: 1px solid var(--news-border);
+  border: 1px solid #DCE2E8;
   box-shadow: 0 3px 12px rgba(16, 42, 67, 0.12);
 }
 
@@ -493,7 +566,23 @@ blockquote a {
   opacity: 0.92;
 }
 
-/* 12. SECCIONES PRINCIPALES DE ÁFRICA */
+@media (max-width: 600px) {
+  .header-section .news-national-flag-link {
+    width: 64px !important;
+    max-width: 64px !important;
+  }
+
+  .header-section img.news-national-flag {
+    width: 64px !important;
+    max-width: 64px !important;
+    max-height: 44px !important;
+  }
+}
+
+/* ==========================================================
+   15. SECCIONES PRINCIPALES DE ÁFRICA
+   PRESENTACIÓN VERTICAL Y TARJETAS HORIZONTALES
+   ========================================================== */
 
 #secciones-principales-africa .news-sections-vertical {
   display: grid;
@@ -553,508 +642,168 @@ blockquote a {
   font-weight: 700;
 }
 
-/* ==========================================================
-   13. NOTICIA PRINCIPAL DE GUINEA ECUATORIAL
-   IDENTIFICADOR EXCLUSIVO: #noticia-principal
-   FOTOGRAFÍA GRANDE, CENTRADA Y ENCIMA DEL TITULAR
-   ========================================================== */
+/* 16. PRESENTACIÓN DE SECCIONES PRINCIPALES EN MÓVILES */
 
-#noticia-principal {
-  width: 100%;
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-#noticia-principal > .news-feature {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  width: 100% !important;
-  max-width: 1100px !important;
-  margin: 32px auto 56px !important;
-  padding: 0 0 36px !important;
-  gap: 0 !important;
-  border-bottom: 1px solid var(--news-border);
-}
-
-/* Marco de la fotografía */
-
-#noticia-principal .news-feature-image-link {
-  display: block !important;
-  flex: 0 0 auto !important;
-  width: 100% !important;
-  max-width: 1100px !important;
-  height: auto !important;
-  min-height: 0 !important;
-  margin: 0 auto 28px !important;
-  padding: 0 !important;
-  overflow: hidden !important;
-  background: var(--news-light);
-  line-height: 0 !important;
-}
-
-/* Fotografía principal */
-
-#noticia-principal .news-feature-image {
-  display: block !important;
-  width: 100% !important;
-  max-width: 1100px !important;
-  height: auto !important;
-  min-height: 0 !important;
-  max-height: 620px !important;
-  aspect-ratio: 16 / 9 !important;
-  object-fit: cover !important;
-  object-position: center center !important;
-  margin: 0 auto !important;
-  padding: 0 !important;
-}
-
-/* Texto debajo de la fotografía */
-
-#noticia-principal .news-feature-content {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  width: 100% !important;
-  max-width: 900px !important;
-  margin: 0 auto !important;
-  padding: 0 12px !important;
-  min-width: 0 !important;
-}
-
-/* Etiqueta editorial */
-
-#noticia-principal .news-card-type {
-  margin-bottom: 10px;
-}
-
-/* Titular principal */
-
-#noticia-principal .news-feature-title {
-  width: 100%;
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.15;
-  margin: 12px 0 18px;
-}
-
-/* Fecha */
-
-#noticia-principal .news-card-date {
-  color: var(--news-muted);
-  font-size: 0.86rem;
-}
-
-/* Descripción */
-
-#noticia-principal .news-feature-description {
-  width: 100%;
-  max-width: 850px;
-  font-size: 1.08rem;
-  line-height: 1.75;
-}
-
-/* Créditos y pie de imagen */
-
-#noticia-principal .news-card-description {
-  color: var(--news-muted);
-  font-size: 0.84rem;
-}
-
-/* ==========================================================
-   14. ÁMBITOS TEMÁTICOS NACIONALES
-   CONSERVAN SU DISEÑO INDEPENDIENTE
-   ========================================================== */
-
-#ambitos-tematicos > .news-feature {
-  display: grid;
-  grid-template-columns: minmax(0, 42%) minmax(0, 58%);
-  align-items: stretch;
-  gap: 0;
-  margin: 30px 0;
-  padding-bottom: 30px;
-  border-bottom: 1px solid var(--news-border);
-}
-
-#ambitos-tematicos > .news-feature .news-feature-image-link {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 240px;
-  overflow: hidden;
-}
-
-#ambitos-tematicos > .news-feature .news-feature-image {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 240px;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-}
-
-#ambitos-tematicos > .news-feature .news-feature-content {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 28px;
-}
-
-#ambitos-tematicos > .news-feature .news-feature-title {
-  font-size: 1.65rem;
-  margin: 8px 0 12px;
-}
-
-#ambitos-tematicos > .news-feature .news-feature-description {
-  line-height: 1.75;
-}
-
-/* ==========================================================
-   15. RESPONSIVE: TABLETAS
-   ========================================================== */
-
-@media (max-width: 900px) {
-
-  .news-feature {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
-
-  .news-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
+@media (max-width: 700px) {
   #secciones-principales-africa .news-section-horizontal {
     grid-template-columns: 1fr;
   }
 
-  #secciones-principales-africa .news-section-horizontal
-  .news-card-image-link {
+  #secciones-principales-africa .news-section-horizontal .news-card-image-link {
     min-height: 0;
     height: auto;
   }
 
-  #secciones-principales-africa .news-section-horizontal
-  .news-card-image {
-    min-height: 0;
-    height: auto;
-    aspect-ratio: 16 / 9;
-  }
-
-  #ambitos-tematicos > .news-feature {
-    grid-template-columns: 1fr;
-  }
-
-  #ambitos-tematicos > .news-feature
-  .news-feature-image-link {
-    height: auto;
-    min-height: 0;
-  }
-
-  #ambitos-tematicos > .news-feature
-  .news-feature-image {
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 16 / 9;
-  }
-
-  #ambitos-tematicos > .news-feature
-  .news-feature-content {
-    padding: 22px 8px;
-  }
-}
-
-/* ==========================================================
-   16. RESPONSIVE: MÓVILES
-   ========================================================== */
-
-@media (max-width: 600px) {
-
-  .news-container {
-    width: min(100% - 28px, var(--news-width));
-  }
-
-  .news-section {
-    margin-top: 42px;
-    margin-bottom: 42px;
-  }
-
-  .news-section-heading h2 {
-    font-size: 1.25rem;
-  }
-
-  .news-grid,
-  .news-grid-two {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .news-card-content {
-    padding: 16px;
-  }
-
-  .news-article {
-    width: min(100% - 30px, var(--news-reading-width));
-  }
-
-  .news-article-title {
-    font-size: 2rem;
-  }
-
-  .news-article-body {
-    font-size: 1rem;
-  }
-
-  .news-feature-title {
-    font-size: 1.75rem;
-  }
-
-  .header-section .news-national-flag-link {
-    width: 64px !important;
-    max-width: 64px !important;
-  }
-
-  .header-section img.news-national-flag {
-    width: 64px !important;
-    max-width: 64px !important;
-    max-height: 44px !important;
-  }
-
-  /* NOTICIA PRINCIPAL */
-
-  #noticia-principal > .news-feature {
-    width: 100% !important;
-    margin: 22px auto 40px !important;
-    padding-bottom: 26px !important;
-    gap: 0 !important;
-  }
-
-  #noticia-principal .news-feature-image-link {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin-bottom: 20px !important;
-  }
-
-  #noticia-principal .news-feature-image {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    max-height: none !important;
-    aspect-ratio: 16 / 9 !important;
-  }
-
-  #noticia-principal .news-feature-content {
-    padding: 0 4px !important;
-  }
-
-  #noticia-principal .news-feature-title {
-    font-size: 1.85rem;
-  }
-
-  /* ÁMBITOS TEMÁTICOS */
-
-  #ambitos-tematicos > .news-feature {
-    grid-template-columns: 1fr;
-    margin: 24px 0;
-  }
-
-  #ambitos-tematicos > .news-feature
-  .news-feature-image-link {
-    min-height: 0;
-    height: auto;
-  }
-
-  #ambitos-tematicos > .news-feature
-  .news-feature-image {
+  #secciones-principales-africa .news-section-horizontal .news-card-image {
     min-height: 0;
     height: auto;
     aspect-ratio: 16 / 9;
   }
 
-  #ambitos-tematicos > .news-feature
-  .news-feature-content {
-    padding: 20px 4px;
-  }
-
-  #ambitos-tematicos > .news-feature
-  .news-feature-title {
-    font-size: 1.5rem;
-  }
-
-  #secciones-principales-africa .news-section-horizontal
-  .news-card-content {
+  #secciones-principales-africa .news-section-horizontal .news-card-content {
     padding: 20px;
   }
 }
 
 /* ==========================================================
-   PORTADA PRINCIPAL
+   17. PORTADA EDITORIAL DE ANÁLISIS
    NOTICIAS DE GUINEA ECUATORIAL™
    ========================================================== */
 
-/* Apertura editorial */
-
-#apertura-editorial .news-home-intro {
+.analysis-main-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   width: 100%;
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px 0 10px;
+  max-width: 1100px;
+  margin: 32px auto 56px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--news-border);
 }
 
-#apertura-editorial .news-home-intro h2 {
-  margin: 12px 0 18px;
+.analysis-main-feature > a {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--news-light);
+  line-height: 0;
+}
+
+.analysis-main-feature-image {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  max-height: 620px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  transition: transform .35s ease;
+}
+
+.analysis-main-feature > a:hover .analysis-main-feature-image {
+  transform: scale(1.015);
+}
+
+.analysis-main-feature-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  margin: 28px auto 0;
+  padding: 0 12px;
+  text-align: center;
+}
+
+.analysis-main-feature-kicker {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--news-gold);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.analysis-main-feature-title {
+  width: 100%;
+  margin: 8px 0 18px;
   color: var(--news-navy);
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 850;
   line-height: 1.15;
-  letter-spacing: -0.035em;
+  letter-spacing: -.035em;
 }
 
-#apertura-editorial .news-home-intro > p:not(.news-feature-caption) {
-  max-width: 850px;
-  font-size: 1.1rem;
-  line-height: 1.8;
-}
-
-/* Sección de portada */
-
-#portada-principal {
-  width: 100%;
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Artículo principal: fotografía encima del texto */
-
-#portada-principal > .news-feature {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  width: 100% !important;
-  max-width: 1100px !important;
-  margin: 32px auto 56px !important;
-  padding: 0 0 36px !important;
-  gap: 0 !important;
-  border-bottom: 1px solid var(--news-border);
-}
-
-/* Fotografía principal */
-
-#portada-principal .news-feature-image-link {
-  display: block !important;
-  flex: 0 0 auto !important;
-  width: 100% !important;
-  max-width: 1100px !important;
-  height: auto !important;
-  min-height: 0 !important;
-  margin: 0 auto 28px !important;
-  padding: 0 !important;
-  overflow: hidden !important;
-  background: var(--news-light);
-  line-height: 0 !important;
-}
-
-#portada-principal .news-feature-image {
-  display: block !important;
-  width: 100% !important;
-  max-width: 1100px !important;
-  height: auto !important;
-  min-height: 0 !important;
-  max-height: 620px !important;
-  aspect-ratio: 16 / 9 !important;
-  object-fit: cover !important;
-  object-position: center center !important;
-  margin: 0 auto !important;
-  padding: 0 !important;
-  transition: transform 0.35s ease;
-}
-
-#portada-principal .news-feature-image-link:hover
-.news-feature-image {
-  transform: scale(1.015);
-}
-
-/* Contenido debajo de la fotografía */
-
-#portada-principal .news-feature-content {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  width: 100% !important;
-  max-width: 900px !important;
-  margin: 0 auto !important;
-  padding: 0 12px !important;
-  min-width: 0 !important;
-}
-
-/* Titular */
-
-#portada-principal .news-feature-title {
-  width: 100%;
-  margin: 12px 0 18px;
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.15;
-}
-
-/* Descripción */
-
-#portada-principal .news-feature-description {
+.analysis-main-feature-subtitle {
   width: 100%;
   max-width: 850px;
+  margin: 0 auto;
+  color: var(--news-text);
   font-size: 1.08rem;
   line-height: 1.75;
 }
 
-/* Pie y crédito de imagen */
-
-#portada-principal .news-feature-caption {
-  color: var(--news-muted);
-  font-size: 0.84rem;
-  line-height: 1.5;
+.analysis-main-feature-link,
+.analysis-main-feature-link:visited {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--news-gold);
+  font-size: .85rem;
+  font-weight: 800;
+  text-decoration: none;
 }
 
-/* Móvil */
+.analysis-main-feature-link:hover {
+  color: var(--news-navy);
+  text-decoration: underline;
+}
+
+/* RESPONSIVE: TABLETAS Y MÓVILES */
+
+@media (max-width: 900px) {
+  .analysis-main-feature {
+    margin: 24px auto 42px;
+  }
+
+  .analysis-main-feature-image {
+    aspect-ratio: 16 / 9;
+  }
+}
 
 @media (max-width: 600px) {
-
-  #apertura-editorial .news-home-intro {
-    padding-top: 10px;
+  .analysis-main-feature {
+    margin: 22px auto 40px;
+    padding-bottom: 26px;
   }
 
-  #apertura-editorial .news-home-intro h2 {
+  .analysis-main-feature-image {
+    aspect-ratio: 4 / 3;
+    max-height: none;
+  }
+
+  .analysis-main-feature-content {
+    align-items: flex-start;
+    margin-top: 20px;
+    padding: 0 4px;
+    text-align: left;
+  }
+
+  .analysis-main-feature-title {
     font-size: 1.85rem;
   }
 
-  #portada-principal > .news-feature {
-    width: 100% !important;
-    margin: 22px auto 40px !important;
-    padding-bottom: 26px !important;
-    gap: 0 !important;
-  }
-
-  #portada-principal .news-feature-image-link {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin-bottom: 20px !important;
-  }
-
-  #portada-principal .news-feature-image {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    max-height: none !important;
-    aspect-ratio: 16 / 9 !important;
-  }
-
-  #portada-principal .news-feature-content {
-    padding: 0 4px !important;
-  }
-
-  #portada-principal .news-feature-title {
-    font-size: 1.85rem;
+  .analysis-main-feature-subtitle {
+    margin-left: 0;
+    font-size: 1rem;
   }
 }
+
+/* FIN PORTADA EDITORIAL DE ANÁLISIS */
 
 /* ==========================================================
    FIN DEL SISTEMA DE DISEÑO EDITORIAL
