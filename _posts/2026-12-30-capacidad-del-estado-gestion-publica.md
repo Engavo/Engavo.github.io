@@ -8,8 +8,8 @@ section: "analisis"
 subsection: "gestion-publica"
 content_type: "analisis"
 featured: true
-image: "/assets/img/capacidad-del-estado-gestion-publica-portada.png"
-image_alt: "Instituciones públicas, gestión administrativa y transformación del Estado en Guinea Ecuatorial"
+image: "/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png"
+image_alt: "Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
 ---
 
 <style>
@@ -62,13 +62,13 @@ image_alt: "Instituciones públicas, gestión administrativa y transformación d
 
 <figure class="article-cover">
   <img
-    src="{{ '/assets/img/capacidad-del-estado-gestion-publica-portada.png' | relative_url }}"
-    alt="Instituciones públicas, gestión administrativa y transformación del Estado en Guinea Ecuatorial"
+    src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png' | relative_url }}"
+    alt="Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
     loading="eager"
     fetchpriority="high">
   <figcaption>
     Gestión pública, capacidad institucional y transformación del Estado.
-    <br>Imagen editorial ilustrativa.
+    Imagen editorial ilustrativa.
   </figcaption>
 </figure>
 
