@@ -71,6 +71,10 @@ permalink: /analisis/
   .analysis-main-feature-content {
     text-align: left;
   }
+
+  .analysis-main-feature-subtitle {
+    margin-left: 0;
+  }
 }
 </style>
 
@@ -78,74 +82,42 @@ permalink: /analisis/
 
   <!-- 01. APERTURA EDITORIAL: ARTÍCULO PRINCIPAL -->
 
-  {% assign analisis_posts = site.posts | where: "section", "analisis" | sort: "date" | reverse %}
-
-  {% assign analisis_destacada = site.posts | where: "url", "/2026/12/30/capacidad-del-estado-gestion-publica/" | first %}
-
   <section class="news-section">
 
-    {% if analisis_destacada %}
+    <div class="analysis-main-feature">
 
-      <div class="analysis-main-feature">
+      <a href="{{ '/2026/12/30/capacidad-del-estado-gestion-publica/' | relative_url }}">
+        <img
+          class="analysis-main-feature-image"
+          src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png' | relative_url }}"
+          alt="Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
+          fetchpriority="high"
+          loading="eager">
+      </a>
 
-        <a href="{{ analisis_destacada.url | relative_url }}">
-          <img
-            class="analysis-main-feature-image"
-            src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png' | relative_url }}"
-            alt="Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
-            fetchpriority="high"
-            loading="eager">
+      <div class="analysis-main-feature-content">
+
+        <span class="analysis-main-feature-kicker">
+          ANÁLISIS EDITORIAL · GESTIÓN PÚBLICA
+        </span>
+
+        <h1 class="analysis-main-feature-title">
+          La capacidad del Estado: instituciones eficaces, gestión pública y resultados para la sociedad
+        </h1>
+
+        <p class="analysis-main-feature-subtitle">
+          La transformación institucional exige pasar de una administración centrada en procedimientos a un Estado capaz de planificar, coordinar, ejecutar y evaluar políticas públicas.
+        </p>
+
+        <a
+          class="analysis-main-feature-link"
+          href="{{ '/2026/12/30/capacidad-del-estado-gestion-publica/' | relative_url }}">
+          Leer análisis completo →
         </a>
 
-        <div class="analysis-main-feature-content">
-
-          <span class="analysis-main-feature-kicker">
-            ANÁLISIS EDITORIAL · GESTIÓN PÚBLICA
-          </span>
-
-          <h1 class="analysis-main-feature-title">
-            {{ analisis_destacada.title }}
-          </h1>
-
-          <p class="analysis-main-feature-subtitle">
-            {{ analisis_destacada.subtitle | default: analisis_destacada.excerpt | strip_html | strip }}
-          </p>
-
-          <a
-            class="analysis-main-feature-link"
-            href="{{ analisis_destacada.url | relative_url }}">
-            Leer análisis completo →
-          </a>
-
-        </div>
       </div>
 
-    {% else %}
-
-      <div class="news-feature">
-
-        <div class="news-feature-image-link">
-          <img
-            class="news-feature-image"
-            src="{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}"
-            alt="Análisis, pensamiento estratégico e investigación">
-        </div>
-
-        <div class="news-feature-content">
-          <span class="news-card-type">ANÁLISIS EDITORIAL</span>
-
-          <h2 class="news-feature-title">
-            Comprender los acontecimientos, evaluar los resultados y desarrollar alternativas
-          </h2>
-
-          <p class="news-feature-description">
-            Política, instituciones, economía, gobernanza y transformación social: un espacio para estudiar los procesos nacionales, africanos e internacionales desde una perspectiva analítica y documentada.
-          </p>
-        </div>
-
-      </div>
-
-    {% endif %}
+    </div>
 
   </section>
 
@@ -458,7 +430,9 @@ permalink: /analisis/
       </p>
     </div>
 
-    {% assign publicaciones_restantes = analisis_posts | where_exp: "post", "post.url != '/2026/12/30/capacidad-del-estado-gestion-publica/'" %}
+    {% assign publicaciones_analisis = site.posts | where: "section", "analisis" | sort: "date" | reverse %}
+
+    {% assign publicaciones_restantes = publicaciones_analisis | where_exp: "post", "post.url != '/2026/12/30/capacidad-del-estado-gestion-publica/'" %}
 
     {% if publicaciones_restantes.size > 0 %}
 
