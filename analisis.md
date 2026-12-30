@@ -5,27 +5,150 @@ subtitle: Política, instituciones, gestión pública y evaluación de los proce
 permalink: /analisis/
 ---
 
+<style>
+.analysis-main-feature {
+  width: 100%;
+  margin: 0 auto 2.5rem;
+}
+.analysis-main-feature-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px;
+}
+.analysis-main-feature-content {
+  max-width: 950px;
+  margin: 1.5rem auto 0;
+  text-align: center;
+}
+.analysis-main-feature-kicker {
+  display: block;
+  margin-bottom: .7rem;
+  color: #A47B32;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.analysis-main-feature-title {
+  color: #102A43;
+  line-height: 1.2;
+  margin: 0 0 .8rem;
+}
+.analysis-main-feature-subtitle {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #526579;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+.analysis-main-feature-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #A47B32;
+  font-weight: 700;
+  text-decoration: none;
+}
+.analysis-main-feature-link:hover {
+  text-decoration: underline;
+}
+.analysis-featured-publication {
+  width: 100%;
+  margin: 1.5rem 0 2rem;
+}
+.analysis-featured-publication-image-link {
+  display: block;
+  width: 100%;
+}
+.analysis-featured-publication-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px;
+}
+.analysis-featured-publication-content {
+  max-width: 950px;
+  margin: 1.25rem auto 0;
+  text-align: center;
+}
+.analysis-featured-publication-content .news-card-title {
+  margin: .5rem 0;
+}
+.analysis-featured-publication-content .news-card-description {
+  max-width: 850px;
+  margin: 0 auto .8rem;
+}
+@media (max-width: 700px) {
+  .analysis-main-feature-image,
+  .analysis-featured-publication-image {
+    aspect-ratio: 4 / 3;
+  }
+  .analysis-main-feature-content {
+    text-align: left;
+  }
+  .analysis-featured-publication-content {
+    text-align: left;
+  }
+}
+</style>
+
 <div class="news-container">
 
-  <!-- 01. APERTURA EDITORIAL -->
+  <!-- 01. APERTURA EDITORIAL: PUBLICACIÓN PRINCIPAL -->
+
+  {% assign analisis_posts = site.posts | where: "section", "analisis" | sort: "date" | reverse %}
+  {% assign analisis_destacada = analisis_posts | where: "featured", true | first %}
+  {% unless analisis_destacada %}
+    {% assign analisis_destacada = analisis_posts | first %}
+  {% endunless %}
 
   <section class="news-section">
-    <div class="news-feature">
-      <div class="news-feature-image-link">
-        <img
-          class="news-feature-image"
-          src="{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}"
-          alt="Análisis, pensamiento estratégico e investigación">
-      </div>
+    {% if analisis_destacada %}
+      <div class="analysis-main-feature">
+        <a href="{{ analisis_destacada.url | relative_url }}">
+          <img
+            class="analysis-main-feature-image"
+            src="{{ analisis_destacada.image | relative_url }}"
+            alt="{{ analisis_destacada.image_alt | default: analisis_destacada.title }}"
+            fetchpriority="high">
+        </a>
 
-      <div class="news-feature-content">
-        <span class="news-card-type">ANÁLISIS EDITORIAL</span>
-        <h2 class="news-feature-title">Comprender los acontecimientos, evaluar los resultados y desarrollar alternativas</h2>
-        <p class="news-feature-description">
-          Política, instituciones, economía, gobernanza y transformación social: un espacio para estudiar los procesos nacionales, africanos e internacionales desde una perspectiva analítica y documentada.
-        </p>
+        <div class="analysis-main-feature-content">
+          <span class="analysis-main-feature-kicker">ANÁLISIS EDITORIAL · PUBLICACIÓN DESTACADA</span>
+          <h1 class="analysis-main-feature-title">
+            {{ analisis_destacada.title }}
+          </h1>
+          <p class="analysis-main-feature-subtitle">
+            {{ analisis_destacada.subtitle | default: analisis_destacada.excerpt | strip_html | strip }}
+          </p>
+          <a class="analysis-main-feature-link" href="{{ analisis_destacada.url | relative_url }}">
+            Leer análisis completo →
+          </a>
+        </div>
       </div>
-    </div>
+    {% else %}
+      <div class="news-feature">
+        <div class="news-feature-image-link">
+          <img
+            class="news-feature-image"
+            src="{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}"
+            alt="Análisis, pensamiento estratégico e investigación">
+        </div>
+        <div class="news-feature-content">
+          <span class="news-card-type">ANÁLISIS EDITORIAL</span>
+          <h2 class="news-feature-title">Comprender los acontecimientos, evaluar los resultados y desarrollar alternativas</h2>
+          <p class="news-feature-description">
+            Política, instituciones, economía, gobernanza y transformación social: un espacio para estudiar los procesos nacionales, africanos e internacionales desde una perspectiva analítica y documentada.
+          </p>
+        </div>
+      </div>
+    {% endif %}
   </section>
 
   <!-- 02. PRESENTACIÓN -->
@@ -256,11 +379,49 @@ permalink: /analisis/
       </p>
     </div>
 
-    {% assign analisis_posts = site.posts | where: "section", "analisis" | sort: "date" | reverse %}
-
     {% if analisis_posts.size > 0 %}
+
+      {% if analisis_destacada %}
+        <!-- PUBLICACIÓN DESTACADA -->
+
+        <article class="analysis-featured-publication">
+          {% if analisis_destacada.image %}
+            <a
+              class="analysis-featured-publication-image-link"
+              href="{{ analisis_destacada.url | relative_url }}">
+              <img
+                class="analysis-featured-publication-image"
+                src="{{ analisis_destacada.image | relative_url }}"
+                alt="{{ analisis_destacada.image_alt | default: analisis_destacada.title }}">
+            </a>
+          {% endif %}
+
+          <div class="analysis-featured-publication-content">
+            <span class="news-card-type">PUBLICACIÓN DESTACADA · {{ analisis_destacada.content_type | default: "ANÁLISIS" }}</span>
+
+            <h3 class="news-card-title">
+              <a href="{{ analisis_destacada.url | relative_url }}">
+                {{ analisis_destacada.title }}
+              </a>
+            </h3>
+
+            <p class="news-card-description">
+              {{ analisis_destacada.subtitle | default: analisis_destacada.excerpt | strip_html | truncate: 220 }}
+            </p>
+
+            <a class="news-card-link" href="{{ analisis_destacada.url | relative_url }}">
+              Leer publicación completa →
+            </a>
+          </div>
+        </article>
+      {% endif %}
+
+      <!-- RESTO DE PUBLICACIONES, SIN DUPLICAR LA DESTACADA -->
+
       <div class="news-grid">
-        {% for post in analisis_posts limit: 9 %}
+        {% assign publicaciones_restantes = analisis_posts | where_exp: "post", "post.url != analisis_destacada.url" %}
+
+        {% for post in publicaciones_restantes limit: 9 %}
           <article class="news-card">
 
             {% if post.image %}
@@ -289,6 +450,7 @@ permalink: /analisis/
           </article>
         {% endfor %}
       </div>
+
     {% else %}
       <p>
         Las publicaciones de análisis se incorporarán progresivamente a este espacio conforme se desarrollen y documenten nuevos trabajos editoriales.
