@@ -76,65 +76,38 @@ permalink: /analisis/
   </section>
 
 
-  <!-- 03. OCHO ÁMBITOS PRINCIPALES -->
+  <!-- 03. ÁMBITOS PRINCIPALES DE ANÁLISIS -->
 
   <section class="news-section" id="secciones-principales-analisis">
 
     <div class="news-section-heading">
       <h2>Ámbitos principales de análisis</h2>
       <p>
-        Ocho áreas especializadas para estudiar los procesos políticos, institucionales, económicos, sociales y continentales.
+        Tres áreas especializadas para estudiar la organización del Estado, la gestión pública y la formulación de políticas públicas.
       </p>
     </div>
 
-    <div class="news-sections-vertical">
+    <div class="news-grid">
 
 
-      <!-- 01. POLÍTICA E INSTITUCIONES -->
+      <!-- 01. GESTIÓN PÚBLICA -->
 
-      <article class="news-card news-section-horizontal">
+      <article class="news-card">
 
-        <a class="news-card-image-link" href="{{ '/analisis/politica-instituciones/' | relative_url }}">
+        <a
+          class="news-card-image-link"
+          href="{{ '/analisis/gestion-publica/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
-            alt="Política e instituciones">
+            src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png' | relative_url }}"
+            alt="Capacidad del Estado y gestión pública en Guinea Ecuatorial">
         </a>
 
         <div class="news-card-content">
 
-          <span class="news-card-type">01. POLÍTICA E INSTITUCIONES</span>
-
-          <h3 class="news-card-title">
-            Política e instituciones
-          </h3>
-
-          <p class="news-card-description">
-            Análisis de los sistemas políticos, la organización del Estado, las instituciones, los procesos de representación y las relaciones entre los distintos poderes públicos.
-          </p>
-
-          <a class="news-card-link" href="{{ '/analisis/politica-instituciones/' | relative_url }}">
-            Explorar política e instituciones →
-          </a>
-
-        </div>
-      </article>
-
-
-      <!-- 02. GOBIERNO Y GESTIÓN PÚBLICA -->
-
-      <article class="news-card news-section-horizontal">
-
-        <a class="news-card-image-link" href="{{ '/analisis/gestion-publica/' | relative_url }}">
-          <img
-            class="news-card-image"
-            src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-            alt="Gobierno y gestión pública">
-        </a>
-
-        <div class="news-card-content">
-
-          <span class="news-card-type">02. GOBIERNO Y GESTIÓN PÚBLICA</span>
+          <span class="news-card-type">
+            01. GOBIERNO Y GESTIÓN PÚBLICA
+          </span>
 
           <h3 class="news-card-title">
             Gobierno y gestión pública
@@ -144,63 +117,35 @@ permalink: /analisis/
             Evaluación de las decisiones gubernamentales, la administración pública, la gestión de recursos, la capacidad institucional y los resultados de la acción pública.
           </p>
 
-          <a class="news-card-link" href="{{ '/analisis/gestion-publica/' | relative_url }}">
-            Explorar gestión pública →
-          </a>
-
-          <a class="news-card-link" href="{{ '/analisis/politicas-publicas/' | relative_url }}">
-            Explorar políticas públicas →
+          <a
+            class="news-card-link"
+            href="{{ '/analisis/gestion-publica/' | relative_url }}">
+            Explorar esta sección →
           </a>
 
         </div>
+
       </article>
 
 
-      <!-- 03. ECONOMÍA Y POLÍTICAS ECONÓMICAS -->
+      <!-- 02. GOBERNANZA -->
 
-      <article class="news-card news-section-horizontal">
+      <article class="news-card">
 
-        <a class="news-card-image-link" href="{{ '/analisis/economia-politicas-economicas/' | relative_url }}">
+        <a
+          class="news-card-image-link"
+          href="{{ '/analisis/gobernanza/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
-            alt="Economía y políticas económicas">
+            src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
+            alt="Instituciones, gobernanza y organización del Estado">
         </a>
 
         <div class="news-card-content">
 
-          <span class="news-card-type">03. ECONOMÍA Y DESARROLLO</span>
-
-          <h3 class="news-card-title">
-            Economía y políticas económicas
-          </h3>
-
-          <p class="news-card-description">
-            Estudio de los modelos económicos, las políticas fiscales y monetarias, la inversión, el comercio, la diversificación productiva y las estrategias de desarrollo.
-          </p>
-
-          <a class="news-card-link" href="{{ '/analisis/economia-politicas-economicas/' | relative_url }}">
-            Explorar economía y políticas económicas →
-          </a>
-
-        </div>
-      </article>
-
-
-      <!-- 04. GOBERNANZA Y ORGANIZACIÓN DEL ESTADO -->
-
-      <article class="news-card news-section-horizontal">
-
-        <a class="news-card-image-link" href="{{ '/analisis/gobernanza/' | relative_url }}">
-          <img
-            class="news-card-image"
-            src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-            alt="Gobernanza y organización del Estado">
-        </a>
-
-        <div class="news-card-content">
-
-          <span class="news-card-type">04. GOBERNANZA Y ADMINISTRACIÓN</span>
+          <span class="news-card-type">
+            02. GOBERNANZA
+          </span>
 
           <h3 class="news-card-title">
             Gobernanza y organización del Estado
@@ -210,138 +155,56 @@ permalink: /analisis/
             Análisis de la arquitectura institucional, la capacidad administrativa, la coordinación pública, la transparencia, la responsabilidad y la modernización del Estado.
           </p>
 
-          <a class="news-card-link" href="{{ '/analisis/gobernanza/' | relative_url }}">
-            Explorar gobernanza y administración →
+          <a
+            class="news-card-link"
+            href="{{ '/analisis/gobernanza/' | relative_url }}">
+            Explorar esta sección →
           </a>
 
         </div>
+
       </article>
 
 
-      <!-- 05. RELACIONES INTERNACIONALES Y GEOPOLÍTICA -->
+      <!-- 03. POLÍTICAS PÚBLICAS -->
 
-      <article class="news-card news-section-horizontal">
+      <article class="news-card">
 
-        <a class="news-card-image-link" href="{{ '/analisis/relaciones-internacionales-geopolitica/' | relative_url }}">
+        <a
+          class="news-card-image-link"
+          href="{{ '/analisis/politicas-publicas/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
-            alt="Relaciones internacionales y geopolítica">
+            src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
+            alt="Políticas públicas y estrategias de desarrollo">
         </a>
 
         <div class="news-card-content">
 
-          <span class="news-card-type">05. GEOPOLÍTICA Y RELACIONES INTERNACIONALES</span>
+          <span class="news-card-type">
+            03. POLÍTICAS PÚBLICAS
+          </span>
 
           <h3 class="news-card-title">
-            Relaciones internacionales y geopolítica
+            Políticas públicas y desarrollo
           </h3>
 
           <p class="news-card-description">
-            Estudio de las relaciones entre Estados, la diplomacia, la geopolítica, la cooperación internacional, el comercio exterior y las transformaciones del orden mundial.
+            Estudio del diseño, la planificación, la ejecución y la evaluación de las políticas públicas, así como de sus efectos económicos, sociales e institucionales.
           </p>
 
-          <a class="news-card-link" href="{{ '/analisis/relaciones-internacionales-geopolitica/' | relative_url }}">
-            Explorar relaciones internacionales y geopolítica →
+          <a
+            class="news-card-link"
+            href="{{ '/analisis/politicas-publicas/' | relative_url }}">
+            Explorar esta sección →
           </a>
 
         </div>
-      </article>
 
-
-      <!-- 06. SOCIEDAD Y DESARROLLO HUMANO -->
-
-      <article class="news-card news-section-horizontal">
-
-        <a class="news-card-image-link" href="{{ '/analisis/sociedad-desarrollo-humano/' | relative_url }}">
-          <img
-            class="news-card-image"
-            src="{{ '/assets/img/SOCIEDAD%2C%20JUVENTUD%20Y%20POBLACI%C3%93N.png' | relative_url }}"
-            alt="Sociedad y desarrollo humano">
-        </a>
-
-        <div class="news-card-content">
-
-          <span class="news-card-type">06. SOCIEDAD Y DESARROLLO HUMANO</span>
-
-          <h3 class="news-card-title">
-            Sociedad y desarrollo humano
-          </h3>
-
-          <p class="news-card-description">
-            Análisis de la población, la educación, el empleo, la juventud, la salud, las oportunidades, la cohesión social y las condiciones de vida.
-          </p>
-
-          <a class="news-card-link" href="{{ '/analisis/sociedad-desarrollo-humano/' | relative_url }}">
-            Explorar sociedad y desarrollo humano →
-          </a>
-
-        </div>
-      </article>
-
-
-      <!-- 07. PENSAMIENTO ESTRATÉGICO -->
-
-      <article class="news-card news-section-horizontal">
-
-        <a class="news-card-image-link" href="{{ '/analisis/pensamiento-estrategico-alternativas/' | relative_url }}">
-          <img
-            class="news-card-image"
-            src="{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}"
-            alt="Pensamiento estratégico y alternativas">
-        </a>
-
-        <div class="news-card-content">
-
-          <span class="news-card-type">07. PENSAMIENTO ESTRATÉGICO</span>
-
-          <h3 class="news-card-title">
-            Pensamiento estratégico y alternativas
-          </h3>
-
-          <p class="news-card-description">
-            Diagnóstico estructural, análisis de escenarios, planificación de futuro y formulación de alternativas para responder a los desafíos institucionales, económicos y sociales.
-          </p>
-
-          <a class="news-card-link" href="{{ '/analisis/pensamiento-estrategico-alternativas/' | relative_url }}">
-            Explorar pensamiento estratégico y alternativas →
-          </a>
-
-        </div>
-      </article>
-
-
-      <!-- 08. ÁFRICA Y TRANSFORMACIÓN CONTINENTAL -->
-
-      <article class="news-card news-section-horizontal">
-
-        <a class="news-card-image-link" href="{{ '/analisis/africa-transformacion-continental/' | relative_url }}">
-          <img
-            class="news-card-image"
-            src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
-            alt="África y transformación continental">
-        </a>
-
-        <div class="news-card-content">
-
-          <span class="news-card-type">08. ÁFRICA Y TRANSFORMACIÓN CONTINENTAL</span>
-
-          <h3 class="news-card-title">
-            África y transformación continental
-          </h3>
-
-          <p class="news-card-description">
-            Estudio de la integración africana, la soberanía económica, la transformación productiva, el desarrollo institucional y la posición del continente en el escenario internacional.
-          </p>
-
-          <a class="news-card-link" href="{{ '/analisis/africa-transformacion-continental/' | relative_url }}">
-            Explorar África y transformación continental →
-          </a>
-
-        </div>
       </article>
 
     </div>
+
   </section>
 
 
@@ -350,11 +213,13 @@ permalink: /analisis/
   <section class="news-section">
 
     <div class="news-section-heading">
+
       <h2>Actualidad y publicaciones de análisis</h2>
 
       <p>
         Artículos, estudios y publicaciones relacionados con los procesos políticos, institucionales, económicos y sociales.
       </p>
+
     </div>
 
     {% assign publicaciones_analisis = site.posts | where: "section", "analisis" | sort: "date" | reverse %}
@@ -370,12 +235,18 @@ permalink: /analisis/
           <article class="news-card">
 
             {% if post.image %}
-              <a class="news-card-image-link" href="{{ post.url | relative_url }}">
+
+              <a
+                class="news-card-image-link"
+                href="{{ post.url | relative_url }}">
+
                 <img
                   class="news-card-image"
                   src="{{ post.image | relative_url }}"
                   alt="{{ post.image_alt | default: post.title }}">
+
               </a>
+
             {% endif %}
 
             <div class="news-card-content">
@@ -394,7 +265,9 @@ permalink: /analisis/
                 {{ post.subtitle | default: post.excerpt | strip_html | truncate: 180 }}
               </p>
 
-              <a class="news-card-link" href="{{ post.url | relative_url }}">
+              <a
+                class="news-card-link"
+                href="{{ post.url | relative_url }}">
                 Leer publicación →
               </a>
 
@@ -421,33 +294,23 @@ permalink: /analisis/
 
   <section class="news-section">
 
-    <div class="news-feature">
-
-      <div class="news-feature-image-link">
-        <img
-          class="news-feature-image"
-          src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
-          alt="Guinea Ecuatorial">
-      </div>
-
-      <div class="news-feature-content">
-
-        <span class="news-card-type">PERSPECTIVA NACIONAL</span>
-
-        <h2 class="news-feature-title">
-          Evaluar los procesos nacionales desde las necesidades y los resultados
-        </h2>
-
-        <p class="news-feature-description">
-          Análisis de la realidad política, institucional, económica y social de Guinea Ecuatorial, atendiendo a sus desafíos, capacidades y alternativas de desarrollo.
-        </p>
-
-        <a class="news-card-link" href="{{ '/guinea-ecuatorial/' | relative_url }}">
-          Explorar Guinea Ecuatorial →
-        </a>
-
-      </div>
+    <div class="news-section-heading">
+      <h2>Perspectiva nacional</h2>
     </div>
+
+    <p>
+      El análisis de Guinea Ecuatorial comprende el estudio de sus instituciones, la organización del Estado, la gestión de los recursos públicos, la economía, la sociedad y las condiciones necesarias para impulsar el desarrollo nacional.
+    </p>
+
+    <p>
+      La evaluación de los procesos nacionales debe considerar las capacidades existentes, los resultados alcanzados, las necesidades de la población y las alternativas de transformación institucional y económica.
+    </p>
+
+    <a
+      class="news-card-link"
+      href="{{ '/guinea-ecuatorial/' | relative_url }}">
+      Explorar Guinea Ecuatorial →
+    </a>
 
   </section>
 
@@ -465,10 +328,14 @@ permalink: /analisis/
     </p>
 
     <p>
-      <a class="news-card-link" href="{{ '/africa/' | relative_url }}">
-        Consultar actualidad y análisis de África →
-      </a>
+      El análisis de África requiere estudiar las capacidades institucionales, la soberanía económica, la industrialización, el comercio intraafricano y las posibilidades de construir modelos de desarrollo adaptados a las realidades del continente.
     </p>
+
+    <a
+      class="news-card-link"
+      href="{{ '/africa/' | relative_url }}">
+      Consultar actualidad y análisis de África →
+    </a>
 
   </section>
 
@@ -494,16 +361,22 @@ permalink: /analisis/
 
       <article class="news-card">
 
-        <div class="news-card-image-link">
+        <a
+          class="news-card-image-link"
+          href="{{ '/investigacion/' | relative_url }}">
+
           <img
             class="news-card-image"
             src="{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}"
             alt="Investigación y análisis">
-        </div>
+
+        </a>
 
         <div class="news-card-content">
 
-          <span class="news-card-type">INVESTIGACIÓN</span>
+          <span class="news-card-type">
+            INVESTIGACIÓN
+          </span>
 
           <h3 class="news-card-title">
             Estudios e investigaciones
@@ -513,11 +386,14 @@ permalink: /analisis/
             Trabajos de investigación, estudios temáticos, informes y análisis especializados sobre Guinea Ecuatorial, África y el mundo.
           </p>
 
-          <a class="news-card-link" href="{{ '/investigacion/' | relative_url }}">
+          <a
+            class="news-card-link"
+            href="{{ '/investigacion/' | relative_url }}">
             Consultar investigación →
           </a>
 
         </div>
+
       </article>
 
 
@@ -525,16 +401,22 @@ permalink: /analisis/
 
       <article class="news-card">
 
-        <div class="news-card-image-link">
+        <a
+          class="news-card-image-link"
+          href="{{ '/investigacion/documentacion/' | relative_url }}">
+
           <img
             class="news-card-image"
             src="{{ '/assets/img/DOCUMENTACI%C3%93N%20Y%20CONOCIMIENTO.png' | relative_url }}"
             alt="Documentación y conocimiento">
-        </div>
+
+        </a>
 
         <div class="news-card-content">
 
-          <span class="news-card-type">DOCUMENTACIÓN</span>
+          <span class="news-card-type">
+            DOCUMENTACIÓN
+          </span>
 
           <h3 class="news-card-title">
             Fuentes y referencias documentales
@@ -544,11 +426,14 @@ permalink: /analisis/
             Documentos, estadísticas, legislación, archivos y referencias para el estudio y la comprensión de los procesos públicos.
           </p>
 
-          <a class="news-card-link" href="{{ '/investigacion/documentacion/' | relative_url }}">
+          <a
+            class="news-card-link"
+            href="{{ '/investigacion/documentacion/' | relative_url }}">
             Consultar documentación →
           </a>
 
         </div>
+
       </article>
 
     </div>
@@ -610,11 +495,14 @@ permalink: /analisis/
             Actualidad nacional, instituciones, sociedad y acontecimientos de interés público.
           </p>
 
-          <a class="news-card-link" href="{{ '/guinea-ecuatorial/' | relative_url }}">
+          <a
+            class="news-card-link"
+            href="{{ '/guinea-ecuatorial/' | relative_url }}">
             Explorar Guinea Ecuatorial →
           </a>
 
         </div>
+
       </article>
 
 
@@ -632,11 +520,14 @@ permalink: /analisis/
             Actividad económica, comercio, inversiones, empresas, finanzas y diversificación productiva.
           </p>
 
-          <a class="news-card-link" href="{{ '/economia/' | relative_url }}">
+          <a
+            class="news-card-link"
+            href="{{ '/economia/' | relative_url }}">
             Explorar economía →
           </a>
 
         </div>
+
       </article>
 
 
@@ -654,11 +545,14 @@ permalink: /analisis/
             Innovación, inteligencia artificial, economía digital e infraestructuras tecnológicas.
           </p>
 
-          <a class="news-card-link" href="{{ '/tecnologia/' | relative_url }}">
+          <a
+            class="news-card-link"
+            href="{{ '/tecnologia/' | relative_url }}">
             Explorar tecnología →
           </a>
 
         </div>
+
       </article>
 
 
@@ -676,11 +570,14 @@ permalink: /analisis/
             Libros, publicaciones, ensayos, documentos y materiales para el conocimiento y la investigación.
           </p>
 
-          <a class="news-card-link" href="{{ '/biblioteca/' | relative_url }}">
+          <a
+            class="news-card-link"
+            href="{{ '/biblioteca/' | relative_url }}">
             Explorar biblioteca →
           </a>
 
         </div>
+
       </article>
 
     </div>
