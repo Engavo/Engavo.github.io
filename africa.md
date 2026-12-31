@@ -52,14 +52,14 @@ permalink: /africa/
               style="display:block !important;width:100% !important;max-width:1200px !important;height:auto !important;max-height:675px !important;aspect-ratio:16 / 9 !important;object-fit:cover !important;object-position:50% 50% !important;margin:0 auto !important;"
               src="{{ africa_lead.image | relative_url }}"
               alt="{{ africa_lead.image_alt | default: africa_lead.title }}"
-              loading="lazy">
+              loading="eager" fetchpriority="high">
           {% else %}
             <img
               class="news-feature-image"
               style="display:block !important;width:100% !important;max-width:1200px !important;height:auto !important;max-height:675px !important;aspect-ratio:16 / 9 !important;object-fit:cover !important;object-position:50% 50% !important;margin:0 auto !important;"
               src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
               alt="Imagen ilustrativa de África."
-              loading="lazy">
+              loading="eager" fetchpriority="high">
           {% endif %}
         </a>
 
