@@ -336,4 +336,6 @@ permalink: /guinea-ecuatorial/administracion-publica/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="guinea-administracion-publica" title="Artículos de Administración pública" %}
 </div>
