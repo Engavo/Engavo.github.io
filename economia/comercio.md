@@ -417,7 +417,12 @@ permalink: /economia/comercio/
   </section>
 
 
-  <!-- 10. CIERRE EDITORIAL -->
+  
+
+
+  {% include section-articles.html section="economia-comercio" title="Artículos de Comercio" %}
+
+<!-- 10. CIERRE EDITORIAL -->
 
   <div class="news-divider"></div>
 
@@ -428,7 +433,4 @@ permalink: /economia/comercio/
   <p>
     <em>Información. Análisis. Investigación. Documentación.</em>
   </p>
-
-
-  {% include section-articles.html section="economia-comercio" title="Artículos de Comercio" %}
 </div>
