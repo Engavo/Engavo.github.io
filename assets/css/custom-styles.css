@@ -1533,3 +1533,41 @@ footer a:focus {
   color: #FFFFFF !important;
   text-decoration: underline;
 }
+
+
+/* ACCESO VISIBLE AL ARCHIVO HISTÓRICO EN EL MENÚ GLOBAL */
+.navbar-custom .navbar-nav .nav-item-archive {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+.navbar-custom .navbar-nav .archive-nav-button,
+.navbar-custom .navbar-nav .archive-nav-button:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 16px !important;
+  border: 2px solid #FFFFFF;
+  border-radius: 3px;
+  background: #FFFFFF;
+  color: #E32118 !important;
+  font-size: .82rem;
+  font-weight: 900;
+  letter-spacing: .06em;
+  line-height: 1.2;
+  text-decoration: none !important;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.navbar-custom .navbar-nav .archive-nav-button:hover,
+.navbar-custom .navbar-nav .archive-nav-button:focus {
+  background: #3E9A00;
+  border-color: #FFFFFF;
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+}
+@media (max-width: 1199px) {
+  .navbar-custom .navbar-nav .nav-item-archive {
+    margin: 8px 0;
+    justify-content: flex-start;
+  }
+}
