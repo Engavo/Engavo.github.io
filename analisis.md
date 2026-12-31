@@ -201,7 +201,7 @@ permalink: /analisis/
       <a href="{{ '/2026/12/30/capacidad-del-estado-gestion-publica/' | relative_url }}">
         <img
           class="analysis-main-feature-image"
-          src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png' | relative_url }}"
+          src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png.png' | relative_url }}"
           alt="Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
           fetchpriority="high"
           loading="eager">
