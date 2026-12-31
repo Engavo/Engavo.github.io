@@ -385,8 +385,15 @@ permalink: /tecnologia/
     </p>
   </section>
 
+
   <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
-  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2>
+  <section class="news-section">
+    <div class="news-section-heading"><h2>Artículos de cada apartado</h2></div>
+  </section>
+  {% include section-articles.html section="tecnologia-economia-digital" title="Economía digital" %}
+  {% include section-articles.html section="tecnologia-innovacion" title="Innovación" %}
+  {% include section-articles.html section="tecnologia-inteligencia-artificial" title="Inteligencia artificial" %}
+  {% include section-articles.html section="tecnologia-transformacion-institucional" title="Transformación institucional" %}
 
   <!-- 11. CIERRE EDITORIAL -->
 
