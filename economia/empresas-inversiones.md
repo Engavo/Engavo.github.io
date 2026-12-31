@@ -339,13 +339,15 @@ permalink: /economia/empresas-inversiones/
     </p>
   </section>
 
-  <!-- 11. CIERRE -->
+  
+
+
+  {% include section-articles.html section="economia-empresas-inversiones" title="Artículos de Empresas e inversiones" %}
+
+<!-- 11. CIERRE -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="economia-empresas-inversiones" title="Artículos de Empresas e inversiones" %}
 </div>
