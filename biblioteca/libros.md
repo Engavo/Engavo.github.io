@@ -51,7 +51,6 @@ permalink: /biblioteca/libros/
             <div class="news-card-content">
               <span class="news-card-type">REGISTRO BIBLIOGRÁFICO · {{ libro.category | escape }}</span>
               <h3 class="news-card-title">{{ libro.title | escape }}</h3>
-              <p><strong>ID original de Drive:</strong> <code>{{ libro.drive_id | escape }}</code></p>
               {% if libro.drive_url and libro.drive_url != "" %}
                 <a class="news-card-link"
                    href="{{ libro.drive_url | escape }}"
