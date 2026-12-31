@@ -385,15 +385,7 @@ permalink: /tecnologia/
     </p>
   </section>
 
-  <section class="news-section">
-    <div class="news-section-heading"><h2>Artículos de cada apartado</h2></div>
-  </section>
-
-
-
-
-
-  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
+  <section class="news-section"><!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
   <section class="news-section">
     <div class="news-section-heading"><h2>Artículos de cada apartado</h2></div>
   </section>
@@ -408,11 +400,4 @@ permalink: /tecnologia/
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-</div></section>
-
-
-
-
 </div>
