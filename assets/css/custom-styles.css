@@ -1218,3 +1218,103 @@ blockquote a {
    FIN DEL SISTEMA DE DISEÑO EDITORIAL
    NOTICIAS DE GUINEA ECUATORIAL™
    ========================================================== */
+
+
+/* ==========================================================
+   ÁFRICA: NOTICIA PRINCIPAL
+   IMAGEN CENTRADA EN EL FORMATO EDITORIAL DE PORTADA
+   ========================================================== */
+
+#africa-noticia-principal {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 1100px !important;
+  margin: 32px auto 56px !important;
+  padding: 0 0 36px !important;
+  gap: 0 !important;
+  border-bottom: 1px solid var(--news-border);
+}
+
+#africa-noticia-principal .news-feature-image-link {
+  display: block !important;
+  width: 100% !important;
+  max-width: 1100px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto 28px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: var(--news-light);
+  line-height: 0 !important;
+}
+
+#africa-noticia-principal .news-feature-image {
+  display: block !important;
+  width: 100% !important;
+  max-width: 1100px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 620px !important;
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+#africa-noticia-principal .news-feature-content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  max-width: 900px !important;
+  margin: 0 auto !important;
+  padding: 0 12px !important;
+  min-width: 0 !important;
+}
+
+#africa-noticia-principal .news-feature-title {
+  width: 100%;
+  margin: 12px 0 18px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+#africa-noticia-principal .news-feature-description {
+  width: 100%;
+  max-width: 850px;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+@media (max-width: 600px) {
+  #africa-noticia-principal {
+    width: 100% !important;
+    margin: 22px auto 40px !important;
+    padding-bottom: 26px !important;
+  }
+
+  #africa-noticia-principal .news-feature-image-link {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 20px !important;
+  }
+
+  #africa-noticia-principal .news-feature-image {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+
+  #africa-noticia-principal .news-feature-content {
+    padding: 0 4px !important;
+  }
+
+  #africa-noticia-principal .news-feature-title {
+    font-size: 1.85rem;
+  }
+}
