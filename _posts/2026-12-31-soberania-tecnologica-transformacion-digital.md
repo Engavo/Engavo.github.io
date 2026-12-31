@@ -2,7 +2,7 @@
 layout: post
 title: "Soberanía tecnológica y transformación digital: las capacidades que necesita Guinea Ecuatorial para competir en la economía del futuro"
 subtitle: "La transformación digital exige infraestructuras fiables, talento, empresas innovadoras e instituciones capaces de gobernar los datos y convertir la tecnología en productividad, servicios y oportunidades."
-date: 2026-12-31 09:00:00 +0100
+date: 2026-12-31 00:00:00 +0100
 permalink: /2026/12/31/soberania-tecnologica-transformacion-digital/
 section: "tecnologia"
 subsection: "transformacion-digital"
