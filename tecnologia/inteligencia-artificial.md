@@ -441,4 +441,6 @@ permalink: /tecnologia/inteligencia-artificial/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="tecnologia-inteligencia-artificial" title="Artículos de Inteligencia artificial" %}
 </div>
