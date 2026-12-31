@@ -573,4 +573,6 @@ permalink: /analisis/politicas-publicas/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="analisis-politicas-publicas" title="Artículos de Políticas públicas" %}
 </div>
