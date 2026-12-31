@@ -402,13 +402,15 @@ permalink: /tecnologia/transformacion-institucional/
     </p>
   </section>
 
-  <!-- 12. CIERRE EDITORIAL -->
+  
+
+
+  {% include section-articles.html section="tecnologia-transformacion-institucional" title="Artículos de Transformación institucional" %}
+
+<!-- 12. CIERRE EDITORIAL -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="tecnologia-transformacion-institucional" title="Artículos de Transformación institucional" %}
 </div>
