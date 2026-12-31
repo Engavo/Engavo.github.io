@@ -12,19 +12,22 @@ permalink: /tecnologia/
   <section class="news-section">
     <div class="news-feature">
 
-      <div class="news-feature-image-link">
+      <a class="news-feature-image-link" href="{{ '/2026/12/31/soberania-tecnologica-transformacion-digital/' | relative_url }}">
         <img
           class="news-feature-image"
-          src="{{ '/assets/img/CIENCIA%2C%20TECNOLOG%C3%8DA%20E%20INNOVACI%C3%93N.png' | relative_url }}"
-          alt="Ciencia, tecnología e innovación">
-      </div>
+          src="{{ '/assets/img/tecnologia-soberania-digital-portada.jpg' | relative_url }}"
+          alt="Soberanía tecnológica, infraestructuras digitales y transformación de Guinea Ecuatorial">
+      </a>
 
       <div class="news-feature-content">
-        <span class="news-card-type">TECNOLOGÍA E INNOVACIÓN</span>
-        <h2 class="news-feature-title">La transformación tecnológica y las nuevas posibilidades de desarrollo</h2>
+        <span class="news-card-type">ARTÍCULO PRINCIPAL · TRANSFORMACIÓN DIGITAL</span>
+        <h2 class="news-feature-title">
+          <a href="{{ '/2026/12/31/soberania-tecnologica-transformacion-digital/' | relative_url }}">Soberanía tecnológica y transformación digital: las capacidades que necesita Guinea Ecuatorial para competir en la economía del futuro</a>
+        </h2>
         <p class="news-feature-description">
-          Información, investigación y análisis sobre inteligencia artificial, ciencia, infraestructuras digitales, innovación y economía tecnológica en Guinea Ecuatorial, África y el mundo.
+          La transformación digital exige infraestructuras fiables, talento, empresas innovadoras, instituciones conectadas y capacidad para gobernar los datos y aprovechar la inteligencia artificial. Un análisis de las decisiones estratégicas necesarias para convertir la tecnología en desarrollo.
         </p>
+        <a class="news-card-link" href="{{ '/2026/12/31/soberania-tecnologica-transformacion-digital/' | relative_url }}">Leer artículo principal</a>
       </div>
 
     </div>
