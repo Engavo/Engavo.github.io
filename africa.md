@@ -36,7 +36,7 @@ permalink: /africa/
 
   {% assign africa_posts = site.posts | where_exp: "post", "post.section contains 'africa-'" | sort: "date" | reverse %}
   {% assign africa_featured = africa_posts | where: "featured", true %}
-  {% assign africa_lead = africa_featured | first %}
+  {% assign africa_lead = africa_featured | first | default: africa_posts.first %}
 
   <section class="news-section">
     <div class="news-section-heading">
@@ -56,6 +56,7 @@ permalink: /africa/
           {% else %}
             <img
               class="news-feature-image"
+              style="display:block !important;width:100% !important;max-width:1200px !important;height:auto !important;max-height:675px !important;aspect-ratio:16 / 9 !important;object-fit:cover !important;object-position:50% 50% !important;margin:0 auto !important;"
               src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
               alt="Imagen ilustrativa de África."
               loading="lazy">
