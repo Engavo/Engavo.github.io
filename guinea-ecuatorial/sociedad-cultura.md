@@ -362,13 +362,15 @@ permalink: /guinea-ecuatorial/sociedad-cultura/
     </p>
   </section>
 
-  <!-- 12. CIERRE -->
+  
+
+
+  {% include section-articles.html section="guinea-sociedad-cultura" title="Artículos de Sociedad y cultura" %}
+
+<!-- 12. CIERRE -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="guinea-sociedad-cultura" title="Artículos de Sociedad y cultura" %}
 </div>
