@@ -393,13 +393,15 @@ permalink: /analisis/gobernanza/
     </p>
   </section>
 
-  <!-- 14. CIERRE EDITORIAL -->
+  
+
+
+  {% include section-articles.html section="analisis-gobernanza" title="Artículos de Gobernanza" %}
+
+<!-- 14. CIERRE EDITORIAL -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="analisis-gobernanza" title="Artículos de Gobernanza" %}
 </div>
