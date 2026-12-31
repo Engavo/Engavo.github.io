@@ -434,13 +434,15 @@ permalink: /tecnologia/inteligencia-artificial/
     </p>
   </section>
 
-  <!-- 13. CIERRE EDITORIAL -->
+  
+
+
+  {% include section-articles.html section="tecnologia-inteligencia-artificial" title="Artículos de Inteligencia artificial" %}
+
+<!-- 13. CIERRE EDITORIAL -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="tecnologia-inteligencia-artificial" title="Artículos de Inteligencia artificial" %}
 </div>
