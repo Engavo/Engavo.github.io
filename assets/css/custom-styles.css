@@ -1571,3 +1571,23 @@ footer a:focus {
     justify-content: flex-start;
   }
 }
+
+/* ARCHIVO: AZUL DE LA BANDERA — REGLA FINAL Y PRIORITARIA */
+.navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button,
+.navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:link,
+.navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:visited {
+  background: #0073CE !important;
+  background-color: #0073CE !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border: 2px solid #FFFFFF !important;
+}
+.navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:hover,
+.navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:focus,
+.navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:active {
+  background: #005AA3 !important;
+  background-color: #005AA3 !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+}
