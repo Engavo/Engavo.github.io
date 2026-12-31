@@ -34,7 +34,7 @@ permalink: /africa/
 
   <!-- 02. NOTICIA PRINCIPAL -->
 
-  {% assign africa_posts = site.posts | where: "section", "africa" %}
+  {% assign africa_posts = site.posts | where_exp: "post", "post.section contains 'africa-'" | sort: "date" | reverse %}
   {% assign africa_featured = africa_posts | where: "featured", true %}
   {% assign africa_lead = africa_featured | first %}
 
@@ -44,11 +44,12 @@ permalink: /africa/
     </div>
 
     {% if africa_lead %}
-      <article id="africa-noticia-principal" class="news-feature">
-        <a class="news-feature-image-link" href="{{ africa_lead.url | relative_url }}">
+      <article id="africa-noticia-principal" class="news-feature" style="display:flex !important;flex-direction:column !important;align-items:center !important;width:100% !important;max-width:1200px !important;margin:28px auto 56px !important;padding:0 0 36px !important;gap:0 !important;">
+        <a class="news-feature-image-link" href="{{ africa_lead.url | relative_url }}" style="display:block !important;float:none !important;width:100% !important;max-width:1200px !important;height:auto !important;margin:0 auto 28px !important;overflow:hidden !important;line-height:0 !important;">
           {% if africa_lead.image and africa_lead.image != "" %}
             <img
               class="news-feature-image"
+              style="display:block !important;width:100% !important;max-width:1200px !important;height:auto !important;max-height:675px !important;aspect-ratio:16 / 9 !important;object-fit:cover !important;object-position:50% 50% !important;margin:0 auto !important;"
               src="{{ africa_lead.image | relative_url }}"
               alt="{{ africa_lead.image_alt | default: africa_lead.title }}"
               loading="lazy">
@@ -663,4 +664,11 @@ permalink: /africa/
     </div>
   </section>
 
+
+  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
+  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
+  {% include section-articles.html section="africa-economia" title="Economía y desarrollo" %}
+  {% include section-articles.html section="africa-integracion" title="Integración continental" %}
+  {% include section-articles.html section="africa-politica" title="Política e instituciones" %}
+  {% include section-articles.html section="africa-relaciones-internacionales" title="Comercio y relaciones internacionales" %}
 </div>
