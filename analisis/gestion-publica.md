@@ -314,13 +314,15 @@ permalink: /analisis/gestion-publica/
     </p>
   </section>
 
-  <!-- 10. CIERRE EDITORIAL -->
+  
+
+
+  {% include section-articles.html section="analisis-gestion-publica" title="Artículos de Gestión pública" %}
+
+<!-- 10. CIERRE EDITORIAL -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="analisis-gestion-publica" title="Artículos de Gestión pública" %}
 </div>
