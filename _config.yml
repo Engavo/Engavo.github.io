@@ -78,16 +78,16 @@ text-col: "#263238"
 link-col: "#A47B32"
 hover-col: "#183A52"
 
-navbar-col: "#A61E2D"
+navbar-col: "#E32118"
 navbar-text-col: "#FFFFFF"
 navbar-border-col: "#D2AD65"
 
-footer-col: "#A61E2D"
+footer-col: "#3E9A00"
 footer-text-col: "#FFFFFF"
 footer-link-col: "#E2C17A"
 footer-hover-col: "#FFFFFF"
 
-mobile-theme-col: "#A61E2D"
+mobile-theme-col: "#E32118"
 
 # 9. ANALÍTICA
 
