@@ -629,6 +629,9 @@ permalink: /economia/
   </section>
 
 
+  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
+  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2>
+
   <!-- 11. CIERRE EDITORIAL -->
 
   <div class="news-divider"></div>
@@ -642,8 +645,7 @@ permalink: /economia/
   </p>
 
 
-  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
-  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
+</div></section>
   {% include section-articles.html section="economia-comercio" title="Comercio" %}
   {% include section-articles.html section="economia-diversificacion" title="Diversificación económica" %}
   {% include section-articles.html section="economia-empresas-inversiones" title="Empresas e inversiones" %}
