@@ -1549,8 +1549,8 @@ footer a:focus {
   padding: 7px 16px !important;
   border: 2px solid #FFFFFF;
   border-radius: 3px;
-  background: #FFFFFF;
-  color: #E32118 !important;
+  background: #0073CE;
+  color: #FFFFFF !important;
   font-size: .82rem;
   font-weight: 900;
   letter-spacing: .06em;
@@ -1560,7 +1560,7 @@ footer a:focus {
 }
 .navbar-custom .navbar-nav .archive-nav-button:hover,
 .navbar-custom .navbar-nav .archive-nav-button:focus {
-  background: #3E9A00;
+  background: #005AA3;
   border-color: #FFFFFF;
   color: #FFFFFF !important;
   text-decoration: none !important;
