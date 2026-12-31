@@ -35,9 +35,11 @@ permalink: /biblioteca/libros/
     </div>
 
     {% if total_libros > 0 %}
-      <p><strong>Registros incorporados:</strong> {{ total_libros }}.</p>
-      {% if inventario.generated_at %}
-        <p><small>Última sincronización: {{ inventario.generated_at | date: "%d/%m/%Y %H:%M" }} UTC.</small></p>
+      <p><strong>Libros incorporados:</strong> {{ total_libros }}.</p>
+      <p><strong>Portadas asociadas:</strong> {{ inventario.total_portadas | default: 0 }}.</p>
+      <p><strong>Libros sin portada:</strong> {{ inventario.total_sin_portada | default: total_libros }}.</p>
+      {% if inventario.actualizado %}
+        <p><small>Última sincronización: {{ inventario.actualizado | date: "%d/%m/%Y %H:%M" }} UTC.</small></p>
       {% endif %}
 
       <div class="news-grid">
