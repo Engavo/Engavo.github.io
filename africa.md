@@ -44,7 +44,7 @@ permalink: /africa/
     </div>
 
     {% if africa_lead %}
-      <article class="news-feature">
+      <article id="africa-noticia-principal" class="news-feature">
         <a class="news-feature-image-link" href="{{ africa_lead.url | relative_url }}">
           {% if africa_lead.image and africa_lead.image != "" %}
             <img
