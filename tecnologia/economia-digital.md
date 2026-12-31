@@ -77,11 +77,13 @@ permalink: /tecnologia/economia-digital/
       una economía digital inclusiva y competitiva.
     </p>
   </section>
-
-  {% include section-articles.html section="tecnologia-economia-digital" title="Artículos de economía digital" %}
-
-  <section class="news-section">
+<section class="news-section">
     <p><a href="{{ '/tecnologia/' | relative_url }}">← Volver a Tecnología</a></p>
   </section>
 
+
+
+  {% include section-articles.html section="tecnologia-economia-digital" title="Artículos de economía digital" %}
+
+  
 </div>
