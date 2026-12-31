@@ -361,13 +361,15 @@ permalink: /guinea-ecuatorial/territorio-desarrollo/
     </p>
   </section>
 
-  <!-- 12. CIERRE -->
+  
+
+
+  {% include section-articles.html section="guinea-territorio-desarrollo" title="Artículos de Territorio y desarrollo" %}
+
+<!-- 12. CIERRE -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="guinea-territorio-desarrollo" title="Artículos de Territorio y desarrollo" %}
 </div>
