@@ -214,4 +214,6 @@ permalink: /africa/politica/
   <p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
 </footer>
 
+
+  {% include section-articles.html section="africa-politica" title="Artículos de Política e instituciones" %}
 </div>
