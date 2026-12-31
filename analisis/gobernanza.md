@@ -400,4 +400,6 @@ permalink: /analisis/gobernanza/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="analisis-gobernanza" title="Artículos de Gobernanza" %}
 </div>
