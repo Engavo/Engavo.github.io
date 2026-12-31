@@ -10,7 +10,7 @@ author: "República Digital de Guinea Ecuatorial™"
 
 description: "Medio de comunicación independiente dedicado a la información, el análisis, la investigación y la documentación sobre Guinea Ecuatorial, África y el mundo."
 
-url: "https://engavo.github.io"
+url: "https://www.noticiasdeguineaecuatorial.com"
 baseurl: ""
 lang: "es"
 timezone: "Africa/Malabo"
@@ -51,7 +51,7 @@ share-links-active:
 
 # 6. CONFIGURACIÓN EDITORIAL
 
-url-pretty: "engavo.github.io"
+url-pretty: "www.noticiasdeguineaecuatorial.com"
 
 title-on-all-pages: true
 
