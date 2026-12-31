@@ -5,6 +5,54 @@ subtitle: Identidad, misión, principios editoriales y compromiso con Guinea Ecu
 permalink: /sobre-el-medio/
 ---
 
+<style>
+.sobre-medio-cover {
+  width: 100%;
+  max-width: 1200px;
+  margin: 28px auto 42px;
+}
+.sobre-medio-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+.sobre-medio-cover-caption {
+  margin: 10px 0 0;
+  color: #627282;
+  font-size: .86rem;
+  line-height: 1.5;
+  text-align: right;
+}
+@media (max-width: 600px) {
+  .sobre-medio-cover {
+    margin: 18px auto 30px;
+  }
+  .sobre-medio-cover img {
+    aspect-ratio: 4 / 3;
+    max-height: none;
+  }
+}
+</style>
+
+<div class="news-container">
+  <section class="news-section" aria-label="Presentación de Noticias de Guinea Ecuatorial">
+    <figure class="sobre-medio-cover">
+      <img
+        src="{{ '/assets/img/investigacion-documentacion.jpg' | relative_url }}"
+        alt="Investigación y documentación: fuentes, archivos y trabajo editorial de Noticias de Guinea Ecuatorial"
+        fetchpriority="high"
+        loading="eager">
+      <figcaption class="sobre-medio-cover-caption">
+        Información · Análisis · Investigación · Documentación
+      </figcaption>
+    </figure>
+  </section>
+</div>
+
 # Sobre Noticias de Guinea Ecuatorial™
 
 ## Nuestra identidad
