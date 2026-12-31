@@ -336,4 +336,6 @@ permalink: /guinea-ecuatorial/economia/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="guinea-economia" title="Artículos de Economía nacional" %}
 </div>
