@@ -224,4 +224,6 @@ permalink: /africa/relaciones-internacionales/
   <p style="color:#FFFFFF;">Información. Análisis. Investigación. Documentación.</p>
 </footer>
 
+
+  {% include section-articles.html section="africa-relaciones-internacionales" title="Artículos de Relaciones internacionales" %}
 </div>
