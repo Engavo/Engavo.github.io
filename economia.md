@@ -628,6 +628,12 @@ permalink: /economia/
 
   </section>
 
+  <section class="news-section">
+    <div class="news-section-heading"><h2>Artículos de cada apartado</h2></div>
+  </section>
+
+
+
 
 
   <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
@@ -653,8 +659,8 @@ permalink: /economia/
 
 
 </div></section>
-  {% include section-articles.html section="economia-comercio" title="Comercio" %}
-  {% include section-articles.html section="economia-diversificacion" title="Diversificación económica" %}
-  {% include section-articles.html section="economia-empresas-inversiones" title="Empresas e inversiones" %}
-  {% include section-articles.html section="economia-finanzas-mercados" title="Finanzas y mercados" %}
+
+
+
+
 </div>
