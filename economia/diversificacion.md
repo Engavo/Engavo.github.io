@@ -356,4 +356,6 @@ permalink: /economia/diversificacion/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="economia-diversificacion" title="Artículos de Diversificación económica" %}
 </div>
