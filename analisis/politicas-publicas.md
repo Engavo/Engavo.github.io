@@ -566,13 +566,15 @@ permalink: /analisis/politicas-publicas/
     </p>
   </section>
 
-  <!-- 16. CIERRE EDITORIAL -->
+  
+
+
+  {% include section-articles.html section="analisis-politicas-publicas" title="Artículos de Políticas públicas" %}
+
+<!-- 16. CIERRE EDITORIAL -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="analisis-politicas-publicas" title="Artículos de Políticas públicas" %}
 </div>
