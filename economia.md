@@ -5,7 +5,7 @@ subtitle: Actividad económica, comercio, inversiones, empresas, finanzas y dive
 permalink: /economia/
 ---
 
-{% assign economia_posts = site.posts | where: "section", "economia" | sort: "date" | reverse %}
+{% assign economia_posts = site.posts | where_exp: "post", "post.section contains 'economia-'" | sort: "date" | reverse %}
 {% assign economia_destacada = economia_posts | where: "featured", true | first %}
 {% if economia_destacada == nil %}
   {% assign economia_destacada = economia_posts | first %}
@@ -641,4 +641,11 @@ permalink: /economia/
     <em>Información. Análisis. Investigación. Documentación.</em>
   </p>
 
+
+  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
+  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
+  {% include section-articles.html section="economia-comercio" title="Comercio" %}
+  {% include section-articles.html section="economia-diversificacion" title="Diversificación económica" %}
+  {% include section-articles.html section="economia-empresas-inversiones" title="Empresas e inversiones" %}
+  {% include section-articles.html section="economia-finanzas-mercados" title="Finanzas y mercados" %}
 </div>
