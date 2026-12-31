@@ -305,7 +305,7 @@ permalink: /analisis/
       <p>Artículos, estudios y publicaciones relacionados con los procesos políticos, institucionales, económicos y sociales.</p>
     </div>
 
-    {% assign publicaciones_analisis = site.posts | where: "section", "analisis" | sort: "date" | reverse %}
+    {% assign publicaciones_analisis = site.posts | where_exp: "post", "post.section contains 'analisis-'" | sort: "date" | reverse %}
     {% assign publicaciones_restantes = publicaciones_analisis | where_exp: "post", "post.url != '/2026/12/30/capacidad-del-estado-gestion-publica/'" %}
 
     {% if publicaciones_restantes.size > 0 %}
@@ -458,4 +458,10 @@ permalink: /analisis/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
+  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
+  {% include section-articles.html section="analisis-gestion-publica" title="Gestión pública" %}
+  {% include section-articles.html section="analisis-gobernanza" title="Gobernanza" %}
+  {% include section-articles.html section="analisis-politicas-publicas" title="Políticas públicas" %}
 </div>
