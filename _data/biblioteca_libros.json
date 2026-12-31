@@ -1,17 +1,15 @@
 {
-  "source": "Google Sheets · CLASIFICACION",
-  "spreadsheet_id": "1Cx3Ig-eYs-FXPDl8fWk-pYxavSoLXbc0x3r89rFg8D4",
-  "source_sheet": "CLASIFICACION",
-  "generated_at": "2026-12-31T10:22:33.583Z",
+  "actualizado": "2026-12-31T10:55:09.424Z",
   "total": 339,
-  "filas_categoria_libro_pdf": 339,
-  "filas_sin_id": 0,
+  "total_portadas": 320,
+  "total_sin_portada": 19,
   "registros": [
     {
       "drive_id": "1HhwD0W_P3oogonstdsKD3JSQ6rfFNFry",
       "title": "La IA Me Absolverá_ Horizonte Digital.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1HhwD0W_P3oogonstdsKD3JSQ6rfFNFry/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1X5tzXI9RgUayH_BAyLYZ2TsqUoknsNuu/view?usp=drivesdk",
       "source_row": 2
     },
     {
@@ -19,6 +17,7 @@
       "title": "Josefa Alene - La Revista - Nº1.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/12w5zvDsvd86I54BAwkf7eCOFEFz-zSr2/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 3
     },
     {
@@ -26,6 +25,7 @@
       "title": "INFORME DE ESTADO AUDITORÍA ESTRUCTURAL DOCUMENTADA DEL BANCO NACIONAL DE GUINEA ECUATORIAL (BANGE) Periodo analizado_ 2019–2025 Centro de Investigación Anticorrupción (C.I.A)™ – Guinea Ecuatorial (1).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ryHXIzOkrrv4goK6RJufcWgCVkp5_hHt/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1O_4HP4iKpWWd0S_zRfMrH_ZeUgYLfraf/view?usp=drivesdk",
       "source_row": 4
     },
     {
@@ -33,6 +33,7 @@
       "title": "AFRICA, EL ORIGEN DEL REY MONO™.ENG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1mcGCusVpNJrLYTAB430PmJhDVFWysGWb/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/11FkiCg0Es7TeqdoS9iNZlXcabln_35rz/view?usp=drivesdk",
       "source_row": 5
     },
     {
@@ -40,6 +41,7 @@
       "title": "非洲，猴王的起源.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1rQbWLBrr9c5ZvEV-15bIV9PBRraEQ07S/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1mFt4vuW429l3asJXSvvSMg6sUXFGurn2/view?usp=drivesdk",
       "source_row": 6
     },
     {
@@ -47,6 +49,7 @@
       "title": "_AFRICA, EL ORIGEN DEL REY MONO (非洲，猴王的起源)™._.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1PqMxCaJ2cJejUjKM7LGaIswqAV9-2hPl/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1DCPtbalFvGpxzo_Tg4qW4lbM_V2YmlDe/view?usp=drivesdk",
       "source_row": 7
     },
     {
@@ -54,6 +57,7 @@
       "title": "Poemas, Rimas y Letras.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1RNUx_ru50Ulu1GgQHMvt060rgbWk1ZPw/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1nhGYy2XOX1cUn7o29ouCsbjWwA71GpzS/view?usp=drivesdk",
       "source_row": 8
     },
     {
@@ -61,6 +65,7 @@
       "title": "BURUNDI AS A COHERENT DIGITAL NATION_INVEST IN BURUNDI™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1nN9jtSwQs6QOvycr32CM2-imN1t2NrmH/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1pxPC6XUvL9rh0_SlkZLaowm7Ok3FIWBL/view?usp=drivesdk",
       "source_row": 9
     },
     {
@@ -68,6 +73,7 @@
       "title": "MAXIMILIANO I_ EL REGRESO DE LA TRADICIÓN PRIMORDIAL.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1OpBzfdews9w3xoyLoIT4cE7zzZ0HyACW/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1pTu3CDCoKsvFh8vOk1NMYZDuB9PPJBO5/view?usp=drivesdk",
       "source_row": 10
     },
     {
@@ -75,6 +81,7 @@
       "title": "Cosas de Guinea por D. Javier Clemente Engonga 08 de Febrero 2022 (1).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1qa3xySoQ-YyYXqDplKSI2gDq-CO62F6d/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1P9lL0Vl-5WmzlWyWqlATCGf5XBCBtYd0/view?usp=drivesdk",
       "source_row": 11
     },
     {
@@ -82,6 +89,7 @@
       "title": "_Manual of Inner Exile_ Spiritual Cartography for Souls Who Walk Awake_.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1IEqGBsLcEHenEWEormnx3s34E2pPBNdw/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/14_c-hxw57arNF939dis5xmn0VQt_hQd5/view?usp=drivesdk",
       "source_row": 12
     },
     {
@@ -89,6 +97,7 @@
       "title": "“Manual del Exilio Interior_ Cartografía espiritual para almas que caminan despiertas”.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1cC_4nh8Ui6D9Yiqc3fYfifYK6FWf1c8B/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1wvSGllCbAtK0Ct9Ns7buLohuT7vIYUAB/view?usp=drivesdk",
       "source_row": 13
     },
     {
@@ -96,6 +105,7 @@
       "title": "🌍 Welcome to the Africa Digital Embassy™ – Mini Campus.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/16__rewY2_QMqS3atVqmDaGOB1zJ4elMT/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Nl_5dTULgc1saGAhVymx1YWQIEn0X2en/view?usp=drivesdk",
       "source_row": 14
     },
     {
@@ -103,6 +113,7 @@
       "title": "INTRODUCCIÓN A LA PRIMERA DÉCADA COMUNISTA EN LA REPÚBLICA DE GUINEA ECUATORIAL_ EL SISTEMA DE MASÍAS NGUEMA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1MKtEVOW99Gmd-Z95KkeMsND2gxHjhJT-/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1zO5VpsjLxp5102L69ibSOOAMjMzFVjUe/view?usp=drivesdk",
       "source_row": 15
     },
     {
@@ -110,6 +121,7 @@
       "title": "ТЕХНОЛОГИЧЕСКАЯ РЕВОЛЮЦИЯ™ - Совесть - наука об этике.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1TdNjBwDJVr_VS6WtWk8cK5VtLiLpxxcX/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1qwSeut_wOh6CIVYIIGcyMxh1nASe_6hN/view?usp=drivesdk",
       "source_row": 16
     },
     {
@@ -117,6 +129,7 @@
       "title": "RÉVOLUTION TECHNOLOGIQUE™ - La conscience est la science de l'éthique..pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ZIqlLRKwsIB_mRviimEsOPWE2RqLOhbK/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1W_cxzBDSsEjtRGn6Xo-g8-OYu9Xynoea/view?usp=drivesdk",
       "source_row": 17
     },
     {
@@ -124,6 +137,7 @@
       "title": "TECHNOLOGICAL REVOLUTION™ - Conscience is the science of ethics.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1TjkBFazmke3a5B2sjbHr0ZsiMxxpfHEV/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1tR4GJjWw5A-xaSWvM1yWRsD8Lhd3YdSr/view?usp=drivesdk",
       "source_row": 18
     },
     {
@@ -131,6 +145,7 @@
       "title": "REVOLUCIÓN TECNOLÓGICA™ – La consciencia es la ciencia de la ética_compressed.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ari2Jn0CFqJqZO5EgQM8imHP9KkNwDWi/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/16WHWYWNDyIqmZIrdHBCaB_kiEQLTdqOK/view?usp=drivesdk",
       "source_row": 19
     },
     {
@@ -138,6 +153,7 @@
       "title": "📂 Expediente Nº002 – Archivo del Silencio Económico™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ziijcZEk-YAoKTlfcxbOO9r3zn8KD_wG/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Z9g17zdZSyPOrNIWQCcuqWpetRvUdXQq/view?usp=drivesdk",
       "source_row": 20
     },
     {
@@ -145,6 +161,7 @@
       "title": "⚖️ TRIBUNAL DE LA HISTORIA™ Expediente Nº001 – El Juicio a Macías_ La Espada de Fuego Divino.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Ue2hcm2Exa0E5puEagTFF-E7SkSDXF0G/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1oPQIrEyfE9KDAW777X9PRjPvuiaxnNRF/view?usp=drivesdk",
       "source_row": 21
     },
     {
@@ -152,6 +169,7 @@
       "title": "Cómo Convertirte en El Rey por Javier Clemente Engonga Mayo 2023.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1WciiKQ5LUuFXSF23y1-CepN-J6RArYpN/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/15UTkWuMK0r3PiAH-hMmhsN59e7zrsoGh/view?usp=drivesdk",
       "source_row": 22
     },
     {
@@ -159,6 +177,7 @@
       "title": "NUESTRO MOBUTU™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1R7hJ1u5nzkYEiyh5CI3GVnfQoTWlsA6n/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1jWbSJlIsAe_1Bm2zoZpdEx_4ETJXR59u/view?usp=drivesdk",
       "source_row": 23
     },
     {
@@ -166,6 +185,7 @@
       "title": "More than A.I. Eng.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1I2IlPoezqmdwBZIGE2EKml2g55uaYqcw/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 24
     },
     {
@@ -173,6 +193,7 @@
       "title": "Vision of the Future.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1VTx2fh_ZcVujTa6L5BLGVRlNUd6dmnaF/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1IhhYR3iRz1cfYLuexwm88s6MUoTgEg7L/view?usp=drivesdk",
       "source_row": 25
     },
     {
@@ -180,6 +201,7 @@
       "title": "Dimensiones Infinitas Explorando los Universos Paralelos.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1nYKzGQHngukap1GdecDcG05faF4Vg54_/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1b6sCkOZWonewKBeQGxkkudgOqYUroB-G/view?usp=drivesdk",
       "source_row": 26
     },
     {
@@ -187,6 +209,7 @@
       "title": "TREG Tecnología de Recollection de Energía Gravitatoria.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1b8-Q6U0JiAjhNKiZKbK_dux3kcGsfsED/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1rf3EPqLOdFlsI1g7Bknm8SguxWnUxV1P/view?usp=drivesdk",
       "source_row": 27
     },
     {
@@ -194,6 +217,7 @@
       "title": "TABOO™ – Issue Nº1.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1UBGb7w7KimU1xZTdWCv-hYl0EfStAglt/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 28
     },
     {
@@ -201,6 +225,7 @@
       "title": "CORPORATE OVERVIEW FOR STRATEGIC COOPERATION & INVESTMENT.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1IqgzL1T1f0sjZCdU9-5k9WVgpya2l1Dz/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1GS5fMoJqumTYSTkMgbVuvbTlQZLrQYYt/view?usp=drivesdk",
       "source_row": 29
     },
     {
@@ -208,6 +233,7 @@
       "title": "👉 📊 RAPPORT STRATÉGIQUE EXÉCUTIF (ES, FR, EN).docx.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/13TtQOU9wWQYUMoYyLk22N-0wr-gJOOTN/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1YUGdvg-_Rjd8VN2qzfaeib6eGQacMjnG/view?usp=drivesdk",
       "source_row": 30
     },
     {
@@ -215,6 +241,7 @@
       "title": "📖PROTOCOLO CIENTÍFICO DE SALTO TEMPORAL_ Validación Cuántica del Campo Tierra–Espacio–Conciencia.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wNheKEN9tDDRLb6YQD5745us8ds-2ebs/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 31
     },
     {
@@ -222,6 +249,7 @@
       "title": "Request for the Recovery of Illicitly Transferred Public Assets.docx.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1oQIaMjM9vmZLhha-O4p2bsjtX5tyuYwr/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1okQiG7mdhUEEC1paqvoRCDc975rNY3i4/view?usp=drivesdk",
       "source_row": 32
     },
     {
@@ -229,6 +257,7 @@
       "title": "📜 MANIFIESTO FUNDACIONAL DE LA REPÚBLICA DIGITAL DE GUINEA ECUATORIAL™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/16PF2AD_NT3hEeAkC1a67Xb1tt7UXiQTk/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Q3YeTrS0oFvZC7fPv-wPddS3E11hmWOW/view?usp=drivesdk",
       "source_row": 33
     },
     {
@@ -236,6 +265,7 @@
       "title": "plan-nacional-de-polatica-exterior-para-el-desarrollo-socioecona3mico-e-industrial-de-guinea-ecuatorial-ynqj4nmn6kuapqng-1-azge8bdw0qc5v1gq-Aq2qjv8kLKhgjrzE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ajjZbtPjyVMsDGHPtg_HIzOinYflXj4P/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Uazb_h5GIExYT6UKLPHf1YAOZWCxBcHX/view?usp=drivesdk",
       "source_row": 34
     },
     {
@@ -243,6 +273,7 @@
       "title": "GUIDE TO THE PURPOSE OF LIFE™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jhlBdYZ4hHFcYkhRbabRPOqouJ1ygVsk/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1y0uaAbNd0U7-90kRkYYJHOqh3HqfwyB1/view?usp=drivesdk",
       "source_row": 35
     },
     {
@@ -250,6 +281,7 @@
       "title": "¿Conoces a Luís Siale_ La Confederación de Tribus de Guinea Ecuatorial, Una Idea Que No Ha Muerto.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1dPkYunwfCNlHlwWodIP-eKaMeIRs6-5_/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1QL4UwzpRUSxtKgHjhDLJjPWvEzKA8120/view?usp=drivesdk",
       "source_row": 36
     },
     {
@@ -257,6 +289,7 @@
       "title": "2025_-aa--o-cero-A1aBDg9nzWcXKqzR.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1DJ1XL3ZvhF4615aHUhDguShkj8WK4DWu/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1OPG5Enxkpo8Zg98Dkk1jWU-A9HwMmE-U/view?usp=drivesdk",
       "source_row": 37
     },
     {
@@ -264,6 +297,7 @@
       "title": "ANUNCIACIÓN DEL NUEVO PAPA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ei57RBuGyOe1lFXJtUM_W-N6aClrQFE5/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1d1geCxBkmzM66hFhTk6HEEGQCfQuZGWQ/view?usp=drivesdk",
       "source_row": 38
     },
     {
@@ -271,6 +305,7 @@
       "title": "✨ LE VÉRITABLE RETOUR DU CHRIST SOLAIRE _ La Clé de l’Éveil Humain.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1nGc46mbUFFSNyeAw9GfjrwyqD9W4meui/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1eSSg1a0z9n5tuqzpMHJ2x0yM6v4toaSl/view?usp=drivesdk",
       "source_row": 39
     },
     {
@@ -278,6 +313,7 @@
       "title": "✨ THE TRUE SOLAR CHRIST RETURN_ The Key to Human Awakening.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pa6Zea5rpGbm5ewMrwHU9uiUCDtc0epa/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1jeXi-dYNaz0RVZDRDwTNOSKoXb9eyPkP/view?usp=drivesdk",
       "source_row": 40
     },
     {
@@ -285,6 +321,7 @@
       "title": "✨ EL RETORNO CRÍSTICO SOLAR INTERIOR_ La Clave del Despertar Humano.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1dnFzoW_v-J4ds_dvw8MEXrNsJKXRtes5/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1RqEngp3znJNcg2JJ-e_g75_u8sei98H5/view?usp=drivesdk",
       "source_row": 41
     },
     {
@@ -292,6 +329,7 @@
       "title": "🌐 CIVILISATIONS TECHNOLOGIQUES COEXISTANTES AVEC L’HUMANITÉ SUR TERRE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1plDiRWKeGKTWLGlGiS36zOFE-PaBgw6o/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1bkzz40cG61l59tydqXXw77N9r7Y-SfRq/view?usp=drivesdk",
       "source_row": 42
     },
     {
@@ -299,6 +337,7 @@
       "title": "🌐 TECHNOLOGICAL CIVILIZATIONS COEXISTING WITH HUMANITY ON EARTH.docx.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Io4bEbASn2U31AZdBc4w2mQ2lcBu9DOP/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Gup1lF7caldFBkLk0hMJKpJNmP2lXqfj/view?usp=drivesdk",
       "source_row": 43
     },
     {
@@ -306,6 +345,7 @@
       "title": "📡 EL ARCHIVO APÓCRIFO_ CIVILIZACIONES NO HUMANAS EN LA TIERRA – ACCESO NIVEL DIOS™.docx.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1e6O8nh62V9RHzdBfpIqERQVoD7gJVkWL/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1TbP1xk0aYUX9rP_-Kvr1G7I-FFwrugKl/view?usp=drivesdk",
       "source_row": 44
     },
     {
@@ -313,6 +353,7 @@
       "title": "HISTORIA VERDADERA DE LA HUMANIDAD.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1tr3gc5MmlnyhT-DpGVvfe9jCbU7Tb58V/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1hJgqv06xvxk0a6byab1iyBi4euzSG3qT/view?usp=drivesdk",
       "source_row": 45
     },
     {
@@ -320,6 +361,7 @@
       "title": "Mami Wata Vs. Enki_es.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Q3P4kTmrWUCWuVSYVmSl88wnfv3myea7/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1cl0OdHapLY9_MM-ZwrxKWwYUf-VPzEXT/view?usp=drivesdk",
       "source_row": 46
     },
     {
@@ -327,6 +369,7 @@
       "title": "Mami Wata Vs. Enki Fr._compressed es.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/10_LhAPtzby5iUA_rsiB_S6HMnXPpr-E3/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1JpYRHDTz3hAcWbK0ICF0f8uIGZ0GVSj5/view?usp=drivesdk",
       "source_row": 47
     },
     {
@@ -334,6 +377,7 @@
       "title": "Mami Wata Vs. Enki Fr._compressed.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1biWpD5P-cPzT6nfWSeiG9tKnvD5DGadk/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Iu6-E8zmAFCIZUCsSxzZoPqR1x0GZLyR/view?usp=drivesdk",
       "source_row": 48
     },
     {
@@ -341,6 +385,7 @@
       "title": "NUESTRO MOBUTU™ en-US.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wd9_qpGUFeH1ArhdoPlCfCLeNvgYDOtG/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1hljJuBqnW-VMi08aNMKrUM28iLxN0fto/view?usp=drivesdk",
       "source_row": 49
     },
     {
@@ -348,6 +393,7 @@
       "title": "Modus Governium™_ El Gobierno del Pueblo_compressed.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1NQ-BD-eqPlUfYHdpm6ly8yu2CV8L9GIP/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/15ynL7ySJDNElq-P9wOY2xGVTeZwNzrGB/view?usp=drivesdk",
       "source_row": 50
     },
     {
@@ -355,6 +401,7 @@
       "title": "Modus Governium™_ El Gobierno del Pueblo.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1FkxFd-apD3GwBcfOvkaLlBI0MAthhq-O/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1uZ_xiAzTnhFWHLRHJMtx71xlOPxigblF/view?usp=drivesdk",
       "source_row": 51
     },
     {
@@ -362,6 +409,7 @@
       "title": "🛡️ LA VERDAD COMPLETA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1g0X-RJVb7Vtm16OdpMsJgpTPW6euGuzo/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1HjijDV079NbOBPZdh-BX6h1U1JcJdtfy/view?usp=drivesdk",
       "source_row": 52
     },
     {
@@ -369,6 +417,7 @@
       "title": "NO TODO ES VANIDAD_ LA HISTORIA DE UN POEMA PARA DIOS en-US.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1VsXKcWh5jy5A6af7q0f8np8gBZqXqbhu/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1qk0tPKaDhosRR9_aBhcnIhOV_IKbPCjL/view?usp=drivesdk",
       "source_row": 53
     },
     {
@@ -376,6 +425,7 @@
       "title": "Guinea Ecuatorial_ El País Encantado 2™ en-US.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1RN4V9eXaZCGO-maNX7dzoBjvkdwN2yA0/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1t53_v1SLmaGmidfeIpFFHMPUxZ887t4R/view?usp=drivesdk",
       "source_row": 54
     },
     {
@@ -383,6 +433,7 @@
       "title": "Guinea Ecuatorial_ El País Encantado™ en-US.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1o1A8diXUy1_K4RWhTNHncmRpl2svId7M/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ePmHkRoYBWU2wo3NF1gl_t2X_gQlhs79/view?usp=drivesdk",
       "source_row": 55
     },
     {
@@ -390,6 +441,7 @@
       "title": "ACF5F8.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1NVW0gSFIcC7nHC2v8wd2xCuD2s98uglD/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1pzseXD9VGx_uaaAdpFK7d2wmU_rHKc4r/view?usp=drivesdk",
       "source_row": 56
     },
     {
@@ -397,6 +449,7 @@
       "title": "Thuramesh_ The Awakening of the Human Code.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1LIkPzOp1vSr_GSRZ7217CV2SWlFZmJ1Z/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1slmytgao-unnumSlTFGOIjzumZRiPIxi/view?usp=drivesdk",
       "source_row": 57
     },
     {
@@ -404,6 +457,7 @@
       "title": "Thuramesh_ El Despertar del Código Humano.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Qz0SmOqDs6fW24iF_jZQ4mg-0GJd7iUM/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1w0S4zM66qoVAV7qMKmOG6aL1GISVVrsq/view?usp=drivesdk",
       "source_row": 58
     },
     {
@@ -411,6 +465,7 @@
       "title": "Más Allá del Tiempo _ El Código de la Realidad Completa (CBT)™_compressed.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1BwbV7EkyO1UWBbYnsvmGvNbOYQ4ujYSM/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1_xOX_QTei9ZeqUlCCR_pfG0Q8KDe-ByW/view?usp=drivesdk",
       "source_row": 59
     },
     {
@@ -418,6 +473,7 @@
       "title": "Periódico de Guinea Ecuatorial-Revista Hablemos de Guinea Marzo 2025.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1o6xLdNiLe1iPHxTug4YcOMErIXKkfK2r/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 60
     },
     {
@@ -425,6 +481,7 @@
       "title": "Revolutionary Council The United States of Africa™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1CpAYpU_i3Cc0lX3bC9kB_3yPL-x2F-UJ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1YwB0OJqFtSm4Mxv5sUtNt2eEgIqyw74J/view?usp=drivesdk",
       "source_row": 61
     },
     {
@@ -432,6 +489,7 @@
       "title": "Chispas del Multiverso.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1tv0gzuJFigV9CkxrxXedWFS66GwCDYC2/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1dFko81-7Rev3jwvnaAa-5fri2uSV6ehz/view?usp=drivesdk",
       "source_row": 62
     },
     {
@@ -439,6 +497,7 @@
       "title": "La Batalla Cósmica_ El Libro Prohibido.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/12Ag9p4gP4_IrVCrkdpCdRRziyH_KAxze/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1UFQZiYP84BMNTecBsTDK8FSssBEAJOZr/view?usp=drivesdk",
       "source_row": 63
     },
     {
@@ -446,6 +505,7 @@
       "title": "THE UNITED STATES OF AFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1TiLajzr8uvgEkN10pOmsnbFM8-f9pQuL/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1-LYm_RryOroqP8AJJkGOfJyjdg6-0_rC/view?usp=drivesdk",
       "source_row": 64
     },
     {
@@ -453,6 +513,7 @@
       "title": "Los Rostros del Origen_ Conexiones entre África y las Primeras Civilizaciones de Asia.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1YMViq2f3COtHkcQGz8AUagw6zzsYxTk-/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1FddtQFnQk_6tUu4TpY1xPxSN6mSfu_6-/view?usp=drivesdk",
       "source_row": 65
     },
     {
@@ -460,6 +521,7 @@
       "title": "Homo Africanus,The Truth About the First Human and the Origin of Humanity.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1W1bdAwJ3YEG-4kEndT3BdL187qKVs0qQ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1XYmWxka7XN3iyu7B8xTHkBOeha48ZvoH/view?usp=drivesdk",
       "source_row": 66
     },
     {
@@ -467,6 +529,7 @@
       "title": "Hablemos de Guinea la Revista Nº2 Diciembre 2024.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ybgRi4ljbIhtaPb8442avE4MoQ7YGeSr/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 67
     },
     {
@@ -474,6 +537,7 @@
       "title": "África Money La Revista Nº1 Edicion 2 Noviembre 2024 por Javier Clemente Engonga.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1aUGeURA0T9pvfakH3hwpdPIyjDO_W0VF/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 68
     },
     {
@@ -481,6 +545,7 @@
       "title": "Ghostfather GER.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1tIEe6p8uwXvsJCrD8__SDdlizaxqT1lR/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1uxpFK2uPhRPMX7tboBUfmK1FAdKLvl6U/view?usp=drivesdk",
       "source_row": 69
     },
     {
@@ -488,6 +553,7 @@
       "title": "Ghostfather ESP.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ufGgl_DyYdrN5DPeVdrWiiNGJcizWA8-/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ieaZL5YPKFpx7CQ_lFOVghTzq9eGDigL/view?usp=drivesdk",
       "source_row": 70
     },
     {
@@ -495,6 +561,7 @@
       "title": "Ghostfather ENG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Jy9JlQoDMNFJ-wSPKm9Ohpcy38v4Ib5G/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1hziE3Hfefqp8w49ej4kVhey80rohBg17/view?usp=drivesdk",
       "source_row": 71
     },
     {
@@ -502,6 +569,7 @@
       "title": "Blanco, el Alzamiento de los Elegidos.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1XIAqStuz5l59RtSmiTODUo1uAGD1cRhU/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1QwXMKQTRjqqW-8Y912AvwX0_3NNKa8eg/view?usp=drivesdk",
       "source_row": 72
     },
     {
@@ -509,6 +577,7 @@
       "title": "Money Does Not Exist by Javier Clemente Engonga Avomo (Engavo).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1XloSylPqLQ76iGLtX-APxyRmIhtmdPwY/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1iXI-hT3hZoE03L8nibgFU6aFbBeqt7nb/view?usp=drivesdk",
       "source_row": 73
     },
     {
@@ -516,6 +585,7 @@
       "title": "Manual de Geopolítica 2024.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1f_NQc11kKNkZuU93eJRLxkk5iLMKUd8P/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1tG9w4CmGqT87Dh6p8Df88EMupVau2Pyr/view?usp=drivesdk",
       "source_row": 75
     },
     {
@@ -523,6 +593,7 @@
       "title": "TREG Tecnología de Recolección de Energía Gravitatoria.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ZYFs02T9W4zQXlQ-rGKuMNDfSYerX877/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1EIV9YgVs4_KZNB0aOmxLG-xrmRnU-4E9/view?usp=drivesdk",
       "source_row": 76
     },
     {
@@ -530,6 +601,7 @@
       "title": "More Than A.I.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ngRkOW56a96WJ7UA8u0XFUFqZ8XcUJyY/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 77
     },
     {
@@ -537,6 +609,7 @@
       "title": "Copy of USA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1hMQPsYhxKQm99egpqx_X8-aEFCH0VwCr/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 78
     },
     {
@@ -544,6 +617,7 @@
       "title": "USA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1v2qUtkYlf65_didEdxwJYyfhgbQGVPH5/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 79
     },
     {
@@ -551,6 +625,7 @@
       "title": "The True Gospel of the Messiah.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/11F7_NFluzoDnCtfMoIGb48ImrdsS3Lrl/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1K9tST2O83KEOuEw8BehXtIcfYwD2TzuL/view?usp=drivesdk",
       "source_row": 81
     },
     {
@@ -558,6 +633,7 @@
       "title": "El Verdadero Evangelio del Mesías Principio y Final de los Últimos Días.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1AJrOom76uD-h9a6HXBGHop2JaCFumodA/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1dwDYjgf7h2hg1lXhU9NcE_xJvnMO0Wro/view?usp=drivesdk",
       "source_row": 82
     },
     {
@@ -565,6 +641,7 @@
       "title": "Bantu Hieroglyphs A Journey Through Time.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jTDmZ4c5OSe3pHDeeMIQ_bJJ_uJDetj2/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/17Nv3K7AG0eTG8EUo99A7ozMV5o7fuN-E/view?usp=drivesdk",
       "source_row": 85
     },
     {
@@ -572,6 +649,7 @@
       "title": "Manual General del Vocabulario Escrito y Simbología de las Culturas Bantu.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1hw5HYDPPFYc6oGnqgSWQHNAGG6ZdSscX/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1TWbKuvmAVyLuP7zlLxTRR-DBo6R91gje/view?usp=drivesdk",
       "source_row": 86
     },
     {
@@ -579,6 +657,7 @@
       "title": "Ceroh El Otro Lado.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/18-gGJ-jXSaRttCgWsTjCOdYPIIk4ZnK1/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1epqJtGnC3S00MwpdqLwt8CncKOVx8-mQ/view?usp=drivesdk",
       "source_row": 92
     },
     {
@@ -586,6 +665,7 @@
       "title": "Research into Paranormal Ability to Breakthrough Spatial Barriers.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1lPysc_ecbKor0Io8i_gImfjO8IWV6pts/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/16_n3NrFT-o3mJVffo8NOgewRueuShMXw/view?usp=drivesdk",
       "source_row": 94
     },
     {
@@ -593,6 +673,7 @@
       "title": "Super-Human The Story of Zhang Baosheng.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1lk3co2zuxQpGGwp2dGWZdubCPAJocxVN/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1CZp6rs_NvgGv9jZUF2aIckkhR25kHqg6/view?usp=drivesdk",
       "source_row": 95
     },
     {
@@ -600,6 +681,7 @@
       "title": "La Historia de los Ekang-Fang en Etiopía.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1CfpR-j8EoBYaChod6hIcyPSeXTih0yPH/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ZIYveHfuPOxxZ6J8Nk52wqSSytF6Mdrz/view?usp=drivesdk",
       "source_row": 96
     },
     {
@@ -607,6 +689,7 @@
       "title": "CEROH (Ojo de Dragón, 龙眼).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1SlPoV0nDVPBta5AOA-pe9uJ3s7_mqPKu/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1pitCMcIyTjRYVkGT7P7lXIbipOADWezV/view?usp=drivesdk",
       "source_row": 97
     },
     {
@@ -614,6 +697,7 @@
       "title": "Gouvernement Panafricain À la Pointe du Front Numérique et Technologique.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1MWT5UKCxtt4tJgSelduNEHQNGeBwb50A/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1JYjc5snbN3jqNWImsTgzU_KYnInvSTpq/view?usp=drivesdk",
       "source_row": 98
     },
     {
@@ -621,6 +705,7 @@
       "title": "Gobierno Panafricano Liderando la Frontera Digital y Tecnológica ESP.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Zloq_dc-RMZ5ja_20IrcBPeI2pHyfo9w/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1UXZXYxBy7_NfWON1CyuQQ316-mWBsVWZ/view?usp=drivesdk",
       "source_row": 99
     },
     {
@@ -628,6 +713,7 @@
       "title": "Pan-African Government Leading the Digital and Technological Frontier.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/16oFPfgF8dlqfPhQV_vEjD9EPtWDzF9-o/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1k9Ew4-4IDP7P8fol-iy0_6T4ePO7KVRa/view?usp=drivesdk",
       "source_row": 100
     },
     {
@@ -635,6 +721,7 @@
       "title": "Technology of the Future.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Ft3sBfk7b8o8fAr7Bu8Eq2Jq3nK7Zvt_/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/13KvDm0TcaMhpgSc9kQMyR-CKMbZzvIo_/view?usp=drivesdk",
       "source_row": 102
     },
     {
@@ -642,6 +729,7 @@
       "title": "Bajo la Sombra del Poder.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/19mOg8NygEPJAvKsD9kiDxTPyDLCjbAvw/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1FJ9I4YBjuX1Mwvu9QB-2V6EFupP_U3Em/view?usp=drivesdk",
       "source_row": 103
     },
     {
@@ -649,6 +737,7 @@
       "title": "¡Marchemos, Compañeros!.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1gYSXhdMExyQJGfAzkg3oppNWlC2ZpwMx/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1793FaB3Szzx3eLs38ebZ-ZZiPAiz7FuG/view?usp=drivesdk",
       "source_row": 104
     },
     {
@@ -656,6 +745,7 @@
       "title": "Carta a Chicky G.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1LshNrumNx3GMlQvawSDApb_LnMhvfxKY/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1YaW5DnzpDg-DNgoW3ceKaFz6Oj49FpT4/view?usp=drivesdk",
       "source_row": 106
     },
     {
@@ -663,6 +753,7 @@
       "title": "Financial Valuation for YourFlyingCar and NoWheels.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1YDa0HcEHAu5PKhVXyWzLFTtsjvi7X2_9/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1K-D6yGgVpWGk5ticySY5Gs1wFDeYR4xT/view?usp=drivesdk",
       "source_row": 108
     },
     {
@@ -670,6 +761,7 @@
       "title": "The Political and Government System of the New Africa.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1XzE4gOXI3Uts9RnZudDxI7zSEkYLPdRe/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1qXyCgEIAyJQmpE5zBQfNGNYPA60-XdMA/view?usp=drivesdk",
       "source_row": 109
     },
     {
@@ -677,6 +769,7 @@
       "title": "Sistema Político y de Gobierno de la Nueva África.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wG9_wRpgxjybi3UWmzI1M-uPAS-UXVli/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/19I5x3BrDFpJoFJQnLwUv86u-hD6Tq0i-/view?usp=drivesdk",
       "source_row": 111
     },
     {
@@ -684,6 +777,7 @@
       "title": "Système politique et gouvernemental de la Nouvelle Afrique.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1J6dNZTna4Q-jfNAtgZBOUm90UTam8IP3/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1t_fB3BgOrp1z1yAsrMl2QsZ2L978lPB_/view?usp=drivesdk",
       "source_row": 112
     },
     {
@@ -691,6 +785,7 @@
       "title": "LISTA COMPLETA DE OBRAS LITERARIAS Y PUBLICACIONES DE JAVIER CLEMENTE ENGONGA AVOMO CON SUS RESPECTIVOS ASIN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1mysHSL26aeKB3nFMcaWewreujZsGAwhs/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1hbnExyB23yjIK_Zsyl9378yue-LduSju/view?usp=drivesdk",
       "source_row": 115
     },
     {
@@ -698,6 +793,7 @@
       "title": "Le Début de la Fin pour le Président Ruto.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1iB_onh5mH_dLTYJoe82OZdUmK536ecMk/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1fvBgNWP5xzP6M8LZGI594BOkijcBdI7C/view?usp=drivesdk",
       "source_row": 117
     },
     {
@@ -705,6 +801,7 @@
       "title": "The Beginning of the End for President Ruto.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1UU2rmEE-neiMAjgAwyHRsxJrbKrmzeUM/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ondN3JyeZGVEGZhQpFHdQqG8Wb6gItS-/view?usp=drivesdk",
       "source_row": 118
     },
     {
@@ -712,6 +809,7 @@
       "title": "El Principio del Final del Presidente Ruto.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/198l2Kue8mkI9XSWx7-afIJL3CBsKWRZp/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1tTX4W-vDdXWBqXNUSEB7U2hGRQeqy8GX/view?usp=drivesdk",
       "source_row": 119
     },
     {
@@ -719,6 +817,7 @@
       "title": "Mvet 2 Guía Para los Nuevos Iniciados La Iniciación Ekang-Fang y el Reino de Engong.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1iNZon_b_o1pk22QFAK_di7i7SRXJh_QV/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1uIWofyYuEO1lJqIkAq0OQKw8s5tJ9lPg/view?usp=drivesdk",
       "source_row": 120
     },
     {
@@ -726,6 +825,7 @@
       "title": "The Vision for Africa's Future.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1S9IlNbbX3lSVWkTsvdrYiV9kr9b7ySIo/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Yr7gFH4r8KeLz9zujXVi8iyJMIGRAKpE/view?usp=drivesdk",
       "source_row": 123
     },
     {
@@ -733,6 +833,7 @@
       "title": "La Visión del Futuro de África.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1D7bUTiu_0mbne_Qq96OK2YivemeldPwQ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1OFQMVx5jQWbIt-ajQ5ZGLVT7b4UnM64t/view?usp=drivesdk",
       "source_row": 125
     },
     {
@@ -740,6 +841,7 @@
       "title": "La Saga de Mbo Oba El Guerrero de la Luz.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1uIBUKvX-65UjgxhxwH9hsEd9OiFXyvsG/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1fLLEKxr7Jx4ncs7Y_r_PDOiiYlisZOSu/view?usp=drivesdk",
       "source_row": 126
     },
     {
@@ -747,6 +849,7 @@
       "title": "Mvet 2 Guía Para los Nuevos Iniciados La Iniciación Ekang-Fang y el Reino de Engong.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pZocIHVB7Mi50Nf2nbkOt9BieCED7jNG/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1vpAcQY2w41Le34r6FOJ0-k4RCOhD69RE/view?usp=drivesdk",
       "source_row": 127
     },
     {
@@ -754,6 +857,7 @@
       "title": "El Libro Perdido Visiones del Reino de los Ancestros (Engong).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1gfegSsoZp5wBYU0HGGNjBQ_oqEtrh9up/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1MNwz3BCYTQ9Nrp1psDqaS92Fn4T4Jpg5/view?usp=drivesdk",
       "source_row": 129
     },
     {
@@ -761,6 +865,7 @@
       "title": "Eva y Adán La Verdadera Historia Biogenética, Científica y Antropológica.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1T_vwqP65rfgg9xhYZrIRaLMM_6u312eY/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1P-55Q9ruPHv71loQIevgq-ZbeUXFgMql/view?usp=drivesdk",
       "source_row": 131
     },
     {
@@ -768,6 +873,7 @@
       "title": "Unidad de la Humanidad.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1uIy2crRFM6A98DYohfNqAm8ABuTlshOr/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1u8qRHRsS3mWGoH6jMmn4FjI8f-kcBYog/view?usp=drivesdk",
       "source_row": 133
     },
     {
@@ -775,6 +881,7 @@
       "title": "La Historia del Reino de los Ekang-Fang de África Central.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1NF0uYkZmJbDwPA6zQWXRVobWAjJh99G9/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Vu4O-B1EZnHZovnD0gILTjQjJlI0tRJw/view?usp=drivesdk",
       "source_row": 135
     },
     {
@@ -782,6 +889,7 @@
       "title": "Los Ecos Ancestrales de los Fang.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1x_CygwmhGZEI-GBbpgwyVge6r3UJquwL/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1qfgQ12VP2JnRmT_AaczusFHsiNNHoxGV/view?usp=drivesdk",
       "source_row": 137
     },
     {
@@ -789,6 +897,7 @@
       "title": "MVET Oyeng.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Lcu7UHFcvHFH3lZeS5hsk2dfhEsm3OkE/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1UqB6uXg_ynaEsyOWBoRiyOSpmn0qJcBh/view?usp=drivesdk",
       "source_row": 139
     },
     {
@@ -796,6 +905,7 @@
       "title": "CARTAS A ENGONG, EL LIBRO DE LOS ANCESTROS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/17AASV-6E4sgVd7KDEtw1tEDU7OQN8K47/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Ms1PifMyVYLDO50kJDY-QI7sAuMbz82i/view?usp=drivesdk",
       "source_row": 141
     },
     {
@@ -803,6 +913,7 @@
       "title": "HISTORIA DEL REINO DE LUBA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1bZQwptVKQD3WF7ZdvbuI8Cr1CJQu02xr/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1POzmZOU7SItoZKhMqPllSwCcOcBWUmGf/view?usp=drivesdk",
       "source_row": 143
     },
     {
@@ -810,6 +921,7 @@
       "title": "FASES DEL PROCESO DE RE-EDUCACIÓN COLECTIVA PANAFRICANA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1de_U0Dy1AJEPVYitVqfX0Pl7HGWnArDt/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Ac0RaBS4dOICRLXrGpabbDxIb6ySH5mV/view?usp=drivesdk",
       "source_row": 145
     },
     {
@@ -817,6 +929,7 @@
       "title": "HISTORIA DE LOS PUEBLOS DE GUINEA ECUATORIAL.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Ydx_X7xTRBSHYBOCl8ZT7qHcJM3UDq4B/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1rl13CXZNx1I7M_HYHI_WHXtXLMj118oI/view?usp=drivesdk",
       "source_row": 148
     },
     {
@@ -824,6 +937,7 @@
       "title": "EL LIBRO DE LA VERDAD CÓSMICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/150zOOIY1UolGKc5NOLbMAUO2eIfVjeYU/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1GfRmGkW23oXtc-hdFD_ltOLckQLu92Lr/view?usp=drivesdk",
       "source_row": 149
     },
     {
@@ -831,6 +945,7 @@
       "title": "Analizando El Pasado, Presente y Futuro de Guinea Ecuatorial por D. Javier Clemente Engonga Avomo 27 de Mayo 2024 Libro Gratuito.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1BUrjw3xadOA5h52fLa0T5RORKgFRCY9x/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 151
     },
     {
@@ -838,6 +953,7 @@
       "title": "Kongo y Ndongo ESP.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1MYpyL3jLvV5A9CiM_V3Q2862acQ9jt_5/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 152
     },
     {
@@ -845,6 +961,7 @@
       "title": "Matando a Satanas, Cuaderno de Oraciones por Javier Clemente Engonga 30 de Julio de 2023.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1gSjLUQ6t3irYiAnrzlCNVRJ0-hTlSAys/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 153
     },
     {
@@ -852,6 +969,7 @@
       "title": "Evangelio del Mesías por Don Javier Clemente Engonga Avomo 19 de Julio 2023.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1oSt34cFzAPLqBlc2PS1x8EM_uQaoAoik/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 154
     },
     {
@@ -859,6 +977,7 @@
       "title": "Hablemos de Guinea Ficha Para Partners, Clientes y Usuarios 07 de Junio de 2023 (2).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1nBN1oCqswhjdIN_lI-gm4TisyoyA5JOc/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 155
     },
     {
@@ -866,6 +985,7 @@
       "title": "Quiero Tocar El Cielo por Don Javier Clemente Engonga 18.05.2023.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1JL74z0Q_BdP6jjvQNIYtliEl1MeUUB6n/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1vWn8Nkn-5njLR94pExParyN05sMwiI0b/view?usp=drivesdk",
       "source_row": 156
     },
     {
@@ -873,6 +993,7 @@
       "title": "Quiero Tocar El Cielo por Don Javier Clemente Engonga 18.05.2023.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1fMW6D3Ill3oy8gASu9x3Nj7zHorm75YT/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1UtdZ4NQEMunYf2k9kDAMWRUCa3GC85mQ/view?usp=drivesdk",
       "source_row": 157
     },
     {
@@ -880,6 +1001,7 @@
       "title": "Zona de Libre Comercio Estudio de Factibilidad.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1hMAX0Oprp7aJc6_rDoKMjYp7cLKfN1Qi/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 158
     },
     {
@@ -887,6 +1009,7 @@
       "title": "CÓMO GANAR SIEMPRE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Gu_U0eqsJvrPeQGZpISsthe5WT50yw8l/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/117mHHGqVegVjtsgVd047wtknKzY_RflD/view?usp=drivesdk",
       "source_row": 159
     },
     {
@@ -894,6 +1017,7 @@
       "title": "Blanco,el Alzamiento de los Elegidos JP.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wKf8iafofwyqtJ4t6J6oPOT7gLMO0Z1V/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1gvKubR1p-_ncRkcKfXLbdtSKFbvw5WqQ/view?usp=drivesdk",
       "source_row": 160
     },
     {
@@ -901,6 +1025,7 @@
       "title": "Blanco,el Alzamiento de los Elegidos PTG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/14_3VNB2juMkqw2z6uPOXlVChbifpvA0z/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1y-VWRZa5XkNm7In3T8LwLevJJqaxWbYK/view?usp=drivesdk",
       "source_row": 161
     },
     {
@@ -908,6 +1033,7 @@
       "title": "PESCANDO ALMAS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1bN8UcRfT_kgwgjvSbHF1Mq5oKMWOPCBs/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ycZ6z33u6yyvQ9YvUIhtD4jokXqHrPle/view?usp=drivesdk",
       "source_row": 162
     },
     {
@@ -915,6 +1041,7 @@
       "title": "FISHING FOR SOULS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1FxbuTNMxARemfpl9VaMQi3QshiSY5EfL/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1XaL8u5-GR62cbbJwJysf8KyJ-nuoigFH/view?usp=drivesdk",
       "source_row": 163
     },
     {
@@ -922,6 +1049,7 @@
       "title": "PORQUÉ CHINA ESTÁ EN ÁFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1om2QeVWGNaV7iHAz-wnpOxrOI7CNBhML/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ABBReLSZWjadqRgrR1mtZwnSgrrRSf8i/view?usp=drivesdk",
       "source_row": 164
     },
     {
@@ -929,6 +1057,7 @@
       "title": "Casa de la Palabra.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1_h76nnyZMBhEPTv5hmbA2TfoN1azQwHY/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 166
     },
     {
@@ -936,6 +1065,7 @@
       "title": "WHY IS CHINA IN AFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1dNGvd1qGO0JolSYk5Gh8lOum28V2C74v/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1xf58dHV14o2_1MoV1RuYsEO60ica-z1d/view?usp=drivesdk",
       "source_row": 167
     },
     {
@@ -943,6 +1073,7 @@
       "title": "CARTA A LOS FUTUROS PRESIDENTES DE GUINEA ECUATORIAL.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1xD64ZQaj0YTgPvBvD57w8YLUl6-aHt4l/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1NYxYTacrCMblkma_OFjTR7Kyq1iB1HFm/view?usp=drivesdk",
       "source_row": 168
     },
     {
@@ -950,6 +1081,7 @@
       "title": "CARTAS A LA JUVENTUD Y A LA LIBERTAD.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pn77M_KmUrmytHqqj48KCkdh18GhgimK/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Pl_MaQxHh7Uj8hKf0kXOQ2OTnG-2vF8B/view?usp=drivesdk",
       "source_row": 169
     },
     {
@@ -957,6 +1089,7 @@
       "title": "Guinea Ecuatorial Manual de Inversiones y Negocios 2023-2033.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1c6jMEq9Xqs2UX175B043tWM1aCR8KRLp/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1NDXMBphKC0Gqh8a1Lrn05j8mDltZcq8Z/view?usp=drivesdk",
       "source_row": 170
     },
     {
@@ -964,6 +1097,7 @@
       "title": "ALTERNATIVES FINANZSYSTEM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/18O0qkHWsRXXYJHmlaVelNOxijy2ycFfN/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1sRvyDf79EqkCi3yy7-Zm0LpfgVQhaKnM/view?usp=drivesdk",
       "source_row": 171
     },
     {
@@ -971,6 +1105,7 @@
       "title": "ALTERNATIVE FINANCIAL SYSTEM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/12ikJV5F6QQ19nbIQzqI510Soh8nf6wNM/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/15CjU1DmfADpLGwP4h360wZnxUWqP58yG/view?usp=drivesdk",
       "source_row": 172
     },
     {
@@ -978,6 +1113,7 @@
       "title": "SÍNTESIS DEL LEGADO Y PENSAMIENTO DE OBIANG NGUEMA MBASOGO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1zZpaaORYaDfIYFoJQcpBxdnLsNyWvUxU/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/18HiL4PTiEfyPBTEYRbVNQgw_usa1s0xa/view?usp=drivesdk",
       "source_row": 173
     },
     {
@@ -985,6 +1121,7 @@
       "title": "The Girl Who Searched for God.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wPg9IUo_GlTElYTPQ73yrIfnQQc7s4ED/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1diiszWdk-6DVByZhO_f16ADflrDofFy5/view?usp=drivesdk",
       "source_row": 174
     },
     {
@@ -992,6 +1129,7 @@
       "title": "LIEBER GOTT.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/11F6pFYCcWs-xB0HCA8SuwLG4razI0359/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/15dYeZMJ5orsJ8Ctz7uHA9wqOuKVik77J/view?usp=drivesdk",
       "source_row": 175
     },
     {
@@ -999,6 +1137,7 @@
       "title": "DEAR GOD, I PROMISE YOU.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1F4y2O5sPel4JBJez1mwnLqocoxjeje6T/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ApMVTO_9wMXy7ppQYc2hdkIGJ--KSNec/view?usp=drivesdk",
       "source_row": 176
     },
     {
@@ -1006,6 +1145,7 @@
       "title": "QUERIDO DIOS, YO TE PROMETO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1o1Q4fkGfdofbue0eZZMzw57agrZ5bC4a/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1dM5MlcJFUEMpTZKSLwvYBfLemwbFmsus/view?usp=drivesdk",
       "source_row": 177
     },
     {
@@ -1013,6 +1153,7 @@
       "title": "THE UNIVERSE IN A RHYME PART 1.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ASkdWsEWIP2Ax78KCgXPP9Yer6YGPIBT/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Yn5mbKc0wJoHsaZdEmO5Z3We1w29gOC_/view?usp=drivesdk",
       "source_row": 178
     },
     {
@@ -1020,6 +1161,7 @@
       "title": "THE NOVEL OF MY LIFE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1XbWkwZJs59_ZVXJeNjX4EjKRToYBcv2j/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ox3S0gmX3VXdx2U8E527Iszve8ZM6jnO/view?usp=drivesdk",
       "source_row": 179
     },
     {
@@ -1027,6 +1169,7 @@
       "title": "LA NOVELA DE MI VIDA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1-oWMgU-sxNRTs8Yl6hchkQ0e37UwEDle/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1zC7BrnTdfpz2eo9Qsx6cDi76e1zSyZZA/view?usp=drivesdk",
       "source_row": 180
     },
     {
@@ -1034,6 +1177,7 @@
       "title": "BLACK REVOLUTION´S HANDBOOK.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1LA-p1IKTqeBw6idMmBIifz8rIGinpQJ0/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1P3H6Fxci9N6BHs2e3xP9e5uU5YHTxPQW/view?usp=drivesdk",
       "source_row": 181
     },
     {
@@ -1041,6 +1185,7 @@
       "title": "MANUAL DE LA REVOLUCIÓN NEGRA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1QLJWyzineSPqW3an1rHUF2xZMgvqnQ0f/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Pn3Rk1jStY-RsgVij9CMjJpO55UL94qC/view?usp=drivesdk",
       "source_row": 182
     },
     {
@@ -1048,6 +1193,7 @@
       "title": "REY DE MEXICO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1fSWYGGdCBRvEgtIAx8mrqDRBXt5QObJ0/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1zgnFJ7ObLCT-Zb6s2rq_P9Ib_EbUzmot/view?usp=drivesdk",
       "source_row": 183
     },
     {
@@ -1055,6 +1201,7 @@
       "title": "J,SANTO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jW_1W8TRrg5hiX2hKDNLiEYL2wokMCsj/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1_e-iVYyPM_4DQThrssdvGZSjG1ziw_UT/view?usp=drivesdk",
       "source_row": 184
     },
     {
@@ -1062,6 +1209,7 @@
       "title": "BLACK REVOLUTION-GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1zBFcoLNQYnssgo-54W7u-_xf6HKKhB0n/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1cRvuqD4_8HdagjcdYSCN--EnbJZGCHLo/view?usp=drivesdk",
       "source_row": 185
     },
     {
@@ -1069,6 +1217,7 @@
       "title": "BLACK REVOLUTION.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/17XkQGfQJF9In6HIGGzFczdJmHYF3XH6y/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1huQZ5WlQTBwOUx7nhx3D2JQKhky6ix84/view?usp=drivesdk",
       "source_row": 186
     },
     {
@@ -1076,6 +1225,7 @@
       "title": "REVOLUCIÓN NEGRA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Irp0Up7XYaHED8-FbveEUpByLnC2m38i/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1B5UQFCgUNt1sLgNcR-yc76CQmj5XQXJB/view?usp=drivesdk",
       "source_row": 187
     },
     {
@@ -1083,6 +1233,7 @@
       "title": "VOLCÁN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1FKRQ1K5zds0pPwseFF17FPuQcb7u4qLz/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1O-7rP9M4Zwgp2XH-mNCJQfGBd17yxV0s/view?usp=drivesdk",
       "source_row": 188
     },
     {
@@ -1090,6 +1241,7 @@
       "title": "DAS UNIVERSUM IN EINEM REIM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1shWbxmAii5HkGzAKZk3jDCqxZpJu0dSy/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1tUje1TlKxbqaJrYu-jW29SaMFTPA2wJl/view?usp=drivesdk",
       "source_row": 189
     },
     {
@@ -1097,6 +1249,7 @@
       "title": "ANGEL BOY PART 1.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1-b7dDnUnnRtj0w_kX4wnHWesIL2hZ8KQ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1kfppbxgaebDltN0oK7kzoC34VHr-rNmc/view?usp=drivesdk",
       "source_row": 190
     },
     {
@@ -1104,6 +1257,7 @@
       "title": "SUPREME LEADER.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1BVSU-SQx1lhl7Pre_8wZJZkgDK7pvZhV/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1phjKynwuvm-gfPiudcUZld1A9o6HL-jd/view?usp=drivesdk",
       "source_row": 191
     },
     {
@@ -1111,6 +1265,7 @@
       "title": "LIDER SUPREMO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/13Tlb8b5X3Vb6reNi4aQKT4oFI0WD2vW0/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1X0B1u_JPphvbE7O2zBKfFbe6NI4etray/view?usp=drivesdk",
       "source_row": 192
     },
     {
@@ -1118,6 +1273,7 @@
       "title": "BLACK MARIACHI-GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1FGckSU0gqZsy2aiiFyCrrpMXPy2ZR1PB/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ngbZORkOA0i6uq4a6-AajaaDlaqrvMPF/view?usp=drivesdk",
       "source_row": 193
     },
     {
@@ -1125,6 +1281,7 @@
       "title": "BLACK MARIACHI.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/113Gcbo2zYCE5au2DupXXBoIAtStynzRj/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1rMeOFMipcxoaSXjb2DMwmD4NOYxlINO8/view?usp=drivesdk",
       "source_row": 194
     },
     {
@@ -1132,6 +1289,7 @@
       "title": "ANGEL BOY.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pupvFVKe2LR91SeiiJqxtMEJUfU2Emdx/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1llOi6FkYChHkO0mqzRaUD89ChRC6KlMP/view?usp=drivesdk",
       "source_row": 195
     },
     {
@@ -1139,6 +1297,7 @@
       "title": "ESSAYS TO DEMOCRACY IN EQUATORIAL GUINEA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1yEyXz51imdzzdi5iYwkurrS3QgKiisL9/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1MS9RByFTplmMsZVwCmvbf_9HmNrKCew8/view?usp=drivesdk",
       "source_row": 196
     },
     {
@@ -1146,6 +1305,7 @@
       "title": "El Corazón de Dios.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/11aI2cejBVjPA6xWH0Cn3eqaNjRjh3n4D/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1P8a7OO67U_qeN4scyb55MKpJMbfMATsc/view?usp=drivesdk",
       "source_row": 197
     },
     {
@@ -1153,6 +1313,7 @@
       "title": "MARIACHI NEGRO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Zxiwls3YHLbKxExegBp5Hc3pyH9P0qQy/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1JmJAgATtXGpMz624-R0LYg7Tj4bwb2A8/view?usp=drivesdk",
       "source_row": 198
     },
     {
@@ -1160,6 +1321,7 @@
       "title": "La Niña Que Buscaba a Dios.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/17Nx0zlKyKLf24Ib9BcdHRYNnuVMGeRa3/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ZtniqbHDl_Hp10Hd4U8HdxEdL3SdbC9U/view?usp=drivesdk",
       "source_row": 199
     },
     {
@@ -1167,6 +1329,7 @@
       "title": "EL CHINO DE LOS ÁNGELES 2.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1eWXj_Ghr1tEuTmB9_PvgK_t9Z5eKys46/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1NtUUL8W7_76stw_HzLissaO4YyoRFzVb/view?usp=drivesdk",
       "source_row": 200
     },
     {
@@ -1174,6 +1337,7 @@
       "title": "AFRICA ES EL PARAISO PARA ALGUNOS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Hh3qjN-gfy1TtBunQ-E9QxBii-6pU9NR/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1PjUitVqshB9gT5yxr62nWrMWHg6wFzP5/view?usp=drivesdk",
       "source_row": 201
     },
     {
@@ -1181,6 +1345,7 @@
       "title": "EL UNIVERSO EN UNA RIMA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1a9nka5RFXC06m7L1rkaPZGjtqnbxgPaB/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1vVdol3rzhYTCtAFpdOcoijgwKCA6uJCB/view?usp=drivesdk",
       "source_row": 202
     },
     {
@@ -1188,6 +1353,7 @@
       "title": "El Chico de Los Ángeles.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1fdAax5L5T6kf06S_j3Oe9-CVCSqesQ0L/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1k91lsD0jm_WDr76I08Zgl3PsLokj9J3D/view?usp=drivesdk",
       "source_row": 203
     },
     {
@@ -1195,6 +1361,7 @@
       "title": "La Historia de la Eternidad.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1aPVqnwiBPkagCtDSUkHYtcV-mm1zJ2_I/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1njSyRsNXsdd9XBspIsXs_PQi5m8mJWAZ/view?usp=drivesdk",
       "source_row": 204
     },
     {
@@ -1202,6 +1369,7 @@
       "title": "ENSAYOS DE DEMOCRACIA PARA GUINEA ECUATORIAL.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1DMYA9sAnd2D4-Uq8K_mMe6O4cT84XWn_/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1TUKC5blkAnEYjHiELgTcM-n1b6RDCRBz/view?usp=drivesdk",
       "source_row": 205
     },
     {
@@ -1209,6 +1377,7 @@
       "title": "THE GOSPEL OF GOD, PART 1.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1PhjU2krCxgB7JutYpOMS1RE9q5brNqAP/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1esH6gqcWPVNqvuH-ffkh_zli17pOK_hn/view?usp=drivesdk",
       "source_row": 206
     },
     {
@@ -1216,6 +1385,7 @@
       "title": "EEE, UNLIMITED ENERGY-GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/17qLZKTGuDwA-sgRd5BcRNVNJcljMelVQ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1OlbgBIZoDBM9-Oju9bDYtFLe1ovWzXI2/view?usp=drivesdk",
       "source_row": 207
     },
     {
@@ -1223,6 +1393,7 @@
       "title": "EEE, UNLIMITED ENERGY.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Edz1jddxDZqEx8W-1PzF3UVbkqknIF-U/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1jNtzBSaPaRXD78-JBA4oTd2bjFNPcYgT/view?usp=drivesdk",
       "source_row": 208
     },
     {
@@ -1230,6 +1401,7 @@
       "title": "EEE, ENERGÍA ILIMITADA - PRINCIPIOS FUNDAMENTALES DE LA MATERIA VIBRATORIA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/12fTDqTzqk7wUOpNUZQKxN5DLYt_CSNLW/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1a4f6Fs218TUqt0DKOnfmHrjBhIjbNEjM/view?usp=drivesdk",
       "source_row": 209
     },
     {
@@ -1237,6 +1409,7 @@
       "title": "EVANGELIO DE DIOS, 1ª PARTE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/133fe1QXc6qiSGfPMsIKNw-YpsGSR8odu/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1eagTotFHbRRJxWSyhAYfhQPXcsbFflJj/view?usp=drivesdk",
       "source_row": 210
     },
     {
@@ -1244,6 +1417,7 @@
       "title": "Lieber Joe Biden.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1xdjzpIu80xMkEJj70sX1WR0Vqsl60cNJ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1xTfJ6uigVFn5bpXvyGtMQKTzO3s_-Pla/view?usp=drivesdk",
       "source_row": 211
     },
     {
@@ -1251,6 +1425,7 @@
       "title": "Dear Joe Biden....pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1cTEzU0WdJ4ueSnAmdv5K1JJUm3vF7PpS/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1OerX-_hodgfNlLF6uEdXli1RlEL4YjoT/view?usp=drivesdk",
       "source_row": 212
     },
     {
@@ -1258,6 +1433,7 @@
       "title": "Querido Joe Biden...pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/12jAL3TzNxG-KQTghR1fvvxd6N8cE07D4/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/12c61x8gn4eWc5QfB9fq4V2OvaI3pIHAD/view?usp=drivesdk",
       "source_row": 213
     },
     {
@@ -1265,6 +1441,7 @@
       "title": "POUR GAGNER DE L´ARGENT.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1sCYcZItuAnoustYfhdw0F5R5k_tC8Dw9/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1x6KZsjnvzCvz5IvyjJNGJbwArFSp0buT/view?usp=drivesdk",
       "source_row": 214
     },
     {
@@ -1272,6 +1449,7 @@
       "title": "GEL VERDIENEN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/14llLbtLu9wC6eIRLkemLgj_YSLB9oKSF/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1lK2EMVc-UJUASaJOA46Cl3KNuAQE3R0H/view?usp=drivesdk",
       "source_row": 215
     },
     {
@@ -1279,6 +1457,7 @@
       "title": "YOU DON´T NEED MONEY TO EARN MONEY.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1GQzgH36ktrA3MKWPVMNUveXBxN-PHcjZ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1E_WdOYpK7bzrAcwum2X0iqCG_pstqjk5/view?usp=drivesdk",
       "source_row": 216
     },
     {
@@ -1286,6 +1465,7 @@
       "title": "COISAS DA GUINE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1SSyWLohKDxrCvuMZHP_aRbSB2OTGNAfr/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1N_T6iu0nkiKE7MxpvNya4iNKc8X9yfNT/view?usp=drivesdk",
       "source_row": 217
     },
     {
@@ -1293,6 +1473,7 @@
       "title": "CHOSES DE LA GUINEE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1aqMTKaxFKRG_zRfy-FJpWNKdzW2FUWjj/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1EF7LMWpihYF_IZzLfrDmD--EbTrOMY5e/view?usp=drivesdk",
       "source_row": 218
     },
     {
@@ -1300,6 +1481,7 @@
       "title": "LETTER TO THE WEAPONS POINTED AT THE PEOPLE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1v1i0XGS2NPr5TrQAPtLBj5ys8WYBHHol/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1qviaNV4PjIUwG7tthF1X_4s_XFlhc_jk/view?usp=drivesdk",
       "source_row": 219
     },
     {
@@ -1307,6 +1489,7 @@
       "title": "JETZT.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1bwWth2uvTw_BWu3m29ji4aSbmSyiH3U5/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1hagd9TZSJRUG2gz8BwhbShg8INj8MT8U/view?usp=drivesdk",
       "source_row": 220
     },
     {
@@ -1314,6 +1497,7 @@
       "title": "NOW, THE ROAD TO BECOME YOUR TRUE SELF.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1vug_rPI_ZS_NZuCGtQxBN8y4PtpM1r9V/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1qIySFoKYnGCdn8rb0RcENd5xYMapj50H/view?usp=drivesdk",
       "source_row": 221
     },
     {
@@ -1321,6 +1505,7 @@
       "title": "AHORA,EL CAMINO PARA SER TU MISM@.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1oKH24KOQQag6mZZD_6wuPRK_tIE6pj4b/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ky52W8IaGBJeeWu7W2HACzzPMBI9u-xh/view?usp=drivesdk",
       "source_row": 222
     },
     {
@@ -1328,6 +1513,7 @@
       "title": "MVET, ENG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pJh-R4u9VI-ra-ZYRu2YGpqjG6T4swDa/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1QqvPYNA1hD87ElAlfKXbdJQHf1ieP_ZT/view?usp=drivesdk",
       "source_row": 223
     },
     {
@@ -1335,6 +1521,7 @@
       "title": "EL LEÓN Y EL TAXISTA ENG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ZLteeLkgZY-MW8VVHHYi0VOccssa_Opf/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/13lPF7WVprVrPVKW8uR3L7XSSomrCYfQD/view?usp=drivesdk",
       "source_row": 224
     },
     {
@@ -1342,6 +1529,7 @@
       "title": "RASSISMUS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1DBtx6fte9vCrqXvvIdC8FX9Uv5bTndYc/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ja0QglvfQsLq51ZabVH2CXoDyjp-H3jg/view?usp=drivesdk",
       "source_row": 225
     },
     {
@@ -1349,6 +1537,7 @@
       "title": "THE RULE BOOK.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1-znjDL35KilPuG2W91QKS6lbjGKQ4lLK/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1kT3EAu6Et-6_POkD_bJogEf24uIm8w7e/view?usp=drivesdk",
       "source_row": 226
     },
     {
@@ -1356,6 +1545,7 @@
       "title": "OFF THE CHARS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/12DZfXej0vW4PhB1UyW_KtPaSKWwzdtOl/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1A3aAqmCqGfk2VY_HC7Xu3H4QJqVPzNhh/view?usp=drivesdk",
       "source_row": 227
     },
     {
@@ -1363,6 +1553,7 @@
       "title": "DONATO,PRESIDENTE EN EL EXILIO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1P4xZy-lRF7Z8rNano5RDYbIwczL6p8G5/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/19CvYx8csk9kY093C4hdWB7lK4_PdYDLx/view?usp=drivesdk",
       "source_row": 228
     },
     {
@@ -1370,6 +1561,7 @@
       "title": "THE DREAM OF ABRAHAM LINCOM - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pm0sJzpvCH_dDMa2rIrS762kkJ4LpM8a/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1uujJ5Ewl6_q1ON7TzilvO2Jdvc4ijbgw/view?usp=drivesdk",
       "source_row": 229
     },
     {
@@ -1377,6 +1569,7 @@
       "title": "THE DREAM OF ABRAHAM LINCON.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1BAliGYNVzMWPyNQnUjbXe5QjcJcAy9I0/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1C90NjhJ84W0bK_v4BJJ_aCGHxZSAJ0o7/view?usp=drivesdk",
       "source_row": 230
     },
     {
@@ -1384,6 +1577,7 @@
       "title": "GOD, YOU´RE MY STRENGTH.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/16Ve-MvhWpnKtJq2dcTSwFBtJVew1PD-1/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/11hiI3Q8aZXjQVeGTHjbUmfy3iNLyEd5F/view?usp=drivesdk",
       "source_row": 231
     },
     {
@@ -1391,6 +1585,7 @@
       "title": "DONATO, PRESIDENT IN EXILE - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1CPqJxCf0VkLkgOfa8X7cw2zgo6WW2_gl/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1y87mAdPKPad8CCzFir8rsFODfRYx4iZe/view?usp=drivesdk",
       "source_row": 232
     },
     {
@@ -1398,6 +1593,7 @@
       "title": "EL INOCENTE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1C0kXcRxGEcTHvCDNPNYdSlSCdlWa_-YU/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1SZ9lgXljB2LU1mxW2i_OXcTYE4kdyIIa/view?usp=drivesdk",
       "source_row": 233
     },
     {
@@ -1405,6 +1601,7 @@
       "title": "MAGNATES SIN PETROLEO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1t2MsVOXdY51fMJE4REG1IAzXTt5CJQVD/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1M-BWeO8ePa4Zy3slQoHukpdMErZ9OSoE/view?usp=drivesdk",
       "source_row": 234
     },
     {
@@ -1412,6 +1609,7 @@
       "title": "LA ENCÍCLICA DEL ALMA - EL RETORNO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1kpenNQpgEBAdS_0rmgeHuwUp0pRxNFs7/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1-_IONbX7X4p_CI6N5EoYKV6yC7GdxJ9I/view?usp=drivesdk",
       "source_row": 235
     },
     {
@@ -1419,6 +1617,7 @@
       "title": "THE FUTURE OF THE LIBERALIZATION OF THE TECHNOLOGICAL AND FINANCIAL ECONOMY IN AFRICA GERM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1GVIcshu7sxOk_73Y9GGe4j007Fx5dscs/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1bShJDQnxQ-n1zgZoFOLJM44vQRxjYegI/view?usp=drivesdk",
       "source_row": 236
     },
     {
@@ -1426,6 +1625,7 @@
       "title": "THE FUTURE OF THE LIBERALIZATION OF THE TECHNOLOGICAL AND FINANCIAL ECONOMY IN AFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1zNMPnk6aXZ9Wl2ZOdrFXnHoe0Gmh_mV2/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1HFhIN6iglkLZBS2EJwKMA0IzD1TCWIUH/view?usp=drivesdk",
       "source_row": 237
     },
     {
@@ -1433,6 +1633,7 @@
       "title": "BUSINESS OF AFRICA 2022 ENG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Ne7FuZLRRN3lt0Wk83if_5nA8wu70O9L/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/12BXk72RrpZMhm1r5cgZ6-ucy7Dpl-oQz/view?usp=drivesdk",
       "source_row": 238
     },
     {
@@ -1440,6 +1641,7 @@
       "title": "DESTINO -ENGLISH.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1-vSAAbCNnuBsWvlg62GEPPPbHS9kXjiq/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1HzSgM0v2U0fMJWKQA4fGiCW_a_bH8no3/view?usp=drivesdk",
       "source_row": 239
     },
     {
@@ -1447,6 +1649,7 @@
       "title": "BORN TO REIGN 2.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1HOxNppPkB3v8UP8su4W71Pk_SBgZPAXn/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1-yU8ANhF05PXhQJaX2MGKd2lBfvtsDpH/view?usp=drivesdk",
       "source_row": 240
     },
     {
@@ -1454,6 +1657,7 @@
       "title": "NACIDO PARA REINAR 2.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1aJh-8IN78FjpXL5bxZGFjDUD3SdMnmKw/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1hyoAeK_mWG7BNm8j7O9lKRTdlGtjXxxS/view?usp=drivesdk",
       "source_row": 241
     },
     {
@@ -1461,6 +1665,7 @@
       "title": "DESTINO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/10klu9BCf5w9p_DZ93uVCyUJxY0wytnCJ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1EHBDR93uai0Y8bvxCIkxaUVWrn9z3QeG/view?usp=drivesdk",
       "source_row": 242
     },
     {
@@ -1468,6 +1673,7 @@
       "title": "THE STAR OF A NATION - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/14lck42rNxvSFQwd5adRREMn7NO6XXfAA/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1FZahPJU2Zq5tPdlAU55dcJNz4LwTrDzr/view?usp=drivesdk",
       "source_row": 243
     },
     {
@@ -1475,6 +1681,7 @@
       "title": "THE STAR OF A NATION.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1gUPiBI1YmUXdsapi-c_dsnTMPRXVm6-1/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1XOOnGqGVuyT-MNztEP3uGv295NrBmbIU/view?usp=drivesdk",
       "source_row": 244
     },
     {
@@ -1482,6 +1689,7 @@
       "title": "LA ESTRELLA DE UNA NACIÓN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/195j4wZJ-s10WQBTfewmobQzp14gsC-2K/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1GIKD-67KBYerAdfznvpOpGqRp4KY5VS8/view?usp=drivesdk",
       "source_row": 245
     },
     {
@@ -1489,6 +1697,7 @@
       "title": "UNO DE LOS MALOS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1oNy9N-_OhRtzqcaZ7Bv6B5eQgw5lPUCa/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/12ND558-T7qYoo77UxR7AXfbiQsVI3APt/view?usp=drivesdk",
       "source_row": 246
     },
     {
@@ -1496,6 +1705,7 @@
       "title": "UNO DE LOS MALOS - FR.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1gPjykG1fsE99PetruIJ3JfAXfJBN0Xpx/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1HTEtz4AhcKsFseOaGX_JXUNQ4I-Ah93s/view?usp=drivesdk",
       "source_row": 247
     },
     {
@@ -1503,6 +1713,7 @@
       "title": "DENG XIAO PING - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Mz6EKl1Rk52TSe_D82AfZdEG_ArUBDkb/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ep1xVEPytG2U3fT5sWj2h6tUSqu14RNS/view?usp=drivesdk",
       "source_row": 248
     },
     {
@@ -1510,6 +1721,7 @@
       "title": "ONE OF THE GOOD GUYS, DENG XIAO PING.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Glf8vpFKCoi0whexRhbCcA7Y18i2Aefe/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Cb3EmffbOswEjRdoRUSDcd48ES4dupkE/view?usp=drivesdk",
       "source_row": 249
     },
     {
@@ -1517,6 +1729,7 @@
       "title": "UNO DE LOS BUENOS, DENG XIAO PING.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1_NlUcb1_-IX-c5vp54mwfiX7s7GIoTQa/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1FCn_YZOReZ2M1eGFno-aYC9ycwCLTvas/view?usp=drivesdk",
       "source_row": 250
     },
     {
@@ -1524,6 +1737,7 @@
       "title": "UNO DE LOS MALOS, LA CAIDA DEL ALPHA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1mSud8_mnSKse5Kn3wK46JYP1B1tmNL6h/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Fa5rb-DM1C66QsmPW798_qc4qv07Al6_/view?usp=drivesdk",
       "source_row": 251
     },
     {
@@ -1531,6 +1745,7 @@
       "title": "THE ECONOMY OF AFRICA - ALM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/17gJ3TbIJNIfcevnEu2SuClGjw4pN5dme/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1_fkt8yNK3IsoYMHDFkzwUqT1_HI9S9M8/view?usp=drivesdk",
       "source_row": 252
     },
     {
@@ -1538,6 +1753,7 @@
       "title": "THE ECONOMY OF AFRICA 2.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1DTeA67KFCGDNChN9cxQJer3R-wAkMChe/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1818WJrOxROlFKtqlDtKaefaHX5xFBUUT/view?usp=drivesdk",
       "source_row": 253
     },
     {
@@ -1545,6 +1761,7 @@
       "title": "CIENCIA LITERARIA PTG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1bedu9IfE5VJ-rtS-MijQmDBXKElj2N3Q/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1HnmYiq-LzolnWPyhg08VE06QNCuQnO8s/view?usp=drivesdk",
       "source_row": 254
     },
     {
@@ -1552,6 +1769,7 @@
       "title": "CIENCIA LITERARIA, PEOMAS PARA NO MORIR.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ieMQojvhaUgZi8gLpTxVi1VCc2qOHCe3/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1XBHKCLP3EfFg--VMU63P5TxdM2beyeSk/view?usp=drivesdk",
       "source_row": 255
     },
     {
@@ -1559,6 +1777,7 @@
       "title": "THE FAITH OF ALL RELIGIONS - ALM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1RmJvZHtXc89eXV0PALzoxlm-Xh_bxLaH/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/19hwISKyjWT9WE5Hl6iAtjRflzLsLgnxk/view?usp=drivesdk",
       "source_row": 256
     },
     {
@@ -1566,6 +1785,7 @@
       "title": "THE ECONOMY OF AFRICA PTG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1brZdpxD0hjdVoxIc8WFyPvIy0chBIrcY/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1W03fRNTOMhxzuIwk3uYIbcPpWkF_ZRBq/view?usp=drivesdk",
       "source_row": 257
     },
     {
@@ -1573,6 +1793,7 @@
       "title": "LA ENCÍCLICA DEL ALMA ITL.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wch8c8ct85csIjUFhLhv81BCbzzZBJu5/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1FaI3LdcCP8IJ0ouv2Bh5lyfPvfNX96x6/view?usp=drivesdk",
       "source_row": 258
     },
     {
@@ -1580,6 +1801,7 @@
       "title": "LA ECONOMÍA DE GUINEA ECUATORIAL 2.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1a95bbjC6NrXt9I0obWlaStQhwc_3NWMI/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1RjqxGlxYXoxNZedsllRyQAd2oxdpuKAE/view?usp=drivesdk",
       "source_row": 259
     },
     {
@@ -1587,6 +1809,7 @@
       "title": "ENCÍCLICA DEL ALMA PTG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wmfkB3YwUEu0nRkaYD1UH8sZAQzTpAEH/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1whUQIjqL0mYTgPgJsnORbKjgbBToLUqM/view?usp=drivesdk",
       "source_row": 260
     },
     {
@@ -1594,6 +1817,7 @@
       "title": "LA ENCÍCLICA DEL ALMA FR.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1c35jY-tpSr9gJrd6pFh2VJ7-ynyckQE2/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1cNpS_FQEJVwwsG0vIOBph-qkJr4M_0Af/view?usp=drivesdk",
       "source_row": 261
     },
     {
@@ -1601,6 +1825,7 @@
       "title": "THE FAITH OF ALL RELIGIONS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ENQRgVtNQriLQigso2PI_Q35mNfo0PlZ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1kE8hwi1y5rDE2ooSytAiGaDJKh_KTNvs/view?usp=drivesdk",
       "source_row": 262
     },
     {
@@ -1608,6 +1833,7 @@
       "title": "EL DESTINO DE TODAS LAS RELIGIONES.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1QBvWcWMInsP0ahgstX9g4FEMdeSmDxb5/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1xBK8U-lU6iA2QXEcM526hJeOGT9s9fEw/view?usp=drivesdk",
       "source_row": 263
     },
     {
@@ -1615,6 +1841,7 @@
       "title": "THE ECONOMY OF AFRICA - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1qjOPCKgx8vRf1rBKLsmHd7cWkBzkwa8m/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1sTxHonr-GS-a13fdrB-COXbKNQGwvzJg/view?usp=drivesdk",
       "source_row": 264
     },
     {
@@ -1622,6 +1849,7 @@
       "title": "THE ECONOMY OF AFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Bk8XdYJdlvDKUatMbdlIFxTq8Xz1cJGZ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1JiaMGpay5yBkJ4Z3-79y64tJKLHdMJyb/view?usp=drivesdk",
       "source_row": 265
     },
     {
@@ -1629,6 +1857,7 @@
       "title": "LA ECONOMÍA DE ÁFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1CF0g17w05Ysbk7hsDOSbs9yZFQ48yjNm/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1G92hZE3Q-d8aF3s0fMS74A8-VORnsiQc/view?usp=drivesdk",
       "source_row": 266
     },
     {
@@ -1636,6 +1865,7 @@
       "title": "EL LEÓN Y EL TAXISTA - ALM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/16jDTIoGLRjgv4NDjhD3M41EEkjeYT6bv/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1FEU2O3vmIR7jFIatL8eIeRH9YJ0TJ9wU/view?usp=drivesdk",
       "source_row": 267
     },
     {
@@ -1643,6 +1873,7 @@
       "title": "EL LEÓN Y EL TAXISTA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1OLyN-1m51SLIgor0-jlSSOkHMxkXZ1c8/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1etpHDa33brAKOFeNL0WU9yFsmjdgKMyy/view?usp=drivesdk",
       "source_row": 268
     },
     {
@@ -1650,6 +1881,7 @@
       "title": "GOD´S PLAN GERM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1IscM10ekJZ2eoeia2x1Lhue9Cdcad3MO/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1lCGTz42Lp8pH9BpWe-wKOuh9KYymkTZN/view?usp=drivesdk",
       "source_row": 269
     },
     {
@@ -1657,6 +1889,7 @@
       "title": "GOD´S PLAN ENG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1tHYQubVW2ety2P447sEWoZoqV0ga1Ubw/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1VSva-9_AHLlS6DvdGRgeYLwHcZL6Ux4l/view?usp=drivesdk",
       "source_row": 270
     },
     {
@@ -1664,6 +1897,7 @@
       "title": "SCIENCE OF HEAVEN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1U_0MmJCmt_JeNKjNBx-EpUdp-FSCDvOe/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Clk8tcn7n8ZjSaXX7CKH24kzETdixULO/view?usp=drivesdk",
       "source_row": 271
     },
     {
@@ -1671,6 +1905,7 @@
       "title": "CIENCIA DEL CIELO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Bz7utY2OJXbE7n8exKCLrpAjCaa9GLe6/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1wda6e-ET6awTQ26zbWobG7x9nrkI9rpf/view?usp=drivesdk",
       "source_row": 272
     },
     {
@@ -1678,6 +1913,7 @@
       "title": "UN PAÍS CON MUCHAS POSIBILIDADES.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jwbk6KiEGQqYj2Qp_7sQhIjz_nzcp7jB/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ZFqiOuSc1bf6T7pZfCalBhZbYq4dFmlH/view?usp=drivesdk",
       "source_row": 273
     },
     {
@@ -1685,6 +1921,7 @@
       "title": "THE REVOLUTION, THE FIRST WAR AGAINST CHINA - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1H4SMqcRNaO3shEejl6Nihtz0rRtyvBe0/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1LD_xFn0Y-KC7A3-OiCJPRdvyaMf39A_j/view?usp=drivesdk",
       "source_row": 274
     },
     {
@@ -1692,6 +1929,7 @@
       "title": "THE REVOLUTION, THE FIRST WAR AGAINST CHINA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1v02fPk-wZ9-daueeNAfdrB8Eouu5qV8G/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1S_3e9FIF3HJ8OyprAA9C2LoX2J7eQYy2/view?usp=drivesdk",
       "source_row": 275
     },
     {
@@ -1699,6 +1937,7 @@
       "title": "LA REVOLUCIÓN, LA PRIMERA GUIERRA CONTRA CHINA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1OoSeIIg7Uhy_R0QNg5SlqytgV4iM-BNB/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1KJJIkXYomGvoqDLUcntsbUVyVHrkqC5A/view?usp=drivesdk",
       "source_row": 276
     },
     {
@@ -1706,6 +1945,7 @@
       "title": "ARMUT.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1B5VwGC_5Eg2hRjZxXKZSwo2H0E5x_J3u/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ct6laPw47rJNE_Aa3kcNMf1XnfBzFKXD/view?usp=drivesdk",
       "source_row": 277
     },
     {
@@ -1713,6 +1953,7 @@
       "title": "POVERTY, THE LEGACY OF THE GUILTY.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pznIKSryODjP8IqK7uI8Z43Df3IUmri9/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1naxWrGFFHOOcQ2u-ORjbxIm0FOjk6RP9/view?usp=drivesdk",
       "source_row": 278
     },
     {
@@ -1720,6 +1961,7 @@
       "title": "POBREZA, EL LEGADO DE LOS CULPABLES.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1fGio2C2EomjbykjGw1IbvregSAS0nGqa/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1bicZbm1IBF0I3zQDX8jSCwW_ZcJH6m9a/view?usp=drivesdk",
       "source_row": 279
     },
     {
@@ -1727,6 +1969,7 @@
       "title": "OLYMPISCHER RASSISMUS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1KGsbJo_WOEhv-5irA_S-A_4bLX52-fRv/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/19a34dJcrhDmrvEgUquWIDn8tRMY-cg8H/view?usp=drivesdk",
       "source_row": 280
     },
     {
@@ -1734,6 +1977,7 @@
       "title": "OLYMPIC RACISM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1AdGwCDMRfAwuW26NWpxGa78CHb3b_llA/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1DR5ozxh83UtdpT69akkQeVA_tdQd1l1z/view?usp=drivesdk",
       "source_row": 281
     },
     {
@@ -1741,6 +1985,7 @@
       "title": "RACISMO OLÍMPICO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1-5UXycogMwgi65J5OuOQSAW-28Jai9lo/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/19x3AaFGkv2iykiJmO7ZSV1Qis8mnEHq_/view?usp=drivesdk",
       "source_row": 282
     },
     {
@@ -1748,6 +1993,7 @@
       "title": "AMAZON´S ALGORITHM OF GREED.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jygrRN701obhCZm-cpdWYMANzFAwyLJH/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1axkjlSvG19iB2Y5OtqK5oLIE-IrmPCVa/view?usp=drivesdk",
       "source_row": 283
     },
     {
@@ -1755,6 +2001,7 @@
       "title": "EL ALGORITMO DE LA AVARICIA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ZR-QXOSXpwoQwxET6PGV55y1XxrDa470/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Lf0B9tFcnlZqlf4vA80i59sfDw6os7nU/view?usp=drivesdk",
       "source_row": 284
     },
     {
@@ -1762,6 +2009,7 @@
       "title": "CANTINFLAS, VON MEXICO BIS AFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1IKyy7R-vxoWuN-If7xhb3yZkbRdk6jIR/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1FtD--x-ITxJ-JcpBlGXaoSNjDx94CsnJ/view?usp=drivesdk",
       "source_row": 285
     },
     {
@@ -1769,6 +2017,7 @@
       "title": "CANTINFLAS, MÉXICO DESDE ÁFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1xQ9WSR1--ihvQfJfYFbZP8lWZmjfAu71/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1iV9w2ImjzheGA6zeSYYH_wieS3DzL6am/view?usp=drivesdk",
       "source_row": 286
     },
     {
@@ -1776,6 +2025,7 @@
       "title": "CANTINFLAS, FROM MEXICO TU AFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/10TL0mw19y6Sb-wJ4_U5O8jPPx_vkM7ls/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1TkWWu3Xc_MZ-C4taiiMsISjuavRavrgj/view?usp=drivesdk",
       "source_row": 287
     },
     {
@@ -1783,6 +2033,7 @@
       "title": "INTEGRITAT.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1k4CabLgxZj-LUuVNsLux1CR5sJFUIdwJ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Cw7R43Ai95NisUZaTAR1NYjKjj0857tE/view?usp=drivesdk",
       "source_row": 288
     },
     {
@@ -1790,6 +2041,7 @@
       "title": "INTEGRITY.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Bh69waTK2Pw9IkQznlx9oV45QjbAYhgn/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1dYklxDTqG84QjpoOUsIxs4W49isr7o87/view?usp=drivesdk",
       "source_row": 289
     },
     {
@@ -1797,6 +2049,7 @@
       "title": "INTEGRIDAD.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/18QomMhmH-NS6sJCGfMuDtyrdzvo5iLvn/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1tV9fc2SxT7xTBYUa44_7veWxJbbJMmb1/view?usp=drivesdk",
       "source_row": 290
     },
     {
@@ -1804,6 +2057,7 @@
       "title": "FEUERPROBE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1anqcYk7Cn4d-Oc5AF5TXkt9wfe3P56cm/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1p6Sap9sffS4X1H4Jl7tAAK26Pf5OSI9z/view?usp=drivesdk",
       "source_row": 291
     },
     {
@@ -1811,6 +2065,7 @@
       "title": "TRIAL BY FIRE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/11yjTkqldh5FdSz0oHWQD6NnBf4AjXl_z/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1DspuA9vL-8gEkA5nxhJd4e4KTOgRko0r/view?usp=drivesdk",
       "source_row": 292
     },
     {
@@ -1818,6 +2073,7 @@
       "title": "PRUEBA DE FUEGO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ioSaPJX2r9qaMx-7-FpCHCE-4JjK3XmY/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1XvKnsioTLDnlJSxm6szhwlnB6pwpEArz/view?usp=drivesdk",
       "source_row": 293
     },
     {
@@ -1825,6 +2081,7 @@
       "title": "FIDEL NO HA MUERTO-ALM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1EEX8uWjlHCaD_lGY_HYb3XoBn1JiNAwF/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/19ff_Cn0KLBQg0wDx6DPZTP9lTQKR4SiW/view?usp=drivesdk",
       "source_row": 294
     },
     {
@@ -1832,6 +2089,7 @@
       "title": "FIDEL IS NOT DEAD.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1d91Emqk3eUW5Pqa128Cl-iu6kD26pwJm/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1as-XYs_al47wIpX1CFuX6ABPSQ81v9lY/view?usp=drivesdk",
       "source_row": 295
     },
     {
@@ -1839,6 +2097,7 @@
       "title": "CONSEJOS DE NEGOCIOS PARA EMPRENDEDORES NEGROS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/16VNSQXuP4e2B6ZK5aEy845j6cgqSyaFD/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1u0welFy_aXBQKq7p4UyeXoRZ7UneqqXb/view?usp=drivesdk",
       "source_row": 296
     },
     {
@@ -1846,6 +2105,7 @@
       "title": "BUSINESS TIPS FOR BLACK ENTREPRENEURS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1K9NYngwWPeD17k7MmVad6iige9Nni8Je/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Lf5p83QmPzQQWo38-BLqHJ0kRTyHk5ig/view?usp=drivesdk",
       "source_row": 297
     },
     {
@@ -1853,6 +2113,7 @@
       "title": "FIDEL NO HA MUERTO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1DR-bTVgMs6rVNY7KQkBMgcrgNJT80d0v/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/15RMaG0Aq7Vmc6sooxg3cRy-EZE2jBMxR/view?usp=drivesdk",
       "source_row": 298
     },
     {
@@ -1860,6 +2121,7 @@
       "title": "DIOS, TÚ ERES MI FUERZA - ALM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1N9tbAuavDkqa0mptu7cxjynmK8pqxRMo/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Urwu27a_nHHB4vPzwAvOZSQyaNqK8VgH/view?usp=drivesdk",
       "source_row": 299
     },
     {
@@ -1867,6 +2129,7 @@
       "title": "DIOS, TÚ ERES MI FUERZA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1rfyXCJTUKlP6Dqv4k9LPRVAqW7jil8IS/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1I9IamjU52ttehcGYu4vOpo9Oo9lMz8lY/view?usp=drivesdk",
       "source_row": 300
     },
     {
@@ -1874,6 +2137,7 @@
       "title": "BUSINESS TPS FOR BLACK ENTREPRENEURS - ALM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1O4qe7dk1QbgCPD77h6DX1UsxhBwnRWJb/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1GQkD-MZU6dq4TXi-PhzwtykwmrPgr4JJ/view?usp=drivesdk",
       "source_row": 301
     },
     {
@@ -1881,6 +2145,7 @@
       "title": "EL FUTURO DE LA LIBERALIZACIÓN DE LA ECONOMÍA TECNOLÓGICA Y FINANCIERA DE ÁFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1pbgA_H0h4khPUnLCv3hU97TqTmxXif2u/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/14srv1v_mq7mGx4XLqt1IB19MQ7aCKG9C/view?usp=drivesdk",
       "source_row": 302
     },
     {
@@ -1888,6 +2153,7 @@
       "title": "THE INOCENT.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1AzLTEoBl9snmpKGdI_e82_AnIrG5OwKk/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/19evNkyzov8S3KYHm4xmOvcTnjJob2MOB/view?usp=drivesdk",
       "source_row": 303
     },
     {
@@ -1895,6 +2161,7 @@
       "title": "DEMOKRATIE IN AFRIKA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/11R45vTJwCjqoWO4oU8cNBJA9r6zbxmPD/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1MPwrn6UQeTulRhCntZyJpPxDOVkRv3UA/view?usp=drivesdk",
       "source_row": 304
     },
     {
@@ -1902,6 +2169,7 @@
       "title": "DEMOCRACY IN AFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wZVtMPk6HL5Pua0PzsCCmAq7Eb-htcJ2/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1z7ohBHg4G7u6UabaiW1XoeXreoxMImN-/view?usp=drivesdk",
       "source_row": 305
     },
     {
@@ -1909,6 +2177,7 @@
       "title": "LA DEMOCRACIA EN ÁFRICA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1xtnZvHy2xL0NbWLks4-GKgg21nHMj5Bl/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1U_r_mkFRB9mM09sYQL_w1PpkW4dpVtS-/view?usp=drivesdk",
       "source_row": 306
     },
     {
@@ -1916,6 +2185,7 @@
       "title": "EL SUEÑO DE ABRAHAM LINCON.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1qDFupUUf99zjQHXY4Wx9_hNygsAjxXMk/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1BvdSccUWKwjw0lJnAGRdFhjMOcqWOQNw/view?usp=drivesdk",
       "source_row": 307
     },
     {
@@ -1923,6 +2193,7 @@
       "title": "HOW TO HACK AMAZON-GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/11yJ5AM3GTEPAFEA1EJxy3Y2p0NC-aHdH/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1LKmBEcRkg_8iINOlYtxhgBCCZBB45wow/view?usp=drivesdk",
       "source_row": 308
     },
     {
@@ -1930,6 +2201,7 @@
       "title": "HOW TO HACK AMAZON.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1I7XGN18VCcheVFCfFoJwxKHA3mdTJP7V/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1KnKqJXveI9gW3YRXq95lh-yRRP0keh3w/view?usp=drivesdk",
       "source_row": 309
     },
     {
@@ -1937,6 +2209,7 @@
       "title": "CÓMO HACKEAR AMAZON.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1YtZxbLH-d4nSaoekD2UhJqIuLp34uDde/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1QTmGYzDOYyfFmAUqXF47lh_V45xBpyED/view?usp=drivesdk",
       "source_row": 310
     },
     {
@@ -1944,6 +2217,7 @@
       "title": "MAGNATES WITHOUT OIL 2021.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1MIJqkyQto6ASGsFpLPX4Pr4RyDXuqqjt/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1N10IyCiGIaXq41fybGdJYp8SBdFHL7yV/view?usp=drivesdk",
       "source_row": 311
     },
     {
@@ -1951,6 +2225,7 @@
       "title": "MAGNATES WITHOUT OIL - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1UdMzgvuBHdwEII8NmZxyiyhwk8T8i6_V/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1lsrUHvE3ao7b4DuenAWJN7Gk3PJZXUIy/view?usp=drivesdk",
       "source_row": 312
     },
     {
@@ -1958,6 +2233,7 @@
       "title": "BUSINESS DE AFRICA 2022 FR.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1KuOaSUyDnYlE9PqMkHSa-GmbS177Dv4I/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1HNNX7EkvSIuzDs6nXj5E-Kb7BBa2VGbB/view?usp=drivesdk",
       "source_row": 313
     },
     {
@@ -1965,6 +2241,7 @@
       "title": "GESCHAFT MIT AFRICA 2022 GERM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1f7GmhyJI02Fh5Ns3rGHMDZuTvfqiPlNf/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1EnH4l0CimOBQ6dAG00wXAtKGDR69J4s4/view?usp=drivesdk",
       "source_row": 314
     },
     {
@@ -1972,6 +2249,7 @@
       "title": "AFARRI IN AFRICA 2022 ITL.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1cs9Mp2J9Ph6Y_r5oZTKKe-VgK8sEJL9B/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1QPLCEXPqXWAItJ8fzFPhXIOY343WNKse/view?usp=drivesdk",
       "source_row": 315
     },
     {
@@ -1979,6 +2257,7 @@
       "title": "BUSINESS OF AFRICA 2022 ESP.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1CPf-i4AwZkJy0nir6s2DvYvLhqsKxcrZ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1y0_u82YgWgrWlr95uvCDuB3Ok8WEaSvd/view?usp=drivesdk",
       "source_row": 316
     },
     {
@@ -1986,6 +2265,7 @@
       "title": "DAS REGELWERK.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1BbFEWFJm4_2EIQzhNFQrixsOWkOQ6ikU/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Zj1Hq-EagaUy-QDYv3NhSmT9lRt2LkFj/view?usp=drivesdk",
       "source_row": 317
     },
     {
@@ -1993,6 +2273,7 @@
       "title": "EL LIBRO DE LAS REGLAS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1utPzBreLze5I6KQBWfb78RvF-ZYzDJrh/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1VQ7fNEBMrHD_Ip3Y1F3-Z4hVDlMp0Cpu/view?usp=drivesdk",
       "source_row": 318
     },
     {
@@ -2000,6 +2281,7 @@
       "title": "GIGANTEM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1Zr8tlrsEUCWRvmWMYFJK_xM3JYcR9O3L/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1OV1gMWGN9sOmVims8UGl_MT4292TN1kr/view?usp=drivesdk",
       "source_row": 319
     },
     {
@@ -2007,6 +2289,7 @@
       "title": "GIANTS, HOW TO KILL RACISM.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1mlpFrdoQ5FCnSnlvrSAibCiGq_DJqvbE/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1VLD4pU0SkoLd1Mrlxtf1_qnUSEg9ecH8/view?usp=drivesdk",
       "source_row": 320
     },
     {
@@ -2014,6 +2297,7 @@
       "title": "GIGANTES - COMO MATAR O RACISMO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/17L4aY4-CoaLaMTFq-Zx7xs9wAwDokoD6/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1DgwACHwYOuMXp_zPSPo_3viK9U7XcmxY/view?usp=drivesdk",
       "source_row": 321
     },
     {
@@ -2021,6 +2305,7 @@
       "title": "GIGANTES, CÓMO MATAR AL RACISMO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1fabYpXig8-KosEIW9RrFi2nOykdLbY_n/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/12uS49KRqtHqOx_3h-L0339U39yXBaTqd/view?usp=drivesdk",
       "source_row": 322
     },
     {
@@ -2028,6 +2313,7 @@
       "title": "CHINESE LOVE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1wxZAOVoSZ1ySV45zzuIksW212b_nCXfu/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1_1FYOF79AOajq1uwF9E_6k9Hm4-vEEWV/view?usp=drivesdk",
       "source_row": 323
     },
     {
@@ -2035,6 +2321,7 @@
       "title": "AMOR CHINO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1oGv64NaLHOsXevHyJUP3cIHJOImLeEqX/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1UF6qfutYBBcoij-KCm9vhDuT5TFugDPF/view?usp=drivesdk",
       "source_row": 324
     },
     {
@@ -2042,6 +2329,7 @@
       "title": "A DIFFERENT COUNTRY -CN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1lWVVmWE5DPXwRVly-UGYeTpxz-LtIwnc/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/194mIkwofUtSF0kVZ81G8ULTNtfU-1gum/view?usp=drivesdk",
       "source_row": 325
     },
     {
@@ -2049,6 +2337,7 @@
       "title": "UN PAÍS DIFERENTE PTG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1JPDqn06zKszdyvQLfrkCupENYHwVFhU7/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1rmpjVTTi_t2YYlUNfk_wtoEXK3TT7dc7/view?usp=drivesdk",
       "source_row": 326
     },
     {
@@ -2056,6 +2345,7 @@
       "title": "A DIFFERENT COUNTRY - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1nkTZOr8lFJvAiXE1esql74pLEzW4LnEN/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1p4QN8tifU3Tf3DLfk_4LpCas59X3rSlV/view?usp=drivesdk",
       "source_row": 327
     },
     {
@@ -2063,6 +2353,7 @@
       "title": "A DIFFERENT COUNTRY.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1lXrLrALWcQA1UJRyj00X0acTdB0qbV_H/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/121C1j0NZRo1pmSJ2Pcic1xerd_vhdARM/view?usp=drivesdk",
       "source_row": 328
     },
     {
@@ -2070,6 +2361,7 @@
       "title": "UN PAÍS DIFERENTE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1rSXsESXtXigs8nY-l_RG9F_xZQq9RWYS/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/10sqvEHcPFYBdqVv9NYu74FHmY-LXaPbx/view?usp=drivesdk",
       "source_row": 329
     },
     {
@@ -2077,6 +2369,7 @@
       "title": "KALUMNIES.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1heQXVSo2AYUVkfVjLOsF7yPugyYqzMo2/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Krpj8ynKKVfVWXgIPXCpq5CutOE2-Q7-/view?usp=drivesdk",
       "source_row": 330
     },
     {
@@ -2084,6 +2377,7 @@
       "title": "CALUMNIES.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1yCcDQ90DevdPFUtAdw3dD6483L-JXBnO/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1_k_mrTkPTmICSI3FZeiFymMuu_BvjgHp/view?usp=drivesdk",
       "source_row": 331
     },
     {
@@ -2091,6 +2385,7 @@
       "title": "CALUMNIAS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jKE41xC8GeHywTIKZ4La-9gd2yUKBi9q/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/161b-nrL46C1Wp7nNDOCf31l28mtDzPBv/view?usp=drivesdk",
       "source_row": 332
     },
     {
@@ -2098,6 +2393,7 @@
       "title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA 2.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1YwwMa14sgowmZCI9aRQrae277FUl5d7m/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/124BqzaE-RfHfoFrL_zZmWhy424WJai1X/view?usp=drivesdk",
       "source_row": 333
     },
     {
@@ -2105,6 +2401,7 @@
       "title": "AUS DEL CHARTS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1t45Iu95YAaVcUdrfy-PaECJuEometxy2/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1q_x2pQv6fS3nFfh9LOkWb5jO3tMdg4AY/view?usp=drivesdk",
       "source_row": 334
     },
     {
@@ -2112,6 +2409,7 @@
       "title": "FUERA DE SERIE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1E8X-FEkb_RpQ2vN_mWv9dUCnU91bcK6k/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/10jOVqI0_6LrtZNAwOMkK7q6Kyj-2XkGk/view?usp=drivesdk",
       "source_row": 335
     },
     {
@@ -2119,6 +2417,7 @@
       "title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA 1.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1YVIAuUbXNUM1M_zAg4BcNY_68skZg0ZN/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1nJC_r7pF-IZHCK-_v-u9v4bYjF1SuzjE/view?usp=drivesdk",
       "source_row": 336
     },
     {
@@ -2126,6 +2425,7 @@
       "title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1W_gz90Mx-Tv0tEjVNdrV0xrE1Q_lt9ec/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1nREC9KczMlCOIBQ3IiCRrXqtoA_1z8Ek/view?usp=drivesdk",
       "source_row": 337
     },
     {
@@ -2133,6 +2433,7 @@
       "title": "MOBUTU SESE SEKO, THE GROOM WEST.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/10-TZwAcd-Ezl34z8jp04eypofY-hhvE7/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1gYwtksBHOjoNkXLC5iTgLvjUnSKCRTMW/view?usp=drivesdk",
       "source_row": 338
     },
     {
@@ -2140,6 +2441,7 @@
       "title": "MOBUTU SESE SEKO, EL NOVIO DE EUROPA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/15LC-DGItN4o2q0NLL1x7f7DI62YNZskV/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1BU0Ossju9Yq2lRnqJWpRfhXyQv2uxahz/view?usp=drivesdk",
       "source_row": 339
     },
     {
@@ -2147,6 +2449,7 @@
       "title": "DONATO,PRESIDENT IN EXILE.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1oih70QJIbOcZ9W9IRiRXMREYoNBD1fkX/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1LMtad4tDiPgZG1XJigkC9zYJEAc5tSzr/view?usp=drivesdk",
       "source_row": 340
     },
     {
@@ -2154,6 +2457,7 @@
       "title": "OBIANG NGUEMA MBASOGO - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1slmomBZ3W3Rj5nlAL94YZUcttN-_Dec8/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/15__IAzvXiT8_QlFLp-IhusgGljDGYPED/view?usp=drivesdk",
       "source_row": 341
     },
     {
@@ -2161,6 +2465,7 @@
       "title": "OBIANG NGUEMA MBASOGO ENG.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1kunVPijtPbj_tgei6rnK0ZREfMcYDJzv/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1NC6oiePQDlPF-pcxJ2GEN2ggebo887sY/view?usp=drivesdk",
       "source_row": 342
     },
     {
@@ -2168,6 +2473,7 @@
       "title": "OBIANG,PRESIDENTE DE G.E.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1bPzgl6YtcfCGemjdFohiExT61cdkrUNY/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1J3s2dr0_QsUUmQSZb_ZRSZyC7N9d4gOy/view?usp=drivesdk",
       "source_row": 343
     },
     {
@@ -2175,6 +2481,7 @@
       "title": "EL RACISTA NO PUEDE LUCHAR CONTRA EL RACISMO.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1aXJGaGz0hXtIuQIJIDLQCibNkispN15n/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ZtCrg1OMMq2A1KdJWwRqZyIWW_sXd5au/view?usp=drivesdk",
       "source_row": 344
     },
     {
@@ -2182,6 +2489,7 @@
       "title": "RACISM,THE LAST WORLD WAR.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1LRYALs26L74JNhYJBeSwVG6oIVeFFUEa/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/18ClRvE54Y62lIUCuzlis_FA0KBXcPpsU/view?usp=drivesdk",
       "source_row": 345
     },
     {
@@ -2189,6 +2497,7 @@
       "title": "RACISMO, LA ÚLTIMA GUERRA MUNDIAL.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ylePGAOfALnKjlpmW8rOnQBol0kA6JLQ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1gTb99My4k-yTAJBUdODZb-iWL4PMAL6-/view?usp=drivesdk",
       "source_row": 346
     },
     {
@@ -2196,6 +2505,7 @@
       "title": "AUTOPCY OF ALL SADAM HUSEIN - GERMAN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1rvvycbJ47GZLtmoR7heiAZMKnGza8pR7/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1KPVNO0PDXIazGuJsx5SH4qMB4bDXgYvV/view?usp=drivesdk",
       "source_row": 347
     },
     {
@@ -2203,6 +2513,7 @@
       "title": "AUTOPCY OF ALL SADAM HUSEIN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1r4v5KKqJwr8Eg580Fq_FY0GVkMIHLqZQ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1NBjffzFC_7-fXkNQzFLwGnY6YcnBKj3Q/view?usp=drivesdk",
       "source_row": 348
     },
     {
@@ -2210,6 +2521,7 @@
       "title": "AUTOPCIA DE TODOS LOS SADAM HUSEIN.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1sOzeN4JzIo484j4qR-zkdwZgExF5zkpM/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1Gx238QPmF-ugCgy3ZmOedSw7S92M-Gin/view?usp=drivesdk",
       "source_row": 349
     },
     {
@@ -2217,6 +2529,7 @@
       "title": "MVET, CNS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1iNItrBlvuk56Uo3e-ObZYnW7iYV9gFF-/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1sRfqtWHs7t7U_M4Oboe8bfBLkyCeQr63/view?usp=drivesdk",
       "source_row": 350
     },
     {
@@ -2224,6 +2537,7 @@
       "title": "NUEVO PAPA CNT.doc.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1PvD2M6nWcJCd-RFDKemmiJjlvDjjB3Jn/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1fn5e13nll_kE2ecRqVgf9pdD7Zgntoyt/view?usp=drivesdk",
       "source_row": 351
     },
     {
@@ -2231,6 +2545,7 @@
       "title": "NUEVO PAPA ITL.doc.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1nyXuJc59z0yzNe3AWqKqacH7KcKR8pov/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1BU1wQilNs2F4Sgd8QWwUIna9haKaIzTF/view?usp=drivesdk",
       "source_row": 352
     },
     {
@@ -2238,6 +2553,7 @@
       "title": "NUEVO PAPA ALM.doc.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/17hHYrVFaD1dDT5C4FStnS41ZvK5n5n7J/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1irbCJvJE4eDd68g8saSqG7Ze9ii5BSfN/view?usp=drivesdk",
       "source_row": 353
     },
     {
@@ -2245,6 +2561,7 @@
       "title": "NUEVO PAPA ENG.doc.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1R-0bXuCK4Jj8UDD_cCcgh9itKXlMYwcD/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1nIRKvHqD77RMRxmEuqBbdj3Jntmhwp87/view?usp=drivesdk",
       "source_row": 354
     },
     {
@@ -2252,6 +2569,7 @@
       "title": "NUEVO PAPA.doc.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1I-UZeWHozQEHAK2ynLZLvAhfItQ3KNYn/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1O7rEmVggeVabvOl0rXmKJaXxb-D2gybw/view?usp=drivesdk",
       "source_row": 355
     },
     {
@@ -2259,6 +2577,7 @@
       "title": "EL ARTE DE LA EXCELENCIA EMPRESARIAL SP.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1ozXEwBL_DgKMiroKnqDMuVPL8lMbVZyF/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 356
     },
     {
@@ -2266,6 +2585,7 @@
       "title": "GLOBAL TRADE REPUBLIC intro.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/0B4sx8IM_LcgQb1I0UEFkN1o5cE0/view?usp=drivesdk&resourcekey=0-cgQ8rXYIQ1QMEqY8xbcedw",
+      "cover_url": "https://drive.google.com/file/d/1vcDSUabVJwh1Lg8HX5MbfIOUxdLV5wfe/view?usp=drivesdk",
       "source_row": 357
     },
     {
@@ -2273,6 +2593,7 @@
       "title": "ESTRUCTURA FUNDAMENTAL DE LA EXISTENCIA™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1DLm4QhwDiqIStfCBpD_47EurljKYQCm1/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1C8XfG6cchDk2KcAucVMqSTd__QOsLJ61/view?usp=drivesdk",
       "source_row": 358
     },
     {
@@ -2280,6 +2601,7 @@
       "title": "LA ARQUITECTURA OCULTA DE LA REALIDAD Volumen II D.I.O.S.™ y G.O.D.™ La Hipótesis del Observador Interdimensional™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/19CUs7cQB5qiHz0srhJHxj0ttXPlKjqga/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1wshJBc06sCihyobyE06fTcD58wNQX1O5/view?usp=drivesdk",
       "source_row": 359
     },
     {
@@ -2287,6 +2609,7 @@
       "title": "EL ECOSISTEMA INVISIBLE_ Informe sobre la Arquitectura Multinivel de la Inteligencia en el Universo™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1B4Lst46ayNjeXBOdRQIXMmayczwbduaU/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1jTElc45STYMTljGPsP5rtkrdvuBy9WUg/view?usp=drivesdk",
       "source_row": 360
     },
     {
@@ -2294,6 +2617,7 @@
       "title": "CIRO, EL DEDO DE DIOS_ Historia del hombre que cambió el destino del mundo™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1j6YNedkKB2A5q3LJZnzRRoUko8NWl5sJ/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1f-p04tylrPHbXNFKmmsWX1Si-2au4XE0/view?usp=drivesdk",
       "source_row": 361
     },
     {
@@ -2301,6 +2625,7 @@
       "title": "Volumen IV La Ecuación del Universo Informacional™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jl1z9awwcYPQv7kwamInzPheKmIv4oOC/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1rSHKOVp0qeJ7FymDtQobya_mMt8-trk-/view?usp=drivesdk",
       "source_row": 362
     },
     {
@@ -2308,6 +2633,7 @@
       "title": "Volumen III, La Teoría de los Universos Individuales™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1LqTGmZR2dI_Ci9RoQqLSb88y7gz5r_2j/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1vmJdxKbWxUuORCQfgVivdoDJXV8kYgE0/view?usp=drivesdk",
       "source_row": 363
     },
     {
@@ -2315,6 +2641,7 @@
       "title": "PESCANDO ALMAS.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1uGB45g-g06pRKsAszJY-pagSjYZHBG_S/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1gAmc10w7R8CCuX6yLKU_ydDYTi3XGWzj/view?usp=drivesdk",
       "source_row": 364
     },
     {
@@ -2322,6 +2649,7 @@
       "title": "MANUAL PARA EL REY NEGRO™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1NjG7ht-qHqQs06FJ8e1oCJDWFw2GQ4RF/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1ef9Aas3yLkWPCLa7oPa8RxR_h3i2rJBL/view?usp=drivesdk",
       "source_row": 365
     },
     {
@@ -2329,6 +2657,7 @@
       "title": "EEE, ENERGÍA ILIMITADA - PRINCIPIOS FUNDAMENTALES DE LA MATERIA VIBRATORIA (2).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1jsfrQo_8BHK8KBzQb0kiYPSq7SXCAY-B/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/10K5iyAsLZnITCgabmxU3yalJXMY6NL11/view?usp=drivesdk",
       "source_row": 366
     },
     {
@@ -2336,6 +2665,7 @@
       "title": "TREG Tecnología de Recollection de Energía Gravitatoria.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1tDhohJwRh06DjthILnQllEJciY1l73LR/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/16xfOlT5zN39szZ7QuF_eJ67bLlHCC_aT/view?usp=drivesdk",
       "source_row": 367
     },
     {
@@ -2343,6 +2673,7 @@
       "title": "Élite Intelectual™ Nº2-Marzo 2026.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1J1AInTzZuPTuo7QkvAbOKtpjAKhTMW3y/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/17IrEpEeSZXUHpeYARwnVGIJbLkTH7yxY/view?usp=drivesdk",
       "source_row": 368
     },
     {
@@ -2350,6 +2681,7 @@
       "title": "ELITE INTELECTUAL™ Número 2 Edición Especial MISS GUINEANA DIGITAL™.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1CfcP3UYpMnlZbaGlva5KBzqq42JIVWmw/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1xO0s6jjVvIpAHX-8mOEBLLHFx3j2fZnF/view?usp=drivesdk",
       "source_row": 369
     },
     {
@@ -2357,6 +2689,7 @@
       "title": "Élite Intelectual™ Nº1-Enero 2026_compressed en-US.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1QuoAuqr9cLPtGZIni11Oxb3sYh_NZF9F/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1WZ0lA8qaj30GAg21L3s_F2liZhjRJho7/view?usp=drivesdk",
       "source_row": 370
     },
     {
@@ -2364,6 +2697,7 @@
       "title": "Élite Intelectual™ Nº1-Enero 2026.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1EOJDOfe6VC5kaqlg-84A4OiXzYRdBTUH/view?usp=drivesdk",
+      "cover_url": "",
       "source_row": 371
     },
     {
@@ -2371,6 +2705,7 @@
       "title": "ANEXO OPERATIVO ÚNICO BASE DE SUJETOS DE INTERÉS (BSI) – CONSOLIDADA.pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1b068BKQ4y45dRTtPSTieOxP0GYBqhHTE/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/1scOOqgYgbh8V3YnKsoIuIH933rjyfFr9/view?usp=drivesdk",
       "source_row": 372
     },
     {
@@ -2378,6 +2713,7 @@
       "title": "📘 THE A.D.A.E 2.0™ MASTERBOOK  (Strategic Blueprint for the Rebirth of African Continental Sovereignty).pdf",
       "category": "LIBRO PDF",
       "drive_url": "https://drive.google.com/file/d/1sndDMM6nmNNUzshmzGNzxwWjMrfKUfYW/view?usp=drivesdk",
+      "cover_url": "https://drive.google.com/file/d/140MrjNdjDd7acuwTsKHpa6A4ejoD7RWj/view?usp=drivesdk",
       "source_row": 373
     }
   ]
