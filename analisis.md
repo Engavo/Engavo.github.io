@@ -452,8 +452,14 @@ permalink: /analisis/
     </div>
   </section>
 
+
   <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
-  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2>
+  <section class="news-section">
+    <div class="news-section-heading"><h2>Artículos de cada apartado</h2></div>
+  </section>
+  {% include section-articles.html section="analisis-gestion-publica" title="Gestión pública" %}
+  {% include section-articles.html section="analisis-gobernanza" title="Gobernanza" %}
+  {% include section-articles.html section="analisis-politicas-publicas" title="Políticas públicas" %}
 
   <!-- 10. CIERRE EDITORIAL -->
   <footer class="news-footer" style="text-align:center;">
