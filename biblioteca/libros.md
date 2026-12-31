@@ -18,89 +18,68 @@ permalink: /biblioteca/libros/
         <span class="news-card-type">BIBLIOTECA DIGITAL · CATÁLOGO BIBLIOGRÁFICO</span>
         <h2 class="news-feature-title">Libros y publicaciones</h2>
         <p class="news-feature-description">
-          Catálogo bibliográfico de obras identificadas por título y autoría. Cada ficha distinguirá los datos catalogados, la comprobación del ejemplar y las condiciones de consulta o descarga.
+          Inventario bibliográfico sincronizado con la hoja CLASIFICACION. Cada registro conserva el identificador y el enlace de origen de Google Drive. La ficha bibliográfica y la disponibilidad del archivo se distinguen de la mera existencia de un registro.
         </p>
       </div>
     </div>
   </section>
 
-  {% assign libros_posts = site.posts | where: "section", "biblioteca-libros" | sort: "title" %}
-  {% assign total_libros = libros_posts | size %}
+  {% assign inventario = site.data.biblioteca_libros %}
+  {% assign registros_libros = inventario.registros %}
+  {% assign total_libros = registros_libros | size %}
 
   <section class="news-section">
     <div class="news-section-heading">
       <h2>Catálogo de libros</h2>
-      <p>Registros bibliográficos individuales. La disponibilidad del archivo se indica en cada ficha.</p>
+      <p>Registros procedentes del inventario documental original.</p>
     </div>
 
-    <div class="news-grid">
-      {% for post in libros_posts %}
-        <article class="news-card">
-          {% if post.image %}
-            <a class="news-card-image-link" href="{{ post.url | relative_url }}">
-              <img class="news-card-image"
-                   src="{{ post.image | relative_url }}"
-                   alt="{{ post.image_alt | default: post.title }}">
-            </a>
-          {% else %}
-            <a class="news-card-image-link" href="{{ post.url | relative_url }}"
-               style="aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:#eef1f4;color:#52616f;text-align:center;padding:1rem;">
-              <span>PORTADA NO INCORPORADA</span>
-            </a>
-          {% endif %}
+    {% if total_libros > 0 %}
+      <p><strong>Registros incorporados:</strong> {{ total_libros }}.</p>
+      {% if inventario.generated_at %}
+        <p><small>Última sincronización: {{ inventario.generated_at | date: "%d/%m/%Y %H:%M" }} UTC.</small></p>
+      {% endif %}
 
-          <div class="news-card-content">
-            <span class="news-card-type">{{ post.catalog_status | default: "REGISTRO BIBLIOGRÁFICO" | upcase }}</span>
-            <h3 class="news-card-title">
-              <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
+      <div class="news-grid">
+        {% for libro in registros_libros %}
+          <article class="news-card">
+            <div class="news-card-image-link"
+                 style="aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:#eef1f4;color:#52616f;text-align:center;padding:1rem;">
+              <span>PORTADA PENDIENTE DE INCORPORACIÓN</span>
+            </div>
 
-            {% if post.author %}<p><strong>Autor:</strong> {{ post.author }}</p>{% endif %}
-            {% if post.publisher %}<p><strong>Editorial:</strong> {{ post.publisher }}</p>{% endif %}
-            {% if post.publication_year %}<p><strong>Año:</strong> {{ post.publication_year }}</p>{% endif %}
-            {% if post.language %}<p><strong>Idioma:</strong> {{ post.language }}</p>{% endif %}
-            {% if post.isbn %}<p><strong>ISBN:</strong> {{ post.isbn }}</p>{% endif %}
-
-            {% if post.description %}
-              <p class="news-card-description">{{ post.description | strip_html | truncate: 190 }}</p>
-            {% elsif post.excerpt %}
-              <p class="news-card-description">{{ post.excerpt | strip_html | truncate: 190 }}</p>
-            {% endif %}
-
-            <a class="news-card-link" href="{{ post.url | relative_url }}">Ver ficha bibliográfica →</a>
-
-            {% if post.download_url and post.access_status == "publico" %}
-              <p><a class="news-card-link" href="{{ post.download_url }}" target="_blank" rel="noopener noreferrer">Consultar o descargar el libro →</a></p>
-            {% elsif post.access_status == "restringido" %}
-              <p><strong>Acceso:</strong> sujeto a autorización o condiciones del titular.</p>
-            {% elsif post.access_status == "pendiente" or post.access_status == nil %}
-              <p><strong>Archivo:</strong> pendiente de cotejo o de habilitación de acceso.</p>
-            {% endif %}
-          </div>
-        </article>
-      {% endfor %}
-    </div>
-
-    {% if total_libros == 0 %}
-      <p>
-        El catálogo está preparado para recibir las fichas individuales. Los registros se publicarán a medida que se incorporen los datos del inventario y se asocien correctamente sus ejemplares. No se mostrarán títulos, portadas ni enlaces inventados.
-      </p>
+            <div class="news-card-content">
+              <span class="news-card-type">REGISTRO BIBLIOGRÁFICO · {{ libro.category | escape }}</span>
+              <h3 class="news-card-title">{{ libro.title | escape }}</h3>
+              <p><strong>ID original de Drive:</strong> <code>{{ libro.drive_id | escape }}</code></p>
+              {% if libro.drive_url and libro.drive_url != "" %}
+                <a class="news-card-link"
+                   href="{{ libro.drive_url | escape }}"
+                   target="_blank" rel="noopener noreferrer">Abrir enlace original de Google Drive →</a>
+              {% else %}
+                <p><strong>Enlace original:</strong> no consta en la hoja de inventario.</p>
+              {% endif %}
+              <p><small>Fila de origen: {{ libro.source_row }}</small></p>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
     {% else %}
-      <p><strong>Registros publicados en esta sección:</strong> {{ total_libros }}.</p>
+      <p>
+        La plantilla está conectada al archivo de datos que generará el sincronizador de Google Sheets. Todavía no se ha publicado ningún registro porque la primera exportación debe autorizarse desde el proyecto Apps Script vinculado a la hoja.
+      </p>
     {% endif %}
   </section>
 
   <section class="news-section">
     <div class="news-section-heading">
-      <h2>Más libros y publicaciones</h2>
+      <h2>Procedencia y condiciones de acceso</h2>
     </div>
     <p>
-      Consulta el catálogo complementario de publicaciones de Javier Clemente Engonga Avomo.
+      Los identificadores y enlaces se conservan como aparecen en la hoja de inventario. El enlace de Drive es una referencia al archivo de origen; su apertura depende de los permisos que tenga configurados el titular. La inclusión de un registro no implica que el documento sea de acceso público ni concede derechos de reproducción o distribución.
     </p>
     <p>
-      <a class="news-card-link"
-         href="https://www.noticiasdeguineaecuatorial.com/guinea-ecuatorial-hoy/ver-m%C3%A1s-libros-y-publicaciones"
-         target="_blank" rel="noopener noreferrer">Acceder a Más Libros y Publicaciones →</a>
+      Las portadas, autorías, editoriales, fechas, idiomas, descripciones y estados de acceso se incorporarán únicamente cuando hayan sido comprobados y asociados al registro correspondiente.
     </p>
   </section>
 
