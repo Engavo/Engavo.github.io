@@ -1318,3 +1318,165 @@ blockquote a {
     font-size: 1.85rem;
   }
 }
+
+
+/* ==========================================================
+   ARTÍCULOS POR APARTADO: TARJETAS Y ACCESO VISIBLE
+   ========================================================== */
+
+.section-articles-list {
+  width: 100%;
+  max-width: 1200px;
+  margin: 42px auto 58px;
+}
+
+.section-article-card .news-card-image-link {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  background: var(--news-light);
+}
+
+.section-article-card .news-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.section-article-card .news-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.section-article-card .news-card-title {
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+
+.news-article-read-link,
+.news-article-read-link:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 11px 16px;
+  background: var(--news-navy);
+  color: #FFFFFF !important;
+  font-size: .78rem;
+  line-height: 1.2;
+  font-weight: 850;
+  letter-spacing: .035em;
+  text-decoration: none !important;
+  border: 1px solid var(--news-navy);
+}
+
+.news-article-read-link:hover,
+.news-article-read-link:focus {
+  background: var(--news-gold);
+  border-color: var(--news-gold);
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+}
+
+.section-articles-empty {
+  padding: 18px 20px;
+  background: var(--news-paper);
+  border-left: 3px solid var(--news-gold);
+  color: var(--news-muted);
+}
+
+/* África: la fotografía principal ocupa el ancho editorial completo.
+   Reglas de alta especificidad para neutralizar estilos heredados. */
+
+#africa-noticia-principal,
+#africa-noticia-principal.news-feature {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 28px auto 56px !important;
+  padding: 0 0 36px !important;
+  gap: 0 !important;
+}
+
+#africa-noticia-principal > .news-feature-image-link,
+#africa-noticia-principal > a.news-feature-image-link {
+  display: block !important;
+  float: none !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto 28px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  line-height: 0 !important;
+}
+
+#africa-noticia-principal img.news-feature-image {
+  display: block !important;
+  float: none !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 675px !important;
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover !important;
+  object-position: 50% 50% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  transform: none !important;
+}
+
+#africa-noticia-principal .news-feature-content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  max-width: 940px !important;
+  margin: 0 auto !important;
+  padding: 0 12px !important;
+}
+
+@media (max-width: 600px) {
+  .section-articles-list {
+    margin: 32px auto 42px;
+  }
+  .section-article-card .news-card-image {
+    aspect-ratio: 16 / 9;
+  }
+  .news-article-read-link {
+    width: 100%;
+    align-self: stretch;
+    text-align: center;
+  }
+  #africa-noticia-principal,
+  #africa-noticia-principal.news-feature {
+    width: 100% !important;
+    margin: 22px auto 40px !important;
+    padding-bottom: 26px !important;
+  }
+  #africa-noticia-principal > .news-feature-image-link,
+  #africa-noticia-principal > a.news-feature-image-link {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 20px !important;
+  }
+  #africa-noticia-principal img.news-feature-image {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+  #africa-noticia-principal .news-feature-content {
+    padding: 0 4px !important;
+  }
+}
