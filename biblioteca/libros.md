@@ -44,8 +44,15 @@ permalink: /biblioteca/libros/
         {% for libro in registros_libros %}
           <article class="news-card">
             <div class="news-card-image-link"
-                 style="aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:#eef1f4;color:#52616f;text-align:center;padding:1rem;">
-              <span>PORTADA PENDIENTE DE INCORPORACIÓN</span>
+                 style="aspect-ratio:3/4;overflow:hidden;background:#eef1f4;display:flex;align-items:center;justify-content:center;">
+              {% if libro.cover_url and libro.cover_url != "" %}
+                <img src="{{ libro.cover_url | escape }}"
+                     alt="Portada de {{ libro.title | escape }}"
+                     loading="lazy"
+                     style="display:block;width:100%;height:100%;object-fit:contain;">
+              {% else %}
+                <span style="padding:1rem;color:#52616f;text-align:center;">PORTADA NO DISPONIBLE</span>
+              {% endif %}
             </div>
 
             <div class="news-card-content">
