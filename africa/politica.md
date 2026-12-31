@@ -215,5 +215,7 @@ permalink: /africa/politica/
 </footer>
 
 
+
   {% include section-articles.html section="africa-politica" title="Artículos de Política e instituciones" %}
+
 </div>
