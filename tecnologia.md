@@ -9,7 +9,7 @@ permalink: /tecnologia/
 
   <!-- 01. APERTURA EDITORIAL -->
 
-  <section class="news-section">
+  <section class="news-section" id="noticia-principal">
     <div class="news-feature">
 
       <a class="news-feature-image-link" href="{{ '/2026/12/31/soberania-tecnologica-transformacion-digital/' | relative_url }}">
