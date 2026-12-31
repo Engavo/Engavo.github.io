@@ -1,0 +1,38 @@
+{% assign section_posts = site.posts | where: "section", include.section | sort: "date" | reverse %}
+{% if include.latest %}
+  {% assign section_posts = site.posts | sort: "date" | reverse %}
+{% endif %}
+<section class="news-section section-articles-list" id="articulos-{{ include.section | default: 'recientes' }}">
+  <div class="news-section-heading">
+    <h2>{{ include.title | default: "Artículos publicados" }}</h2>
+  </div>
+  {% if section_posts.size > 0 %}
+    <div class="news-grid">
+      {% assign shown = 0 %}
+      {% for post in section_posts %}
+        {% if include.latest == true and shown >= 12 %}
+          {% break %}
+        {% endif %}
+        <article class="news-card section-article-card">
+          {% if post.image and post.image != "" %}
+            <a class="news-card-image-link" href="{{ post.url | relative_url }}">
+              <img class="news-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
+            </a>
+          {% endif %}
+          <div class="news-card-content">
+            <div class="news-card-meta">
+              <span class="news-card-type">{{ post.content_type | default: "ARTÍCULO" | replace: "-", " " | upcase }}</span>
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+            </div>
+            <h3 class="news-card-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+            <p class="news-card-description">{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 190 }}</p>
+            <a class="news-article-read-link" href="{{ post.url | relative_url }}">LEER ARTÍCULO →</a>
+          </div>
+        </article>
+        {% assign shown = shown | plus: 1 %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="section-articles-empty">Los artículos de este apartado se incorporarán aquí conforme sean publicados.</p>
+  {% endif %}
+</section>
