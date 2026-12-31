@@ -61,7 +61,7 @@ permalink: /tecnologia/
       <p>Noticias y novedades sobre ciencia, innovación y transformación digital.</p>
     </div>
 
-    {% assign tecnologia_posts = site.posts | where: "section", "tecnologia" | sort: "date" | reverse %}
+    {% assign tecnologia_posts = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | sort: "date" | reverse %}
 
     {% if tecnologia_posts.size > 0 %}
       <div class="news-grid">
@@ -285,7 +285,7 @@ permalink: /tecnologia/
       Se prestará atención a la relación entre tecnología, productividad, empleo, educación, soberanía de datos, competitividad empresarial y capacidad institucional.
     </p>
 
-    {% assign tecnologia_analisis = site.posts | where: "section", "tecnologia" | where: "content_type", "analisis" | sort: "date" | reverse %}
+    {% assign tecnologia_analisis = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | sort: "date" | reverse %}
 
     {% if tecnologia_analisis.size > 0 %}
       <div class="news-grid">
@@ -315,7 +315,7 @@ permalink: /tecnologia/
       <p>Noticias, investigaciones, análisis y documentos especializados.</p>
     </div>
 
-    {% assign tecnologia_publicaciones = site.posts | where: "section", "tecnologia" | sort: "date" | reverse %}
+    {% assign tecnologia_publicaciones = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | sort: "date" | reverse %}
 
     {% if tecnologia_publicaciones.size > 0 %}
       <div class="news-grid">
@@ -392,4 +392,11 @@ permalink: /tecnologia/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
+  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
+  {% include section-articles.html section="tecnologia-economia-digital" title="Economía digital" %}
+  {% include section-articles.html section="tecnologia-innovacion" title="Innovación" %}
+  {% include section-articles.html section="tecnologia-inteligencia-artificial" title="Inteligencia artificial" %}
+  {% include section-articles.html section="tecnologia-transformacion-institucional" title="Transformación institucional" %}
 </div>
