@@ -321,4 +321,6 @@ permalink: /analisis/gestion-publica/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="analisis-gestion-publica" title="Artículos de Gestión pública" %}
 </div>
