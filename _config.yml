@@ -30,8 +30,7 @@ navbar-links:
 
 # 3. IDENTIDAD VISUAL Y LOGOTIPO
 
-# Incorporaremos el logotipo definitivo posteriormente.
-# avatar: "/assets/img/logo-noticias.png"
+title-img: "/assets/img/logo-noticias-web.jpg"
 
 # 4. REDES Y DISTRIBUCIÓN
 
@@ -149,7 +148,7 @@ exclude:
 # 15. HOJA DE ESTILOS EDITORIAL GLOBAL
 
 site-css:
-  - "/assets/css/custom-styles.css?v=20261231-2"
+  - "/assets/css/custom-styles.css?v=20261231-3"
 
 # 16. COMPLEMENTOS JEKYLL
 
