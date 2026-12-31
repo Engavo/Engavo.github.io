@@ -7,7 +7,7 @@ permalink: /guinea-ecuatorial/
 
 <div class="news-container">
 
-  {% assign noticias_nacionales = site.posts | where: "section", "guinea-ecuatorial" %}
+  {% assign noticias_nacionales = site.posts | where_exp: "post", "post.section contains 'guinea-'" | sort: "date" | reverse %}
   {% assign noticia_principal = noticias_nacionales | where: "featured", true | first %}
 
   <!-- 01. CABECERA EDITORIAL -->
@@ -341,7 +341,7 @@ permalink: /guinea-ecuatorial/
       <p>Interpretación, contexto y evaluación de los acontecimientos nacionales.</p>
     </div>
 
-    {% assign analisis_nacional = site.posts | where: "content_type", "analisis" | where: "section", "guinea-ecuatorial" %}
+    {% assign analisis_nacional = site.posts | where_exp: "post", "post.section contains 'guinea-'" | where: "content_type", "analisis" | sort: "date" | reverse %}
 
     {% if analisis_nacional.size > 0 %}
 
@@ -472,4 +472,12 @@ permalink: /guinea-ecuatorial/
 
   </section>
 
+
+  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
+  <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
+  {% include section-articles.html section="guinea-administracion-publica" title="Administración pública" %}
+  {% include section-articles.html section="guinea-economia" title="Economía nacional" %}
+  {% include section-articles.html section="guinea-politica-instituciones" title="Política e instituciones" %}
+  {% include section-articles.html section="guinea-sociedad-cultura" title="Sociedad y cultura" %}
+  {% include section-articles.html section="guinea-territorio-desarrollo" title="Territorio y desarrollo" %}
 </div>
