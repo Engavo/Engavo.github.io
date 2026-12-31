@@ -409,4 +409,6 @@ permalink: /tecnologia/transformacion-institucional/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="tecnologia-transformacion-institucional" title="Artículos de Transformación institucional" %}
 </div>
