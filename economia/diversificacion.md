@@ -349,13 +349,15 @@ permalink: /economia/diversificacion/
     </p>
   </section>
 
-  <!-- 11. CIERRE -->
+  
+
+
+  {% include section-articles.html section="economia-diversificacion" title="Artículos de Diversificación económica" %}
+
+<!-- 11. CIERRE -->
 
   <footer class="news-footer" style="text-align:center;">
     <p><strong>Noticias de Guinea Ecuatorial™</strong></p>
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
-
-
-  {% include section-articles.html section="economia-diversificacion" title="Artículos de Diversificación económica" %}
 </div>
