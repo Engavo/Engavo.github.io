@@ -432,4 +432,6 @@ permalink: /tecnologia/innovacion/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="tecnologia-innovacion" title="Artículos de Innovación" %}
 </div>
