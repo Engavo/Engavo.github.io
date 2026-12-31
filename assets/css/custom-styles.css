@@ -1591,3 +1591,29 @@ footer a:focus {
   color: #FFFFFF !important;
   border-color: #FFFFFF !important;
 }
+
+
+/* LOGOTIPO OFICIAL EN LA CABECERA */
+.navbar-custom .navbar-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  margin-right: 12px;
+}
+.navbar-custom .navbar-brand-logo img {
+  display: block;
+  width: auto;
+  height: 54px;
+  max-width: min(210px, 28vw);
+  object-fit: contain;
+}
+@media (max-width: 600px) {
+  .navbar-custom .navbar-brand-logo {
+    padding: 3px 8px;
+    margin-right: 4px;
+  }
+  .navbar-custom .navbar-brand-logo img {
+    height: 43px;
+    max-width: min(165px, 48vw);
+  }
+}
