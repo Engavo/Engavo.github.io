@@ -330,4 +330,6 @@ permalink: /guinea-ecuatorial/politica-instituciones/
     <p>Información. Análisis. Investigación. Documentación.</p>
   </footer>
 
+
+  {% include section-articles.html section="guinea-politica-instituciones" title="Artículos de Política e instituciones" %}
 </div>
