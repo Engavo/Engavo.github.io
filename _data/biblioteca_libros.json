@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T22:14:23.655Z",
+  "actualizado": "2027-01-01T22:20:08.263Z",
   "total": 339,
   "total_portadas": 320,
   "total_sin_portada": 19,
@@ -1023,7 +1023,7 @@
       "drive_url": "https://drive.google.com/file/d/1iNZon_b_o1pk22QFAK_di7i7SRXJh_QV/view?usp=drivesdk",
       "cover_url": "https://drive.google.com/thumbnail?id=1uIWofyYuEO1lJqIkAq0OQKw8s5tJ9lPg&sz=w1000",
       "source_row": 120,
-      "document_type": "LIBRO",
+      "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-02"
@@ -1065,7 +1065,7 @@
       "drive_url": "https://drive.google.com/file/d/1pZocIHVB7Mi50Nf2nbkOt9BieCED7jNG/view?usp=drivesdk",
       "cover_url": "https://drive.google.com/thumbnail?id=1vpAcQY2w41Le34r6FOJ0-k4RCOhD69RE&sz=w1000",
       "source_row": 127,
-      "document_type": "LIBRO",
+      "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-02"
@@ -3412,5 +3412,5 @@
     }
   ],
   "possible_duplicate_groups": 4,
-  "classification_note": "document_type es una clasificación provisional por título y no sustituye la revisión del contenido de cada PDF."
+  "classification_note": "La tipología es provisional, inferida por el título del archivo; requiere cotejo del PDF. Los nombres coincidentes se señalan, no se eliminan."
 }
