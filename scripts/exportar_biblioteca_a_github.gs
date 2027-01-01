@@ -372,3 +372,318 @@ function comprobarConexionGitHubBiblioteca() {
   SpreadsheetApp.getUi().alert(message);
   return code === 200;
 }
+
+
+/* ==========================================================================
+ * AUDITORÍA DOCUMENTAL DE LOS PDF DE DRIVE
+ *
+ * Requiere activar el servicio avanzado "Drive API" en Apps Script:
+ * Editor > Servicios (+) > Drive API.
+ *
+ * Lee cada PDF por su ID de Drive, crea temporalmente una conversión a Google
+ * Docs para extraer texto, calcula huella MD5 y detecta ISBN/año/candidatos
+ * de autor/editorial. La conversión temporal se envía a la papelera.
+ *
+ * No cambia, mueve, comparte ni elimina los PDF originales.
+ * El texto extraído NO se publica en GitHub: solo se guarda en la hoja
+ * AUDITORIA_CONTENIDO_PDF para revisión editorial.
+ * ========================================================================== */
+
+const BIB_PDF_AUDIT = Object.freeze({
+  OUTPUT_SHEET: "AUDITORIA_CONTENIDO_PDF",
+  BATCH_SIZE: 5,
+  CURSOR_KEY: "BIB_PDF_AUDIT_CURSOR",
+  RUNNING_KEY: "BIB_PDF_AUDIT_RUNNING",
+  TRIGGER_HANDLER: "continuarAuditoriaContenidoPDFDrive",
+  MAX_TEXT_CHARS: 18000
+});
+
+/** Añade accesos directos en la hoja de cálculo. */
+function onOpen() {
+  SpreadsheetApp.getUi()
+    .createMenu("Auditoría Biblioteca")
+    .addItem("Iniciar auditoría de PDF en Drive", "iniciarAuditoriaContenidoPDFDrive")
+    .addItem("Continuar auditoría", "continuarAuditoriaContenidoPDFDrive")
+    .addItem("Ver estado de auditoría", "estadoAuditoriaContenidoPDFDrive")
+    .addItem("Detener auditoría automática", "detenerAuditoriaContenidoPDFDrive")
+    .addToUi();
+}
+
+/**
+ * Inicia/reinicia la auditoría. No modifica los PDF ni las hojas fuente.
+ * La lectura continúa automáticamente por lotes hasta finalizar.
+ */
+function iniciarAuditoriaContenidoPDFDrive() {
+  const ss = SpreadsheetApp.openById(BIB_SYNC_CONFIG.SPREADSHEET_ID);
+  const source = ss.getSheetByName(BIB_SYNC_CONFIG.SOURCE_SHEET);
+  if (!source) throw new Error("No existe la hoja " + BIB_SYNC_CONFIG.SOURCE_SHEET + ".");
+
+  // Comprobar que el servicio avanzado Drive API está activado.
+  if (typeof Drive === "undefined" || !Drive.Files || !Drive.Files.create) {
+    throw new Error("Activa primero el servicio avanzado Drive API: Apps Script > Servicios (+) > Drive API. Después vuelve a ejecutar esta función.");
+  }
+
+  const output = bib_pdf_getOutputSheet_(ss);
+  output.clearContents();
+  output.getRange(1, 1, 1, 16).setValues([[
+    "drive_id", "titulo_en_inventario", "drive_url", "fila_origen",
+    "estado", "titulo_detectado_candidato", "autor_detectado_candidato",
+    "editorial_detectada_candidata", "anio_detectado_candidato", "isbn_detectado",
+    "paginas_aprox_texto", "huella_md5", "posible_duplicado_contenido",
+    "observaciones", "texto_extraido_para_revision", "fecha_auditoria"
+  ]]);
+  output.setFrozenRows(1);
+  output.getRange(1, 1, 1, 16).setFontWeight("bold");
+  output.setColumnWidths(1, 16, 180);
+  output.setColumnWidth(15, 420);
+
+  const props = PropertiesService.getScriptProperties();
+  props.setProperty(BIB_PDF_AUDIT.CURSOR_KEY, "0");
+  props.setProperty(BIB_PDF_AUDIT.RUNNING_KEY, "1");
+  bib_pdf_removeTriggers_();
+  bib_pdf_scheduleNext_();
+
+  const msg = "Auditoría preparada. Los PDF se leerán por lotes y el resultado aparecerá en la hoja " +
+    BIB_PDF_AUDIT.OUTPUT_SHEET + ". No se modifican los originales.";
+  console.log(msg);
+  SpreadsheetApp.getUi().alert(msg);
+  return msg;
+}
+
+/** Procesa un lote. Puede ejecutarse manualmente o mediante el activador. */
+function continuarAuditoriaContenidoPDFDrive() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(1000)) return "Ya hay un lote en ejecución.";
+
+  try {
+    const props = PropertiesService.getScriptProperties();
+    if (props.getProperty(BIB_PDF_AUDIT.RUNNING_KEY) !== "1") {
+      return "La auditoría no está activa. Inicia con iniciarAuditoriaContenidoPDFDrive().";
+    }
+
+    const ss = SpreadsheetApp.openById(BIB_SYNC_CONFIG.SPREADSHEET_ID);
+    const source = ss.getSheetByName(BIB_SYNC_CONFIG.SOURCE_SHEET);
+    const output = bib_pdf_getOutputSheet_(ss);
+    const lastRow = source.getLastRow();
+    const values = lastRow >= BIB_SYNC_CONFIG.FIRST_DATA_ROW
+      ? source.getRange(BIB_SYNC_CONFIG.FIRST_DATA_ROW, 1,
+          lastRow - BIB_SYNC_CONFIG.FIRST_DATA_ROW + 1, 5).getDisplayValues()
+      : [];
+
+    const files = [];
+    const seen = new Set();
+    values.forEach(function(row, index) {
+      const id = String(row[0] || "").trim();
+      const category = String(row[3] || "").normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ")
+        .trim().toUpperCase();
+      if (category !== "LIBRO PDF" || !id || seen.has(id)) return;
+      seen.add(id);
+      files.push({
+        id: id,
+        title: String(row[1] || "").trim(),
+        url: String(row[4] || "").trim(),
+        sourceRow: BIB_SYNC_CONFIG.FIRST_DATA_ROW + index
+      });
+    });
+
+    const cursor = Number(props.getProperty(BIB_PDF_AUDIT.CURSOR_KEY) || 0);
+    if (cursor >= files.length) {
+      bib_pdf_finish_();
+      return "Auditoría completada: " + files.length + " archivos.";
+    }
+
+    const batch = files.slice(cursor, cursor + BIB_PDF_AUDIT.BATCH_SIZE);
+    const rows = [];
+    batch.forEach(function(item) {
+      rows.push(bib_pdf_auditOne_(item));
+    });
+
+    if (rows.length) {
+      output.getRange(output.getLastRow() + 1, 1, rows.length, 16).setValues(rows);
+    }
+
+    const next = cursor + batch.length;
+    props.setProperty(BIB_PDF_AUDIT.CURSOR_KEY, String(next));
+
+    if (next >= files.length) {
+      bib_pdf_markContentDuplicates_(output);
+      bib_pdf_finish_();
+      const done = "Auditoría documental terminada: " + next + " archivos procesados. Revisa " +
+        BIB_PDF_AUDIT.OUTPUT_SHEET + " y los registros con estado ERROR o REVISIÓN MANUAL.";
+      console.log(done);
+      return done;
+    }
+
+    bib_pdf_scheduleNext_();
+    const progress = "Progreso de auditoría: " + next + " / " + files.length +
+      ". Próximo lote programado automáticamente.";
+    console.log(progress);
+    return progress;
+
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/** Extrae texto de un PDF usando una conversión temporal a Google Docs. */
+function bib_pdf_auditOne_(item) {
+  const now = new Date();
+  let tempId = "";
+  let blob;
+  let hash = "";
+  try {
+    const file = DriveApp.getFileById(item.id);
+    blob = file.getBlob();
+    hash = bib_pdf_md5_(blob);
+    const mime = String(file.getMimeType() || "").toLowerCase();
+    if (mime !== "application/pdf" && !/\.pdf$/i.test(file.getName())) {
+      return bib_pdf_resultRow_(item, "NO ES PDF", "", "", "", "", "", hash,
+        "El ID de Drive no corresponde a un archivo PDF.", "", now);
+    }
+
+    const metadata = {
+      name: "TEMP_AUDITORIA_" + item.id,
+      mimeType: "application/vnd.google-apps.document"
+    };
+    const converted = Drive.Files.create(metadata, blob, {fields: "id,name,mimeType"});
+    tempId = converted.id;
+    const doc = DocumentApp.openById(tempId);
+    const text = doc.getBody().getText().slice(0, BIB_PDF_AUDIT.MAX_TEXT_CHARS);
+    const parsed = bib_pdf_extractMetadata_(text, item.title);
+
+    const notes = [];
+    if (!text || text.trim().length < 100) notes.push("Texto escaso o PDF posiblemente escaneado/protegido; requiere OCR o revisión manual.");
+    if (!parsed.isbn) notes.push("ISBN no detectado.");
+    if (!parsed.author) notes.push("Autor no identificado automáticamente.");
+    if (!parsed.year) notes.push("Año no identificado automáticamente.");
+    if (text.length >= BIB_PDF_AUDIT.MAX_TEXT_CHARS) notes.push("Texto truncado a " + BIB_PDF_AUDIT.MAX_TEXT_CHARS + " caracteres para esta auditoría.");
+    return bib_pdf_resultRow_(item, notes.length ? "EXTRAÍDO · REVISIÓN" : "EXTRAÍDO · COTEJAR",
+      parsed.title, parsed.author, parsed.publisher, parsed.year, parsed.isbn, hash,
+      notes.join(" "), text, now);
+
+  } catch (err) {
+    return bib_pdf_resultRow_(item, "ERROR", "", "", "", "", hash,
+      String(err && err.message ? err.message : err).slice(0, 1200) +
+      " | Comprueba permisos, acceso al archivo y conversión de PDF.", "", now);
+  } finally {
+    if (tempId) {
+      try { DriveApp.getFileById(tempId).setTrashed(true); }
+      catch (cleanupError) { console.error("No se pudo enviar a papelera el Doc temporal " + tempId + ": " + cleanupError); }
+    }
+  }
+}
+
+function bib_pdf_resultRow_(item, status, title, author, publisher, year, isbn, hash, notes, extractedText, date) {
+  const approxPages = extractedText ? Math.max(1, Math.ceil(extractedText.length / 2500)) : "";
+  return [
+    item.id, item.title, item.url, item.sourceRow, status, title, author,
+    publisher, year, isbn, approxPages, hash, "", notes, extractedText, date
+  ];
+}
+
+/** Detección heurística: los campos deben cotejarse con la portada y créditos. */
+function bib_pdf_extractMetadata_(text, fallbackTitle) {
+  const clean = String(text || "").replace(/\r/g, "\n");
+  const lines = clean.split("\n").map(function(x) { return x.replace(/\s+/g, " ").trim(); }).filter(Boolean);
+  const isbnMatch = clean.match(/ISBN(?:-1[03])?\s*[:：]?\s*((?:97[89][\s-]?)?[0-9][0-9\s-]{8,}[0-9Xx])/i);
+  const yearMatch = clean.match(/\b(19[5-9]\d|20[0-3]\d)\b/);
+  const authorMatch = clean.match(/(?:autor(?:es)?|author(?:s)?|written by|por)\s*[:：-]\s*([^\n]{3,120})/i);
+  const publisherMatch = clean.match(/(?:editorial|publisher|published by|éditeur|ediciones)\s*[:：-]\s*([^\n]{2,120})/i);
+  let candidateTitle = "";
+  for (let i = 0; i < Math.min(lines.length, 18); i++) {
+    const line = lines[i];
+    if (line.length >= 8 && line.length <= 180 &&
+        !/^(isbn|copyright|derechos reservados|www\.|https?:|table of contents|índice|indice|contenido)$/i.test(line) &&
+        !/^\d+$/.test(line)) {
+      candidateTitle = line;
+      break;
+    }
+  }
+  return {
+    title: candidateTitle || fallbackTitle || "",
+    author: authorMatch ? authorMatch[1].trim() : "",
+    publisher: publisherMatch ? publisherMatch[1].trim() : "",
+    year: yearMatch ? yearMatch[1] : "",
+    isbn: isbnMatch ? isbnMatch[1].replace(/[\s-]/g, "").toUpperCase() : ""
+  };
+}
+
+function bib_pdf_md5_(blob) {
+  const digest = Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, blob.getBytes());
+  return digest.map(function(b) {
+    const v = (b < 0 ? b + 256 : b).toString(16);
+    return v.length === 1 ? "0" + v : v;
+  }).join("");
+}
+
+function bib_pdf_getOutputSheet_(ss) {
+  let sheet = ss.getSheetByName(BIB_PDF_AUDIT.OUTPUT_SHEET);
+  if (!sheet) sheet = ss.insertSheet(BIB_PDF_AUDIT.OUTPUT_SHEET);
+  return sheet;
+}
+
+/** Compara huellas exactas y señala duplicados sin borrar archivos. */
+function bib_pdf_markContentDuplicates_(sheet) {
+  const last = sheet.getLastRow();
+  if (last < 2) return;
+  const data = sheet.getRange(2, 1, last - 1, 16).getValues();
+  const groups = {};
+  data.forEach(function(row, i) {
+    const hash = String(row[11] || "");
+    if (!hash) return;
+    if (!groups[hash]) groups[hash] = [];
+    groups[hash].push(i);
+  });
+  Object.keys(groups).forEach(function(hash) {
+    if (groups[hash].length < 2) return;
+    const ids = groups[hash].map(function(i) { return String(data[i][0]); });
+    groups[hash].forEach(function(i) {
+      data[i][12] = "DUPLICADO EXACTO: " + ids.filter(function(id) { return id !== String(data[i][0]); }).join(", ");
+    });
+  });
+  sheet.getRange(2, 13, data.length, 1).setValues(data.map(function(row) { return [row[12]]; }));
+}
+
+function bib_pdf_scheduleNext_() {
+  bib_pdf_removeTriggers_();
+  ScriptApp.newTrigger(BIB_PDF_AUDIT.TRIGGER_HANDLER).timeBased().after(60 * 1000).create();
+}
+
+function bib_pdf_removeTriggers_() {
+  ScriptApp.getProjectTriggers().forEach(function(trigger) {
+    if (trigger.getHandlerFunction() === BIB_PDF_AUDIT.TRIGGER_HANDLER) {
+      ScriptApp.deleteTrigger(trigger);
+    }
+  });
+}
+
+function bib_pdf_finish_() {
+  const props = PropertiesService.getScriptProperties();
+  props.setProperty(BIB_PDF_AUDIT.RUNNING_KEY, "0");
+  bib_pdf_removeTriggers_();
+}
+
+function detenerAuditoriaContenidoPDFDrive() {
+  bib_pdf_finish_();
+  SpreadsheetApp.getUi().alert("Auditoría automática detenida. El progreso y los resultados existentes se conservan.");
+}
+
+function estadoAuditoriaContenidoPDFDrive() {
+  const ss = SpreadsheetApp.openById(BIB_SYNC_CONFIG.SPREADSHEET_ID);
+  const source = ss.getSheetByName(BIB_SYNC_CONFIG.SOURCE_SHEET);
+  const props = PropertiesService.getScriptProperties();
+  const rows = source.getRange(BIB_SYNC_CONFIG.FIRST_DATA_ROW, 1,
+    Math.max(0, source.getLastRow() - BIB_SYNC_CONFIG.FIRST_DATA_ROW + 1), 5).getDisplayValues();
+  const total = rows.filter(function(r) {
+    return String(r[3] || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toUpperCase() === "LIBRO PDF" && String(r[0] || "").trim();
+  }).length;
+  const done = Number(props.getProperty(BIB_PDF_AUDIT.CURSOR_KEY) || 0);
+  const msg = "Estado: " + (props.getProperty(BIB_PDF_AUDIT.RUNNING_KEY) === "1" ? "EN CURSO" : "DETENIDA/FINALIZADA") +
+    "\nArchivos únicos detectados: " + total + "\nProcesados: " + done +
+    "\nPendientes: " + Math.max(0, total - done) +
+    "\nResultados: hoja " + BIB_PDF_AUDIT.OUTPUT_SHEET;
+  console.log(msg);
+  SpreadsheetApp.getUi().alert(msg);
+  return msg;
+}
