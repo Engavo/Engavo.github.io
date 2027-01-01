@@ -40,3 +40,21 @@ La diversificación es un proceso acumulativo. Requiere continuidad instituciona
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## El caso ecuatoguineano: la caída extractiva y la productividad no petrolera
+
+La dependencia de recursos naturales se vuelve vulnerable cuando los ingresos y la producción se concentran en actividades expuestas a ciclos internacionales y con vínculos limitados con el resto de la economía. En noviembre de 2026, el Banco Mundial estimó que la economía de Guinea Ecuatorial se contrajo un 5,8% en 2025, principalmente por la caída de la producción de hidrocarburos. La actividad no petrolera creció, pero no lo suficiente para compensar ese retroceso.
+
+El mismo informe identifica la necesidad de ampliar la productividad y la creación de empleo en sectores como agroindustria, turismo, pesca y servicios digitales. El reto no es sustituir de manera inmediata los ingresos extractivos, sino aumentar la capacidad de producir bienes y servicios competitivos, generar empresas y crear puestos de trabajo más allá del sector petrolero.
+
+## Productividad: medir resultados, no solo recursos
+
+La productividad debe analizarse mediante producción por trabajador, costes unitarios, rendimiento por hectárea, utilización de equipos, pérdidas de materia prima, calidad, tiempos logísticos y acceso a mercados. La inversión en maquinaria o infraestructura solo mejora productividad si se utiliza, mantiene y conecta con una demanda real.
+
+Una política basada en recursos naturales debe incorporar transparencia contractual, evaluación ambiental, formación técnica, proveedores locales competitivos y mecanismos de ahorro o estabilización de ingresos. La extracción puede financiar el desarrollo, pero no lo reemplaza: la transformación económica depende de capacidades humanas, empresariales e institucionales duraderas.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Actualización Económica de Guinea Ecuatorial 2026](https://www.bancomundial.org/es/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth), 4 de noviembre de 2026.
+- Banco Mundial, [Country Economic Memorandum 2025](https://www.worldbank.org/en/news/press-release/2025/03/04/economic-diversification-is-crucial-for-unlocking-new-sources-of-growth-in-equatorial-guinea), 4 de marzo de 2025.
