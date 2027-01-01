@@ -12,11 +12,6 @@ image_alt: "Estado digital: interoperabilidad y servicios públicos centrados en
 permalink: /2026/12/31/transformacion-institucional-estado-digital-interoperabilidad-servicios/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}" alt="Estado digital: interoperabilidad y servicios públicos centrados en la ciudadanía" loading="eager">
-  <figcaption>Estado digital: interoperabilidad y servicios públicos centrados en la ciudadanía.</figcaption>
-</figure>
-
 Un Estado digital no se define por la cantidad de portales que publica, sino por su capacidad para prestar servicios accesibles, coordinados y fiables. Digitalizar un procedimiento ineficiente puede trasladar sus obstáculos a una pantalla sin resolverlos. La transformación institucional exige revisar procesos, simplificar requisitos, coordinar organismos y diseñar servicios desde las necesidades de las personas.
 
 ## Rediseñar antes de automatizar
