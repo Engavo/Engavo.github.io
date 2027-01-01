@@ -22,11 +22,6 @@ tags:
   - inversión pública
 ---
 
-<figure class="article-cover">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Datacenter-telecom_edit2.jpg" alt="Equipos de telecomunicaciones y cableado en un centro de datos; fotografía ilustrativa, no corresponde a una instalación de Guinea Ecuatorial." loading="eager" fetchpriority="high">
-  <figcaption>Equipos de telecomunicaciones en un centro de datos. Imagen ilustrativa: no representa una instalación de Guinea Ecuatorial. Fotografía: Gregory Maxwell; edición de mixpix, Wikimedia Commons, licencia GFDL 1.2. <a href="https://commons.wikimedia.org/wiki/File:Datacenter-telecom_edit2.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">INVESTIGACIÓN · TECNOLOGÍA · SERVICIOS DIGITALES</div>
   <h1>Transformación digital: ¿qué inversiones tecnológicas necesita Guinea Ecuatorial y qué resultados están produciendo las existentes?</h1>
