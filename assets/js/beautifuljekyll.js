@@ -8,13 +8,18 @@ let BeautifulJekyllJS = {
   init : function() {
     setTimeout(BeautifulJekyllJS.initNavbar, 10);
 
-    $(window).scroll(function() {
-        if ($(".navbar").offset().top > 50) {
-            $(".navbar").addClass("top-nav-short");
-        } else {
-            $(".navbar").removeClass("top-nav-short");
-        }
-    });
+    // The editorial site uses a static, shared masthead and navigation.
+    // Do not let the theme's scroll listener mutate its navbar classes after
+    // first paint; that caused the newsletter header/navigation to jump.
+    if (!$("body").hasClass("news-site-body")) {
+      $(window).scroll(function() {
+          if ($(".navbar").offset().top > 50) {
+              $(".navbar").addClass("top-nav-short");
+          } else {
+              $(".navbar").removeClass("top-nav-short");
+          }
+      });
+    }
 
     // On mobile, hide the avatar when expanding the navbar menu
     $('#main-navbar').on('show.bs.collapse', function () {
