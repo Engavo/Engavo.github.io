@@ -8,6 +8,9 @@ section: "internacional-economia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
+image: "/assets/img/ECONOMÍA%20Y%20DESARROLLO.png"
+image_alt: "Imagen temática de economía, industria y comercio internacional"
+image_caption: "Imagen temática sobre economía y comercio; no representa una planta automotriz ni una fotografía de la medida arancelaria."
 ---
 
 <div class="article-heading">
