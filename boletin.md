@@ -14,7 +14,7 @@ full-width: true
       title="Formulario de suscripción al Boletín de Noticias de Guinea Ecuatorial"
       loading="eager"
       referrerpolicy="strict-origin-when-cross-origin"
-      srcdoc="<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><style>html,body{margin:0;padding:0;width:100%;background:transparent;font-family:Arial,sans-serif}body{overflow-x:hidden}</style></head><body><div class='_form_1'></div><script src='https://javierclementeengonga.activehosted.com/f/embed.php?id=1' charset='utf-8'><\/script></body></html>">
+      srcdoc="<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><style>html,body{margin:0;padding:0;width:100%;background:transparent;font-family:Arial,sans-serif}body{overflow-x:hidden}</style></head><body><div class='_form_1'></div><script src='https://javierclementeengonga.activehosted.com/f/embed.php?id=1' charset='utf-8'></script></body></html>">
     </iframe>
   </section>
 
