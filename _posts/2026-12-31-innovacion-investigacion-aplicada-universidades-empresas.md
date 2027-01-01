@@ -54,3 +54,20 @@ La formación debe incluir pensamiento científico, análisis de datos, diseño,
 Un ecosistema de innovación necesita indicadores: proyectos que alcanzan fases de validación, soluciones adoptadas, empresas creadas, licencias, publicaciones, mejoras de productividad y beneficios sociales. Ninguna cifra aislada resume el sistema. La evaluación debe reconocer tanto los resultados positivos como los proyectos que no alcanzaron sus objetivos y las lecciones obtenidas.
 
 Para Guinea Ecuatorial, conectar conocimiento y necesidades productivas puede ayudar a desarrollar capacidades locales y reducir la dependencia de soluciones importadas sin adaptación. La innovación sostenible no consiste en adquirir tecnología por prestigio, sino en aprender a seleccionar, adaptar, mantener y mejorar soluciones que respondan a problemas reales.
+
+
+## La nueva agenda continental de ciencia e innovación
+
+La Unión Africana ha puesto en marcha STISA 2034, su estrategia de ciencia, tecnología e innovación para la próxima década. El marco prioriza agricultura, salud, energía, tecnologías digitales y medioambiente, y plantea conectar investigación, formación, inversión, industria y creación de empleo. La estrategia insiste en fortalecer infraestructuras científicas, capacidades profesionales, participación empresarial y comercialización de resultados.
+
+La orientación es importante porque la investigación universitaria no se convierte automáticamente en innovación productiva. Se necesitan mecanismos de transferencia, laboratorios compartidos, financiación para prototipos, acuerdos sobre propiedad intelectual y empresas capaces de validar soluciones con usuarios reales. La evaluación debe observar qué tecnologías se adoptan, qué problemas resuelven y qué capacidades quedan en las instituciones y empresas participantes.
+
+## Una agenda aplicable a Guinea Ecuatorial
+
+Las universidades, centros técnicos y empresas pueden identificar retos concretos en agricultura, pesca, energía, agua, salud, logística y servicios digitales. Los proyectos de investigación aplicada deberían incluir desde el inicio un usuario institucional o empresarial, un presupuesto de prueba, indicadores de rendimiento y un plan de mantenimiento o comercialización.
+
+**Fuentes documentales**
+
+- Unión Africana, [Science, Technology and Innovation Strategy for Africa 2034 (STISA 2034)](https://stisa.africa/).
+- Unión Africana, [Science, Technology and Innovation Directorate](https://www.au.int/en/directorates/science-technology-and-space).
+- Unión Africana, [STISA 2034 Implementation Plan: briefing](https://au.int/sites/default/files/pressreleases/45959-pr-MEDIA_BRIEFING-ESTI.pdf).
