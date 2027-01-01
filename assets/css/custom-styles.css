@@ -2305,3 +2305,24 @@ body.newsletter-page-body .newsletter-form-frame {
     display: block;
   }
 }
+
+
+/* INTERNACIONAL: portada principal y tarjetas de áreas */
+.international-landing-lead {
+  margin-top: 26px;
+}
+.international-landing-lead .news-feature {
+  margin-top: 18px;
+}
+.international-area-card .news-card-image {
+  aspect-ratio: 16 / 9;
+}
+.international-area-card .news-card-content {
+  min-height: 230px;
+}
+@media (max-width: 760px) {
+  .international-landing-lead .news-feature {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
