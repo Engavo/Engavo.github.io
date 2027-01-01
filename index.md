@@ -27,7 +27,7 @@ full-width: true
     <div class="home-section-heading"><h2>Últimas publicaciones</h2></div>
     <div class="home-latest-grid">
       {% for post in site.posts %}
-      {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' or post.permalink == '/2027/01/01/mercado-petroleo-ormuz-subida-precios-enero-2027/' %}
+      {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}
       <article class="home-latest-card">
         <a class="home-latest-image" href="{{ post.url | relative_url }}">
           <img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
