@@ -12,11 +12,6 @@ image_alt: "Investigación aplicada: conectar universidades, empresas y necesida
 permalink: /2026/12/31/innovacion-investigacion-aplicada-universidades-empresas/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/CIENCIA, TECNOLOGÍA E INNOVACIÓN.png' | relative_url }}" alt="Investigación aplicada: conectar universidades, empresas y necesidades productivas" loading="eager">
-  <figcaption>Investigación aplicada: conectar universidades, empresas y necesidades productivas.</figcaption>
-</figure>
-
 La innovación tecnológica no se produce únicamente en laboratorios ni depende exclusivamente de grandes inversiones. También surge cuando una organización identifica un problema, combina conocimientos, experimenta con una solución y aprende de sus resultados. Para que ese proceso contribuya al desarrollo económico, es necesario conectar universidades, centros de formación, empresas, administración y comunidades.
 
 ## De la investigación a la aplicación
