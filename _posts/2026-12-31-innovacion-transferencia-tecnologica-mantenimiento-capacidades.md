@@ -12,11 +12,6 @@ image_alt: "Transferencia tecnológica y mantenimiento: hacer sostenibles las so
 permalink: /2026/12/31/innovacion-transferencia-tecnologica-mantenimiento-capacidades/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/tecnologia-innovacion.jpg' | relative_url }}" alt="Transferencia tecnológica y mantenimiento: hacer sostenibles las soluciones innovadoras" loading="eager">
-  <figcaption>Transferencia tecnológica y mantenimiento: hacer sostenibles las soluciones innovadoras.</figcaption>
-</figure>
-
 La adquisición de tecnología puede mejorar procesos, pero sus beneficios dependen de la capacidad de utilizarla, mantenerla y adaptarla. Cuando una organización compra equipos o licencias sin prever formación, soporte, repuestos y actualización, corre el riesgo de acumular activos que pierden utilidad con rapidez. La transferencia tecnológica debe entenderse como un proceso de aprendizaje y desarrollo de capacidades, no como una simple entrega de productos.
 
 ## Qué significa transferir tecnología
