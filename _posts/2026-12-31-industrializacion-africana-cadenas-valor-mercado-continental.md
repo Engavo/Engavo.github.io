@@ -12,11 +12,6 @@ image_alt: "Actividad productiva, industria y desarrollo económico en África."
 permalink: /2026/12/31/industrializacion-africana-cadenas-valor-mercado-continental/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}" alt="Actividad productiva, industria y desarrollo económico en África." loading="eager">
-  <figcaption>Actividad productiva, industria y desarrollo económico en África.</figcaption>
-</figure>
-
 La industrialización africana no puede reducirse a construir fábricas ni a sustituir importaciones de manera indiscriminada. Es un proceso de acumulación de capacidades: formar trabajadores y técnicos, desarrollar proveedores, asegurar energía y logística, facilitar financiación productiva y crear instituciones capaces de sostener inversiones a largo plazo. La cuestión central es cómo transformar las ventajas demográficas, naturales y geográficas del continente en una base productiva diversificada.
 
 Durante décadas, numerosos países africanos han ocupado posiciones relevantes como exportadores de materias primas y, al mismo tiempo, han importado una parte significativa de los bienes transformados que consumen. Esta estructura limita la captura local de valor, expone los ingresos públicos y privados a la volatilidad de los precios internacionales y reduce los encadenamientos entre sectores. La respuesta no consiste en cerrar las economías, sino en aumentar progresivamente la transformación local allí donde existan condiciones económicas, tecnológicas y comerciales viables.
