@@ -86,3 +86,20 @@ Estas mediciones deben publicarse con metodología clara y servir para corregir 
 La Administración pública debe organizar sus procedimientos desde la perspectiva del servicio que presta. Ventanillas únicas, interoperabilidad y canales digitales pueden mejorar la relación entre instituciones, ciudadanía y empresas, siempre que se apoyen en procesos rediseñados, responsabilidades claras y protección de la información.
 
 La verdadera modernización no consiste en trasladar formularios a una pantalla. Consiste en hacer que el Estado responda con mayor claridad, coordinación y eficacia.
+
+
+## Reformas recientes y tareas pendientes
+
+El memorando económico del Banco Mundial de 2025 señaló avances en la ventanilla única empresarial y recomendó mejorar su eficacia, habilitar el registro en línea y digitalizar el Registro Mercantil. También identificó incertidumbre jurídica, trámites presenciales y dificultades de acceso a crédito como obstáculos para las empresas.
+
+En 2026, el Banco Mundial recomendó poner en funcionamiento GE Compras y fortalecer la ONCCP, mientras que el FMI informó de que CONTFIN operaba en las oficinas ministeriales de Bioko y que estaba prevista su ampliación a la región continental y al gasto de capital. Estos elementos muestran que la simplificación requiere conectar procesos administrativos, contratación, presupuesto y servicios empresariales, no solo crear portales independientes.
+
+## Cómo comprobar si una ventanilla única funciona
+
+Los indicadores deben incluir número de trámites integrados, documentos que el usuario deja de presentar, tiempo medio de resolución, porcentaje de expedientes completados sin visita presencial, incidencias entre organismos y reclamaciones. También debe medirse el coste de cumplimiento para empresas pequeñas y para ciudadanos de zonas con menor conectividad.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Equatorial Guinea Country Economic Memorandum 2025](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
+- Fondo Monetario Internacional, [Third Review under the Staff-Monitored Program – Equatorial Guinea](https://www.imf.org/-/media/files/publications/cr/2026/english/1gnqea2026001-source-pdf.pdf), diciembre de 2025.
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth).
