@@ -40,3 +40,20 @@ La Zona de Libre Comercio Continental Africana puede ser un instrumento transfor
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## La escala regional y los costes que todavía persisten
+
+El informe del Banco Mundial *Integrating Africa: From Threads to Hubs*, publicado en agosto de 2026, estima que entre el 15% y el 20% del comercio total africano se realiza dentro del continente. Aunque la proporción sigue siendo limitada, el comercio intraafricano presenta una composición más diversificada y manufacturera que las exportaciones africanas al resto del mundo. El mismo informe estima que alrededor del 60% de los costes comerciales se originan dentro de las fronteras nacionales, en ámbitos como logística, aduanas, regulación y transporte. Esos costes no se resuelven únicamente con preferencias arancelarias.
+
+La Unión Africana indica que la AfCFTA entró en vigor el 30 de mayo de 2019 y que el comercio bajo el régimen comenzó el 1 de enero de 2021. Su marco incluye reglas de origen, concesiones arancelarias y protocolos sobre bienes, servicios, solución de controversias e inversión. La aplicación práctica requiere que las administraciones publiquen información clara y que las empresas puedan verificar qué preferencias y requisitos corresponden a cada operación.
+
+El Anexo 6 sobre obstáculos técnicos al comercio establece cooperación en normalización, reglamentos técnicos, evaluación de conformidad, acreditación y metrología. Esto es relevante porque una mercancía puede tener arancel preferencial y, aun así, encontrar barreras por certificados no reconocidos o pruebas repetidas. La integración comercial necesita confianza técnica y procedimientos compatibles.
+
+Para Guinea Ecuatorial, la participación efectiva exige que importadores y exportadores conozcan las reglas aplicables, que los servicios aduaneros y sanitarios coordinen procedimientos y que las pymes puedan acceder a información y certificación. La pertenencia a un acuerdo continental solo genera beneficios cuando las empresas pueden utilizarlo en operaciones concretas.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Integrating Africa: From Threads to Hubs](https://www.worldbank.org/en/brief/2026/08/25/integrating-africa-from-threads-to-hubs), 25 de agosto de 2026.
+- Unión Africana, [The African Continental Free Trade Area](https://www.au.int/en/african-continental-free-trade-area).
+- Unión Africana, [AfCFTA Agreement: Annexes, including Annex 6 on Technical Barriers to Trade](https://au.int/sites/default/files/treaties/36437-ax-Compiled-Annexes_AfCFTA_Agreement_English.pdf).
