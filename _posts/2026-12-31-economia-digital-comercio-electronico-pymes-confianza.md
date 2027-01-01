@@ -50,3 +50,19 @@ La adopción de comercio electrónico debe evaluarse mediante ventas efectivamen
 Los programas públicos de apoyo pueden ofrecer formación, asesoramiento, herramientas compartidas y acceso a servicios de pago y logística. Su éxito debe medirse por la continuidad de los negocios y la mejora de su productividad.
 
 El comercio electrónico puede ampliar oportunidades para las pymes, pero requiere disciplina empresarial y confianza. Cuando pagos, información, logística y atención funcionan de manera coordinada, la presencia digital deja de ser una vitrina y se convierte en un canal comercial real.
+
+
+## El punto de partida en Guinea Ecuatorial
+
+El diagnóstico de economía digital del Banco Mundial para Guinea Ecuatorial, publicado en 2024, identifica un ecosistema empresarial digital todavía incipiente. Señala barreras como conectividad, acceso a financiación, escasez de competencias digitales y un marco regulatorio que necesita fortalecerse. También destaca la importancia de mejorar los servicios financieros digitales, desarrollar redes de agentes y promover el diálogo entre el sector público y las empresas.
+
+Esto significa que la adopción del comercio electrónico no puede tratarse como una campaña para abrir tiendas en línea. Las pymes necesitan conexión estable, medios de pago autorizados, información sobre impuestos y protección al consumidor, sistemas de entrega, gestión de inventario y atención posventa. Si cualquiera de esos elementos falla, la venta digital puede elevar costes en vez de reducirlos.
+
+## Una hoja de ruta para pymes
+
+Las empresas pueden empezar con catálogos digitales sencillos, información verificable de productos, políticas transparentes de entrega y devolución y canales seguros de pago. Las instituciones pueden facilitar formación, estándares de protección al consumidor, acceso a servicios financieros y logística, y procedimientos claros para registrar negocios y resolver reclamaciones.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099051724134540301), 2024.
+- Banco Mundial, [New Report Proposes a Way Forward to Develop a Safe and Inclusive Digital Economy](https://www.worldbank.org/en/news/press-release/2024/06/25/equatorial-guinea-new-report-proposes-a-way-forward-to-develop-a-safe-and-inclusive-digital-economy), 25 de junio de 2024.
