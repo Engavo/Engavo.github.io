@@ -14,11 +14,6 @@ image_credit: "Evance ivan · Wikimedia Commons · CC BY-SA 4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Africa_student_in_classroom.jpg"
 ---
 
-<figure class="article-cover">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Africa_student_in_classroom.jpg" alt="Estudiantes en un aula de Tanzania" loading="eager" fetchpriority="high">
-  <figcaption>Estudiantes en un aula de Tanzania. Evance ivan, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Africa_student_in_classroom.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>. Imagen ilustrativa, no tomada en Guinea Ecuatorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · SOCIEDAD Y CULTURA</div>
   <h1>Educación y empleo: conectar la formación con las oportunidades productivas</h1>
