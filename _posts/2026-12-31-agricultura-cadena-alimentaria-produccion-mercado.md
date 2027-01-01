@@ -90,3 +90,19 @@ El desarrollo agroalimentario debe avanzar mediante proyectos piloto evaluables,
 La agricultura puede convertirse en una actividad económica más sólida cuando deja de concebirse como una fase aislada y se integra en una cadena de valor. Producción, transformación, logística, financiación y mercado deben planificarse conjuntamente.
 
 El desafío para Guinea Ecuatorial consiste en construir conexiones duraderas entre quienes producen, quienes transforman y quienes compran. Es ahí donde la producción puede traducirse en empleo, empresas y mayor capacidad de abastecimiento.
+
+
+## El contexto nacional: empleo, productividad y acceso a mercados
+
+La Actualización Económica de Guinea Ecuatorial 2026 del Banco Mundial identifica la agroindustria como una de las vías con mayor potencial inmediato para generar empleo y elevar ingresos rurales. El informe sitúa la agricultura y los servicios entre las actividades no petroleras que crecieron en 2025, aunque ese avance no fue suficiente para compensar la contracción de los hidrocarburos. El dato aconseja evitar dos simplificaciones: la agricultura no es un sector marginal, pero tampoco puede sustituir por sí sola la base de ingresos extractivos sin inversión, productividad y acceso a mercados.
+
+La mejora de la cadena alimentaria exige medir rendimientos por cultivo, costes de insumos, pérdidas poscosecha, estacionalidad, precios en origen y destino, y proporción de producción que llega a transformación y distribución. Sin una línea de base de esos indicadores, los programas de apoyo no pueden distinguir entre un aumento de producción temporal y una mejora sostenida de la productividad.
+
+## Una secuencia de intervención
+
+Las intervenciones deberían comenzar con diagnósticos territoriales y de mercado: qué productos tienen demanda, qué productores pueden abastecerla, qué infraestructuras faltan y qué normas sanitarias deben cumplirse. Después pueden organizarse servicios de extensión, acceso a insumos, almacenamiento, transporte y acuerdos comerciales. Los proyectos deben incluir costes de operación y mantenimiento desde el principio.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Actualización Económica de Guinea Ecuatorial 2026: Creación de empleo para un crecimiento diversificado e inclusivo](https://www.bancomundial.org/es/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth), 4 de noviembre de 2026.
+- Banco Mundial, [Country Economic Memorandum 2025: Building the Foundations for Renewed, More Diversified and Inclusive Growth](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
