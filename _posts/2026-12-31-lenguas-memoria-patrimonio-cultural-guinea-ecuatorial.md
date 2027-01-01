@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/SOCIEDAD, JUVENTUD Y POBLACIÓN.png' | relative_url }}"
-       alt="Sociedad, juventud y diversidad cultural de Guinea Ecuatorial"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La diversidad lingüística y cultural constituye una parte esencial de la memoria colectiva. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · SOCIEDAD CULTURA</div>
   <h1>Lenguas, memoria y patrimonio: preservar la diversidad cultural como parte del desarrollo nacional</h1>
