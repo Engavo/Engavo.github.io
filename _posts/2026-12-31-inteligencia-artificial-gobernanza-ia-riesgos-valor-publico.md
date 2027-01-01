@@ -12,11 +12,6 @@ image_alt: "Inteligencia artificial responsable: gobernanza, riesgos y valor pú
 permalink: /2026/12/31/inteligencia-artificial-gobernanza-ia-riesgos-valor-publico/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/CIENCIA, TECNOLOGÍA E INNOVACIÓN.png' | relative_url }}" alt="Inteligencia artificial responsable: gobernanza, riesgos y valor público" loading="eager">
-  <figcaption>Inteligencia artificial responsable: gobernanza, riesgos y valor público.</figcaption>
-</figure>
-
 La inteligencia artificial puede apoyar tareas de análisis, clasificación, traducción, atención y gestión de información. Su incorporación, sin embargo, no garantiza por sí misma mayor eficiencia ni mejores decisiones. Los sistemas pueden producir errores, reproducir sesgos, exponer información o generar una confianza injustificada en resultados automatizados. La cuestión central es cómo utilizarlos de forma proporcionada, segura y verificable.
 
 ## Empezar por el problema
