@@ -40,3 +40,19 @@ Una economía con empresas capaces de crecer es una economía con mayor resilien
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## El diagnóstico empresarial: crédito y formalización
+
+La Actualización Económica de Guinea Ecuatorial 2026 del Banco Mundial indica que el acceso a financiación es la principal restricción para el 43,6% de las empresas encuestadas. El crecimiento anual del empleo en las empresas formales fue de aproximadamente el 2% en 2024, frente al 7% en África subsahariana. El informe también estima que alrededor del 83% del empleo es informal, lo que limita productividad, protección laboral y capacidad de crecimiento.
+
+Estos datos muestran que el reto de las pymes no se resuelve únicamente simplificando el registro mercantil. Las empresas necesitan crédito, mercados, energía, conectividad, competencias, reglas previsibles y acceso a compras públicas. La formalización debe aportar beneficios tangibles: acceso a financiación, seguridad jurídica, formación, contratos y protección social, sin imponer costes desproporcionados a negocios pequeños.
+
+## Medidas con resultados medibles
+
+Una política de apoyo a pymes puede combinar garantías parciales de crédito, asistencia contable, formación, simplificación de trámites, digitalización y acceso transparente a licitaciones. Los programas deben publicar criterios de elegibilidad, selección y seguimiento. Conviene medir supervivencia empresarial, empleo formal, ventas, productividad, crédito concedido, morosidad y participación de mujeres y jóvenes.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Equatorial Guinea Economic Update 2026: Creating Jobs for Diversified and Inclusive Growth](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-diversified-and-inclusive-growth), 4 de noviembre de 2026.
+- Banco Mundial, [Equatorial Guinea Country Economic Memorandum 2025](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
