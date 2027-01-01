@@ -139,3 +139,17 @@ Y el futuro de un país comienza a definirse por las oportunidades que es capaz 
 **Noticias de Guinea Ecuatorial™**
 
 *Información. Análisis. Investigación. Documentación.*
+
+
+## La dimensión del desafío en Guinea Ecuatorial
+
+El diagnóstico económico del Banco Mundial publicado en noviembre de 2026 estima que el desempleo juvenil ronda el 41% y que aproximadamente el 83% del empleo nacional es informal. Son estimaciones de la institución, sujetas a su metodología y fecha de referencia, pero muestran que la transición entre educación, formación y trabajo constituye un desafío estructural. El mismo informe proyecta que la población en edad de trabajar crecerá alrededor de un 75% entre 2025 y 2050, lo que aumenta la importancia de crear capacidades y oportunidades productivas a largo plazo.
+
+Una iniciativa concreta es PARCH 1, proyecto de capital humano cuya financiación fue acordada por el Banco Africano de Desarrollo y Guinea Ecuatorial en 2025. Su primera fase contempla dos institutos politécnicos provinciales y formación vinculada a sectores como agricultura, pesca, obras públicas, turismo y tecnología. Entre sus metas anunciadas figuran formar cerca de 2.000 jóvenes, apoyar 500 empresas y contribuir a crear 4.500 empleos. Son objetivos del proyecto que deben comprobarse mediante informes de ejecución y evaluación, no resultados que puedan darse por alcanzados.
+
+La participación juvenil también necesita mecanismos permanentes. Los programas de formación, empleo y emprendimiento deben publicar criterios de acceso, presupuestos, plazas disponibles y resultados. Las consultas con jóvenes deben documentar qué propuestas se reciben y qué decisiones se adoptan a partir de ellas.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Equatorial Guinea Economic Update 2026: Creating Jobs for Diversified and Inclusive Growth](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-diversified-inclusive-growth), 4 de noviembre de 2026.
+- Banco Africano de Desarrollo, [PARCH 1: acuerdo de financiación para inclusión y empleo juvenil](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-and-equatorial-guinea-sign-eu58-million-financing-agreement-for-youth-inclusion-and-employment-88284), 4 de noviembre de 2025.
