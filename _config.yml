@@ -19,6 +19,7 @@ timezone: "Africa/Malabo"
 
 navbar-links:
   Inicio: "/"
+  Actualidad: "/actualidad/"
   Guinea Ecuatorial: "/guinea-ecuatorial/"
   África: "/africa/"
   Economía: "/economia/"
