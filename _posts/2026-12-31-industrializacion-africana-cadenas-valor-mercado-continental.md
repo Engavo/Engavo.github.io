@@ -38,3 +38,22 @@ La industrialización también requiere capital humano. La formación profesiona
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## El lugar de África en la producción mundial
+
+El Índice de Industrialización de África 2025 del Banco Africano de Desarrollo evalúa el desarrollo industrial de 54 países durante el periodo 2010–2024. El informe señala avances en varios países, pero también que África representa menos del 2% de la producción manufacturera mundial y alrededor del 1,4% de las exportaciones manufactureras. El comercio intraafricano representa el 14,4% del comercio total en la medición utilizada por el índice, reflejo de vínculos productivos regionales todavía débiles.
+
+El informe de 2026 del Banco Africano de Desarrollo sobre industrialización añade que las limitaciones de infraestructura, financiación de largo plazo y competencias siguen frenando la transformación productiva. La expansión de zonas industriales, por sí sola, no resuelve esas restricciones si no existen energía fiable, proveedores, logística, trabajadores cualificados y demanda.
+
+## Cadenas regionales y escala
+
+El Banco Mundial, en *Integrating Africa: From Threads to Hubs* (2026), sostiene que los mercados regionales pueden dar escala a industrias que serían difíciles de sostener en mercados nacionales pequeños. Entre las cadenas con potencial figuran alimentos procesados, minerales y metales transformados, maquinaria, textiles, energía y servicios. El beneficio depende de conectar producción, estándares, transporte, pagos y aduanas entre países.
+
+Para Guinea Ecuatorial, la industrialización debe partir de estudios de viabilidad por producto y de la capacidad real de competir. El análisis debe comparar producir localmente, importar o integrarse como proveedor regional, considerando costes de energía, materias primas, financiación, logística, tecnología y tamaño del mercado. La sustitución de importaciones no es eficiente si produce bienes más caros o de menor calidad sin una trayectoria plausible de mejora.
+
+**Fuentes documentales**
+
+- Banco Africano de Desarrollo, [Africa Industrialisation Index 2025](https://www.afdb.org/sites/default/files/documents/publications/africa_industrialisation_index_2025_en-pdf5.pdf).
+- Banco Africano de Desarrollo, [Industrialise Africa – Industry and Private Sector Development, ADER 2026](https://www.afdb.org/en/annual-development-effectiveness-review-2026/chapter-3-industrialise-africa-industry-and-private-sector-development).
+- Banco Mundial, [Integrating Africa: From Threads to Hubs](https://www.worldbank.org/en/brief/2026/08/25/integrating-africa-from-threads-to-hubs), 25 de agosto de 2026.
