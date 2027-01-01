@@ -284,3 +284,20 @@ La cuestión decisiva no es solamente qué Estado se quiere construir, sino qué
 
 **Noticias de Guinea Ecuatorial™**  
 *Análisis · Gestión pública · Instituciones y desarrollo*
+
+
+## Referencias institucionales y marco de evaluación
+
+La capacidad del Estado debe examinarse también a la luz de las responsabilidades institucionales establecidas en el ordenamiento jurídico. La Ley Fundamental de Guinea Ecuatorial de 2012 establece la organización de los poderes públicos y contempla responsabilidades de los miembros del Gobierno ante las instituciones previstas por la Constitución. Para que esa arquitectura produzca rendición de cuentas efectiva, las competencias legales deben acompañarse de información, procedimientos de control y seguimiento de la ejecución.
+
+La OCDE, en su trabajo de 2026 sobre prestación de servicios centrados en el ciudadano, destaca la importancia de medir la experiencia de los usuarios, utilizar información para mejorar servicios y establecer mecanismos de participación. El enfoque es útil para distinguir entre la existencia formal de un servicio y su calidad real: cobertura, accesibilidad, continuidad, oportunidad y capacidad de respuesta.
+
+El diagnóstico de economía digital del Banco Mundial para Guinea Ecuatorial también identifica retos de coordinación institucional, calidad de datos, conectividad, competencias digitales y desarrollo de plataformas públicas. La digitalización administrativa debe abordarse como reforma de procesos y gobernanza de datos, no solo como adquisición de tecnología.
+
+Una evaluación nacional podría publicar, para cada servicio prioritario, el organismo responsable, requisitos, plazos, presupuesto, cobertura territorial, reclamaciones recibidas, porcentaje de resolución y resultados. La información debe ser comparable entre periodos y permitir explicar desviaciones. Sin una línea de base y una metodología pública, los indicadores pueden convertirse en cifras de comunicación sin valor de evaluación.
+
+**Fuentes documentales**
+
+- República de Guinea Ecuatorial, [Ley Fundamental de 2012](https://boe.gob.gq/files/LEY%20FUNDAMENTAL.pdf).
+- OCDE, [Serving Citizens 2026: Measurement, Engagement and Improvement](https://www.oecd.org/en/publications/serving-citizens-2026_ecaa9c7e-en/full-report/measurement-engagement-improvement_8a5e3517.html).
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099051724134540301), 2024.
