@@ -82,3 +82,19 @@ Los acuerdos deben definir responsabilidades, financiación, supervisión y meca
 Una gobernanza territorial eficaz conecta la estrategia nacional con las necesidades locales. Para ello requiere competencias claras, coordinación institucional, información fiable, participación y presupuestos vinculados a resultados.
 
 El desarrollo equilibrado no consiste en distribuir proyectos de manera uniforme, sino en garantizar que cada territorio pueda acceder a servicios y oportunidades adecuados a sus condiciones y necesidades.
+
+
+## Gobernanza territorial y compromisos africanos
+
+La Carta Africana sobre los Valores y Principios de la Descentralización, la Gobernanza Local y el Desarrollo Local establece que la gestión subnacional debe apoyarse en competencias definidas, participación comunitaria, transparencia y rendición de cuentas. También reconoce la necesidad de cooperación entre niveles de gobierno y de tomar en consideración las necesidades específicas de los Estados insulares.
+
+Esta referencia es pertinente para Guinea Ecuatorial, cuya organización territorial combina una región continental y territorios insulares. Las políticas de servicios deben considerar distancias, conectividad marítima y aérea, costes de transporte, concentración de población y disponibilidad de personal. Un mismo estándar nacional puede necesitar modalidades distintas de prestación según el territorio, sin que ello justifique desigualdad en los derechos o en la calidad mínima del servicio.
+
+## Cómo distribuir recursos con criterios verificables
+
+La asignación territorial debería combinar población, pobreza, distancia a servicios, costes de operación, estado de infraestructuras y riesgos ambientales. Los presupuestos deben identificar proyectos, responsables y mantenimiento, mientras los gobiernos locales y las comunidades disponen de canales para informar de fallos y prioridades.
+
+**Fuentes documentales**
+
+- Unión Africana, [Carta Africana de Descentralización, Gobernanza Local y Desarrollo Local](https://www.au.int/en/treaties/african-charter-values-and-principles-decentralisation-local-governance-and-local).
+- Unión Africana, [Texto y principios de la Carta](https://civlii.laws.africa/en/akn/aa-au/act/charter/2014/values-and-principles-of-decentralisation-local-governance-and-local-development/eng%402014-06-27).
