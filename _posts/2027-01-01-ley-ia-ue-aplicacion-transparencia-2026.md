@@ -5,6 +5,10 @@ subtitle: "Las obligaciones europeas se aplican por etapas: en agosto de 2026 co
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/ley-ia-ue-aplicacion-transparencia-2026/
 section: "internacional-energia"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Renewable_energy_park.jpg"
+image_alt: "Parque de energía renovable con paneles solares y aerogeneradores"
+image_caption: "Imagen de referencia sobre transición energética. Fotografía: hpgruesen / Wikimedia Commons; licencia CC0 1.0."
+image_credit_url: "https://commons.wikimedia.org/wiki/File:Renewable_energy_park.jpg"
 subsection: "internacional"
 content_type: "noticia"
 featured: false
