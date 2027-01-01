@@ -40,3 +40,21 @@ El presupuesto es un contrato de responsabilidad entre las instituciones y la ci
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Reformas presupuestarias en Guinea Ecuatorial
+
+El FMI informó en diciembre de 2025 de que el sistema integrado de gestión de las finanzas públicas CONTFIN ya operaba en las oficinas ministeriales de Bioko y de que el Gobierno preveía extenderlo a la región continental e incorporar el gasto de capital durante 2026. El organismo también señaló que se estaba preparando un manual de ejecución presupuestaria y que el Parlamento había aprobado una nueva ley de contratación pública.
+
+En noviembre de 2026, el Gobierno anunció la apertura de un seminario de formación sobre el nuevo Manual de Procedimientos de Ejecución del Gasto Público, con asistencia técnica de AFRITAC Centro. La formación de los responsables presupuestarios es un paso necesario para que las reglas se apliquen de manera homogénea, pero el resultado debe comprobarse en la cobertura del sistema, la calidad de los registros y la publicación de la ejecución.
+
+## Qué debe permitir el seguimiento presupuestario
+
+La información pública debería comparar presupuesto aprobado, modificaciones, compromisos, obligaciones reconocidas, pagos y resultados físicos. Debe identificar programas, unidades responsables, proyectos de inversión y desviaciones. La publicación de datos debe permitir distinguir entre recursos autorizados, recursos efectivamente ejecutados y servicios entregados.
+
+El control presupuestario no termina al cerrar el ejercicio. Las auditorías, el control parlamentario y las evaluaciones de programas deben explicar diferencias entre previsión y ejecución y determinar qué correcciones se adoptan.
+
+**Fuentes documentales**
+
+- Fondo Monetario Internacional, [Third Review under the Staff-Monitored Program – Equatorial Guinea](https://www.imf.org/-/media/files/publications/cr/2026/english/1gnqea2026001-source-pdf.pdf), diciembre de 2025.
+- Gobierno de Guinea Ecuatorial, [Hacienda inaugura el seminario de formación sobre los nuevos procedimientos de ejecución del gasto público](https://www.guineaecuatorialpress.com/noticias/hacienda_inaugura_el_seminario_de_formacion_sobre_los_nuevos_procedimientos_de_ejecucion_del_gasto_publico), 3 de noviembre de 2026.
