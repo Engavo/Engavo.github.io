@@ -60,3 +60,22 @@ Una cultura de fuentes verificables no se construye únicamente publicando docum
 Para Noticias de Guinea Ecuatorial™, la documentación es una infraestructura de conocimiento: permite conservar referencias, reconstruir antecedentes y separar los hechos comprobables de las interpretaciones. El objetivo no es presentar cualquier archivo como prueba definitiva, sino ofrecer al lector las herramientas necesarias para evaluar su origen y su significado.
 
 La confianza pública crece cuando las afirmaciones importantes pueden rastrearse hasta sus fuentes, cuando las correcciones quedan registradas y cuando la incertidumbre se reconoce en lugar de ocultarse. Documentar bien es, en definitiva, hacer posible que el conocimiento sea revisado, discutido y mejorado.
+
+
+## Estándares para garantizar autenticidad y trazabilidad
+
+La norma ISO 15489-1:2016 establece principios para la creación, captura y gestión de documentos, independientemente de su formato. Define características esenciales de los registros fiables: autenticidad, fiabilidad, integridad y usabilidad. También destaca la función de los metadatos, las responsabilidades, los controles y la formación del personal.
+
+Aplicado a la documentación pública, esto significa que un documento debe poder vincularse con su organismo productor, fecha, procedimiento, versión y contexto. Si se modifica, la alteración debe quedar identificada; si se digitaliza, deben conservarse metadatos y relaciones con el original; y si se restringe su acceso, debe existir una base legal y una clasificación clara.
+
+UNESCO recuerda que la digitalización de archivos en riesgo ayuda a preservar el patrimonio documental y ampliar su acceso, pero no sustituye las políticas de conservación, descripción y derechos. La infraestructura documental debe permitir recuperar información a lo largo del tiempo, incluso cuando cambian los formatos o los sistemas tecnológicos.
+
+## Una práctica editorial de trazabilidad
+
+Para un medio de información, la misma disciplina puede aplicarse a cada afirmación relevante: identificar la fuente original, registrar la fecha de consulta, conservar el documento, diferenciar hechos de interpretaciones y enlazar la evidencia que respalda la conclusión. Cuando una fuente cambia o una cifra se revisa, la corrección debe quedar documentada.
+
+**Fuentes documentales**
+
+- ISO, [ISO 15489-1:2016 — Records management: Concepts and principles](https://www.iso.org/standard/62542.html).
+- UNESCO, [Digitization Projects](https://www.unesco.org/en/archives/digitizationprojects), actualización de 30 de octubre de 2026.
+- UNESCO, [Memory of the World Programme](https://www.unesco.org/en/memory-world).
