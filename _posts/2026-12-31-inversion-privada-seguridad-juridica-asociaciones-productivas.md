@@ -12,11 +12,6 @@ image_alt: "Actividad empresarial e inversión en sectores productivos."
 permalink: /2026/12/31/inversion-privada-seguridad-juridica-asociaciones-productivas/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}" alt="Actividad empresarial e inversión en sectores productivos." loading="eager">
-  <figcaption>Actividad empresarial e inversión en sectores productivos.</figcaption>
-</figure>
-
 La inversión privada puede ampliar la capacidad productiva, introducir tecnología, crear empleo y desarrollar infraestructuras y servicios. Pero la captación de capital no debe confundirse con el número de reuniones, memorandos o anuncios. La inversión adquiere valor económico cuando se ejecuta, opera de manera sostenible y genera resultados compatibles con el interés público.
 
 La primera condición es la seguridad jurídica. Los inversores necesitan conocer las normas aplicables, los procedimientos de autorización, el régimen tributario, las obligaciones laborales y ambientales, la protección de contratos y los mecanismos de solución de controversias. La estabilidad regulatoria no significa que las leyes nunca cambien; significa que los cambios se realizan mediante procedimientos transparentes, previsibles y no arbitrarios.
