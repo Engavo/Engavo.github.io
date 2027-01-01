@@ -60,3 +60,18 @@ Los proyectos no deben depender exclusivamente de consultores temporales. Es nec
 Para Guinea Ecuatorial, fortalecer la gestión de datos puede mejorar la planificación económica, la distribución de recursos y la evaluación de servicios. El progreso requiere empezar por inventariar fuentes, acordar estándares, corregir vacíos y publicar información con metodología transparente.
 
 Una administración que aprende no es aquella que acumula más indicadores, sino la que utiliza evidencia para reconocer problemas, explicar decisiones y modificar políticas cuando los resultados no son los esperados. Los datos adquieren valor público cuando mejoran la calidad de las decisiones y permiten exigir responsabilidades.
+
+
+## Datos públicos: estándares y responsabilidad institucional
+
+El informe *Digital Government Outlook 2026* de la OCDE subraya que los datos solo producen valor cuando existen estándares de calidad, metadatos, inventarios, reglas de intercambio, responsabilidades de custodia y mecanismos de protección. La interoperabilidad no es únicamente una conexión informática: exige acuerdos jurídicos y organizativos sobre qué datos pueden compartirse, con qué finalidad y quién responde por su exactitud.
+
+La OCDE indica que, aunque los sistemas de interoperabilidad están disponibles en 30 de 36 países analizados, solo el 63% de las instituciones públicas está conectado a ellos de forma efectiva. La existencia de una plataforma, por tanto, no garantiza su uso. La administración necesita incentivos, formación, estándares comunes y financiación sostenida.
+
+En Guinea Ecuatorial, el diagnóstico de economía digital del Banco Mundial de 2024 identificó desafíos de coordinación, calidad de datos y desarrollo de plataformas públicas. La mejora debe apoyarse en un inventario de registros administrativos, responsables de cada conjunto de datos, metodologías publicadas y mecanismos de corrección.
+
+**Fuentes documentales**
+
+- OCDE, [Digital Government Outlook 2026: Strengthening Digital Public Infrastructure and Data Governance](https://www.oecd.org/en/publications/digital-government-outlook_0496b2bc-en/full-report/strengthening-digital-public-infrastructure-and-data-governance_2c7323c7.html).
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099051724134540301), 2024.
+- INEGE, [Portal de estadísticas oficiales](https://inege.org/).
