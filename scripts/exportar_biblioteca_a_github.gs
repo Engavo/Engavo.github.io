@@ -155,6 +155,7 @@ function exportarInventarioBibliotecaAGitHub() {
       spreadsheet_id: BIB_SYNC_CONFIG.SPREADSHEET_ID,
       source_sheet: BIB_SYNC_CONFIG.SOURCE_SHEET,
       generated_at: new Date().toISOString(),
+      actualizado: new Date().toISOString(),
       total: registros.length,
       total_portadas: totalPortadas,
       total_sin_portada: registros.length - totalPortadas,
@@ -217,7 +218,7 @@ function bib_sync_getExistingCatalog_(token) {
   }
 
   const file = JSON.parse(response.getContentText());
-  const bytes = Utilities.base64Decode(String(file.content || "").replace(/\\s/g, ""));
+  const bytes = Utilities.base64Decode(String(file.content || "").replace(/\s/g, ""));
   const json = Utilities.newBlob(bytes).getDataAsString("UTF-8");
   return JSON.parse(json);
 }
@@ -228,12 +229,12 @@ function bib_sync_getExistingCatalog_(token) {
  */
 function bib_sync_inferirTipoDocumento_(titulo) {
   const t = bib_sync_normalizarTitulo_(titulo);
-  if (/\\b(revista|magazine|issue|periodico|newspaper)\\b/.test(t)) return "REVISTA";
-  if (/\\b(informe|report|rapport|audit|auditoria)\\b/.test(t)) return "INFORME";
-  if (/\\b(expediente|dossier|corporate overview|ficha para partners|portfolio)\\b/.test(t)) return "DOSSIER";
-  if (/\\b(estudio|study|factibilidad|feasibility)\\b/.test(t)) return "ESTUDIO";
-  if (/\\b(manifiesto|protocolo|plan nacional|plan de politica|strategy|estrategia|policy|propuesta)\\b/.test(t)) return "DOCUMENTO ESTRATÉGICO/TÉCNICO";
-  if (/\\b(guia|manual)\\b/.test(t)) return "MANUAL / GUÍA";
+  if (/\b(revista|magazine|issue|periodico|newspaper)\b/.test(t)) return "REVISTA";
+  if (/\b(informe|report|rapport|audit|auditoria)\b/.test(t)) return "INFORME";
+  if (/\b(expediente|dossier|corporate overview|ficha para partners|portfolio)\b/.test(t)) return "DOSSIER";
+  if (/\b(estudio|study|factibilidad|feasibility)\b/.test(t)) return "ESTUDIO";
+  if (/\b(manifiesto|protocolo|plan nacional|plan de politica|strategy|estrategia|policy|propuesta)\b/.test(t)) return "DOCUMENTO ESTRATÉGICO/TÉCNICO";
+  if (/\b(guia|manual)\b/.test(t)) return "MANUAL / GUÍA";
   return "LIBRO";
 }
 
@@ -242,8 +243,8 @@ function bib_sync_normalizarTitulo_(titulo) {
     .normalize("NFKC")
     .toLowerCase()
     .replace(/[™©®]/g, "")
-    .replace(/\\.pdf$/i, "")
-    .replace(/[^\\p{L}\\p{N}]+/gu, " ")
+    .replace(/\.pdf$/i, "")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 }
 
