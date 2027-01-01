@@ -5,6 +5,10 @@ subtitle: "La falta de acuerdo sobre la sucesión del secretario general coincid
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/onu-transicion-liderazgo-financiacion-2027/
 section: "internacional-diplomacia"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/UNflags.jpg"
+image_alt: "Banderas de los Estados miembros frente a la sede de las Naciones Unidas en Nueva York"
+image_caption: "Imagen de referencia sobre diplomacia multilateral. Fotografía: Valarie / Wikimedia Commons; licencia CC BY 3.0."
+image_credit_url: "https://commons.wikimedia.org/wiki/File:UNflags.jpg"
 subsection: "internacional"
 content_type: "noticia"
 featured: false
