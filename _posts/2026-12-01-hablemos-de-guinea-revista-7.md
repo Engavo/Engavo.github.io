@@ -37,6 +37,8 @@ catalog_record_note: "La fecha de este registro no equivale a la fecha de public
 | Sinopsis editorial | Pendiente de fuente primaria |
 | Enlace individual de consulta o compra | Pendiente de verificación |
 
+**Resultado del cotejo con el inventario digital:** no se ha localizado un archivo identificado como número 7. El inventario contiene otras publicaciones de *Hablemos de Guinea*, incluidas referencias a los números 1 y 2 y a una edición de marzo de 2025, pero no se ha asociado ninguna de ellas a esta ficha. No se ofrece un enlace sustituto para evitar confundir números o ediciones.
+
 ## Nota de catalogación
 
 Esta página es un registro de identificación, no una ficha editorial completa. No se atribuyen ISBN, editorial, año, número de páginas, sinopsis ni disponibilidad sin una fuente que los confirme. La fecha técnica del registro en el repositorio no debe interpretarse como fecha de publicación.
