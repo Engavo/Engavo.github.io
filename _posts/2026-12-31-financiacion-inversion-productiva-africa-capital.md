@@ -59,4 +59,4 @@ La financiación debe diferenciar entre infraestructuras con retornos comerciale
 **Fuentes documentales**
 
 - Banco Africano de Desarrollo, [African Development Bank 2025 Annual Report: Driving Africa’s transformation through investment in people and potential](https://www.afdb.org/en/news-and-events/african-development-bank-2025-annual-report-98454), 2026.
-- Banco Africano de Desarrollo, [New African Financial Architecture for Development](https://www.afdb.org/en/news-and-events/african-development-bank-2025-annual-report-98454).
+- Banco Africano de Desarrollo, [NAFAD — New African Financial Architecture for Development](https://www.afdb.org/en/nafad-new-african-financial-architecture).
