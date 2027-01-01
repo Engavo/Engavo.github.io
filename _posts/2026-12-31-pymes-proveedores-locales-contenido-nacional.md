@@ -86,3 +86,17 @@ Los programas de proveedores deben evaluarse mediante indicadores como número d
 Una economía con empresas nacionales sólidas dispone de más capacidad para retener valor, generar empleo y responder a la demanda. El contenido nacional alcanza su propósito cuando crea proveedores competitivos, mejora las competencias y fortalece las relaciones productivas.
 
 La prioridad debe ser construir empresas capaces de cumplir, innovar y crecer; no limitarse a contabilizar adjudicaciones o registros.
+
+
+## El cuello de botella financiero y la oportunidad de las compras públicas
+
+La Actualización Económica de Guinea Ecuatorial 2026 del Banco Mundial señala que el acceso a financiación es la principal restricción para el 43,6% de las empresas encuestadas. El mismo informe identifica barreras de entrada y cumplimiento, crédito limitado y debilidad de la competencia. Estos factores afectan directamente a las pymes que necesitan financiar inventarios, adquirir equipos, contratar personal y esperar el pago de facturas.
+
+El Banco Mundial también recomienda abrir la contratación pública a una mayor competencia y poner en funcionamiento la plataforma GE Compras y los mecanismos de supervisión. Para que las compras públicas contribuyan al desarrollo de proveedores, las oportunidades deben publicarse con antelación, los pliegos deben ser proporcionados al tamaño del contrato y los pagos deben realizarse conforme a plazos verificables.
+
+El contenido nacional debe aplicarse sin eliminar competencia ni convertir la preferencia local en una adjudicación automática. Los proveedores necesitan demostrar capacidad, calidad, precio, cumplimiento y continuidad. Las empresas grandes pueden apoyar formación y transferencia de capacidades, pero los resultados deben medirse en productividad y contratos sostenibles.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth), 4 de noviembre de 2026.
+- Banco Mundial, [Country Economic Memorandum 2025](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
