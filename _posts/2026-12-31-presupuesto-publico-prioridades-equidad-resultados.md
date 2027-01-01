@@ -12,11 +12,6 @@ image_alt: "Economía y desarrollo mediante planificación y asignación presupu
 permalink: /2026/12/31/presupuesto-publico-prioridades-equidad-resultados/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}" alt="Economía y desarrollo mediante planificación y asignación presupuestaria." loading="eager">
-  <figcaption>Economía y desarrollo mediante planificación y asignación presupuestaria.</figcaption>
-</figure>
-
 El presupuesto público es uno de los instrumentos más importantes de dirección económica y social. Determina qué servicios pueden prestarse, qué infraestructuras se construyen, qué obligaciones se atienden y qué prioridades reciben recursos. Por eso, su elaboración no debería ser un ejercicio exclusivamente contable: es una decisión sobre cómo distribuir recursos limitados y qué resultados espera obtener la sociedad.
 
 La credibilidad presupuestaria comienza con previsiones realistas. Los ingresos deben estimarse con prudencia y considerar la volatilidad de las fuentes de financiación. Cuando los presupuestos dependen de productos cuyos precios cambian en los mercados internacionales, conviene utilizar escenarios y reglas que eviten comprometer gastos permanentes sobre ingresos temporales. Una previsión excesivamente optimista puede producir retrasos, recortes improvisados y acumulación de obligaciones.
