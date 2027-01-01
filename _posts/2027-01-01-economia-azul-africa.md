@@ -8,13 +8,7 @@ section: "africa-economia"
 subsection: "africa"
 content_type: "analisis"
 featured: false
-image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg/3840px-Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg"
-image_alt: "Flota de embarcaciones pesqueras en Saint-Louis, Senegal"
-image_credit: "Nsoderblom · Wikimedia Commons · CC BY-SA 4.0"
-image_source: "https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg"
 ---
-
-<figure class="article-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg/3840px-Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg" alt="Flota pesquera en Saint-Louis, Senegal" loading="eager"><figcaption>Flota pesquera en Saint-Louis, Senegal. Nsoderblom, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint-Louis,_Senegal.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption></figure>
 
 <div class="article-heading"><div class="article-kicker">ÁFRICA · ECONOMÍA Y DESARROLLO</div><h1>La economía azul africana: de los recursos marítimos a cadenas de valor sostenibles</h1><p class="article-subtitle">Pesca, acuicultura, puertos y servicios costeros pueden crear empleo si se combinan gobernanza, ciencia, inversión y protección de los ecosistemas.</p></div>
 
