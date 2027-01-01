@@ -12,11 +12,6 @@ image_alt: "Empresas, emprendimiento y desarrollo económico."
 permalink: /2026/12/31/pymes-ecosistema-empresarial-crecimiento-formalizacion/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}" alt="Empresas, emprendimiento y desarrollo económico." loading="eager">
-  <figcaption>Empresas, emprendimiento y desarrollo económico.</figcaption>
-</figure>
-
 Las pequeñas y medianas empresas sostienen una parte importante de la actividad económica y pueden ampliar el empleo, la innovación y la oferta de bienes y servicios. Sin embargo, muchas encuentran dificultades para pasar de la actividad de subsistencia a una empresa formal, productiva y capaz de contratar trabajadores. El desafío de la política económica es construir un ecosistema que permita crear empresas, mejorar su gestión y facilitar su crecimiento.
 
 La formalización debe ser sencilla y aportar beneficios claros. Cuando registrar una empresa, obtener licencias, cumplir obligaciones fiscales y acceder a servicios exige trámites repetidos o costes desproporcionados, algunos operadores permanecen fuera del sistema. La simplificación administrativa, las ventanillas únicas y la información pública sobre requisitos pueden reducir barreras sin debilitar controles legítimos.
