@@ -3,6 +3,7 @@ layout: page
 title: "Boletín de Noticias de Guinea Ecuatorial™"
 subtitle: "Información, análisis e investigación directamente en tu correo electrónico."
 permalink: /boletin/
+full-width: true
 ---
 
 <div class="newsletter-page">
