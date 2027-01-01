@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ANÁLISIS E INVESTIGACIÓN.png' | relative_url }}"
-       alt="Análisis institucional y territorial de las políticas públicas"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La gobernanza territorial requiere coordinación, información y responsabilidades definidas. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · POLITICA INSTITUCIONES</div>
   <h1>Gobernanza territorial: acercar la planificación y los servicios públicos a las realidades locales</h1>
