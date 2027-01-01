@@ -8,9 +8,9 @@ section: "internacional-economia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
-image: "/assets/img/ECONOMÍA%20Y%20DESARROLLO.png"
-image_alt: "Imagen temática de economía, industria y comercio internacional"
-image_caption: "Imagen temática sobre economía y comercio; no representa una planta automotriz ni una fotografía de la medida arancelaria."
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/GM_Oshawa.jpg"
+image_alt: "Vista aérea de la planta automotriz de General Motors en Oshawa, Ontario, Canadá"
+image_caption: 'Fotografía: P199 / Wikimedia Commons. Licencia Creative Commons Atribución-CompartirIgual 4.0 (CC BY-SA 4.0). La imagen muestra la planta de Oshawa y no documenta la decisión arancelaria. <a href="https://commons.wikimedia.org/wiki/File:GM_Oshawa.jpg" target="_blank" rel="noopener">Ver ficha, autoría y licencia</a>.'
 ---
 
 <div class="article-heading">
