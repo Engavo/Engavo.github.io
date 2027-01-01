@@ -8,6 +8,9 @@ permalink: /internacional/
 <div class="news-container">
   <section class="news-section">
     <div class="news-feature">
+      <a class="news-feature-image-link" href="/internacional/geopolitica/">
+        <img class="news-feature-image" src="{{ '/assets/img/COMERCIO%20Y%20RELACIONES%20INTERNACIONALES.png' | relative_url }}" alt="Comercio y relaciones internacionales" loading="eager" fetchpriority="high">
+      </a>
       <div class="news-feature-content">
         <span class="news-feature-label">COBERTURA INTERNACIONAL</span>
         <h2 class="news-feature-title">El mundo en transformación: decisiones, intereses y consecuencias</h2>
