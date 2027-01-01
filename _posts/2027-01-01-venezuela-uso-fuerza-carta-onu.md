@@ -5,6 +5,10 @@ subtitle: "La crisis de enero de 2026 reabrió el debate sobre soberanía, prohi
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/venezuela-uso-fuerza-carta-onu/
 section: "internacional-geopolitica"
+image: "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10047127/1000w_q95.jpg"
+image_alt: "Buque mercante navega por el estrecho de Ormuz observado desde una aeronave"
+image_caption: "Imagen de referencia sobre rutas marítimas y seguridad internacional. Fotografía: SCPO Amanda Dunford / U.S. Central Command, vía DVIDS; dominio público. Tomada el 25 de octubre de 2026."
+image_credit_url: "https://www.dvidshub.net/image/10047127/centcom-commander-visits-strait-hormuz-during-milestone-week"
 subsection: "internacional"
 content_type: "noticia"
 featured: false
