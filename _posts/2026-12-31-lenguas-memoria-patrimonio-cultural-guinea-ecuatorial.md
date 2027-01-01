@@ -82,3 +82,22 @@ La memoria nacional se construye mediante testimonios diversos, investigación h
 Preservar las lenguas y el patrimonio cultural significa ampliar las posibilidades de conocimiento, educación y creación. La diversidad no es un obstáculo para la identidad nacional: puede ser uno de sus fundamentos.
 
 El reto consiste en documentar, transmitir y desarrollar ese patrimonio con participación de las comunidades, respeto a sus derechos y oportunidades para las nuevas generaciones.
+
+
+## Un proyecto documentado de salvaguardia en Guinea Ecuatorial
+
+Guinea Ecuatorial ratificó en 2010 la Convención de la UNESCO de 2003 para la Salvaguardia del Patrimonio Cultural Inmaterial. La organización registra un proyecto de asistencia de 100.000 dólares, con ejecución prevista entre octubre de 2025 y diciembre de 2026, destinado a formar especialistas y desarrollar un inventario piloto participativo de danzas tradicionales y elementos asociados. El proyecto contempla talleres, actividades de sensibilización y participación de comunidades y portadores del patrimonio.
+
+La ficha de UNESCO también señala que Guinea Ecuatorial todavía no tenía elementos inscritos en las listas de la Convención al cierre de 2024 y que está previsto un nuevo informe periódico en 2027. Esta situación no significa que el país carezca de patrimonio cultural: indica que la documentación, los inventarios y los expedientes de salvaguardia necesitan continuidad y recursos.
+
+## Documentar sin apropiarse de la memoria
+
+Los inventarios deben construirse con participación de las comunidades, consentimiento informado y respeto a los conocimientos que no deben divulgarse públicamente. Es importante registrar quién transmite cada práctica, en qué lengua se expresa, qué cambios ha experimentado y qué condiciones permiten su continuidad. La documentación audiovisual debe acompañarse de metadatos, derechos de uso y copias preservadas.
+
+La salvaguardia no consiste en congelar una tradición ni en convertirla en espectáculo. Debe permitir que las comunidades mantengan el control sobre su patrimonio y decidan cómo transmitirlo a nuevas generaciones.
+
+**Fuentes documentales**
+
+- UNESCO, [Guinea Ecuatorial: estado de aplicación de la Convención de Patrimonio Cultural Inmaterial](https://ich.unesco.org/es/estado/guinea-ecuatorial-GQ).
+- UNESCO, [Plan de salvaguardia e inventario piloto de danzas tradicionales en Guinea Ecuatorial](https://ich.unesco.org/es/asistencias/02147).
+- UNESCO, [Patrimonio vivo y lenguas maternas](https://ich.unesco.org/en/ich-and-mother-languages-00555).
