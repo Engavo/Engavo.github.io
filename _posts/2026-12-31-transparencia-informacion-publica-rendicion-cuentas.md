@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/POLÍTICA E INSTITUCIONES.png' | relative_url }}"
-       alt="Instituciones políticas y vida pública de Guinea Ecuatorial"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La transparencia institucional conecta decisiones, responsabilidades y evaluación pública. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · POLITICA INSTITUCIONES</div>
   <h1>Información pública y rendición de cuentas: condiciones para fortalecer la confianza institucional</h1>
