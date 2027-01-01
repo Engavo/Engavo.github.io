@@ -5,6 +5,10 @@ subtitle: "La actualización comercial de la OMC incorpora un análisis de los b
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/comercio-global-bienes-habilitadores-ia/
 section: "internacional-economia"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/34_Shipping_containers_at_Port_of_Barcelona%2C_Spain.jpg"
+image_alt: "Contenedores de carga en una terminal portuaria internacional"
+image_caption: "Imagen de referencia sobre comercio y cadenas logísticas internacionales. Fotografía: Marek Ślusarczyk (Tupungato) / Wikimedia Commons; licencia CC BY 3.0."
+image_credit_url: "https://commons.wikimedia.org/wiki/File:34_Shipping_containers_at_Port_of_Barcelona,_Spain.jpg"
 subsection: "internacional"
 content_type: "noticia"
 featured: false
