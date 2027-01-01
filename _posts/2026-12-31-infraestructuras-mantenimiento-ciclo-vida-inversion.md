@@ -78,3 +78,19 @@ La evaluación posterior permite comprobar si la infraestructura mejoró el acce
 La política de infraestructuras debe pasar de medir principalmente las obras ejecutadas a evaluar los servicios que esas obras permiten prestar. Construcción, operación y mantenimiento forman parte de una misma responsabilidad pública.
 
 El desarrollo territorial sostenible necesita activos públicos que funcionen, se conserven y respondan a las necesidades reales de la población.
+
+
+## El coste económico de aplazar el mantenimiento
+
+El Banco Mundial ha advertido que el mantenimiento deficiente puede aumentar las necesidades futuras de inversión en torno a un 50% en el transporte y más del 60% en el sector del agua, debido al deterioro y a la necesidad de rehabilitaciones más costosas. El mismo análisis destaca que los sistemas de gestión de activos permiten registrar inventarios, estado físico, costes, responsables y calendarios de mantenimiento, y pasar de una respuesta reactiva a una planificación preventiva.
+
+La evaluación debe incorporar el coste total del activo: diseño, construcción, operación, energía, personal, mantenimiento rutinario, rehabilitación y eventual sustitución. Una infraestructura que se inaugura sin financiación para operar puede convertirse en un pasivo y reducir recursos disponibles para otros servicios.
+
+## Una gestión de activos aplicable
+
+Cada organismo responsable debería mantener un inventario georreferenciado, una valoración del estado de los activos, un calendario preventivo y un presupuesto plurianual. Las prioridades deben basarse en criticidad, riesgo de fallo, número de usuarios afectados y coste de interrupción del servicio. La información puede publicarse de forma agregada para facilitar control ciudadano sin comprometer la seguridad de infraestructuras sensibles.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Lifelines: The Resilient Infrastructure Opportunity](https://documents1.worldbank.org/curated/en/775891600098079887/pdf/Lifelines-The-Resilient-Infrastructure-Opportunity.pdf), capítulo sobre operación y mantenimiento.
+- Banco Mundial, [Asset Management and Life-Cycle Cost Analysis for Road Infrastructure](https://documents1.worldbank.org/curated/en/099121824023010712/pdf/P178172-472bdad3-967f-4eb7-af52-b01292dfdce9.pdf).
