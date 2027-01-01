@@ -56,3 +56,22 @@ Una estrategia de IA lingüística puede comenzar identificando necesidades prio
 Para Guinea Ecuatorial y el continente africano, la diversidad lingüística debe considerarse un activo y una responsabilidad. La tecnología será más inclusiva cuando ayude a preservar, estudiar y utilizar las lenguas sin imponer una uniformidad artificial.
 
 La soberanía del conocimiento no consiste en aislarse de los avances globales. Consiste en participar en su desarrollo, aportar perspectivas propias y asegurar que las comunidades puedan decidir cómo se representan sus lenguas y conocimientos en los sistemas digitales.
+
+
+## La brecha lingüística ya está documentada
+
+UNESCO ha advertido que los sistemas de IA entrenados principalmente con contenidos de lenguas dominantes ofrecen resultados menos fiables en idiomas africanos con menos recursos digitales. En abril de 2026, la organización describió iniciativas para construir conjuntos de datos de voz y desarrollar herramientas educativas adaptadas a lenguas y contextos locales. Una de ellas, African Next Voices, había digitalizado 9.000 horas de habla de lenguas de Kenia, Sudáfrica y Nigeria para facilitar el desarrollo de modelos.
+
+Ese ejemplo no representa una cobertura de las lenguas de Guinea Ecuatorial. Precisamente por eso, el país necesita identificar qué variedades lingüísticas están representadas en corpus, diccionarios, grabaciones y materiales educativos, y qué lagunas existen. No conviene afirmar que una lengua está soportada por un sistema de IA sin pruebas de rendimiento con hablantes y contextos reales.
+
+## Una estrategia para lenguas de Guinea Ecuatorial
+
+El trabajo debería comenzar con consentimiento comunitario, documentación de variantes y pronunciaciones, recopilación de textos y audio con metadatos, revisión por lingüistas y hablantes, y protocolos sobre propiedad, acceso y reutilización de datos. Los corpus deben representar diversidad generacional y territorial, evitando que una única variante se convierta en estándar digital sin consulta.
+
+Las aplicaciones prioritarias pueden incluir reconocimiento de voz, transcripción, traducción asistida, recursos educativos, diccionarios y herramientas de documentación oral. Cada producto debe evaluarse por precisión, utilidad, sesgos y aceptación comunitaria.
+
+**Fuentes documentales**
+
+- UNESCO, [African languages, the blind spot of AI](https://www.unesco.org/en/articles/african-languages-blind-spot-ai), 2 de abril de 2026.
+- UNESCO, [Global Roadmap for Multilingualism in the Digital Era](https://www.unesco.org/en/global-roadmap-multilingualism), actualización de 13 de febrero de 2026.
+- Unión Africana, [Continental Artificial Intelligence Strategy](https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf), julio de 2024.
