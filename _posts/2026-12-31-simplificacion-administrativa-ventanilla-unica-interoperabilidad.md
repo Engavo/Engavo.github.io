@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ARCHIVO PERIODÍSTICO.png' | relative_url }}"
-       alt="Documentación y archivos como parte de la modernización de los procedimientos administrativos"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La simplificación de trámites exige procesos claros, archivos fiables y coordinación institucional. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · ADMINISTRACION PUBLICA</div>
   <h1>Simplificar los trámites públicos: interoperabilidad, ventanillas únicas y servicios centrados en la ciudadanía</h1>
