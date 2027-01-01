@@ -60,3 +60,21 @@ Para Guinea Ecuatorial, las aplicaciones potenciales deben seleccionarse atendie
 La IA puede ampliar capacidades, pero no sustituye el juicio profesional, la responsabilidad pública ni la necesidad de instituciones competentes. Un programa serio comienza con pilotos acotados, publica criterios de evaluación y amplía el uso solo cuando existe evidencia suficiente.
 
 El valor de la inteligencia artificial no debe medirse por su novedad, sino por la mejora verificable que aporta, los riesgos que controla y la confianza que merece. La gobernanza es lo que permite convertir una tecnología poderosa en una herramienta útil.
+
+
+## La estrategia continental africana de inteligencia artificial
+
+La Unión Africana adoptó en 2024 una Estrategia Continental de Inteligencia Artificial que plantea desarrollar capacidades y gobernanza adaptadas a las realidades africanas. El documento sostiene que la IA debe servir a las prioridades del continente y respetar derechos humanos, valores democráticos y Estado de derecho. También recomienda un enfoque de gobernanza por niveles, con responsabilidades continentales, regionales y nacionales, y revisión de marcos legales sobre datos personales, ciberseguridad, propiedad intelectual, acceso a información, consumo y competencia.
+
+La estrategia advierte que incluso sistemas diseñados para fines legítimos pueden producir daños. Por eso, las salvaguardas deben cubrir todo el ciclo de vida: diseño, entrenamiento, adquisición, despliegue, supervisión, actualización y retirada. La transparencia debe permitir conocer cuándo se utiliza IA en decisiones que afectan a personas y cómo pueden solicitar revisión humana.
+
+## Prioridades para Guinea Ecuatorial
+
+Una política nacional debería empezar por inventariar usos actuales y previstos, evaluar riesgos, identificar bases legales y definir qué decisiones no deben automatizarse sin revisión humana. Los proyectos piloto en servicios públicos deben probar precisión, sesgos, accesibilidad, seguridad, protección de datos y costes, y publicar criterios de evaluación.
+
+La formación de funcionarios, docentes, profesionales y empresas es tan importante como la infraestructura. Sin capacidades para evaluar proveedores y verificar resultados, la administración puede quedar dependiente de sistemas que no comprende ni puede auditar.
+
+**Fuentes documentales**
+
+- Unión Africana, [Continental Artificial Intelligence Strategy](https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf), julio de 2024.
+- Unión Africana, [AI Governance and Regulation: Continental AI Strategy](https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf#page=35).
