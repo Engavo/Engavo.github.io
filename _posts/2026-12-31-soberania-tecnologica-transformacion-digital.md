@@ -60,18 +60,6 @@ image_alt: "Profesionales africanos analizan infraestructuras digitales, datos y
 }
 </style>
 
-<figure class="article-cover">
-  <img
-    src="{{ '/assets/img/tecnologia-soberania-digital-portada.jpg' | relative_url }}"
-    alt="Profesionales africanos analizan infraestructuras digitales, datos y conectividad en un centro tecnológico"
-    loading="eager"
-    fetchpriority="high">
-  <figcaption>
-    Infraestructuras digitales, conocimiento y capacidad tecnológica como activos estratégicos para el desarrollo.
-    Imagen editorial ilustrativa.
-  </figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">TECNOLOGÍA · SOBERANÍA DIGITAL · DESARROLLO</div>
   <h1>Soberanía tecnológica y transformación digital: las capacidades que necesita Guinea Ecuatorial para competir en la economía del futuro</h1>
