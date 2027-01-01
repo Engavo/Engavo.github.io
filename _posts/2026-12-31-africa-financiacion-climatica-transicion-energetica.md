@@ -12,11 +12,6 @@ image_alt: "Recursos naturales y soberanía económica en la transición energé
 permalink: /2026/12/31/africa-financiacion-climatica-transicion-energetica/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/RECURSOS NATURALES Y SOBERANÍA ECONÓMICA.png' | relative_url }}" alt="Recursos naturales y soberanía económica en la transición energética africana." loading="eager">
-  <figcaption>Recursos naturales y soberanía económica en la transición energética africana.</figcaption>
-</figure>
-
 África contribuye de manera limitada a las emisiones históricas globales, pero muchos de sus países afrontan riesgos climáticos importantes: sequías, inundaciones, erosión costera, estrés hídrico y amenazas a la producción agrícola. Al mismo tiempo, el continente necesita ampliar el acceso a energía fiable y asequible, crear empleo y desarrollar industrias. La transición energética debe responder a esta doble realidad.
 
 La financiación climática internacional puede apoyar adaptación, resiliencia, energías renovables y modernización de infraestructuras. Sin embargo, los compromisos anunciados no siempre se traducen en recursos accesibles. Los procedimientos complejos, los costes de preparación de proyectos, las exigencias de garantías y la fragmentación de instrumentos pueden dificultar el acceso de países con capacidades administrativas limitadas.
