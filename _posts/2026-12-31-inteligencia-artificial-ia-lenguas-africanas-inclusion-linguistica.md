@@ -12,11 +12,6 @@ image_alt: "IA y lenguas africanas: inclusión lingüística y soberanía del co
 permalink: /2026/12/31/inteligencia-artificial-ia-lenguas-africanas-inclusion-linguistica/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ANÁLISIS E INVESTIGACIÓN.png' | relative_url }}" alt="IA y lenguas africanas: inclusión lingüística y soberanía del conocimiento" loading="eager">
-  <figcaption>IA y lenguas africanas: inclusión lingüística y soberanía del conocimiento.</figcaption>
-</figure>
-
 Los sistemas de inteligencia artificial se desarrollan y evalúan con datos que no representan por igual a todas las lenguas. Esta desigualdad puede limitar el acceso a herramientas digitales y hacer que determinados idiomas aparezcan de forma deficiente en traducción, reconocimiento de voz, búsqueda y generación de contenidos. Para las sociedades africanas, la inclusión lingüística es una cuestión tecnológica, educativa y cultural.
 
 ## La brecha de representación
