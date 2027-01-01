@@ -12,11 +12,6 @@ image_alt: "Mercados, actividad económica y financiación de inversiones."
 permalink: /2026/12/31/mercados-capitales-deuda-publica-transparencia-riesgo/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}" alt="Mercados, actividad económica y financiación de inversiones." loading="eager">
-  <figcaption>Mercados, actividad económica y financiación de inversiones.</figcaption>
-</figure>
-
 Los mercados de capitales y la gestión de la deuda pública pueden contribuir a financiar inversiones de largo plazo y diversificar las fuentes de recursos de una economía. Pero estos instrumentos sólo funcionan de manera sostenible cuando existe información fiable, supervisión efectiva, disciplina fiscal y confianza en la capacidad de las instituciones para cumplir sus compromisos.
 
 La deuda pública no es buena ni mala por definición. Su efecto depende del destino de los recursos, el coste financiero, el plazo, la moneda, los riesgos y la capacidad de generar ingresos o beneficios económicos. Financiar una infraestructura útil puede mejorar productividad y ampliar oportunidades; asumir obligaciones para proyectos mal preparados puede reducir el margen presupuestario durante años.
