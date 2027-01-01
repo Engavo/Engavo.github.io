@@ -1,25 +1,35 @@
 ---
 layout: page
 title: "Boletín de Noticias de Guinea Ecuatorial™"
-subtitle: "Recibe nuevas publicaciones, análisis e investigaciones directamente en tu correo electrónico."
+subtitle: "La actualidad, el análisis y la investigación del periódico, directamente en tu correo electrónico."
 permalink: /boletin/
 ---
 
-## Suscríbete al boletín
+<div class="newsletter-page">
 
-Introduce tu correo electrónico en el formulario que aparece a continuación y pulsa **«Suscribirme»**. Después, revisa tu bandeja de entrada para confirmar la suscripción.
+  <section class="newsletter-intro">
+    <p class="newsletter-eyebrow">PUBLICACIONES Y ACTUALIDAD</p>
+    <h2>Información para seguir de cerca Guinea Ecuatorial, África y el mundo.</h2>
+    <p>El Boletín de Noticias de Guinea Ecuatorial™ es el canal de distribución por correo electrónico de las publicaciones del periódico. Recibe nuevas noticias, investigaciones, análisis y documentos directamente en tu bandeja de entrada.</p>
+  </section>
 
-El Boletín de Noticias de Guinea Ecuatorial™ reúne las nuevas publicaciones del periódico: actualidad, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.
+  <section class="newsletter-subscribe" id="suscripcion">
+    <div class="newsletter-subscribe-heading">
+      <span class="newsletter-kicker">PARTICIPACIÓN Y SUSCRIPCIÓN</span>
+      <h2>Suscríbete al boletín</h2>
+      <p>Introduce tu dirección de correo electrónico y pulsa <strong>«Suscribirme»</strong>. A continuación, recibirás un mensaje para confirmar tu dirección y completar el alta.</p>
+    </div>
 
-<div class="_form_1"></div>
-<script src="https://javierclementeengonga.activehosted.com/f/embed.php?id=1" charset="utf-8"></script>
+    <div class="_form_1"></div>
+    <script src="https://javierclementeengonga.activehosted.com/f/embed.php?id=1" charset="utf-8"></script>
 
-Al enviar el formulario, solicitas recibir el boletín por correo electrónico. Puedes retirar tu consentimiento y darte de baja en cualquier momento mediante el enlace incluido en los correos.
+    <p class="newsletter-privacy">La suscripción es voluntaria. Puedes retirar tu consentimiento y darte de baja en cualquier momento mediante el enlace incluido en los correos electrónicos.</p>
+  </section>
 
-## Sigue las publicaciones mediante RSS
+  <section class="newsletter-rss">
+    <h2>¿Prefieres seguir las publicaciones mediante RSS?</h2>
+    <p>También puedes incorporar las nuevas publicaciones del periódico a tu lector de noticias.</p>
+    <a class="home-button" href="{{ '/feed.xml' | relative_url }}">ABRIR EL CANAL RSS →</a>
+  </section>
 
-También puedes incorporar el periódico a tu lector de noticias mediante el canal RSS:
-
-<p><a class="home-button" href="{{ '/feed.xml' | relative_url }}">ABRIR EL CANAL RSS →</a></p>
-
-El RSS permite consultar las nuevas publicaciones sin depender de redes sociales.
+</div>
