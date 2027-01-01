@@ -92,6 +92,12 @@ function exportarInventarioBibliotecaAGitHub() {
       5
     ).getDisplayValues();
 
+    const catalogoPrevio = bib_sync_getExistingCatalog_(token);
+    const registrosPrevios = new Map();
+    (catalogoPrevio && catalogoPrevio.registros ? catalogoPrevio.registros : []).forEach(function(item) {
+      if (item.drive_id) registrosPrevios.set(String(item.drive_id), item);
+    });
+
     const registros = [];
     const idsIncluidos = new Set();
     let filasCategoriaLibro = 0;
@@ -122,11 +128,17 @@ function exportarInventarioBibliotecaAGitHub() {
       if (idsIncluidos.has(driveId)) return;
       idsIncluidos.add(driveId);
 
+      const tituloFinal = titulo || "Título pendiente de catalogación";
+      const previo = registrosPrevios.get(driveId) || {};
+
       registros.push({
         drive_id: driveId,
-        title: titulo || "Título pendiente de catalogación",
+        title: tituloFinal,
         category: categoriaOriginal,
+        document_type: bib_sync_inferirTipoDocumento_(tituloFinal),
+        document_type_basis: "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
         drive_url: enlaceOriginal,
+        cover_url: previo.cover_url || "",
         source_row: BIB_SYNC_CONFIG.FIRST_DATA_ROW + index
       });
     });
@@ -135,12 +147,19 @@ function exportarInventarioBibliotecaAGitHub() {
       throw new Error("La exportación produjo cero registros. No se modificó GitHub.");
     }
 
+    const gruposDuplicados = bib_sync_marcarPosiblesDuplicados_(registros);
+    const totalPortadas = registros.filter(function(item) { return !!item.cover_url; }).length;
+
     const payload = {
       source: "Google Sheets · CLASIFICACION",
       spreadsheet_id: BIB_SYNC_CONFIG.SPREADSHEET_ID,
       source_sheet: BIB_SYNC_CONFIG.SOURCE_SHEET,
       generated_at: new Date().toISOString(),
       total: registros.length,
+      total_portadas: totalPortadas,
+      total_sin_portada: registros.length - totalPortadas,
+      possible_duplicate_groups: gruposDuplicados,
+      classification_note: "document_type es una clasificación provisional por título y no sustituye la revisión del contenido de cada PDF.",
       filas_categoria_libro_pdf: filasCategoriaLibro,
       filas_sin_id: filasSinId,
       registros: registros
@@ -153,6 +172,9 @@ function exportarInventarioBibliotecaAGitHub() {
       "SINCRONIZACIÓN COMPLETADA",
       "Registros LIBRO PDF encontrados: " + filasCategoriaLibro,
       "Registros exportados (IDs únicos): " + registros.length,
+      "Registros con portada conservada: " + totalPortadas,
+      "Registros sin portada: " + (registros.length - totalPortadas),
+      "Grupos con posibles duplicados: " + gruposDuplicados,
       "Filas LIBRO PDF sin ID: " + filasSinId,
       "Destino: " + BIB_SYNC_CONFIG.REPOSITORY + "/" + BIB_SYNC_CONFIG.DESTINATION_PATH,
       "Commit: " + result.commit
@@ -165,6 +187,90 @@ function exportarInventarioBibliotecaAGitHub() {
   } finally {
     lock.releaseLock();
   }
+}
+
+
+/**
+ * Recupera el catálogo anterior para conservar metadatos editoriales
+ * que no se encuentran en las columnas de origen de Google Sheets.
+ */
+function bib_sync_getExistingCatalog_(token) {
+  const url = "https://api.github.com/repos/" +
+    BIB_SYNC_CONFIG.REPOSITORY +
+    "/contents/" + BIB_SYNC_CONFIG.DESTINATION_PATH +
+    "?ref=" + encodeURIComponent(BIB_SYNC_CONFIG.BRANCH);
+
+  const response = UrlFetchApp.fetch(url, {
+    method: "get",
+    headers: {
+      Authorization: "Bearer " + token,
+      Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28"
+    },
+    muteHttpExceptions: true
+  });
+
+  const code = response.getResponseCode();
+  if (code === 404) return {registros: []};
+  if (code !== 200) {
+    throw new Error("No se pudo recuperar el catálogo anterior. HTTP " + code);
+  }
+
+  const file = JSON.parse(response.getContentText());
+  const bytes = Utilities.base64Decode(String(file.content || "").replace(/\\s/g, ""));
+  const json = Utilities.newBlob(bytes).getDataAsString("UTF-8");
+  return JSON.parse(json);
+}
+
+/**
+ * Clasificación orientativa basada en el título del archivo.
+ * La etiqueta debe confirmarse leyendo el PDF.
+ */
+function bib_sync_inferirTipoDocumento_(titulo) {
+  const t = bib_sync_normalizarTitulo_(titulo);
+  if (/\\b(revista|magazine|issue|periodico|newspaper)\\b/.test(t)) return "REVISTA";
+  if (/\\b(informe|report|rapport|audit|auditoria)\\b/.test(t)) return "INFORME";
+  if (/\\b(expediente|dossier|corporate overview|ficha para partners|portfolio)\\b/.test(t)) return "DOSSIER";
+  if (/\\b(estudio|study|factibilidad|feasibility)\\b/.test(t)) return "ESTUDIO";
+  if (/\\b(manifiesto|protocolo|plan nacional|plan de politica|strategy|estrategia|policy|propuesta)\\b/.test(t)) return "DOCUMENTO ESTRATÉGICO/TÉCNICO";
+  if (/\\b(guia|manual)\\b/.test(t)) return "MANUAL / GUÍA";
+  return "LIBRO";
+}
+
+function bib_sync_normalizarTitulo_(titulo) {
+  return String(titulo || "")
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/[™©®]/g, "")
+    .replace(/\\.pdf$/i, "")
+    .replace(/[^\\p{L}\\p{N}]+/gu, " ")
+    .trim();
+}
+
+/**
+ * Marca, sin eliminar, archivos con el mismo título normalizado.
+ * La coincidencia de nombre no demuestra que el contenido sea idéntico.
+ */
+function bib_sync_marcarPosiblesDuplicados_(registros) {
+  const grupos = {};
+  registros.forEach(function(item) {
+    const key = bib_sync_normalizarTitulo_(item.title);
+    if (!key) return;
+    if (!grupos[key]) grupos[key] = [];
+    grupos[key].push(item);
+  });
+
+  let total = 0;
+  Object.keys(grupos).forEach(function(key) {
+    if (grupos[key].length < 2) return;
+    total++;
+    const grupoId = "DUP-" + ("0" + total).slice(-2);
+    grupos[key].forEach(function(item) {
+      item.possible_duplicate = true;
+      item.possible_duplicate_group = grupoId;
+    });
+  });
+  return total;
 }
 
 /**
