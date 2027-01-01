@@ -7,7 +7,7 @@
     <a class="news-card-image-link" href="{{ article.url | relative_url }}">
       <img
         class="news-card-image"
-        src="{{ article.image | relative_url }}"
+        src="{% if article.image contains 'https://' %}{{ article.image }}{% else %}{{ article.image | relative_url }}{% endif %}"
         alt="{{ article.image_alt | default: article.title | escape }}"
         loading="lazy"
       >

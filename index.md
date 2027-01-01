@@ -21,7 +21,7 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 
           <img
             class="news-feature-image"
-            src="{{ '/assets/img/juventud-y-futuro.png' | relative_url }}"
+            src="{% if featured_post.image contains 'https://' %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}"
             alt="Juventud y futuro: educación, formación y oportunidades de desarrollo."
             loading="eager"
             fetchpriority="high">
