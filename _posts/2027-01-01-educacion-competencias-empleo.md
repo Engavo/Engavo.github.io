@@ -8,14 +8,15 @@ section: "guinea-sociedad-cultura"
 subsection: "guinea-ecuatorial"
 content_type: "analisis"
 featured: false
-image: "/assets/img/juventud-y-futuro.png"
-image_alt: "Educación y empleo: conectar la formación con las capacidades que demanda la economía"
-image_credit: "Unsplash · licencia Unsplash"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/87/Africa_student_in_classroom.jpg"
+image_alt: "Estudiantes en un aula de Tanzania"
+image_credit: "Evance ivan · Wikimedia Commons · CC BY-SA 4.0"
+image_source: "https://commons.wikimedia.org/wiki/File:Africa_student_in_classroom.jpg"
 ---
 
 <figure class="article-cover">
-  <img src="{{ '/assets/img/juventud-y-futuro.png' | relative_url }}" alt="Educación y empleo: conectar la formación con las capacidades que demanda la economía" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Africa_student_in_classroom.jpg" alt="Educación y empleo: conectar la formación con las capacidades que demanda la economía" loading="eager" fetchpriority="high">
+  <figcaption>Estudiantes en un aula de Tanzania. Evance ivan, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Africa_student_in_classroom.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
 </figure>
 
 <div class="article-heading">

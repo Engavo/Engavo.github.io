@@ -1617,3 +1617,12 @@ footer a:focus {
     max-width: min(165px, 48vw);
   }
 }
+
+.navbar-custom.home-navbar .nav-item-archive,
+.navbar-custom.home-navbar #nav-search-link { display:none !important; }
+body:has(.news-home-masthead) footer,
+body:has(.news-home-masthead) footer p,
+body:has(.news-home-masthead) footer a { color:#fff !important; }
+body:has(.news-home-masthead) footer .social-buttons a { color:#E3B54E !important; }
+.home-photo-credits { margin:0 0 14px; text-align:right; font: .72rem Arial,sans-serif; }
+.home-photo-credits a { color:#174F78; text-decoration:underline; }

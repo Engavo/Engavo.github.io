@@ -8,12 +8,13 @@ section: "africa-economia"
 subsection: "africa"
 content_type: "analisis"
 featured: false
-image: "/assets/img/africa-vida-urbana.jpg"
-image_alt: "Economía azul y actividad marítima africana"
-image_credit: "Unsplash · licencia Unsplash"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg/3840px-Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg"
+image_alt: "Flota de embarcaciones pesqueras en Saint-Louis, Senegal"
+image_credit: "Nsoderblom · Wikimedia Commons · CC BY-SA 4.0"
+image_source: "https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg"
 ---
 
-<figure class="article-cover"><img src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}" alt="Economía azul y actividad marítima africana" loading="eager"><figcaption>Imagen fotográfica ilustrativa. Fuente: Unsplash.</figcaption></figure>
+<figure class="article-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg/3840px-Fishing_Fleet%2C_Saint_Louis%2C_Senegal.jpg" alt="Economía azul y actividad marítima africana" loading="eager"><figcaption>Flota pesquera en Saint-Louis, Senegal. Nsoderblom, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Fishing_Fleet,_Saint_Louis,_Senegal.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption></figure>
 
 <div class="article-heading"><div class="article-kicker">ÁFRICA · ECONOMÍA Y DESARROLLO</div><h1>La economía azul africana: transformar el potencial marítimo en empleo y valor añadido</h1><p class="article-subtitle">El continente puede desarrollar cadenas pesqueras, portuarias, logísticas y científicas con criterios de sostenibilidad.</p></div>
 

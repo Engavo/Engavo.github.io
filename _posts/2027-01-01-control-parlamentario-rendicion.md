@@ -8,14 +8,15 @@ section: "analisis-politica-instituciones"
 subsection: "analisis"
 content_type: "analisis"
 featured: false
-image: "/assets/img/instituciones-publicas.jpg"
-image_alt: "Control parlamentario y rendición institucional: fortalecer la supervisión democrática"
-image_credit: "Unsplash · licencia Unsplash"
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/3840px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg"
+image_alt: "Edificio de la Asamblea Nacional de Nigeria en Abuya"
+image_credit: "Kabusa16 · Wikimedia Commons · CC BY-SA 4.0"
+image_source: "https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Abuja,_Nigeria.jpg"
 ---
 
 <figure class="article-cover">
-  <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}" alt="Control parlamentario y rendición institucional: fortalecer la supervisión democrática" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/3840px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg" alt="Control parlamentario y rendición institucional: fortalecer la supervisión democrática" loading="eager" fetchpriority="high">
+  <figcaption>Edificio de la Asamblea Nacional de Nigeria, Abuya. Kabusa16, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Abuja,_Nigeria.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
 </figure>
 
 <div class="article-heading">

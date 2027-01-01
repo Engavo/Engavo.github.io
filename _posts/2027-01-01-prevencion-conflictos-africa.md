@@ -8,14 +8,15 @@ section: "africa-politica"
 subsection: "africa"
 content_type: "analisis"
 featured: false
-image: "/assets/img/africa-vida-urbana.jpg"
-image_alt: "Prevención de conflictos en África: fortalecer la diplomacia preventiva y la alerta temprana"
-image_credit: "Unsplash · licencia Unsplash"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pan_African_Parliament.jpg"
+image_alt: "Sesión del Parlamento Panafricano"
+image_credit: "Tobiloba Sofoloabo · Wikimedia Commons · CC0 1.0"
+image_source: "https://commons.wikimedia.org/wiki/File:Pan_African_Parliament.jpg"
 ---
 
 <figure class="article-cover">
-  <img src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}" alt="Prevención de conflictos en África: fortalecer la diplomacia preventiva y la alerta temprana" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Pan_African_Parliament.jpg" alt="Prevención de conflictos en África: fortalecer la diplomacia preventiva y la alerta temprana" loading="eager" fetchpriority="high">
+  <figcaption>Sesión del Parlamento Panafricano. Tobiloba Sofoloabo, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Pan_African_Parliament.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
 </figure>
 
 <div class="article-heading">

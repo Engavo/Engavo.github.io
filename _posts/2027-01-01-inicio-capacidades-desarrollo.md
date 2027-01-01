@@ -7,15 +7,16 @@ permalink: /2027/01/01/inicio-capacidades-desarrollo/
 section: "inicio"
 subsection: "inicio"
 content_type: "analisis"
-featured: true
-image: "/assets/img/juventud-y-futuro.png"
-image_alt: "Una agenda de capacidades para convertir el potencial de Guinea Ecuatorial en bienestar"
-image_credit: "Unsplash · licencia Unsplash"
+featured: false
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Addis_Ababa_skyline.jpg"
+image_alt: "Vista urbana de Addis Abeba, Etiopía"
+image_credit: "Simfan34 · Wikimedia Commons · CC BY-SA 3.0"
+image_source: "https://commons.wikimedia.org/wiki/File:Addis_Ababa_skyline.jpg"
 ---
 
 <figure class="article-cover">
-  <img src="{{ '/assets/img/juventud-y-futuro.png' | relative_url }}" alt="Una agenda de capacidades para convertir el potencial de Guinea Ecuatorial en bienestar" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Addis_Ababa_skyline.jpg" alt="Una agenda de capacidades para convertir el potencial de Guinea Ecuatorial en bienestar" loading="eager" fetchpriority="high">
+  <figcaption>Vista urbana de Addis Abeba, Etiopía. Simfan34, Wikimedia Commons, CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:Addis_Ababa_skyline.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
 </figure>
 
 <div class="article-heading">

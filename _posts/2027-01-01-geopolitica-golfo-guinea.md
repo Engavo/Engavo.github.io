@@ -8,14 +8,15 @@ section: "analisis-relaciones-internacionales-geopolitica"
 subsection: "analisis"
 content_type: "analisis"
 featured: false
-image: "/assets/img/africa-vida-urbana.jpg"
-image_alt: "Golfo de Guinea: geopolítica marítima, cooperación y desarrollo costero"
-image_credit: "Unsplash · licencia Unsplash"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/62/Port_of_Malabo.jpg"
+image_alt: "Puerto de Malabo y actividad marítima"
+image_credit: "ColleBlanche · Wikimedia Commons · CC BY-SA 4.0"
+image_source: "https://commons.wikimedia.org/wiki/File:Port_of_Malabo.jpg"
 ---
 
 <figure class="article-cover">
-  <img src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}" alt="Golfo de Guinea: geopolítica marítima, cooperación y desarrollo costero" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Port_of_Malabo.jpg" alt="Golfo de Guinea: geopolítica marítima, cooperación y desarrollo costero" loading="eager" fetchpriority="high">
+  <figcaption>Puerto de Malabo. ColleBlanche, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Port_of_Malabo.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
 </figure>
 
 <div class="article-heading">
