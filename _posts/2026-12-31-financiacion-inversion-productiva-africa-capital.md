@@ -42,3 +42,21 @@ La deuda pública debe analizarse con rigor. Un préstamo destinado a infraestru
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## La brecha de financiación y el capital africano
+
+El Banco Africano de Desarrollo, en su balance anual publicado en 2026, estima que África afronta una brecha de financiación para el desarrollo cercana a 400.000 millones de dólares anuales. Al mismo tiempo, alrededor de 4 billones de dólares de ahorro interno son gestionados por fondos de pensiones, fondos soberanos, aseguradoras y otras instituciones. La existencia de ahorro no significa que todo pueda o deba convertirse en inversión productiva: esos recursos tienen obligaciones fiduciarias, requisitos de liquidez y límites prudenciales.
+
+La iniciativa New African Financial Architecture for Development (NAFAD), respaldada por los jefes de Estado y de Gobierno de la Unión Africana en febrero de 2026, busca mejorar la movilización y asignación de recursos africanos junto con capital internacional. La cuestión central es cómo convertir ahorro en financiación de largo plazo sin debilitar la estabilidad financiera ni desplazar inversiones privadas.
+
+## Qué condiciones permiten financiar proyectos productivos
+
+Los proyectos necesitan preparación técnica, estudios de demanda, evaluación ambiental y social, modelos de ingresos realistas y una distribución clara de riesgos. Los bancos de desarrollo pueden aportar garantías, financiación concesional y asistencia para preparar proyectos; los mercados de capitales pueden ofrecer instrumentos de largo plazo cuando existen transparencia, supervisión y emisores solventes.
+
+La financiación debe diferenciar entre infraestructuras con retornos comerciales, servicios públicos con beneficios sociales y proyectos de adaptación climática que pueden requerir subvenciones. Financiar toda inversión con deuda soberana no es sostenible; tampoco lo es esperar que el capital privado financie por sí solo bienes públicos.
+
+**Fuentes documentales**
+
+- Banco Africano de Desarrollo, [African Development Bank 2025 Annual Report: Driving Africa’s transformation through investment in people and potential](https://www.afdb.org/en/news-and-events/african-development-bank-2025-annual-report-98454), 2026.
+- Banco Africano de Desarrollo, [New African Financial Architecture for Development](https://www.afdb.org/en/news-and-events/african-development-bank-2025-annual-report-98454).
