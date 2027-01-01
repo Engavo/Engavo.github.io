@@ -7,10 +7,7 @@ permalink: /boletin/
 
 <div class="newsletter-page">
 
-  <section class="newsletter-subscribe" id="suscripcion">
-    <h2>Suscríbete al boletín</h2>
-    <p class="newsletter-lead">Recibe las nuevas publicaciones de Noticias de Guinea Ecuatorial™. Introduce tu correo electrónico en el formulario y confirma tu dirección desde el mensaje que recibirás.</p>
-
+  <section class="newsletter-subscribe" id="suscripcion" aria-label="Formulario de suscripción">
     <div class="_form_1"></div>
     <script src="https://javierclementeengonga.activehosted.com/f/embed.php?id=1" charset="utf-8"></script>
   </section>
