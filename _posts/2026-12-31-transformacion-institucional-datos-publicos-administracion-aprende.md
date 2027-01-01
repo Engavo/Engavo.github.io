@@ -12,11 +12,6 @@ image_alt: "Datos públicos y decisiones: construir una administración que apre
 permalink: /2026/12/31/transformacion-institucional-datos-publicos-administracion-aprende/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/DOCUMENTACIÓN Y CONOCIMIENTO.png' | relative_url }}" alt="Datos públicos y decisiones: construir una administración que aprende" loading="eager">
-  <figcaption>Datos públicos y decisiones: construir una administración que aprende.</figcaption>
-</figure>
-
 Las instituciones producen y utilizan información en casi todas sus actividades: planificación, presupuestos, prestación de servicios, inspección y evaluación. Sin embargo, disponer de registros no equivale a contar con evidencia útil. Los datos necesitan definiciones consistentes, controles de calidad, responsables y métodos de análisis que permitan convertirlos en decisiones justificables.
 
 ## La calidad comienza en el origen
