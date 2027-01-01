@@ -39,6 +39,13 @@ layout: base
         </div>
       {% endif %}
 
+      {% if page.image %}
+        <figure class="article-cover">
+          <img src="{% if page.image contains "https://" %}{{ page.image }}{% else %}{{ page.image | relative_url }}{% endif %}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high">
+          {% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}
+        </figure>
+      {% endif %}
+
       <div class="blog-post">
         {{ content }}
       </div>
