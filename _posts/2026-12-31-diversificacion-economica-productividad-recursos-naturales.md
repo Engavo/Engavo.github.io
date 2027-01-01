@@ -12,11 +12,6 @@ image_alt: "Recursos naturales y soberanía económica para la diversificación 
 permalink: /2026/12/31/diversificacion-economica-productividad-recursos-naturales/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/RECURSOS NATURALES Y SOBERANÍA ECONÓMICA.png' | relative_url }}" alt="Recursos naturales y soberanía económica para la diversificación productiva." loading="eager">
-  <figcaption>Recursos naturales y soberanía económica para la diversificación productiva.</figcaption>
-</figure>
-
 La diversificación económica es una estrategia para reducir vulnerabilidades y ampliar las fuentes de crecimiento, empleo e ingresos públicos. En economías dependientes de pocos productos o sectores, las variaciones de precios internacionales pueden afectar presupuestos, inversión y consumo. La respuesta no consiste en abandonar los sectores que ya generan actividad, sino en utilizar sus capacidades, ingresos y conocimientos para construir una estructura productiva más amplia.
 
 Diversificar no significa crear una lista extensa de sectores prioritarios sin recursos suficientes. Significa seleccionar actividades con posibilidades reales de productividad, demanda y encadenamientos nacionales. La agricultura y la agroindustria, la pesca sostenible, el turismo, la logística, los servicios profesionales, la economía digital y determinadas actividades industriales pueden ofrecer oportunidades, dependiendo de las condiciones de cada país.
