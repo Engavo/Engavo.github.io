@@ -12,11 +12,6 @@ image_alt: "Política e instituciones en los procesos de gobernanza."
 permalink: /2026/12/31/gobernanza-coordinacion-institucional-coherencia-decisiones/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/POLÍTICA E INSTITUCIONES.png' | relative_url }}" alt="Política e instituciones en los procesos de gobernanza." loading="eager">
-  <figcaption>Política e instituciones en los procesos de gobernanza.</figcaption>
-</figure>
-
 Los grandes problemas públicos rara vez pertenecen a una sola institución. La creación de empleo depende de educación, inversión, infraestructura, regulación y acceso a financiación. La seguridad alimentaria conecta agricultura, comercio, transporte, sanidad y protección social. La transformación digital requiere coordinación entre tecnología, administración, seguridad, educación y sector privado. Cuando cada organismo trabaja de manera aislada, las políticas pierden coherencia y los recursos se duplican.
 
 La coordinación institucional no significa multiplicar comités. Significa establecer mecanismos claros para compartir información, resolver diferencias y ejecutar decisiones que requieren varias competencias. Una estructura de coordinación debe tener mandato, responsables, calendario, secretaría técnica y procedimientos de seguimiento. Sin estas condiciones, las reuniones pueden producir actas sin modificar la realidad administrativa.
