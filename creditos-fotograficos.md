@@ -21,6 +21,8 @@ Esta página identifica las fotografías externas incorporadas a publicaciones d
 
 6. **Vista urbana de Addis Abeba, Etiopía** — fotografía de Simfan34. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Addis_Ababa_skyline.jpg). Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Utilizada como imagen contextual en la publicación de apertura editorial.
 
+7. **Mantenimiento de una turbina de gas LM6000 en Al-Mussaib, Irak** — fotografía de Pro-Per Energy Services. Fuente: [Wikimedia Commons, Gas Turbine 1.jpg](https://commons.wikimedia.org/wiki/File:Gas_Turbine_1.jpg). Licencia [Creative Commons Atribución-CompartirIgual 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). Utilizada el 1 de enero de 2027 como imagen ilustrativa del mantenimiento de turbinas; **no representa la central Turbogas de Malabo ni la turbina objeto de la noticia**. No se ha modificado la imagen.
+
 ## Criterios de atribución
 
 - Se identifica autoría y fuente cuando la licencia lo exige o cuando los datos están disponibles.
