@@ -22,13 +22,6 @@ tags:
   - investigación
 ---
 
-<figure class="article-cover">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Gas_Turbine_1.jpg"
-       alt="Sección de compresor de una turbina de gas LM6000 durante trabajos de mantenimiento en Al-Mussaib, Irak; imagen ilustrativa, no corresponde a la central de Malabo."
-       loading="eager" fetchpriority="high">
-  <figcaption>Mantenimiento de una turbina LM6000 en Al-Mussaib, Irak. Imagen ilustrativa; no corresponde a la central Turbogas de Malabo. Fotografía: Pro-Per Energy Services / Wikimedia Commons, licencia CC BY-SA 4.0.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">INVESTIGACIÓN · GASTO PÚBLICO · ENERGÍA</div>
   <h1>Si CMEC ya cobra 14 millones de dólares anuales por mantener la central de Turbogas de Malabo y suministrar repuestos, ¿qué trabajos y materiales quedan fuera de ese contrato y justifican ahora otros cinco millones?</h1>
