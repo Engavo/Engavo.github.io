@@ -146,6 +146,30 @@ Espacios de análisis, investigación y documentación para comprender los acont
 - [Investigación](/investigacion/)
 - [Biblioteca](/biblioteca/)
 
+## 16. Actualidad, gasto público y contraste de mercado
+
+La cobertura de actualidad priorizará hechos de interés público y su seguimiento documental. Las declaraciones institucionales se atribuirán a quien las emita y no se presentarán automáticamente como hechos comprobados.
+
+En investigaciones sobre contratos, obras, suministros y servicios públicos, el medio procurará:
+
+- Identificar el importe anunciado, presupuestado, adjudicado, contratado y efectivamente pagado, sin confundir estas fases.
+- Examinar el contrato vigente y sus anexos antes de afirmar qué prestaciones están incluidas o excluidas.
+- Comparar ofertas sobre un alcance técnico equivalente, no mediante precios aislados o referencias genéricas.
+- Contrastar precios con fabricantes, proveedores cualificados, contratos comparables, estudios técnicos y bases de datos públicas, indicando fecha, moneda, ubicación y alcance.
+- Separar los costes de piezas, mano de obra, transporte, ingeniería, instalación, pruebas, garantías, impuestos y contingencias cuando la documentación lo permita.
+- Identificar las limitaciones de toda estimación cuando falten el modelo, la potencia, el diagnóstico, las horas de operación o el alcance exacto.
+- Dar oportunidad razonable de respuesta a las instituciones y empresas directamente aludidas.
+
+Una factura auténtica acredita la existencia de un documento comercial, pero no demuestra por sí sola que el precio sea competitivo, que el gasto sea necesario o que el concepto no esté ya cubierto por otro contrato.
+
+Las estimaciones de mercado se presentarán como estimaciones y no como tasaciones ni como prueba automática de irregularidad. Los indicios y preguntas de investigación no se convertirán en acusaciones concluyentes sin evidencia suficiente.
+
+## 17. Datos, visualizaciones y trazabilidad
+
+Las tablas, gráficos y visualizaciones deberán indicar qué miden, el período, la unidad, la fuente y las limitaciones relevantes. Los cálculos derivados de datos publicados se identificarán como cálculos del medio. No se mezclarán cifras de escalas, tecnologías, contratos o períodos distintos sin explicar sus diferencias.
+
+El medio procurará mantener una página de datos y documentación asociada a las investigaciones para facilitar la consulta de las cifras y sus fuentes.
+
 ## Actualización de las políticas
 
 Las políticas editoriales podrán revisarse y actualizarse cuando se produzcan cambios en la legislación aplicable, en las prácticas profesionales, en las necesidades de los lectores o en la estructura organizativa del medio.
