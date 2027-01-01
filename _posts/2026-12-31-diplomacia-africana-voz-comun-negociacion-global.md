@@ -58,4 +58,15 @@ La coordinación debe traducirse en mandatos claros, equipos negociadores con co
 
 - Unión Africana, [Declaración sobre la posición africana común para la reforma del Consejo de Seguridad](https://au.int/en/pressreleases/20260511/auc-chairperson-reaffirmed-africas-position-un-security-council-reform), 11 de mayo de 2026.
 - Unión Africana, [Decisión sobre la reforma del Consejo de Seguridad y el Consenso de Ezulwini](https://au.int/sites/default/files/decisions/36461-assembly_au_dec_713_-_748_xxxii_e.pdf).
-- Unión Africana, [The African Union and the G20](https://au.int/en/pressreleases).
+- Unión Africana, [AU Member States Convene to Advance Africa’s 2026 G20 Priorities](https://www.au.int/en/pressreleases/20260428/au-member-states-convene-advance-africas-2026-g20-priorities-aligned-agenda-0), 28 de abril de 2026.
+
+
+## Guinea Ecuatorial y la coordinación africana en el G20
+
+La diplomacia continental tiene una conexión directa con Guinea Ecuatorial. El 28 de abril de 2026, la Unión Africana informó de que el país acogía un retiro de trabajo de los Estados miembros para preparar las prioridades africanas ante la presidencia estadounidense del G20. La reunión buscaba coordinar posiciones sobre crecimiento económico, energía, comercio, inversión e innovación y definir una hoja de ruta común para la participación africana.
+
+Este hecho ofrece un ejemplo concreto de cómo un Estado puede contribuir a la diplomacia continental más allá de sus negociaciones bilaterales. La utilidad de acoger una reunión de alto nivel debe medirse por el seguimiento posterior: qué propuestas se incorporaron a las posiciones comunes, qué alianzas se construyeron y qué compromisos se defendieron en los distintos grupos de trabajo.
+
+**Referencia institucional adicional**
+
+- Unión Africana, [AU Member States Convene to Advance Africa’s 2026 G20 Priorities, con Guinea Ecuatorial como país anfitrión](https://www.au.int/en/pressreleases/20260428/au-member-states-convene-advance-africas-2026-g20-priorities-aligned-agenda-0), 28 de abril de 2026.
