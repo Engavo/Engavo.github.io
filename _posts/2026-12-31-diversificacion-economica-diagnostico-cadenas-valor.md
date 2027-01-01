@@ -84,3 +84,20 @@ La diversificación no consiste en multiplicar proyectos, sino en ampliar capaci
 En Guinea Ecuatorial, este enfoque permitiría debatir las prioridades productivas con mayor precisión, reconocer las restricciones que deben resolverse y distinguir entre oportunidades de corto plazo y transformaciones que requieren inversiones prolongadas. El análisis debe ser abierto a revisión conforme aparezcan nuevos datos y cambien las condiciones de mercado.
 
 Un informe no sustituye las decisiones políticas ni la iniciativa empresarial. Su función es mejorar la calidad de esas decisiones, hacer visibles sus supuestos y ofrecer criterios para evaluar resultados. La diversificación se convierte en estrategia cuando existe una conexión verificable entre diagnóstico, inversión, capacidades, mercados y aprendizaje institucional.
+
+
+## Una línea de base para priorizar
+
+El Banco Mundial estimó en su actualización de noviembre de 2026 que el PIB de Guinea Ecuatorial se contrajo un 5,8% en 2025, mientras que la economía no petrolera creció de forma insuficiente para compensar la caída de los hidrocarburos. El informe sitúa la agroindustria, el turismo y la pesca entre las actividades con potencial de empleo, pero advierte de restricciones de capital humano, acceso a financiación y entorno empresarial.
+
+Los datos de comercio exterior del INEGE para 2025 añaden otra referencia: las exportaciones de bienes sumaron 2.520.441 millones de francos CFA, un 8,7% menos que en 2024. El petróleo crudo representó el 30,5% del total, el gas natural licuado el 25% y la madera y sus manufacturas el 7,7%. Estas cifras permiten observar la composición exportadora, pero no bastan para elegir nuevos sectores: la decisión requiere estudiar demanda, costes, productividad y posibilidades de transformación local.
+
+## Cómo convertir el diagnóstico en decisiones
+
+La priorización de cadenas de valor debe identificar eslabones que ya existen, cuellos de botella, compradores potenciales, costes de energía y logística, capacidades laborales y requisitos técnicos. También debe separar actividades con demanda demostrada de oportunidades todavía hipotéticas. Los proyectos piloto y la inversión gradual permiten aprender antes de comprometer grandes recursos.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Actualización Económica de Guinea Ecuatorial 2026](https://www.bancomundial.org/es/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth), 4 de noviembre de 2026.
+- INEGE, [Informe de Comercio Exterior de Bienes 2026](https://inege.org/?p=18496), 6 de noviembre de 2026.
+- Banco Mundial, [Country Economic Memorandum 2025](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
