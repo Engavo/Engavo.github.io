@@ -40,3 +40,22 @@ Un comercio interno eficiente no es sólo un espacio de transacciones: es una re
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## El abastecimiento alimentario y los datos disponibles
+
+El Instituto Nacional de Estadística de Guinea Ecuatorial publicó en mayo de 2026 un estudio sobre las importaciones de alimentos y bebidas durante 2023–2024. Según ese análisis, las importaciones de alimentos en 2024 alcanzaron 90.195,4 millones de francos CFA, después de disminuir un 10,8% respecto a 2023. La carne y sus preparados representaron el 41,8% de los productos alimentarios importados; los cereales y sus preparados, el 23,2%; y el pescado, el 10,1%.
+
+El dato permite dimensionar la importancia del abastecimiento exterior, pero no debe interpretarse como prueba de que las importaciones puedan sustituirse íntegramente por producción nacional. Para cada producto es necesario comparar demanda, estacionalidad, costes, capacidad de almacenamiento, calidad y precios.
+
+La estadística oficial de inflación también muestra diferencias territoriales. En diciembre de 2025, la variación acumulada del IPC fue del 4,1% en Ebibeyin, 4,0% en Malabo, 1,6% en Evinayong, 0,0% en Bata y -0,8% en Mongomo. Estas diferencias recuerdan que el coste de vida y la evolución de precios no son idénticos en todas las ciudades.
+
+## Información para consumidores y productores
+
+Un sistema de seguimiento del comercio interno debería observar precios mayoristas y minoristas por producto y ciudad, costes de transporte, disponibilidad, márgenes, pérdidas de almacenamiento y número de intermediarios. La publicación periódica de esa información ayudaría a identificar cuellos de botella y a diseñar medidas focalizadas sin confundir fluctuaciones temporales con problemas estructurales.
+
+**Fuentes documentales**
+
+- INEGE, [Dinámica de las importaciones de alimentos y bebidas en Guinea Ecuatorial 2023–2024](https://inege.org/?lang=en&p=17707), 5 de mayo de 2026.
+- INEGE, [Tasa de inflación: diciembre de 2025](https://inege.org/wp-content/uploads/2026/01/Informe__IPC_Diciembre_2025.pdf).
+- INEGE, [Guinea Ecuatorial en cifras 2026](https://inege.org/wp-content/uploads/2026/12/Guinea_Ecuatorial_en_Cifras_2026.pdf).
