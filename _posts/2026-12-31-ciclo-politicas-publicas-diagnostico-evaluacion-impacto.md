@@ -12,11 +12,6 @@ image_alt: "Documentación, conocimiento y análisis para diseñar políticas p�
 permalink: /2026/12/31/ciclo-politicas-publicas-diagnostico-evaluacion-impacto/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/DOCUMENTACIÓN Y CONOCIMIENTO.png' | relative_url }}" alt="Documentación, conocimiento y análisis para diseñar políticas públicas." loading="eager">
-  <figcaption>Documentación, conocimiento y análisis para diseñar políticas públicas.</figcaption>
-</figure>
-
 Una política pública comienza con una decisión sobre qué problema merece atención y qué cambio se pretende conseguir. Si el diagnóstico es débil, la intervención puede responder a síntomas, asignar recursos de manera ineficiente o generar efectos no previstos. Diseñar políticas basadas en evidencia significa utilizar información verificable, conocimiento técnico y experiencia ciudadana para elegir medidas y revisar sus resultados.
 
 El diagnóstico debe definir el problema, su magnitud, las poblaciones afectadas y las causas que lo explican. También debe distinguir entre hechos, hipótesis y percepciones. Las estadísticas oficiales, los registros administrativos, las investigaciones académicas y las consultas pueden ofrecer perspectivas complementarias. Ninguna fuente debe aceptarse sin examinar su metodología, cobertura y limitaciones.
