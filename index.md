@@ -27,8 +27,8 @@ full-width: true
   <section class="home-block">
     <div class="home-section-heading"><h2>Últimas publicaciones</h2></div>
     <div class="home-latest-grid">
-      {% assign latest_posts = site.posts | where_exp: "post", "post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/'" %}
-      {% for post in latest_posts limit:3 %}
+      {% for post in site.posts %}
+      {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' %}
       <article class="home-latest-card">
         <a class="home-latest-image" href="{{ post.url | relative_url }}">
           <img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
@@ -41,6 +41,7 @@ full-width: true
           <a class="home-read-more" href="{{ post.url | relative_url }}">LEER MÁS →</a>
         </div>
       </article>
+      {% endif %}
       {% endfor %}
     </div>
   </section>
