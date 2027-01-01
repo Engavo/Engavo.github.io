@@ -12,11 +12,6 @@ image_alt: "Instituciones políticas y cooperación continental africana."
 permalink: /2026/12/31/instituciones-union-africana-capacidad-accion-continental/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/POLÍTICA E INSTITUCIONES.png' | relative_url }}" alt="Instituciones políticas y cooperación continental africana." loading="eager">
-  <figcaption>Instituciones políticas y cooperación continental africana.</figcaption>
-</figure>
-
 La Unión Africana representa una aspiración política de unidad, cooperación y capacidad de acción colectiva. Su importancia no reside únicamente en reunir a los Estados o formular posiciones comunes, sino en ofrecer marcos para abordar desafíos que superan las fronteras nacionales: paz y seguridad, integración económica, salud pública, cambio climático, movilidad, infraestructuras y representación internacional.
 
 La distancia entre los compromisos continentales y su aplicación nacional constituye uno de los principales desafíos institucionales. Las declaraciones y estrategias pueden expresar consensos importantes, pero su impacto depende de presupuestos, legislación, organismos responsables, capacidades técnicas y mecanismos de seguimiento. Sin estos elementos, las decisiones corren el riesgo de permanecer en el plano declarativo.
