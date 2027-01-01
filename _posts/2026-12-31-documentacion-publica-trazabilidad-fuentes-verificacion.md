@@ -12,11 +12,6 @@ image_alt: "Documentación pública, archivos y fuentes de conocimiento"
 permalink: /2026/12/31/documentacion-publica-trazabilidad-fuentes-verificacion/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/DOCUMENTACIÓN Y CONOCIMIENTO.png' | relative_url }}" alt="Documentación pública, archivos y fuentes de conocimiento" loading="eager">
-  <figcaption>Documentación pública, archivos y fuentes de conocimiento.</figcaption>
-</figure>
-
 La documentación pública no es un complemento administrativo de la investigación: es una de sus condiciones esenciales. Una noticia, un análisis económico o una evaluación institucional adquieren mayor solidez cuando el lector puede conocer de dónde procede la información, cuándo fue producida, quién la elaboró y qué límites tiene. Sin esa trazabilidad, incluso un dato aparentemente preciso puede perder contexto y resultar difícil de comprobar.
 
 En Guinea Ecuatorial, como en cualquier país, la construcción de una cultura documental requiere reconocer el valor de los archivos, las estadísticas, las normas, los informes institucionales y las publicaciones académicas. No basta con acumular archivos digitales. Es necesario organizarlos, describirlos y conservar las referencias que permiten recuperarlos. Un documento sin procedencia identificable puede ser útil como pista, pero no debería recibir automáticamente el mismo peso que una fuente original verificable.
