@@ -8,6 +8,9 @@ section: "internacional-geopolitica"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
+image: "/assets/img/ÁFRICA%20Y%20EL%20MUNDO.png"
+image_alt: "Imagen temática de actualidad internacional y geopolítica"
+image_caption: "Imagen temática de la sección Internacional; no representa una fotografía del episodio descrito."
 ---
 
 <div class="article-heading">
