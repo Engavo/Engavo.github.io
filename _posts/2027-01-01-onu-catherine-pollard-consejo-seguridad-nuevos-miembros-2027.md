@@ -10,7 +10,8 @@ content_type: "noticia"
 featured: true
 image: "https://upload.wikimedia.org/wikipedia/commons/d/da/UNflags.jpg"
 image_alt: "Banderas de los Estados miembros frente a la sede de las Naciones Unidas en Nueva York"
-image_caption: 'Fotografía: Valarie / Wikimedia Commons. Licencia Creative Commons Atribución 3.0 (CC BY 3.0). <a href="https://commons.wikimedia.org/wiki/File:UNflags.jpg" target="_blank" rel="noopener">Ver ficha, autoría y licencia</a>.'
+image_caption: "Fotografía de Valarie / Wikimedia Commons. Licencia Creative Commons Atribución 3.0 (CC BY 3.0)."
+image_credit_url: "https://commons.wikimedia.org/wiki/File:UNflags.jpg"
 ---
 
 <div class="article-heading">
