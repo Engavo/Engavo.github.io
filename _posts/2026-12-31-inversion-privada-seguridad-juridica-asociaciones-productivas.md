@@ -40,3 +40,21 @@ La inversión privada contribuye al desarrollo cuando encuentra instituciones fi
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Qué dicen los diagnósticos sobre Guinea Ecuatorial
+
+La Actualización Económica de Guinea Ecuatorial 2026 del Banco Mundial identifica el acceso a financiación como el principal obstáculo para el 43,6% de las empresas encuestadas. El informe señala también costes de entrada y cumplimiento, debilidad de la competencia, crédito limitado y condiciones desiguales para operar. La tasa de crecimiento anual del empleo en empresas formales se situó en torno al 2% en 2024, frente a aproximadamente el 7% en África subsahariana.
+
+El memorando económico del Banco Mundial de 2025 había identificado otros obstáculos: incertidumbre jurídica, dificultades de titulación de tierras, barreras de entrada, digitalización insuficiente de servicios públicos y restricciones a la competencia. Estos factores afectan tanto a la inversión extranjera como a la expansión de empresas nacionales.
+
+## Seguridad jurídica y asociaciones productivas
+
+La seguridad jurídica no se limita a ofrecer incentivos fiscales. Requiere reglas publicadas, licencias previsibles, derechos de propiedad claros, contratos ejecutables, competencia, procedimientos de insolvencia y mecanismos independientes para resolver controversias. Las asociaciones público-privadas necesitan estudios de viabilidad, distribución explícita de riesgos, obligaciones de servicio, transparencia contractual y evaluación de pasivos contingentes.
+
+Los acuerdos de inversión deben especificar compromisos medibles: capital efectivamente desembolsado, empleo y formación, compras a proveedores nacionales, transferencia de conocimiento, estándares ambientales y calendario de ejecución. Las exenciones o ventajas públicas deben justificarse por beneficios adicionales demostrables y someterse a revisión.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth), 4 de noviembre de 2026.
+- Banco Mundial, [Country Economic Memorandum 2025](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
