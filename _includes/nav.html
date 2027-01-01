@@ -31,6 +31,7 @@
   <div class="collapse navbar-collapse" id="main-navbar">
     <ul class="navbar-nav ml-auto">
       {%- for link in site.navbar-links -%}
+        {%- if link[0] != "ARCHIVO" and link[0] != "Archivo" -%}
         {%- if link[1].first %}
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{ link[0] }}</a>
@@ -46,6 +47,7 @@
           <li class="nav-item">
             <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
           </li>
+        {%- endif -%}
         {%- endif -%}
       {%- endfor -%}{% if site.post_search %}
         <li class="nav-item">
