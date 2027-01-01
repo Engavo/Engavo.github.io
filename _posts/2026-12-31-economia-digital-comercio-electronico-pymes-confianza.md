@@ -12,11 +12,6 @@ image_alt: "Comercio electrónico y pymes: abrir mercados sin perder la confianz
 permalink: /2026/12/31/economia-digital-comercio-electronico-pymes-confianza/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}" alt="Comercio electrónico y pymes: abrir mercados sin perder la confianza del consumidor" loading="eager">
-  <figcaption>Comercio electrónico y pymes: abrir mercados sin perder la confianza del consumidor.</figcaption>
-</figure>
-
 El comercio electrónico puede ayudar a las pequeñas empresas a superar algunas limitaciones geográficas y encontrar nuevos clientes. Sin embargo, abrir una cuenta en una plataforma no equivale a construir un negocio digital sostenible. La venta en línea depende de una propuesta de valor clara, disponibilidad de productos, información fiable, pagos seguros, entregas previsibles y atención posterior a la compra.
 
 ## La empresa antes que la plataforma
