@@ -40,3 +40,21 @@ Una administración eficaz no es la que produce más trámites, sino la que resu
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Un marco continental para el servicio público
+
+La Carta Africana sobre los Valores y Principios del Servicio Público y la Administración Pública, adoptada en 2011, establece principios de igualdad de trato, imparcialidad, debido proceso, continuidad de los servicios, adaptabilidad, profesionalismo, ética, integridad, transparencia y uso responsable de los recursos. La Carta vincula la modernización administrativa con la protección de los derechos de los usuarios y con la responsabilidad de los agentes públicos.
+
+La profesionalización de la gestión no se reduce a impartir cursos. Requiere perfiles de puesto definidos, selección basada en competencias, formación continua, supervisión, evaluación y sistemas de información que permitan conocer si las unidades cumplen sus obligaciones.
+
+## Medir la gestión desde la experiencia del usuario
+
+La OCDE, en *Serving Citizens 2026*, observa que el 94% de los países encuestados realiza encuestas sobre la experiencia de usuarios, pero solo el 55% utiliza esos datos para mejorar servicios. La comparación demuestra que el seguimiento debe estar conectado a decisiones: simplificar trámites, ajustar dotaciones, formar personal y corregir fallos.
+
+En Guinea Ecuatorial, cada servicio prioritario debería contar con estándares publicados, plazos, responsables, canales de reclamación y métricas de calidad. La evaluación debe combinar cumplimiento normativo con resultados: accesibilidad, tiempos de respuesta, continuidad y resolución de necesidades.
+
+**Fuentes documentales**
+
+- Unión Africana, [African Charter on Values and Principles of Public Service and Administration](https://www.au.int/en/treaties/african-charter-values-and-principles-public-service-and-administration), 31 de enero de 2011.
+- OCDE, [Serving Citizens 2026: Delivering Better Public Administrative Services](https://www.oecd.org/en/publications/serving-citizens-2026_ecaa9c7e-en.html), 24 de septiembre de 2026.
