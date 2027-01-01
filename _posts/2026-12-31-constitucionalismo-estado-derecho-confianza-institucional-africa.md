@@ -12,11 +12,6 @@ image_alt: "Paz, estabilidad y fortalecimiento institucional en África."
 permalink: /2026/12/31/constitucionalismo-estado-derecho-confianza-institucional-africa/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/SEGURIDAD, PAZ Y ESTABILIDAD.png' | relative_url }}" alt="Paz, estabilidad y fortalecimiento institucional en África." loading="eager">
-  <figcaption>Paz, estabilidad y fortalecimiento institucional en África.</figcaption>
-</figure>
-
 La calidad de las instituciones influye en la vida cotidiana: determina cómo se prestan los servicios, cómo se resuelven los conflictos, cómo se protegen los derechos y qué confianza pueden depositar las personas y las empresas en las decisiones públicas. En África, como en cualquier otra región, no existe un único modelo institucional aplicable a todos los países. Sí existen principios que permiten evaluar la gobernanza: legalidad, transparencia, imparcialidad, participación y responsabilidad.
 
 El Estado de derecho exige que el poder público actúe dentro de normas conocidas y que esas normas puedan hacerse cumplir. No basta con que existan leyes escritas; importa que sean accesibles, coherentes y aplicadas sin arbitrariedad. Cuando los procedimientos cambian sin explicación, los contratos no ofrecen seguridad o las decisiones administrativas carecen de motivación, aumentan los costes sociales y económicos.
