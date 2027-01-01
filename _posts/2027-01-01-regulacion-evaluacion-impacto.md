@@ -8,14 +8,14 @@ section: "gobernanza"
 subsection: "analisis"
 content_type: "analisis"
 featured: false
-image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=85"
+image: "/assets/img/instituciones-publicas.jpg"
 image_alt: "Calidad regulatoria: evaluar los efectos de las normas antes de aprobarlas"
 image_credit: "Unsplash · licencia Unsplash"
 ---
 
 <figure class="article-cover">
-  <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=85" alt="Calidad regulatoria: evaluar los efectos de las normas antes de aprobarlas" loading="eager" fetchpriority="high">
-  <figcaption>Imagen fotográfica ilustrativa. Fuente: Unsplash, bajo su licencia de uso gratuito.</figcaption>
+  <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}" alt="Calidad regulatoria: evaluar los efectos de las normas antes de aprobarlas" loading="eager" fetchpriority="high">
+  <figcaption>Imagen de archivo del periódico.</figcaption>
 </figure>
 
 <div class="article-heading">
@@ -46,4 +46,4 @@ La cuestión central es convertir las prioridades en responsabilidades, recursos
 
 ---
 
-<small>Fotografía de portada: Unsplash. Licencia: <a href="https://unsplash.com/license">Unsplash License</a>. Imagen ilustrativa; no representa necesariamente una instalación, institución o acontecimiento concreto mencionado en el artículo.</small>
+<small>Fotografía de archivo del periódico. Imagen ilustrativa.</small>

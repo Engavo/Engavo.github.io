@@ -8,12 +8,12 @@ section: "africa-economia"
 subsection: "africa"
 content_type: "analisis"
 featured: false
-image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=85"
+image: "/assets/img/africa-vida-urbana.jpg"
 image_alt: "Economía azul y actividad marítima africana"
 image_credit: "Unsplash · licencia Unsplash"
 ---
 
-<figure class="article-cover"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=85" alt="Economía azul y actividad marítima africana" loading="eager"><figcaption>Imagen fotográfica ilustrativa. Fuente: Unsplash.</figcaption></figure>
+<figure class="article-cover"><img src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}" alt="Economía azul y actividad marítima africana" loading="eager"><figcaption>Imagen fotográfica ilustrativa. Fuente: Unsplash.</figcaption></figure>
 
 <div class="article-heading"><div class="article-kicker">ÁFRICA · ECONOMÍA Y DESARROLLO</div><h1>La economía azul africana: transformar el potencial marítimo en empleo y valor añadido</h1><p class="article-subtitle">El continente puede desarrollar cadenas pesqueras, portuarias, logísticas y científicas con criterios de sostenibilidad.</p></div>
 
@@ -36,4 +36,4 @@ La cooperación regional es esencial para gestionar recursos compartidos, combat
 ## Conclusión
 
 La economía azul será una oportunidad real cuando conecte conservación, capacidades productivas y mercados. El reto consiste en convertir el potencial marítimo en valor añadido, empleo y resiliencia para las comunidades.
-<small>Fotografía de portada: Unsplash. Licencia: <a href="https://unsplash.com/license">Unsplash License</a>. Imagen ilustrativa.</small>
+<small>Fotografía de archivo del periódico. Imagen ilustrativa.</small>

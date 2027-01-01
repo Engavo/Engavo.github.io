@@ -8,14 +8,14 @@ section: "economia-diversificacion"
 subsection: "economia"
 content_type: "analisis"
 featured: false
-image: "https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=1600&q=85"
+image: "/assets/img/africa-vida-urbana.jpg"
 image_alt: "Acuicultura y pesca sostenible: una nueva frontera para diversificar la economía"
 image_credit: "Unsplash · licencia Unsplash"
 ---
 
 <figure class="article-cover">
-  <img src="https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=1600&q=85" alt="Acuicultura y pesca sostenible: una nueva frontera para diversificar la economía" loading="eager" fetchpriority="high">
-  <figcaption>Imagen fotográfica ilustrativa. Fuente: Unsplash, bajo su licencia de uso gratuito.</figcaption>
+  <img src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}" alt="Acuicultura y pesca sostenible: una nueva frontera para diversificar la economía" loading="eager" fetchpriority="high">
+  <figcaption>Imagen de archivo del periódico.</figcaption>
 </figure>
 
 <div class="article-heading">
@@ -46,4 +46,4 @@ La cuestión central es convertir las prioridades en responsabilidades, recursos
 
 ---
 
-<small>Fotografía de portada: Unsplash. Licencia: <a href="https://unsplash.com/license">Unsplash License</a>. Imagen ilustrativa; no representa necesariamente una instalación, institución o acontecimiento concreto mencionado en el artículo.</small>
+<small>Fotografía de archivo del periódico. Imagen ilustrativa.</small>

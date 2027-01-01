@@ -8,14 +8,14 @@ section: "guinea-territorio-desarrollo"
 subsection: "guinea-ecuatorial"
 content_type: "analisis"
 featured: false
-image: "https://images.unsplash.com/photo-1501004318641-b39e6451bec8?auto=format&fit=crop&w=1600&q=85"
+image: "/assets/img/guinea-ecuatorial-ciudad.jpg"
 image_alt: "Agua y saneamiento: servicios esenciales para un desarrollo territorial equilibrado"
 image_credit: "Unsplash · licencia Unsplash"
 ---
 
 <figure class="article-cover">
-  <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec8?auto=format&fit=crop&w=1600&q=85" alt="Agua y saneamiento: servicios esenciales para un desarrollo territorial equilibrado" loading="eager" fetchpriority="high">
-  <figcaption>Imagen fotográfica ilustrativa. Fuente: Unsplash, bajo su licencia de uso gratuito.</figcaption>
+  <img src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}" alt="Agua y saneamiento: servicios esenciales para un desarrollo territorial equilibrado" loading="eager" fetchpriority="high">
+  <figcaption>Imagen de archivo del periódico.</figcaption>
 </figure>
 
 <div class="article-heading">
@@ -46,4 +46,4 @@ La cuestión central es convertir las prioridades en responsabilidades, recursos
 
 ---
 
-<small>Fotografía de portada: Unsplash. Licencia: <a href="https://unsplash.com/license">Unsplash License</a>. Imagen ilustrativa; no representa necesariamente una instalación, institución o acontecimiento concreto mencionado en el artículo.</small>
+<small>Fotografía de archivo del periódico. Imagen ilustrativa.</small>

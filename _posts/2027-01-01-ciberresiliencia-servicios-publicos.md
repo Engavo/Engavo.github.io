@@ -8,14 +8,14 @@ section: "tecnologia-transformacion-institucional"
 subsection: "tecnologia"
 content_type: "analisis"
 featured: false
-image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=85"
+image: "/assets/img/tecnologia-soberania-digital-portada.jpg"
 image_alt: "Ciberresiliencia institucional: mantener los servicios públicos ante incidentes digitales"
 image_credit: "Unsplash · licencia Unsplash"
 ---
 
 <figure class="article-cover">
-  <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=85" alt="Ciberresiliencia institucional: mantener los servicios públicos ante incidentes digitales" loading="eager" fetchpriority="high">
-  <figcaption>Imagen fotográfica ilustrativa. Fuente: Unsplash, bajo su licencia de uso gratuito.</figcaption>
+  <img src="{{ '/assets/img/tecnologia-soberania-digital-portada.jpg' | relative_url }}" alt="Ciberresiliencia institucional: mantener los servicios públicos ante incidentes digitales" loading="eager" fetchpriority="high">
+  <figcaption>Imagen de archivo del periódico.</figcaption>
 </figure>
 
 <div class="article-heading">
@@ -46,4 +46,4 @@ La cuestión central es convertir las prioridades en responsabilidades, recursos
 
 ---
 
-<small>Fotografía de portada: Unsplash. Licencia: <a href="https://unsplash.com/license">Unsplash License</a>. Imagen ilustrativa; no representa necesariamente una instalación, institución o acontecimiento concreto mencionado en el artículo.</small>
+<small>Fotografía de archivo del periódico. Imagen ilustrativa.</small>
