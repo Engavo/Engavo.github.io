@@ -40,3 +40,22 @@ La gobernanza no debe evaluarse sólo por los textos constitucionales o los orga
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Un marco continental de compromisos
+
+La Carta Africana sobre Democracia, Elecciones y Gobernanza, adoptada en 2007 y en vigor desde el 15 de febrero de 2012, establece principios que conectan constitucionalismo, derechos humanos y legitimidad institucional. Entre ellos figuran el respeto a la Constitución y al Estado de derecho, la separación de poderes, la participación ciudadana, la transparencia en la gestión pública y el rechazo de los cambios inconstitucionales de gobierno.
+
+La Carta no reduce el constitucionalismo a la existencia de un texto. Su contenido apunta a instituciones capaces de actuar dentro de reglas, garantizar derechos y ofrecer mecanismos de responsabilidad. Para evaluar su aplicación es necesario observar legislación, decisiones judiciales, funcionamiento de órganos de control, acceso a información y garantías efectivas para la ciudadanía.
+
+## La distancia entre norma y práctica
+
+En Guinea Ecuatorial, el análisis debe partir de la Ley Fundamental de 2012 y examinar cada institución conforme a sus competencias y procedimientos. Las preguntas relevantes son concretas: qué controles existen sobre el ejercicio del poder, cómo se tramitan las reclamaciones, qué información se publica, qué independencia tienen los órganos de garantía y qué mecanismos permiten exigir responsabilidades.
+
+El fortalecimiento del Estado de derecho no se demuestra únicamente por reformas anunciadas. Requiere decisiones motivadas, procedimientos previsibles, acceso a la justicia y aplicación coherente de las normas. La confianza institucional aumenta cuando las reglas son comprensibles y se aplican de manera verificable.
+
+**Fuentes documentales**
+
+- Unión Africana, [African Charter on Democracy, Elections and Governance](https://www.au.int/en/treaties/african-charter-democracy-elections-and-governance).
+- Comisión Africana de Derechos Humanos y de los Pueblos, [Principios de la Carta: Estado de derecho, separación de poderes y participación](https://achpr.au.int/en/node/870).
+- República de Guinea Ecuatorial, [Ley Fundamental de 2012](https://boe.gob.gq/files/LEY%20FUNDAMENTAL.pdf).
