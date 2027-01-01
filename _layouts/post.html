@@ -42,7 +42,7 @@ layout: base
       {% if page.image %}
         <figure class="article-cover">
           <img src="{% if page.image contains "https://" %}{{ page.image }}{% else %}{{ page.image | relative_url }}{% endif %}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high">
-          {% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}
+          {% if page.image_caption or page.image_credit_url %}<figcaption>{{ page.image_caption | escape }}{% if page.image_credit_url %} <a href="{{ page.image_credit_url }}" target="_blank" rel="noopener">Ficha, autoría y licencia</a>{% endif %}</figcaption>{% endif %}
         </figure>
       {% endif %}
 
