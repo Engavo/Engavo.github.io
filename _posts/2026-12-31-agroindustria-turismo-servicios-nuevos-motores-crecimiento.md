@@ -42,3 +42,21 @@ La diversificación se vuelve tangible cuando los sectores se conectan y las emp
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Evidencia reciente sobre empleo sectorial
+
+La Actualización Económica de Guinea Ecuatorial 2026 del Banco Mundial identifica la agroindustria y el turismo como sectores con potencial de generación de empleo, junto con oportunidades complementarias en pesca, servicios digitales y energía. El informe señala que el turismo emplea aproximadamente a 28.200 personas y presenta una participación femenina estimada del 75,2% y una participación juvenil del 24,9% en el empleo sectorial. Estos datos ayudan a concretar el debate: el turismo no es únicamente una actividad de visitantes, sino también una fuente de empleo para mujeres y jóvenes, aunque la calidad, formalidad y estabilidad de esos puestos deben evaluarse.
+
+El informe también describe obstáculos para el desarrollo turístico: infraestructura y servicios desigualmente distribuidos, oferta de alojamiento no siempre adaptada al ecoturismo, necesidad de formación profesional y limitaciones de conectividad y promoción. La existencia de atractivos naturales no sustituye esos requisitos. Una estrategia turística debe evaluar capacidad de carga ambiental, acceso, seguridad, servicios, conservación y demanda efectiva.
+
+## La complementariedad entre sectores
+
+La agroindustria necesita producción primaria fiable, energía, agua, almacenamiento, transporte y estándares sanitarios. El turismo puede generar demanda para alimentos, transporte, cultura, mantenimiento y servicios profesionales. La economía digital puede facilitar reservas, pagos, comercialización y gestión de pequeñas empresas. Las sinergias solo se materializan cuando existen proveedores capaces de cumplir calidad, precio y continuidad.
+
+La evaluación debe medir empleo formal, ingresos locales, compras a empresas nacionales, productividad, estacionalidad, impacto ambiental y supervivencia de los negocios. No basta con contabilizar visitantes, proyectos aprobados o inversiones anunciadas.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Actualización Económica de Guinea Ecuatorial 2026](https://www.bancomundial.org/es/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth), 4 de noviembre de 2026.
+- Banco Mundial, [Country Economic Memorandum 2025](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
