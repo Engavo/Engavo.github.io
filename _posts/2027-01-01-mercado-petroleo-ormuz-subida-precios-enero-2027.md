@@ -8,6 +8,9 @@ section: "internacional-energia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
+image: "/assets/img/CIENCIA,%20TECNOLOGÍA%20E%20INNOVACIÓN.png"
+image_alt: "Imagen temática sobre energía, tecnología y transformación internacional"
+image_caption: "Imagen temática de energía y tecnología; no representa una fotografía del estrecho de Ormuz ni de las instalaciones petroleras mencionadas."
 ---
 
 <div class="article-heading">
