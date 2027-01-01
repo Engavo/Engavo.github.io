@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}"
-       alt="Economía y desarrollo territorial mediante infraestructuras y conectividad"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La conectividad facilita el acceso a servicios, mercados y oportunidades productivas. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · TERRITORIO DESARROLLO</div>
   <h1>Conectividad territorial: carreteras, transporte y acceso a oportunidades en todo el país</h1>
