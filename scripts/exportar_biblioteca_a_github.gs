@@ -563,7 +563,7 @@ function bib_pdf_auditOne_(item) {
       notes.join(" "), text, now);
 
   } catch (err) {
-    return bib_pdf_resultRow_(item, "ERROR", "", "", "", "", hash,
+    return bib_pdf_resultRow_(item, "ERROR", "", "", "", "", "", hash,
       String(err && err.message ? err.message : err).slice(0, 1200) +
       " | Comprueba permisos, acceso al archivo y conversión de PDF.", "", now);
   } finally {
