@@ -7,10 +7,12 @@ permalink: /boletin/
 
 ## Suscríbete al boletín
 
+Introduce tu correo electrónico en el formulario que aparece a continuación y pulsa **«Suscribirme»**. Después, revisa tu bandeja de entrada para confirmar la suscripción.
+
 El Boletín de Noticias de Guinea Ecuatorial™ reúne las nuevas publicaciones del periódico: actualidad, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.
 
-<div class="_form_3"></div>
-<script src="https://javierclementeengonga.activehosted.com/f/embed.php?id=3" charset="utf-8"></script>
+<div class="_form_1"></div>
+<script src="https://javierclementeengonga.activehosted.com/f/embed.php?id=1" charset="utf-8"></script>
 
 Al enviar el formulario, solicitas recibir el boletín por correo electrónico. Puedes retirar tu consentimiento y darte de baja en cualquier momento mediante el enlace incluido en los correos.
 
