@@ -40,3 +40,22 @@ La Unión Africana será más influyente cuanto mayor sea su capacidad para arti
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Reformar instituciones para ejecutar Agenda 2063
+
+La Unión Africana inició en 2016 un proceso de reforma institucional para adaptar sus órganos a las responsabilidades de Agenda 2063. La propia Unión reconoce que la reforma debe mejorar la eficacia, la división del trabajo y la coordinación entre la Comisión, los órganos especializados, las comunidades económicas regionales y los Estados miembros.
+
+En enero de 2026, el presidente de la Comisión advirtió que Agenda 2063 seguía afrontando problemas de financiación, limitaciones en proyectos emblemáticos y capacidad institucional insuficiente para ejecutar sus prioridades. El diagnóstico subraya una cuestión esencial: la integración continental depende tanto de decisiones políticas como de instituciones capaces de preparar proyectos, movilizar recursos, supervisar su ejecución y rendir cuentas.
+
+## La división del trabajo y la rendición de cuentas
+
+Una arquitectura continental eficaz debe evitar duplicaciones entre la Unión Africana, las comunidades económicas regionales y los gobiernos nacionales. Para cada programa conviene identificar quién fija estándares, quién coordina, quién financia, quién ejecuta y quién evalúa. La subsidiariedad permite que las decisiones se adopten en el nivel más adecuado, mientras que la coordinación asegura coherencia regional.
+
+La capacidad institucional debe medirse mediante cumplimiento de mandatos, ejecución presupuestaria, resultados de programas, calidad de datos, participación de Estados miembros y seguimiento de decisiones. La unidad africana necesita instituciones que traduzcan los acuerdos en resultados tangibles para la población.
+
+**Fuentes documentales**
+
+- Unión Africana, [Overview of Institutional Reforms](https://au.int/en/aureforms/overview).
+- Unión Africana, [Agenda 2063: Overview](https://au.int/en/agenda2063/overview).
+- Unión Africana, [Statement on implementation of Agenda 2063](https://au.int/en/pressreleases/20260131/chairperson-delivered-keynote-ministerial-follow-committee-agenda2063), 31 de enero de 2026.
