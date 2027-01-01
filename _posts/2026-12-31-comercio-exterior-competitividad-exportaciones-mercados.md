@@ -12,11 +12,6 @@ image_alt: "Comercio internacional, intercambio y acceso a mercados."
 permalink: /2026/12/31/comercio-exterior-competitividad-exportaciones-mercados/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/COMERCIO Y RELACIONES INTERNACIONALES.png' | relative_url }}" alt="Comercio internacional, intercambio y acceso a mercados." loading="eager">
-  <figcaption>Comercio internacional, intercambio y acceso a mercados.</figcaption>
-</figure>
-
 El comercio exterior es una herramienta de desarrollo cuando permite a las empresas ampliar mercados, generar divisas, incorporar tecnología y sostener empleos productivos. Sin embargo, exportar no consiste únicamente en disponer de un producto y encontrar un comprador. Requiere cumplir estándares, calcular costes, organizar la logística, financiar operaciones y mantener relaciones comerciales fiables.
 
 La competitividad exportadora comienza dentro de la economía. Una empresa necesita energía estable, transporte eficiente, acceso a insumos, trabajadores formados y procedimientos administrativos previsibles. Si estos elementos fallan, los costes internos pueden eliminar cualquier ventaja de precio. Por eso, la política comercial debe coordinarse con las políticas de infraestructura, formación, financiación, calidad y desarrollo empresarial.
