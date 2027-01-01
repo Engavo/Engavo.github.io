@@ -8,9 +8,9 @@ section: "internacional-diplomacia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
-image: "/assets/img/COMERCIO%20Y%20RELACIONES%20INTERNACIONALES.png"
-image_alt: "Imagen temática sobre diplomacia y relaciones internacionales"
-image_caption: "Imagen temática de diplomacia internacional; no representa una fotografía de la Asamblea General ni del Consejo de Seguridad."
+image: "https://upload.wikimedia.org/wikipedia/commons/d/da/UNflags.jpg"
+image_alt: "Banderas de los Estados miembros frente a la sede de las Naciones Unidas en Nueva York"
+image_caption: 'Fotografía: Valarie / Wikimedia Commons. Licencia Creative Commons Atribución 3.0 (CC BY 3.0). <a href="https://commons.wikimedia.org/wiki/File:UNflags.jpg" target="_blank" rel="noopener">Ver ficha, autoría y licencia</a>.'
 ---
 
 <div class="article-heading">
