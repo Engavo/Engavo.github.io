@@ -2238,3 +2238,70 @@ body.newsletter-page-body .newsletter-form-frame {
     height: 840px;
   }
 }
+
+
+/* INTERNACIONAL: jerarquía de portada y páginas de área */
+.international-area-page {
+  max-width: 1200px;
+}
+.international-breadcrumb {
+  margin: 18px 0 0;
+  color: #667580;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.international-breadcrumb a,
+.international-back-link a {
+  color: #174f78;
+  font-weight: 800;
+}
+.international-area-intro {
+  margin-top: 22px;
+  margin-bottom: 28px;
+}
+.international-area-intro .news-section-heading {
+  display: block;
+}
+.international-area-intro .news-section-heading h2 {
+  margin: 8px 0 6px;
+}
+.international-area-intro .news-section-heading p {
+  max-width: 850px;
+  margin: 0;
+  color: #536575;
+}
+.international-main-story {
+  margin-top: 24px;
+}
+.international-main-story .news-section-heading {
+  align-items: baseline;
+}
+.international-main-story .news-feature {
+  margin-top: 20px;
+  padding: 0 0 30px;
+}
+.international-main-story .news-feature-image {
+  aspect-ratio: 16 / 10;
+}
+.international-main-story .news-feature-title {
+  font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+}
+.international-back-link {
+  margin: 34px 0 54px;
+  padding-top: 18px;
+  border-top: 1px solid #dce2e8;
+  font-size: .8rem;
+}
+@media (max-width: 760px) {
+  .international-main-story .news-feature {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .international-main-story .news-feature-title {
+    font-size: 1.65rem;
+  }
+  .international-area-intro .news-section-heading {
+    display: block;
+  }
+}
