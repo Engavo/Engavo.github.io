@@ -217,3 +217,22 @@ Para Guinea Ecuatorial, el desafío consiste en pasar de la incorporación dispe
 ---
 
 *Noticias de Guinea Ecuatorial™ — Tecnología, innovación, investigación y desarrollo.*
+
+
+## Fuentes de referencia para una política de soberanía tecnológica
+
+El diagnóstico de economía digital del Banco Mundial para Guinea Ecuatorial, publicado en 2024, analiza cinco pilares: infraestructura digital, plataformas públicas, servicios financieros digitales, empresas digitales y competencias. Identifica desafíos en conectividad, ciberseguridad, servicios públicos digitales, financiación y capacidades. Esta evaluación ofrece una línea de base más útil que las declaraciones generales sobre transformación digital.
+
+A escala continental, la Unión Africana aprobó en 2022 el Marco de Política de Datos para promover una gobernanza armonizada, un entorno digital confiable y el comercio digital intraafricano. En 2024 adoptó la Estrategia Continental de Inteligencia Artificial, que vincula el desarrollo de IA con derechos humanos, valores democráticos, Estado de derecho y mitigación de riesgos a lo largo del ciclo de vida de los sistemas.
+
+Estos marcos permiten precisar la soberanía tecnológica: capacidad de definir reglas, proteger derechos, gestionar datos, supervisar proveedores, desarrollar talento y participar en cadenas de valor. No significa fabricar todos los componentes ni prescindir de cooperación internacional; significa evitar dependencias que impidan operar, auditar, mantener o sustituir sistemas críticos.
+
+## Indicadores para evaluar autonomía y capacidad
+
+La política nacional debería medir cobertura y coste de conectividad, disponibilidad de servicios digitales, interoperabilidad entre organismos, incidentes de ciberseguridad, capacidad local de mantenimiento, formación de especialistas, compras tecnológicas con transferencia de conocimiento y participación de empresas nacionales. También debe publicar criterios de contratación, estándares de protección de datos y mecanismos para auditar sistemas automatizados.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099051724134540301), 2024.
+- Unión Africana, [AU Data Policy Framework](https://au.int/en/documents/20220728/au-data-policy-framework), 28 de julio de 2022.
+- Unión Africana, [Continental Artificial Intelligence Strategy](https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf), julio de 2024.
