@@ -40,3 +40,21 @@ Una política pública eficaz no se define por la intención de sus promotores n
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Evaluación durante todo el ciclo
+
+La OCDE define la evaluación de políticas públicas como un análisis estructurado y basado en evidencia del diseño, la implementación o los resultados de una intervención. Puede realizarse antes de iniciar una política, durante su ejecución o una vez concluida. Cada modalidad responde a una pregunta distinta: si la intervención está bien diseñada, si se está ejecutando como estaba previsto y si produjo los cambios buscados.
+
+Esta distinción evita confundir seguimiento con evaluación. El seguimiento registra recursos utilizados, actividades realizadas y avances observados. La evaluación analiza además por qué se produjeron determinados resultados, para quién, en qué condiciones y con qué relación entre costes y beneficios. Una política puede ejecutar todo su presupuesto y no resolver el problema que justificó su creación.
+
+## Una ficha mínima para cada programa
+
+En Guinea Ecuatorial, los programas públicos de mayor impacto deberían disponer de una ficha pública que identifique el problema, la población destinataria, la línea de base, los objetivos, el presupuesto, la entidad responsable, el calendario y los indicadores. Durante la ejecución deben publicarse avances y desviaciones; al cierre, una evaluación debe explicar resultados, limitaciones y recomendaciones.
+
+La evaluación debe ser proporcional al coste y al impacto de la intervención. Los programas pequeños pueden utilizar revisiones sencillas; las políticas de alto presupuesto o que afectan derechos y servicios esenciales requieren diseños más rigurosos y, cuando sea viable, evaluaciones independientes.
+
+**Fuentes documentales**
+
+- OCDE, [Public policy monitoring and evaluation](https://www.oecd.org/en/topics/public-policy-monitoring-and-evaluation.html).
+- OCDE, [Quality Budget Institutions: Informed spending decisions](https://www.oecd.org/en/publications/quality-budget-institutions_8e811202-en/full-report/informed-spending-decisions_7fe0254b.html).
