@@ -40,3 +40,22 @@ La diplomacia africana será más eficaz cuando combine unidad estratégica y pl
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## La posición común africana en la reforma de Naciones Unidas
+
+Un ejemplo concreto de coordinación diplomática es la posición africana sobre la reforma del Consejo de Seguridad de Naciones Unidas, articulada en el Consenso de Ezulwini y la Declaración de Sirte. La Unión Africana mantiene la demanda de al menos dos puestos permanentes con todas las prerrogativas de esa categoría —incluido el veto mientras exista— y cinco puestos no permanentes para el continente en un Consejo ampliado.
+
+En mayo de 2026, el presidente de la Comisión de la Unión Africana reiteró esa posición y pidió mayor coordinación política y alianzas estratégicas para convertir el respaldo internacional en reformas efectivas. La cuestión muestra tanto la fuerza como la dificultad de la diplomacia colectiva: la unidad de posición requiere acordar criterios de representación, sostener la coordinación y negociar con actores que tienen intereses diferentes.
+
+La incorporación de la Unión Africana como miembro permanente del G20 desde 2023 constituye otro cambio en la representación del continente en foros económicos globales. Sin embargo, la presencia institucional no garantiza por sí misma resultados. Es necesario preparar posiciones técnicas, coordinar a los Estados miembros y dar seguimiento a compromisos sobre deuda, financiación, comercio, clima y desarrollo.
+
+## Qué necesita una diplomacia africana eficaz
+
+La coordinación debe traducirse en mandatos claros, equipos negociadores con conocimiento especializado, mecanismos de consulta entre capitales y seguimiento de acuerdos. También requiere recursos para que las posiciones comunes no dependan únicamente de reuniones de alto nivel. Los países deben compartir análisis y evitar que compromisos bilaterales incompatibles debiliten la agenda continental.
+
+**Fuentes documentales**
+
+- Unión Africana, [Declaración sobre la posición africana común para la reforma del Consejo de Seguridad](https://au.int/en/pressreleases/20260511/auc-chairperson-reaffirmed-africas-position-un-security-council-reform), 11 de mayo de 2026.
+- Unión Africana, [Decisión sobre la reforma del Consejo de Seguridad y el Consenso de Ezulwini](https://au.int/sites/default/files/decisions/36461-assembly_au_dec_713_-_748_xxxii_e.pdf).
+- Unión Africana, [The African Union and the G20](https://au.int/en/pressreleases).
