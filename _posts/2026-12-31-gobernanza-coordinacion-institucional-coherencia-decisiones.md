@@ -40,3 +40,19 @@ La gobernanza se fortalece cuando las instituciones dejan de actuar como compart
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## Coordinación y gestión pública: reformas en marcha que deben evaluarse
+
+El informe del FMI sobre Guinea Ecuatorial de diciembre de 2025 describió avances en la modernización de la gestión de las finanzas públicas. El sistema integrado CONTFIN estaba operativo en las oficinas ministeriales de Bioko, y las autoridades preveían extenderlo a las oficinas de la región continental e incorporar el gasto de capital. El mismo informe señaló que el Parlamento había aprobado una nueva ley de contratación pública y que se preparaba un manual de ejecución presupuestaria.
+
+Estos avances deben evaluarse por su cobertura y funcionamiento efectivo, no únicamente por su aprobación formal. La coordinación mejora cuando los sistemas comparten datos fiables, las competencias están claras y los organismos pueden resolver incidencias. Si las plataformas no se conectan, los procedimientos no se armonizan o los responsables no tienen formación suficiente, la tecnología puede reproducir la fragmentación existente.
+
+## Una matriz de coordinación verificable
+
+Para cada política transversal conviene identificar una entidad líder, organismos participantes, decisiones que debe adoptar cada uno, calendario, recursos, sistema de información y mecanismo para resolver desacuerdos. La publicación de actas de seguimiento, indicadores de cumplimiento y desviaciones permite conocer si la coordinación está produciendo resultados.
+
+**Fuentes documentales**
+
+- Fondo Monetario Internacional, [Third Review under the Staff-Monitored Program: Republic of Equatorial Guinea](https://www.imf.org/-/media/files/publications/cr/2026/english/1gnqea2026001-source-pdf.pdf), diciembre de 2025.
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-diversified-inclusive-growth), 4 de noviembre de 2026.
