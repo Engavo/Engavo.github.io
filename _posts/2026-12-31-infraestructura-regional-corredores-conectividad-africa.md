@@ -40,3 +40,19 @@ La geografía africana no es una condena ni una ventaja automática. Se conviert
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## PIDA: una cartera continental de infraestructura
+
+El Programa para el Desarrollo de Infraestructuras en África (PIDA) es el marco continental de la Unión Africana para coordinar inversiones en transporte, energía, agua transfronteriza y tecnologías de información y comunicación. Su segundo Plan de Acción Prioritaria (PAP 2), correspondiente a 2021–2030, comprende 69 proyectos regionales con un coste estimado de 160.700 millones de dólares, según la información publicada por la Unión Africana en octubre de 2026.
+
+La dimensión de la cartera muestra que la conectividad regional requiere coordinación financiera, técnica y política entre varios países. Un corredor no se completa con la construcción de una carretera o un puerto: necesita procedimientos fronterizos compatibles, servicios de transporte, seguridad logística, mantenimiento y conexiones con centros productivos.
+
+## Qué determina el rendimiento de un corredor
+
+El Banco Mundial, en su informe *Integrating Africa: From Threads to Hubs* de 2026, señala que los corredores y bienes públicos regionales deben conectarse con cadenas de valor y sistemas interoperables. El informe recomienda medir tiempos de cruce, costes logísticos, fiabilidad de infraestructuras, reconocimiento de estándares y participación empresarial. Esos indicadores permiten comprobar si una inversión física reduce realmente la distancia económica entre mercados.
+
+**Fuentes documentales**
+
+- Unión Africana, [PIDA Steering Committee: revisión de PIDA PAP 2 y cartera de proyectos](https://au.int/en/pressreleases/20261006/pida-steering-committee-concludes-addis-ababa-launches-mid-term-review), 6 de octubre de 2026.
+- Banco Mundial, [Integrating Africa: From Threads to Hubs](https://www.worldbank.org/en/brief/2026/08/25/integrating-africa-from-threads-to-hubs), 25 de agosto de 2026.
