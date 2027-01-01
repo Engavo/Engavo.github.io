@@ -22,11 +22,6 @@ tags:
   - rendición de cuentas
 ---
 
-<figure class="article-cover">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Sede_del_Ministerio_en_Malabo_2.jpg/960px-Sede_del_Ministerio_en_Malabo_2.jpg" alt="Sede del Ministerio de Asuntos Exteriores y Cooperación en Malabo 2." loading="eager" fetchpriority="high">
-  <figcaption>Sede del Ministerio de Asuntos Exteriores y Cooperación en Malabo 2. Fotografía tomada el 11 de enero de 2022. Autoría institucional atribuida al Ministerio; fotografía de Oscar Cerrudo. Wikimedia Commons, licencia CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Sede_del_Ministerio_en_Malabo_2.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">INVESTIGACIÓN · GESTIÓN PÚBLICA · GASTO Y RESULTADOS</div>
   <h1>Gestión pública: ¿cuánto cuestan las decisiones del Estado y cómo se mide su eficacia?</h1>
