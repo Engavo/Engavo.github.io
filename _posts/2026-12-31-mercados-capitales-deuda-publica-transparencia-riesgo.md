@@ -40,3 +40,22 @@ Los mercados financieros pueden ampliar las opciones de financiación, pero no s
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## La posición de Guinea Ecuatorial: deuda, crédito y transparencia
+
+El informe estadístico *Guinea Ecuatorial en cifras 2026*, elaborado por el INEGE, sitúa la deuda pública al cierre de 2025 en 2.413.100 millones de francos CFA, equivalentes al 32,3% del PIB. Según el mismo documento, la deuda interna representaba el 80,3% del total. Estas cifras describen el saldo agregado y su composición, pero no sustituyen un análisis de vencimientos, tipos de interés, atrasos, garantías y obligaciones contingentes.
+
+El Banco Mundial ha señalado que el crédito al sector privado equivalía a solo el 5,9% del PIB en 2023 y que el acceso a financiación es el principal obstáculo declarado por una proporción importante de empresas. Por ello, desarrollar mercados de capitales no consiste únicamente en emitir deuda pública: también exige mejorar la intermediación financiera, la información empresarial, la protección de inversores y las condiciones para financiar empresas productivas.
+
+## Transparencia antes que expansión de emisiones
+
+Un mercado de deuda sostenible necesita publicar calendario de emisiones, resultados de subastas, tipos de interés, vencimientos, tenedores por categorías, uso de fondos y riesgos fiscales. La gestión de la deuda debe incluir pasivos de empresas públicas, garantías, atrasos y asociaciones público-privadas. La información debe ser consistente con el presupuesto y las cuentas públicas.
+
+Para empresas, los mercados de capitales pueden complementar el crédito bancario mediante bonos, instrumentos de financiación de proyectos o participaciones de capital, pero requieren estados financieros fiables, auditoría, gobierno corporativo, supervisión y mecanismos de protección de inversores. Sin esos fundamentos, la apertura de nuevos instrumentos puede aumentar riesgos en lugar de ampliar financiación productiva.
+
+**Fuentes documentales**
+
+- INEGE, [Guinea Ecuatorial en cifras 2026](https://inege.org/wp-content/uploads/2026/12/Guinea_Ecuatorial_en_Cifras_2026.pdf).
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth).
+- Banco Mundial, [Equatorial Guinea Country Economic Memorandum 2025](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099022425125016157).
