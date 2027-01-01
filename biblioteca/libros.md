@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Libros
-subtitle: Catálogo bibliográfico de la Biblioteca Digital de Guinea Ecuatorial.
+title: Libros y publicaciones
+subtitle: Inventario digital y fichas bibliográficas de la Biblioteca Digital de Guinea Ecuatorial.
 permalink: /biblioteca/libros/
 ---
 
@@ -78,6 +78,44 @@ permalink: /biblioteca/libros/
         La plantilla está conectada al inventario exportado desde Google Sheets. Todavía no se ha publicado ningún registro porque la primera exportación debe autorizarse desde el proyecto Apps Script vinculado a la hoja.
       </p>
     {% endif %}
+  </section>
+
+  {% assign fichas_editoriales = site.posts | where: "section", "biblioteca-libros" | sort: "title" %}
+  {% assign total_fichas_editoriales = fichas_editoriales | size %}
+  <section class="news-section" id="fichas-editoriales">
+    <div class="news-section-heading">
+      <h2>Fichas bibliográficas de referencia</h2>
+      <p>{{ total_fichas_editoriales }} fichas individuales. La identificación del título y la autoría se mantiene separada de los datos editoriales que todavía requieren cotejo.</p>
+    </div>
+    <p>
+      El cotejo con el inventario digital ha permitido asociar 18 fichas a un archivo por coincidencia de título, identificar 6 archivos candidatos que requieren comparación del contenido y dejar 2 títulos sin un archivo equivalente localizado en el inventario actual. Las coincidencias no se consideran una verificación de edición hasta revisar el PDF.
+    </p>
+    <div class="news-grid">
+      {% for ficha in fichas_editoriales %}
+        <article class="news-card">
+          <div class="news-card-content">
+            <span class="news-card-type">{{ ficha.content_type | default: "PUBLICACIÓN" | escape }} · FICHA BIBLIOGRÁFICA</span>
+            <h3 class="news-card-title">{{ ficha.title | escape }}</h3>
+            <p class="news-card-description">{{ ficha.catalog_status | default: "Registro bibliográfico provisional" | escape }}</p>
+            <a class="news-card-link" href="{{ ficha.url | relative_url }}">Abrir ficha bibliográfica →</a>
+            {% if ficha.drive_url %}
+              <p><a class="news-card-link" href="{{ ficha.drive_url | escape }}" target="_blank" rel="noopener noreferrer">Abrir archivo asociado en Google Drive →</a></p>
+            {% endif %}
+            {% if ficha.candidate_drive_url %}
+              <p><a class="news-card-link" href="{{ ficha.candidate_drive_url | escape }}" target="_blank" rel="noopener noreferrer">Consultar archivo candidato →</a></p>
+            {% endif %}
+            {% if ficha.candidate_drive_urls %}
+              {% for candidate_url in ficha.candidate_drive_urls %}
+                <p><a class="news-card-link" href="{{ candidate_url | escape }}" target="_blank" rel="noopener noreferrer">Consultar archivo candidato {{ forloop.index }} →</a></p>
+              {% endfor %}
+            {% endif %}
+            {% unless ficha.drive_url or ficha.candidate_drive_url or ficha.candidate_drive_urls %}
+              <p><small>Archivo equivalente no localizado en el inventario actual.</small></p>
+            {% endunless %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
   </section>
 
   <section class="news-section">
