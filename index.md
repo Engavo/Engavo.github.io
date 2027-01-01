@@ -10,7 +10,7 @@ full-width: true
   {% if featured_post %}
   <section class="home-lead" aria-label="Noticia principal">
     <a class="home-lead-image" href="{{ featured_post.url | relative_url }}">
-      <img src="{{ featured_post.image | relative_url }}" alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" fetchpriority="high">
+      <img src="{% if featured_post.image contains "https://" %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}" alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" fetchpriority="high">
     </a>
     <div class="home-lead-copy">
       <div class="home-kicker">ACTUALIDAD EDITORIAL · ANÁLISIS</div>
@@ -29,7 +29,7 @@ full-width: true
       {% for post in latest_posts limit:3 %}
       <article class="home-latest-card">
         <a class="home-latest-image" href="{{ post.url | relative_url }}">
-          <img src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
+          <img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
         </a>
         <div class="home-latest-copy">
           <span class="home-kicker">{% if post.section contains "guinea" %}ACTUALIDAD NACIONAL{% elsif post.section contains "africa" %}ÁFRICA{% elsif post.section contains "economia" %}ECONOMÍA{% elsif post.section contains "tecnologia" %}TECNOLOGÍA{% else %}ANÁLISIS{% endif %}</span>
