@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/guinea-ecuatorial-economia-diversificada-portada.png' | relative_url }}"
-       alt="Representación de diversificación económica, actividad empresarial y producción nacional"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La participación empresarial nacional requiere capacidades productivas y acceso competitivo a los mercados. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · ECONOMIA</div>
   <h1>Empresas nacionales y proveedores locales: cómo ampliar la participación productiva en la economía ecuatoguineana</h1>
