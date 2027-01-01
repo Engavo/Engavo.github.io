@@ -12,11 +12,6 @@ image_alt: "Instituciones y servicios que sostienen la actividad económica."
 permalink: /2026/12/31/sistema-financiero-inclusion-credito-ahorro-productivo/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}" alt="Instituciones y servicios que sostienen la actividad económica." loading="eager">
-  <figcaption>Instituciones y servicios que sostienen la actividad económica.</figcaption>
-</figure>
-
 Un sistema financiero cumple una función esencial: canaliza recursos desde quienes ahorran hacia hogares, empresas y proyectos que necesitan financiación. También facilita pagos, gestiona riesgos y permite realizar transacciones con mayor seguridad. Su contribución al desarrollo depende de la confianza, la estabilidad, la competencia y la capacidad de atender a distintos segmentos de la población y de la economía.
 
 La inclusión financiera no se limita a abrir cuentas. Una persona o empresa necesita productos adecuados, costes transparentes, protección frente a fraudes y capacidad para utilizar los servicios. El acceso debe acompañarse de educación financiera y mecanismos eficaces de reclamación. Sin confianza, la disponibilidad formal de una cuenta no garantiza que se convierta en una herramienta cotidiana.
