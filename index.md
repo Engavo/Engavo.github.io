@@ -5,7 +5,6 @@ subtitle: "Información, análisis, investigación y documentación sobre Guinea
 full-width: true
 ---
 
-<p class="home-initiative" style="text-align:center; margin-top:-0.6rem; margin-bottom:1.8rem; font-size:0.88rem; color:#6b7280;">Una iniciativa de Javier Clemente Engonga Avomo</p>
 
 <div class="news-homepage">
   {% assign featured_post = site.posts | where: "featured", true | first %}
