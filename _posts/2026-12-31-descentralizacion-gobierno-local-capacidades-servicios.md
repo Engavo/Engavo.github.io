@@ -12,11 +12,6 @@ image_alt: "Administración pública y capacidad institucional."
 permalink: /2026/12/31/descentralizacion-gobierno-local-capacidades-servicios/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}" alt="Administración pública y capacidad institucional." loading="eager">
-  <figcaption>Administración pública y capacidad institucional.</figcaption>
-</figure>
-
 La descentralización puede acercar la toma de decisiones a las comunidades, mejorar la adaptación de los servicios y ampliar la participación ciudadana. Pero no produce automáticamente una administración más eficaz. Su éxito depende de cómo se distribuyen las competencias, qué recursos se transfieren, qué capacidades existen y cómo se supervisa el uso de fondos públicos.
 
 El primer requisito es una asignación clara de funciones. Los ciudadanos y los funcionarios deben saber qué nivel de gobierno es responsable de cada servicio. Las competencias compartidas necesitan reglas de coordinación para evitar vacíos o duplicidades. La claridad jurídica también facilita evaluar resultados y exigir responsabilidades.
