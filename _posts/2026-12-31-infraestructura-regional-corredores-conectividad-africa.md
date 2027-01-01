@@ -12,11 +12,6 @@ image_alt: "Conectividad comercial y relaciones económicas entre países africa
 permalink: /2026/12/31/infraestructura-regional-corredores-conectividad-africa/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/COMERCIO Y RELACIONES INTERNACIONALES.png' | relative_url }}" alt="Conectividad comercial y relaciones económicas entre países africanos." loading="eager">
-  <figcaption>Conectividad comercial y relaciones económicas entre países africanos.</figcaption>
-</figure>
-
 África posee una geografía de enormes posibilidades, pero la distancia entre centros de producción, mercados y puertos sigue representando un coste considerable para muchas economías. La integración no depende únicamente de acuerdos diplomáticos o comerciales: necesita conexiones físicas y digitales que permitan transportar mercancías, prestar servicios y compartir energía e información.
 
 Un corredor económico no es simplemente una carretera que atraviesa varios países. Es un sistema que articula puertos, pasos fronterizos, ferrocarriles, centros logísticos, parques industriales, redes energéticas, servicios digitales y ciudades. Su valor depende de la continuidad del trayecto y de la coordinación entre los territorios que conecta. Una infraestructura moderna pierde eficacia si en la frontera se multiplican los controles, si faltan instalaciones de almacenamiento o si los procedimientos cambian de manera imprevisible.
