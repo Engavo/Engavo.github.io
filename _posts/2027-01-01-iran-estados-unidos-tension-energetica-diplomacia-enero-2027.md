@@ -8,9 +8,9 @@ section: "internacional-geopolitica"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
-image: "/assets/img/ÁFRICA%20Y%20EL%20MUNDO.png"
-image_alt: "Imagen temática de actualidad internacional y geopolítica"
-image_caption: "Imagen temática de la sección Internacional; no representa una fotografía del episodio descrito."
+image: "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10047127/1000w_q95.jpg"
+image_alt: "Buque mercante navega por el estrecho de Ormuz observado desde una aeronave militar"
+image_caption: 'Fotografía: Senior Chief Petty Officer Amanda Dunford / U.S. Central Command, vía DVIDS. Dominio público. Imagen tomada el 25 de octubre de 2026; ilustra la ruta marítima, no un incidente descrito en esta noticia. <a href="https://www.dvidshub.net/image/10047127/centcom-commander-visits-strait-hormuz-during-milestone-week" target="_blank" rel="noopener">Ficha y crédito original</a>.'
 ---
 
 <div class="article-heading">
