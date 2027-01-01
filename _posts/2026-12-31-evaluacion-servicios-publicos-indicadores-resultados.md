@@ -12,11 +12,6 @@ image_alt: "Análisis e investigación de servicios públicos"
 permalink: /2026/12/31/evaluacion-servicios-publicos-indicadores-resultados/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ANÁLISIS E INVESTIGACIÓN.png' | relative_url }}" alt="Análisis e investigación de servicios públicos" loading="eager">
-  <figcaption>Análisis e investigación de servicios públicos.</figcaption>
-</figure>
-
 La calidad de los servicios públicos influye directamente en la vida cotidiana y en la confianza que la ciudadanía deposita en las instituciones. Sin embargo, evaluar un servicio no consiste simplemente en comprobar cuánto dinero se ha gastado o cuántas actividades se han realizado. La evaluación debe determinar si las personas pueden acceder al servicio, si reciben una atención adecuada y si la intervención produce los resultados que justificaron su creación.
 
 Una política de evaluación útil comienza por definir qué problema pretende resolver el servicio y para quién. Después establece indicadores, identifica fuentes de información, compara resultados con una referencia y analiza las causas de las diferencias. Este procedimiento permite distinguir entre una dificultad de diseño, una insuficiencia de recursos, un problema de gestión o una barrera que afecta a determinados grupos o territorios.
