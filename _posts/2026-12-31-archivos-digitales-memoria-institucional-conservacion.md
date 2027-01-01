@@ -74,3 +74,22 @@ Un país que conserva sus documentos conserva la posibilidad de explicar sus dec
 La transformación digital será verdaderamente útil cuando los documentos no solo estén escaneados, sino identificados, protegidos, contextualizados y disponibles conforme a las reglas aplicables. Esa es la diferencia entre almacenar archivos y construir una infraestructura de memoria pública.
 
 Noticias de Guinea Ecuatorial™ considera que la documentación y la conservación son condiciones del conocimiento público. Preservar los archivos significa proteger evidencias, facilitar la investigación y evitar que la historia administrativa y social dependa únicamente de recuerdos dispersos.
+
+
+## Estándares y preservación a largo plazo
+
+La digitalización debe apoyarse en políticas de gestión documental, no solo en equipos de escaneo y almacenamiento. La norma ISO 15489-1:2016 establece principios para crear, capturar y gestionar documentos en cualquier formato. Incluye responsabilidades, metadatos, controles, formación y procesos de gestión. La norma subraya que los documentos deben conservar autenticidad, fiabilidad, integridad y usabilidad para funcionar como evidencia de las actividades de una organización.
+
+En términos prácticos, cada documento digital necesita identificador, fecha, autor o unidad responsable, contexto administrativo, formato, historial de cambios, clasificación de acceso y reglas de conservación. La integridad requiere registrar alteraciones autorizadas y proteger los archivos frente a cambios no autorizados. La usabilidad exige que puedan localizarse, recuperarse, presentarse e interpretarse con el paso del tiempo.
+
+UNESCO recuerda que la digitalización de archivos en riesgo permite proteger materiales frágiles y ampliar el acceso, pero advierte que una parte importante del patrimonio documental sigue sin digitalizarse o permanece fuera del alcance de investigadores y del público. Digitalizar no sustituye la conservación del original cuando este debe preservarse, ni resuelve por sí sola los problemas de derechos, descripción y acceso.
+
+## Una política institucional aplicable
+
+Las instituciones deberían aprobar calendarios de conservación, políticas de respaldo, planes de recuperación ante desastres, controles de acceso, inventarios de formatos y procedimientos para migrar archivos cuando una tecnología quede obsoleta. La eliminación documental debe responder a reglas legales y archivísticas, no a decisiones improvisadas por falta de espacio.
+
+**Fuentes documentales**
+
+- ISO, [ISO 15489-1:2016 — Information and documentation: Records management](https://www.iso.org/standard/62542.html).
+- UNESCO, [Digitization Projects and preservation of documentary heritage](https://www.unesco.org/en/archives/digitizationprojects), actualización de 30 de octubre de 2026.
+- UNESCO, [Memory of the World Programme](https://www.unesco.org/en/memory-world).
