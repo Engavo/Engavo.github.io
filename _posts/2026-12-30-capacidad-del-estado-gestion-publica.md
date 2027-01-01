@@ -8,7 +8,7 @@ section: "analisis"
 subsection: "gestion-publica"
 content_type: "analisis"
 featured: true
-image: "/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png"
+image: "/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png.png"
 image_alt: "Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
 ---
 
@@ -62,7 +62,7 @@ image_alt: "Capacidad del Estado, instituciones eficaces y gestión pública en 
 
 <figure class="article-cover">
   <img
-    src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png' | relative_url }}"
+    src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png.png' | relative_url }}"
     alt="Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
     loading="eager"
     fetchpriority="high">
