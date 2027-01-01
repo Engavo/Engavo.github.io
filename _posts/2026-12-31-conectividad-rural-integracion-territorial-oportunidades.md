@@ -80,3 +80,21 @@ La evaluación debe realizarse antes y después de la inversión, con datos que 
 La integración territorial consiste en reducir las barreras que separan a las personas de los servicios y a los productores de los mercados. Requiere redes bien planificadas, transporte fiable, conexiones secundarias y mantenimiento.
 
 Una política de conectividad eficaz no se mide únicamente por kilómetros construidos, sino por las oportunidades que permite alcanzar y por la continuidad de los servicios que ofrece.
+
+
+## El diagnóstico: no basta con construir carreteras
+
+El memorando económico del Banco Mundial sobre Guinea Ecuatorial publicado en 2025 describe una infraestructura física —especialmente la red de carreteras— relativamente desarrollada, pero identifica debilidades en la logística, la facilitación del comercio y la conexión con mercados extranjeros. Esta distinción es importante: una carretera puede existir y, aun así, no garantizar transporte regular, mantenimiento, servicios de carga o conexión eficiente con centros de producción y consumo.
+
+El diagnóstico de economía digital del Banco Mundial también identifica diferencias de acceso a electricidad y conectividad entre zonas urbanas y rurales. En consecuencia, la integración territorial debe planificarse como una combinación de transporte, energía, telecomunicaciones y servicios, no como un programa limitado a obras viales.
+
+## Medir la conectividad por el acceso efectivo
+
+Los proyectos deben evaluarse por el tiempo real de viaje a escuelas, centros sanitarios y mercados; la regularidad y coste del transporte; los días de interrupción de las rutas; el acceso a electricidad y telecomunicaciones; y el coste de mantenimiento por kilómetro. Para la conectividad digital conviene medir cobertura, velocidad, precio y continuidad del servicio, con desagregación territorial.
+
+La planificación debe identificar primero las localidades y actividades que afrontan mayores barreras, comparar alternativas y priorizar intervenciones con beneficios verificables. Las conexiones secundarias y los servicios regulares pueden ser tan importantes como las grandes infraestructuras.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Country Economic Memorandum 2025: Building the Foundations for Renewed, More Diversified and Inclusive Growth](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099051724134540301), 2024.
