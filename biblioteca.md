@@ -98,19 +98,20 @@ permalink: /biblioteca/
 
   <section class="news-section" id="catalogo-bibliografico">
     <div class="news-section-heading">
-      <h2>Catálogo digital de libros</h2>
-      <p>Consulta directamente las obras incorporadas al inventario bibliográfico.</p>
+      <h2>Inventario digital de publicaciones</h2>
+      <p>Consulta los libros, revistas, informes, estudios, expedientes y otros documentos digitales incorporados al inventario.</p>
     </div>
 
     {% if total_libros > 0 %}
       <p>
-        <strong>Registros incorporados:</strong> {{ total_libros }}.
+        <strong>Archivos registrados:</strong> {{ total_libros }}.
         <strong>Portadas asociadas:</strong> {{ inventario.total_portadas | default: 0 }}.
         <strong>Registros sin portada:</strong> {{ inventario.total_sin_portada | default: 0 }}.
       </p>
       {% if inventario.actualizado %}
         <p><small>Inventario actualizado: {{ inventario.actualizado | date: "%d/%m/%Y %H:%M" }} UTC.</small></p>
-      {% endif %}
+            <p><small>La clasificación del tipo documental se infiere provisionalmente del título del archivo y debe confirmarse mediante revisión del PDF. Los registros con nombres coincidentes se conservan y se señalan para cotejo; no se eliminan automáticamente.</small></p>
+{% endif %}
 
       <div class="news-grid">
         {% for libro in registros_libros %}
@@ -127,7 +128,7 @@ permalink: /biblioteca/
               {% endif %}
             </div>
             <div class="news-card-content">
-              <span class="news-card-type">REGISTRO BIBLIOGRÁFICO · {{ libro.category | escape }}</span>
+              <span class="news-card-type">{{ libro.document_type | default: 'PUBLICACIÓN' | escape }} · ARCHIVO DIGITAL</span>
               <h3 class="news-card-title">{{ libro.title | escape }}</h3>
               {% if libro.drive_url and libro.drive_url != "" %}
                 <a class="news-card-link"
