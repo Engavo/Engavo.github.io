@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-       alt="Actividad comercial y económica vinculada a la producción y distribución de alimentos"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La cadena agroalimentaria conecta producción, transformación, transporte y mercados. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · ECONOMIA</div>
   <h1>De la producción al mercado: construir una cadena agroalimentaria más sólida en Guinea Ecuatorial</h1>
