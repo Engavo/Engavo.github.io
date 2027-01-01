@@ -387,7 +387,7 @@ permalink: /investigacion/
 
             {% if post.image %}
               <a class="news-card-image-link" href="{{ post.url | relative_url }}">
-                <img class="news-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title }}">
+                <img class="news-card-image" src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title }}">
               </a>
             {% endif %}
 
