@@ -1,20 +1,24 @@
 ---
 layout: page
-title: "Boletín informativo y RSS"
-subtitle: "Una vía para seguir las nuevas publicaciones de Noticias de Guinea Ecuatorial™."
+title: "Boletín de Noticias de Guinea Ecuatorial™"
+subtitle: "Recibe nuevas publicaciones, análisis e investigaciones directamente en tu correo electrónico."
 permalink: /boletin/
 ---
 
-## Sigue las publicaciones del periódico
+## Suscríbete al boletín
 
-Puedes recibir las nuevas publicaciones mediante el canal RSS del sitio:
+El Boletín de Noticias de Guinea Ecuatorial™ reúne las nuevas publicaciones del periódico: actualidad, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.
+
+<div class="_form_2"></div>
+<script src="https://javierclementeengonga.activehosted.com/f/embed.php?id=2" charset="utf-8"></script>
+
+Al enviar el formulario, solicitas recibir comunicaciones editoriales por correo electrónico. Puedes darte de baja en cualquier momento mediante el enlace incluido en cada envío.
+
+## Sigue las publicaciones mediante RSS
+
+También puedes incorporar el periódico a tu lector de noticias mediante el canal RSS:
 
 <p><a class="home-button" href="{{ '/feed.xml' | relative_url }}">ABRIR EL CANAL RSS →</a></p>
 
-El canal RSS permite incorporar Noticias de Guinea Ecuatorial™ a un lector de noticias y consultar las nuevas publicaciones sin depender de redes sociales.
+El RSS permite consultar las nuevas publicaciones sin depender de redes sociales.
 
-## Suscripción por correo electrónico
-
-La suscripción por correo electrónico todavía no está activada. No se muestra un formulario que recoja direcciones sin disponer de un servicio real de gestión de suscripciones, consentimiento, protección de datos y bajas.
-
-La activación del boletín por correo se realizará cuando esté configurado ese servicio y se publique la información correspondiente sobre privacidad y tratamiento de datos.
