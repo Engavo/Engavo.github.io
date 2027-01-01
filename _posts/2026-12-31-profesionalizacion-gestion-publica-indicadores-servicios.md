@@ -12,11 +12,6 @@ image_alt: "Instituciones públicas y gestión administrativa."
 permalink: /2026/12/31/profesionalizacion-gestion-publica-indicadores-servicios/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}" alt="Instituciones públicas y gestión administrativa." loading="eager">
-  <figcaption>Instituciones públicas y gestión administrativa.</figcaption>
-</figure>
-
 La gestión pública no debe evaluarse únicamente por el número de instituciones, programas o recursos presupuestarios que administra. Su valor se observa en la calidad de los servicios que recibe la población, en la capacidad para resolver problemas colectivos y en la confianza que generan sus procedimientos. Una administración orientada a resultados comienza por definir qué debe mejorar, quién es responsable y cómo se comprobará el avance.
 
 El primer paso es traducir las prioridades políticas en objetivos operativos. Expresiones como modernizar, mejorar o fortalecer son insuficientes si no se acompañan de metas concretas. En educación, por ejemplo, pueden observarse asistencia, aprendizaje, disponibilidad de docentes y condiciones de los centros. En salud, acceso, tiempos de atención, abastecimiento y continuidad de servicios. En administración, plazos de tramitación, resolución de expedientes y satisfacción de los usuarios.
