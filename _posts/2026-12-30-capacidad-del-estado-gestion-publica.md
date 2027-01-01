@@ -60,18 +60,6 @@ image_alt: "Capacidad del Estado, instituciones eficaces y gestión pública en 
 }
 </style>
 
-<figure class="article-cover">
-  <img
-    src="{{ '/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png.png' | relative_url }}"
-    alt="Capacidad del Estado, instituciones eficaces y gestión pública en Guinea Ecuatorial"
-    loading="eager"
-    fetchpriority="high">
-  <figcaption>
-    Gestión pública, capacidad institucional y transformación del Estado.
-    Imagen editorial ilustrativa.
-  </figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">ANÁLISIS · GESTIÓN PÚBLICA</div>
   <h1>La capacidad del Estado: instituciones eficaces, gestión pública y resultados para la sociedad</h1>
