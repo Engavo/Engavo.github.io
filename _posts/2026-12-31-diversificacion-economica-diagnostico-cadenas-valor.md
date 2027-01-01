@@ -12,11 +12,6 @@ image_alt: "Economía y desarrollo productivo"
 permalink: /2026/12/31/diversificacion-economica-diagnostico-cadenas-valor/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}" alt="Economía y desarrollo productivo" loading="eager">
-  <figcaption>Economía y desarrollo productivo.</figcaption>
-</figure>
-
 La diversificación económica suele presentarse como una prioridad estratégica para los países que desean reducir su exposición a un número limitado de actividades. Sin embargo, convertir ese objetivo en una política eficaz requiere algo más que identificar sectores prometedores. Hace falta conocer las capacidades existentes, estudiar la demanda, medir los costes, identificar restricciones y determinar qué eslabones de las cadenas de valor pueden desarrollarse de forma competitiva.
 
 Un diagnóstico serio debe comenzar por una pregunta concreta: ¿qué actividades pueden ampliar de manera sostenible la producción, el empleo, los ingresos y las capacidades nacionales? La respuesta no puede obtenerse únicamente mediante declaraciones de intención. Debe apoyarse en información verificable y en un análisis que distinga oportunidades reales de expectativas todavía no demostradas.
