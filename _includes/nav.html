@@ -47,11 +47,7 @@
             <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
           </li>
         {%- endif -%}
-      {%- endfor -%}
-      <li class="nav-item nav-item-archive">
-        <a class="nav-link archive-nav-button" href="https://sites.google.com/view/noticias-de-guinea-ecuatorial/home" target="_blank" rel="noopener noreferrer" aria-label="Abrir el archivo histórico de Noticias de Guinea Ecuatorial">ARCHIVO</a>
-      </li>
-      {% if site.post_search %}
+      {%- endfor -%}{% if site.post_search %}
         <li class="nav-item">
           <a class="nav-link" id="nav-search-link" href="#" title="Search">
             <span id="nav-search-icon" class="fa fa-search"></span>
