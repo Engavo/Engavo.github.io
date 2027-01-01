@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}"
-       alt="Vida urbana y transformación de las ciudades africanas"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La calidad urbana se mide por la accesibilidad, los servicios y las oportunidades de sus habitantes. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · SOCIEDAD CULTURA</div>
   <h1>Transformación urbana y vida cotidiana: planificar ciudades inclusivas y sostenibles en Guinea Ecuatorial</h1>
