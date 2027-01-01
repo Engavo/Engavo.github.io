@@ -280,3 +280,18 @@ La verdadera transformación económica comienza cuando los recursos dejan de se
 *Noticias de Guinea Ecuatorial™*
 
 *Economía · Diversificación económica · Análisis*
+
+
+## El contexto económico exige acelerar la diversificación
+
+El debate sobre diversificación debe apoyarse en la evolución real de la economía. En su actualización económica de noviembre de 2026, el Banco Mundial estimó que el PIB de Guinea Ecuatorial se contrajo un 5,8% en 2025, tras crecer un 0,4% en 2024. La institución atribuyó el retroceso principalmente a la caída de la producción de hidrocarburos y señaló que la expansión de agricultura y servicios no fue suficiente para compensarla. También estimó que los ingresos públicos descendieron al 16,3% del PIB en 2025.
+
+Estas cifras no significan que cualquier actividad no petrolera sea automáticamente rentable. La diversificación necesita identificar sectores con demanda, costes competitivos, capacidad empresarial y posibilidades reales de generar empleo. El informe del Banco Mundial de 2025 sobre los fundamentos de un crecimiento más diversificado subraya la importancia del capital humano, las instituciones y un entorno favorable a la actividad privada.
+
+La selección de proyectos debe incorporar estudios de mercado, necesidades de energía y transporte, disponibilidad de trabajadores, acceso a financiación y costes de mantenimiento. También debe distinguir inversión anunciada de inversión ejecutada y producción efectivamente obtenida. Sin esa disciplina, el país corre el riesgo de sustituir una dependencia por proyectos aislados que no generan encadenamientos productivos.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Equatorial Guinea Economic Update 2026: Creating Jobs for Diversified and Inclusive Growth](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-diversified-inclusive-growth), 4 de noviembre de 2026.
+- Banco Mundial, [Equatorial Guinea Country Economic Memorandum: Building the Foundations for Renewed, More Diversified and Inclusive Growth](https://www.worldbank.org/en/news/press-release/2025/03/04/economic-diversification-is-crucial-for-unlocking-new-sources-of-growth-in-equatorial-guinea), 4 de marzo de 2025.
+- Banco Africano de Desarrollo, [PARCH 1: desarrollo del capital humano y la inclusión económica](https://www.afdb.org/fr/projects-and-operations/p-gq-i00-001).
