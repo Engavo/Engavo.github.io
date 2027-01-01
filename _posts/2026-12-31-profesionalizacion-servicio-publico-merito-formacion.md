@@ -84,3 +84,21 @@ La profesionalización no se consigue mediante un decreto aislado. Es una polít
 Una Administración pública eficaz necesita personas preparadas, instituciones que sepan qué deben hacer y sistemas que permitan conocer si cumplen sus obligaciones. El mérito, la formación y la evaluación no son fines en sí mismos: son herramientas para mejorar la calidad de los servicios y fortalecer la capacidad del Estado.
 
 La modernización administrativa de Guinea Ecuatorial debe medirse, en última instancia, por la capacidad de sus instituciones para responder de manera competente, previsible y responsable a las necesidades de la sociedad.
+
+
+## Compromisos africanos sobre mérito y profesionalismo
+
+La Carta Africana sobre los Valores y Principios del Servicio Público y la Administración Pública, adoptada el 31 de enero de 2011, reconoce la profesionalidad, la ética, la imparcialidad, la transparencia, la rendición de cuentas y el uso eficiente de los recursos como principios del servicio público. Su código de conducta exige que los agentes públicos actúen con integridad, neutralidad, cortesía y respeto a la legislación nacional.
+
+Estos principios ofrecen un marco para evaluar la profesionalización más allá de la formación. Un sistema de mérito necesita perfiles de puesto publicados, criterios de selección conocidos, procesos documentados, oportunidades de capacitación y vías de revisión. La evaluación del desempeño debe estar vinculada a objetivos de servicio y no a indicadores puramente formales.
+
+## La formación debe responder a necesidades institucionales
+
+Las prioridades de capacitación deben derivarse de diagnósticos de competencias y de los resultados de los servicios. El personal que gestiona contratación necesita conocimientos de evaluación de ofertas y gestión contractual; quienes administran presupuesto deben dominar programación, ejecución y control; y quienes prestan servicios al público necesitan formación en procedimientos, atención y protección de derechos.
+
+Los resultados pueden medirse mediante certificaciones, mejoras en tiempos de tramitación, reducción de errores, cumplimiento de estándares y satisfacción de los usuarios. La capacitación debe revisarse cuando no se traduce en cambios observables.
+
+**Fuentes documentales**
+
+- Unión Africana, [African Charter on Values and Principles of Public Service and Administration](https://www.au.int/en/treaties/african-charter-values-and-principles-public-service-and-administration).
+- Unión Africana, [Texto de la Carta: profesionalismo, ética y conducta de los agentes públicos](https://africanlii.org/en/akn/aa-au/act/charter/2011/values-and-principles-of-public-service-and-administration/eng%402011-01-31).
