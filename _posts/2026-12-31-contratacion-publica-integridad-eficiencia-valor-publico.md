@@ -40,3 +40,21 @@ La contratación pública es una prueba cotidiana de la capacidad del Estado par
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## El nuevo marco de contratación pública en Guinea Ecuatorial
+
+La contratación pública tiene una importancia especial en una economía donde el Estado es un comprador relevante de obras, bienes y servicios. El informe del Fondo Monetario Internacional sobre Guinea Ecuatorial publicado en diciembre de 2025 señaló que el Parlamento había aprobado una nueva ley de contratación pública, concebida para mejorar la eficiencia, el impacto y la transparencia del gasto. El Banco Mundial, en su actualización económica de 2026, identifica como prioridades la puesta en funcionamiento de la plataforma electrónica GE Compras y la activación del mecanismo de resolución de controversias de la ONCCP.
+
+La aprobación de una ley es un paso normativo, no la prueba de que el sistema ya funcione. Para que la reforma tenga efecto deben existir reglamentos y documentos estándar, personal formado, presupuesto operativo para los órganos de supervisión, publicación de oportunidades y adjudicaciones, y vías de reclamación accesibles. El Banco Mundial advierte que la ONCCP estaba establecida legalmente, pero aún necesitaba personal y presupuesto para operar plenamente.
+
+## Qué información debe ser pública
+
+La transparencia requiere publicar planes de contratación, pliegos, criterios de evaluación, ofertas recibidas cuando proceda, adjudicatarios, importes, modificaciones, pagos y estado de ejecución. También es importante conocer quién controla realmente a las empresas adjudicatarias y cómo se gestionan los conflictos de interés, respetando las reglas de protección de datos y confidencialidad comercial legítima.
+
+La evaluación debe observar competencia efectiva, número de ofertas válidas, participación de pymes, plazos, sobrecostes, modificaciones contractuales, calidad de las obras y cumplimiento de entregas. El objetivo no es adjudicar siempre al precio más bajo, sino obtener el mejor valor público durante todo el ciclo de vida del contrato.
+
+**Fuentes documentales**
+
+- Fondo Monetario Internacional, [Republic of Equatorial Guinea: Third Review under the Staff-Monitored Program](https://www.imf.org/-/media/files/publications/cr/2026/english/1gnqea2026001-source-pdf.pdf), diciembre de 2025.
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://documents1.worldbank.org/curated/en/099110226133018790/pdf/P512960-28d629a6-e6d1-4082-a028-96444ca40529.pdf).
