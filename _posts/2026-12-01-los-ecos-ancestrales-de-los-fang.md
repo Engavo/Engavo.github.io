@@ -5,11 +5,14 @@ permalink: /biblioteca/libros/los-ecos-ancestrales-de-los-fang/
 section: "biblioteca-libros"
 content_type: "LIBRO"
 author: "Javier Clemente Engonga Avomo"
-catalog_status: "Registro provisional: título y autoría consignados; datos editoriales pendientes de cotejo"
+catalog_status: "Registro provisional con archivo digital asociado; metadatos editoriales pendientes de cotejo"
 date: 2026-12-01 11:00:00 +0100
 catalog_source: "https://www.noticiasdeguineaecuatorial.com/guinea-ecuatorial-hoy/ver-m%C3%A1s-libros-y-publicaciones"
 catalog_metadata: "incompleto"
 catalog_record_note: "La fecha de este registro no equivale a la fecha de publicación de la obra."
+drive_id: "1x_CygwmhGZEI-GBbpgwyVge6r3UJquwL"
+drive_url: "https://drive.google.com/file/d/1x_CygwmhGZEI-GBbpgwyVge6r3UJquwL/view?usp=drivesdk"
+drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
 # Los Ecos Ancestrales de los Fang
@@ -35,7 +38,11 @@ catalog_record_note: "La fecha de este registro no equivale a la fecha de public
 | Formato y soporte | No verificados |
 | Portada oficial | Pendiente de cotejo |
 | Sinopsis editorial | Pendiente de fuente primaria |
-| Enlace individual de consulta o compra | Pendiente de verificación |
+| Enlace individual de consulta o compra | Archivo digital localizado; edición pendiente de cotejo |
+
+**Archivo digital localizado:** [Abrir el documento en Google Drive](https://drive.google.com/file/d/1x_CygwmhGZEI-GBbpgwyVge6r3UJquwL/view?usp=drivesdk).
+
+*La asociación se ha realizado por coincidencia del título en el inventario digital. Antes de tratarlo como una edición definitiva, debe cotejarse el contenido del PDF.*
 
 ## Nota de catalogación
 
