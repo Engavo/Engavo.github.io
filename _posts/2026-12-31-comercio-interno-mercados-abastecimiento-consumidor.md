@@ -12,11 +12,6 @@ image_alt: "Actividad comercial y circulación de productos en los mercados."
 permalink: /2026/12/31/comercio-interno-mercados-abastecimiento-consumidor/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}" alt="Actividad comercial y circulación de productos en los mercados." loading="eager">
-  <figcaption>Actividad comercial y circulación de productos en los mercados.</figcaption>
-</figure>
-
 El comercio interno conecta productores, distribuidores y consumidores. Su funcionamiento influye en los precios, el abastecimiento, la creación de empresas y la circulación de bienes entre ciudades y comunidades. Cuando los mercados son poco eficientes, los costes de intermediación aumentan, los productores reciben menos por su trabajo y los consumidores pagan más o encuentran dificultades para acceder a productos esenciales.
 
 Una política comercial moderna debe comprender toda la cadena: producción, almacenamiento, transporte, mayoristas, minoristas, mercados, comercio digital y servicios de pago. No basta con vigilar los establecimientos al final del proceso. Es necesario identificar dónde se producen pérdidas, retrasos, concentración excesiva o costes que podrían reducirse mediante mejor infraestructura y coordinación.
