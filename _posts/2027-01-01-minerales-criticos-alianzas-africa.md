@@ -10,12 +10,12 @@ content_type: "analisis"
 featured: false
 image: "/assets/img/guinea-ecuatorial-economia-diversificada-portada.png"
 image_alt: "Minerales críticos y alianzas estratégicas: negociar desde el valor africano"
-image_credit: "Unsplash · licencia Unsplash"
+image_credit: "Archivo visual editorial; autoría y licencia pendientes de verificación"
 ---
 
 <figure class="article-cover">
   <img src="{{ '/assets/img/guinea-ecuatorial-economia-diversificada-portada.png' | relative_url }}" alt="Minerales críticos y alianzas estratégicas: negociar desde el valor africano" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <figcaption>Imagen de archivo editorial. Procedencia y condiciones de reutilización en proceso de verificación.</figcaption>
 </figure>
 
 <div class="article-heading">

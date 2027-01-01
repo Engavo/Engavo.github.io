@@ -10,12 +10,12 @@ content_type: "analisis"
 featured: false
 image: "/assets/img/investigacion-documentacion.jpg"
 image_alt: "Prospectiva estratégica: anticipar escenarios para decidir con mayor preparación"
-image_credit: "Unsplash · licencia Unsplash"
+image_credit: "Archivo visual editorial; autoría y licencia pendientes de verificación"
 ---
 
 <figure class="article-cover">
   <img src="{{ '/assets/img/investigacion-documentacion.jpg' | relative_url }}" alt="Prospectiva estratégica: anticipar escenarios para decidir con mayor preparación" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <figcaption>Imagen de archivo editorial. Procedencia y condiciones de reutilización en proceso de verificación.</figcaption>
 </figure>
 
 <div class="article-heading">

@@ -10,12 +10,12 @@ content_type: "analisis"
 featured: false
 image: "/assets/img/africa-vida-urbana.jpg"
 image_alt: "Acuicultura y pesca sostenible: una nueva frontera para diversificar la economía"
-image_credit: "Unsplash · licencia Unsplash"
+image_credit: "Archivo visual editorial; autoría y licencia pendientes de verificación"
 ---
 
 <figure class="article-cover">
   <img src="{{ '/assets/img/africa-vida-urbana.jpg' | relative_url }}" alt="Acuicultura y pesca sostenible: una nueva frontera para diversificar la economía" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <figcaption>Imagen de archivo editorial. Procedencia y condiciones de reutilización en proceso de verificación.</figcaption>
 </figure>
 
 <div class="article-heading">

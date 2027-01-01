@@ -10,12 +10,12 @@ content_type: "analisis"
 featured: false
 image: "/assets/img/juventud-y-futuro.png"
 image_alt: "Habilidades técnicas y movilidad social: preparar a las personas para una economía cambiante"
-image_credit: "Unsplash · licencia Unsplash"
+image_credit: "Archivo visual editorial; autoría y licencia pendientes de verificación"
 ---
 
 <figure class="article-cover">
   <img src="{{ '/assets/img/juventud-y-futuro.png' | relative_url }}" alt="Habilidades técnicas y movilidad social: preparar a las personas para una economía cambiante" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <figcaption>Imagen de archivo editorial. Procedencia y condiciones de reutilización en proceso de verificación.</figcaption>
 </figure>
 
 <div class="article-heading">

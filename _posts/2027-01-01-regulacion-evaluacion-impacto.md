@@ -10,12 +10,12 @@ content_type: "analisis"
 featured: false
 image: "/assets/img/instituciones-publicas.jpg"
 image_alt: "Calidad regulatoria: evaluar los efectos de las normas antes de aprobarlas"
-image_credit: "Unsplash · licencia Unsplash"
+image_credit: "Archivo visual editorial; autoría y licencia pendientes de verificación"
 ---
 
 <figure class="article-cover">
   <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}" alt="Calidad regulatoria: evaluar los efectos de las normas antes de aprobarlas" loading="eager" fetchpriority="high">
-  <figcaption>Imagen de archivo del periódico.</figcaption>
+  <figcaption>Imagen de archivo editorial. Procedencia y condiciones de reutilización en proceso de verificación.</figcaption>
 </figure>
 
 <div class="article-heading">
