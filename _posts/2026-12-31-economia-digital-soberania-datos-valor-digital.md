@@ -54,3 +54,23 @@ El emprendimiento necesita acceso a clientes, capital, asesoramiento y contratac
 Una hoja de ruta nacional debería establecer una línea de base sobre conectividad, precios, uso empresarial, pagos, habilidades y disponibilidad de servicios públicos digitales. A partir de ella pueden fijarse metas graduales y responsables institucionales. Los indicadores deben medir calidad y utilización efectiva, no solo equipos instalados o plataformas anunciadas.
 
 La economía digital puede ampliar la productividad y diversificar la actividad, pero sus beneficios no aparecen automáticamente. Dependen de infraestructura, capacidades, competencia, confianza y reglas previsibles. La prioridad es construir un ecosistema donde la tecnología resuelva problemas concretos y genere oportunidades económicas sostenibles.
+
+
+## Soberanía digital y política de datos africana
+
+La soberanía digital no equivale a aislar una economía ni a impedir el uso de servicios tecnológicos internacionales. Consiste en desarrollar capacidad para decidir cómo se gobiernan los datos, qué derechos protegen a las personas, qué infraestructuras son críticas y cómo se crea valor local sin perder interoperabilidad con otros mercados.
+
+La Unión Africana aprobó en julio de 2022 su Marco de Política de Datos, cuyo objetivo es armonizar la gobernanza de datos en el continente, facilitar un espacio digital compartido y apoyar el comercio digital intraafricano dentro de la AfCFTA. El marco vincula el uso de datos con derechos digitales, confianza, inclusión y desarrollo socioeconómico.
+
+En Guinea Ecuatorial, el diagnóstico digital del Banco Mundial de 2024 identificó debilidades en conectividad, ciberseguridad, competencia en telecomunicaciones, servicios financieros digitales y capacidades empresariales. También señaló que el ecosistema de empresas digitales y de apoyo al emprendimiento todavía era incipiente. Por ello, la soberanía digital debe construirse mediante capacidades regulatorias, talento, seguridad y empresas, no solo mediante la adquisición de plataformas.
+
+## Qué debe formar parte de una agenda nacional
+
+Una política de datos necesita inventario de activos públicos, clasificación de información, reglas de acceso y reutilización, protección de datos personales, ciberseguridad, estándares de interoperabilidad y responsabilidades institucionales. También debe evitar la concentración de datos en sistemas sin portabilidad o sin garantías de continuidad.
+
+La creación de valor local puede medirse por empresas digitales activas, servicios exportados, empleo cualificado, proveedores locales, uso seguro de datos y participación de pymes. El objetivo es que la tecnología amplíe productividad y capacidades nacionales, preservando derechos y confianza.
+
+**Fuentes documentales**
+
+- Unión Africana, [AU Data Policy Framework](https://au.int/en/documents/20220728/au-data-policy-framework), 28 de julio de 2022.
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-digital-economy-country-diagnostic-bridging-the-gaps-to-develop-a-safe-and-inclusive-digital-transform), 2024.
