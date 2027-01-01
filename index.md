@@ -25,7 +25,7 @@ full-width: true
   <section class="home-block">
     <div class="home-section-heading"><h2>Últimas publicaciones</h2></div>
     <div class="home-latest-grid">
-      {% assign latest_posts = site.posts | where_exp: "post", "post.featured != true" %}
+      {% assign latest_posts = site.posts | where_exp: "post", "post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/'" %}
       {% for post in latest_posts limit:3 %}
       <article class="home-latest-card">
         <a class="home-latest-image" href="{{ post.url | relative_url }}">
