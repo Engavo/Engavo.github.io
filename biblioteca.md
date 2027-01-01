@@ -106,7 +106,7 @@ permalink: /biblioteca/
       <p>
         <strong>Archivos registrados:</strong> {{ total_libros }}.
         <strong>Portadas asociadas:</strong> {{ inventario.total_portadas | default: 0 }}.
-        <strong>Registros sin portada:</strong> {{ inventario.total_sin_portada | default: 0 }}.
+        <strong>Archivos sin portada:</strong> {{ inventario.total_sin_portada | default: 0 }}. <strong>Grupos con posible duplicado:</strong> {{ inventario.possible_duplicate_groups | default: 0 }}.
       </p>
       {% if inventario.actualizado %}
         <p><small>Inventario actualizado: {{ inventario.actualizado | date: "%d/%m/%Y %H:%M" }} UTC.</small></p>
