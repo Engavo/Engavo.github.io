@@ -82,3 +82,21 @@ La evaluación de los servicios públicos permite conocer si los recursos se tra
 En Guinea Ecuatorial, el desarrollo de una cultura de evaluación puede contribuir a que el debate sobre los servicios públicos se base cada vez más en resultados verificables. Esto exige fortalecer los sistemas de información, definir responsabilidades y publicar datos con criterios de calidad y protección de derechos.
 
 Un servicio público no debe juzgarse únicamente por lo que promete, por su presupuesto o por las instalaciones que inaugura. Debe evaluarse por su capacidad de responder de manera accesible, continua y justa a las necesidades para las que fue creado. Medir con rigor es el primer paso para corregir con responsabilidad.
+
+
+## Qué muestran las prácticas internacionales
+
+El informe de la OCDE *Serving Citizens 2026* indica que el 94% de los países de la OCDE encuestados realiza algún tipo de encuesta sobre la experiencia de los usuarios de servicios públicos y que el 74% establece objetivos de desempeño para los organismos responsables. Sin embargo, solo el 55% utiliza los datos de experiencia o rendimiento para mejorar los servicios. La comparación revela que medir no es suficiente: la información debe alimentar decisiones presupuestarias, rediseño de procesos y corrección de fallos.
+
+La OCDE recomienda medir dimensiones como accesibilidad, claridad de la información, trato del personal, tiempos, facilidad de uso y resultados. Para servicios concretos, los indicadores deben ajustarse a la necesidad: tiempo para obtener un documento, porcentaje de solicitudes resueltas dentro del plazo, coste para el usuario, disponibilidad territorial y tasa de reclamaciones atendidas.
+
+## Un estándar de evaluación para Guinea Ecuatorial
+
+Cada organismo debería publicar una ficha de servicio con requisitos, plazos, costes oficiales, canales de atención, responsable y procedimiento de reclamación. La evaluación periódica debe combinar datos administrativos con encuestas y entrevistas, desglosando resultados por territorio, sexo, edad y otras variables pertinentes, con protección de datos personales.
+
+Los resultados deben activar decisiones: simplificar trámites, reasignar recursos, formar al personal o revisar los estándares. Publicar cifras sin explicar qué cambios se adoptan no completa el ciclo de mejora.
+
+**Fuentes documentales**
+
+- OCDE, [Serving Citizens 2026: Delivering Better Public Administrative Services](https://www.oecd.org/en/publications/serving-citizens-2026_ecaa9c7e-en.html), 24 de septiembre de 2026.
+- OCDE, [Measurement, Engagement and Improvement](https://www.oecd.org/en/publications/serving-citizens-2026_ecaa9c7e-en/full-report/measurement-engagement-improvement_8a5e3517.html).
