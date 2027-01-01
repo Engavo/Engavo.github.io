@@ -30,17 +30,18 @@ permalink: /biblioteca/libros/
 
   <section class="news-section">
     <div class="news-section-heading">
-      <h2>Catálogo de libros</h2>
-      <p>Registros procedentes del inventario documental original.</p>
+      <h2>Catálogo de publicaciones y archivos</h2>
+      <p>Archivos procedentes del inventario documental original. La categoría de origen se conserva y el tipo documental mostrado es provisional.</p>
     </div>
 
     {% if total_libros > 0 %}
-      <p><strong>Libros incorporados:</strong> {{ total_libros }}.</p>
+      <p><strong>Archivos registrados:</strong> {{ total_libros }}.</p>
       <p><strong>Portadas asociadas:</strong> {{ inventario.total_portadas | default: 0 }}.</p>
-      <p><strong>Libros sin portada:</strong> {{ inventario.total_sin_portada | default: total_libros }}.</p>
+      <p><strong>Archivos sin portada:</strong> {{ inventario.total_sin_portada | default: total_libros }}.</p>
       {% if inventario.actualizado %}
         <p><small>Última sincronización: {{ inventario.actualizado | date: "%d/%m/%Y %H:%M" }} UTC.</small></p>
-      {% endif %}
+            <p><small>La clasificación del tipo documental se infiere provisionalmente del título del archivo y debe confirmarse mediante revisión del PDF. Los registros con nombres coincidentes se conservan y se señalan para cotejo; no se eliminan automáticamente.</small></p>
+{% endif %}
 
       <div class="news-grid">
         {% for libro in registros_libros %}
@@ -58,7 +59,7 @@ permalink: /biblioteca/libros/
             </div>
 
             <div class="news-card-content">
-              <span class="news-card-type">REGISTRO BIBLIOGRÁFICO · {{ libro.category | escape }}</span>
+              <span class="news-card-type">{{ libro.document_type | default: 'PUBLICACIÓN' | escape }} · ARCHIVO DIGITAL</span>
               <h3 class="news-card-title">{{ libro.title | escape }}</h3>
               {% if libro.drive_url and libro.drive_url != "" %}
                 <a class="news-card-link"
@@ -74,7 +75,7 @@ permalink: /biblioteca/libros/
       </div>
     {% else %}
       <p>
-        La plantilla está conectada al archivo de datos que generará el sincronizador de Google Sheets. Todavía no se ha publicado ningún registro porque la primera exportación debe autorizarse desde el proyecto Apps Script vinculado a la hoja.
+        La plantilla está conectada al inventario exportado desde Google Sheets. Todavía no se ha publicado ningún registro porque la primera exportación debe autorizarse desde el proyecto Apps Script vinculado a la hoja.
       </p>
     {% endif %}
   </section>
