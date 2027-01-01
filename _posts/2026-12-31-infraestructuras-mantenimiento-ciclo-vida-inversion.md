@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/guinea-ecuatorial-ciudad.jpg' | relative_url }}"
-       alt="Infraestructuras urbanas y desarrollo territorial en Guinea Ecuatorial"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La infraestructura pública necesita planificación, operación y mantenimiento a largo plazo. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · TERRITORIO DESARROLLO</div>
   <h1>Infraestructuras públicas: por qué el mantenimiento debe formar parte de toda política de inversión</h1>
