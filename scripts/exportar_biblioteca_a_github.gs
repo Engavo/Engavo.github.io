@@ -242,7 +242,7 @@ function bib_sync_normalizarTitulo_(titulo) {
   return String(titulo || "")
     .normalize("NFKC")
     .normalize("NFD")
-    .replace(/[\\u0300-\\u036f]/g, "")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/[™©®]/g, "")
     .replace(/\.pdf$/i, "")
