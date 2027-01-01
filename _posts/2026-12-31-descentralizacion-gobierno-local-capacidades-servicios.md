@@ -40,3 +40,21 @@ Descentralizar no es simplemente trasladar oficinas o responsabilidades. Es cons
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## El marco africano: competencias, recursos y rendición de cuentas
+
+La Carta Africana sobre los Valores y Principios de la Descentralización, la Gobernanza Local y el Desarrollo Local fue adoptada en 2014 y entró en vigor el 13 de enero de 2019. Define la descentralización como la transferencia de poder, responsabilidades, capacidades y recursos desde el nivel nacional hacia niveles subnacionales, con el objetivo de fortalecer la participación y la prestación de servicios.
+
+La Carta subraya que los gobiernos locales necesitan competencias claramente definidas y capacidad para gestionar administración y finanzas de forma transparente y responsable. También destaca la participación comunitaria, la equidad, la transparencia y la rendición de cuentas. Es una advertencia importante: transferir funciones sin recursos, personal y capacidad de gestión puede trasladar problemas administrativos sin acercar servicios a la población.
+
+## Aplicación: primero definir responsabilidades
+
+En Guinea Ecuatorial, cualquier debate sobre descentralización debe comenzar por el marco jurídico nacional vigente y por un inventario de funciones que puedan gestionarse con eficacia en cada nivel territorial. Es necesario identificar qué competencias corresponden al Estado central, cuáles pueden ejecutarse localmente y qué mecanismos garantizan coordinación, financiación y supervisión.
+
+La asignación de recursos debería considerar población, necesidades, costes de prestación y desigualdades territoriales. Los gobiernos locales necesitan presupuestos comprensibles, auditoría, sistemas de compras, datos sobre servicios y canales de reclamación. La proximidad solo mejora la gestión cuando va acompañada de controles y capacidad técnica.
+
+**Fuentes documentales**
+
+- Unión Africana, [African Charter on the Values and Principles of Decentralisation, Local Governance and Local Development](https://www.au.int/en/treaties/african-charter-values-and-principles-decentralisation-local-governance-and-local).
+- Unión Africana, [Texto de la Carta y definición de descentralización](https://civlii.laws.africa/en/akn/aa-au/act/charter/2014/values-and-principles-of-decentralisation-local-governance-and-local-development/eng%402014-06-27).
