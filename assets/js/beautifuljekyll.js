@@ -8,17 +8,14 @@ let BeautifulJekyllJS = {
   init : function() {
     setTimeout(BeautifulJekyllJS.initNavbar, 10);
 
-    // The newsletter masthead must remain stable after page initialization.
-    // Beautiful Jekyll's scroll handler otherwise changes the navbar class after load.
-    if (!document.body.classList.contains('newsletter-page-body')) {
-      $(window).scroll(function() {
-          if ($(".navbar").offset().top > 50) {
-              $(".navbar").addClass("top-nav-short");
-          } else {
-              $(".navbar").removeClass("top-nav-short");
-          }
-      });
-    }
+    // Shorten the navbar after scrolling a little bit down
+    $(window).scroll(function() {
+        if ($(".navbar").offset().top > 50) {
+            $(".navbar").addClass("top-nav-short");
+        } else {
+            $(".navbar").removeClass("top-nav-short");
+        }
+    });
 
     // On mobile, hide the avatar when expanding the navbar menu
     $('#main-navbar').on('show.bs.collapse', function () {
@@ -40,10 +37,6 @@ let BeautifulJekyllJS = {
   },
 
   initNavbar : function() {
-    // Keep the newsletter navigation unchanged after the initial render.
-    if (document.body.classList.contains('newsletter-page-body')) {
-      return;
-    }
     // Set the navbar-dark/light class based on its background color
     const rgb = $('.navbar').css("background-color").replace(/[^\d,]/g,'').split(",");
     const brightness = Math.round(( // http://www.w3.org/TR/AERT#color-contrast
