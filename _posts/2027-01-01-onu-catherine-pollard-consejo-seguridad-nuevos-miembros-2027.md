@@ -8,6 +8,9 @@ section: "internacional-diplomacia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
+image: "/assets/img/COMERCIO%20Y%20RELACIONES%20INTERNACIONALES.png"
+image_alt: "Imagen temática sobre diplomacia y relaciones internacionales"
+image_caption: "Imagen temática de diplomacia internacional; no representa una fotografía de la Asamblea General ni del Consejo de Seguridad."
 ---
 
 <div class="article-heading">
