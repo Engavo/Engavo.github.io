@@ -12,11 +12,6 @@ image_alt: "Economía digital y soberanía de datos: construir valor en la nueva
 permalink: /2026/12/31/economia-digital-soberania-datos-valor-digital/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/tecnologia-soberania-digital-portada.jpg' | relative_url }}" alt="Economía digital y soberanía de datos: construir valor en la nueva economía" loading="eager">
-  <figcaption>Economía digital y soberanía de datos: construir valor en la nueva economía.</figcaption>
-</figure>
-
 La economía digital está modificando la forma en que se producen, distribuyen y consumen bienes y servicios. Para Guinea Ecuatorial, el desafío no consiste únicamente en adoptar tecnologías utilizadas en otros mercados, sino en desarrollar capacidades que permitan participar en la creación de valor. Esto requiere conectividad fiable, energía, medios de pago, talento, empresas innovadoras y un marco institucional que genere confianza.
 
 ## De usuarios a productores de valor
