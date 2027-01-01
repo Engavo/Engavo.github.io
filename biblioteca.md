@@ -148,6 +148,16 @@ permalink: /biblioteca/
 
   <section class="news-section">
     <div class="news-section-heading">
+      <h2>Fichas bibliográficas de referencia</h2>
+    </div>
+    <p>
+      Además del inventario de archivos digitales, la Biblioteca mantiene 26 fichas individuales de obras y publicaciones. Sus datos editoriales se completan únicamente cuando pueden cotejarse con una fuente documental.
+    </p>
+    <p><a class="news-card-link" href="{{ '/biblioteca/libros/#fichas-editoriales' | relative_url }}">Consultar las 26 fichas bibliográficas →</a></p>
+  </section>
+
+  <section class="news-section">
+    <div class="news-section-heading">
       <h2>Sobre el catálogo y las condiciones de consulta</h2>
     </div>
     <p>
