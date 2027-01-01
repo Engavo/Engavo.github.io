@@ -14,11 +14,6 @@ image_credit: "ColleBlanche · Wikimedia Commons · CC BY-SA 4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Port_of_Malabo.jpg"
 ---
 
-<figure class="article-cover">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Port_of_Malabo.jpg" alt="Puerto de Malabo y actividad marítima" loading="eager" fetchpriority="high">
-  <figcaption>Puerto de Malabo. ColleBlanche, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Port_of_Malabo.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">ÁFRICA · RELACIONES INTERNACIONALES Y GEOPOLÍTICA</div>
   <h1>Golfo de Guinea: seguridad marítima, cooperación regional y desarrollo económico</h1>
