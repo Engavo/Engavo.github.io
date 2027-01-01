@@ -12,11 +12,6 @@ image_alt: "Archivo periodístico y conservación de documentos"
 permalink: /2026/12/31/archivos-digitales-memoria-institucional-conservacion/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ARCHIVO PERIODÍSTICO.png' | relative_url }}" alt="Archivo periodístico y conservación de documentos" loading="eager">
-  <figcaption>Archivo periodístico y conservación de documentos.</figcaption>
-</figure>
-
 La memoria institucional de un país está formada también por sus documentos: leyes, expedientes, estadísticas, planes, actas, informes, mapas, publicaciones y registros que permiten comprender cómo se han tomado decisiones y cómo han evolucionado las instituciones. Cuando esos materiales se pierden, quedan dispersos o dejan de ser accesibles, la sociedad pierde una parte de su capacidad para reconstruir su propia trayectoria.
 
 La transformación digital ofrece oportunidades para conservar y consultar esos fondos, pero introduce una responsabilidad adicional. Un documento electrónico puede desaparecer por un fallo técnico, quedar atrapado en un formato obsoleto o perder su contexto si se separa de los datos que explican su origen. Por ello, la preservación digital debe concebirse como una política continua y no como una campaña ocasional de escaneo.
