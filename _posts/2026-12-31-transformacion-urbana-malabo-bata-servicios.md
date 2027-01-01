@@ -80,3 +80,21 @@ Las decisiones sobre expansión deben considerar los riesgos ambientales antes d
 La transformación urbana debe mejorar la vida cotidiana y no limitarse a cambiar el aspecto físico de las ciudades. Vivienda, movilidad, servicios, espacios públicos y sostenibilidad deben formar parte de una misma estrategia.
 
 Una ciudad bien planificada amplía oportunidades, reduce costes colectivos y ofrece mejores condiciones para que sus habitantes puedan estudiar, trabajar, emprender y convivir.
+
+
+## La escala urbana: vivienda y servicios básicos
+
+El anuario *Guinea Ecuatorial en cifras 2026* del INEGE indica que la Empresa Nacional Promotora de Inmuebles entregó 10.687 viviendas sociales entre 2007 y 2025. Malabo concentró 6.889 viviendas, equivalentes al 64,5% del total, y Bata 2.216, el 20,7%. Estas cifras muestran la concentración de la vivienda social en las dos principales ciudades, pero no permiten por sí solas medir el déficit habitacional, la calidad de las viviendas ni el acceso de sus residentes a transporte y servicios.
+
+La Evaluación de Pobreza y Equidad del Banco Mundial de 2025 señala que, a escala nacional, el 31% de la población carece de acceso a fuentes mejoradas de agua, el 37% no dispone de saneamiento adecuado y el 18% de los hogares carece de electricidad. El informe advierte que las privaciones más graves se concentran en zonas rurales. Estos indicadores nacionales deben complementarse con datos urbanos desagregados para conocer las necesidades específicas de Malabo y Bata.
+
+## Planificar con datos de barrio y de red
+
+La planificación urbana necesita mapas de vivienda, suelo, drenaje, agua, saneamiento, residuos, movilidad, electricidad y espacios públicos. Los indicadores deben medir cobertura y continuidad, tiempos de desplazamiento, coste de transporte, exposición a inundaciones, acceso a servicios y mantenimiento de infraestructuras.
+
+Las decisiones sobre expansión urbana deben vincular licencias de construcción con capacidad de redes y servicios. La vivienda nueva no debe evaluarse solo por unidades entregadas, sino también por ubicación, conexión a servicios, accesibilidad y coste de operación para los hogares.
+
+**Fuentes documentales**
+
+- INEGE, [Guinea Ecuatorial en cifras 2026](https://inege.org/wp-content/uploads/2026/12/Guinea_Ecuatorial_en_Cifras_2026.pdf), capítulo 5.
+- Banco Mundial, [Equatorial Guinea Poverty and Equity Assessment: From Wealth to Inclusion](https://documents1.worldbank.org/curated/en/099122425123034123/pdf/P500576-1d1db260-ab3b-4576-9d78-f6efc9133f4b.pdf), 2025.
