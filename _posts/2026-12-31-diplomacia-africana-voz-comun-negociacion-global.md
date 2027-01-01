@@ -12,11 +12,6 @@ image_alt: "África y sus relaciones internacionales en un contexto global."
 permalink: /2026/12/31/diplomacia-africana-voz-comun-negociacion-global/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ÁFRICA Y EL MUNDO.png' | relative_url }}" alt="África y sus relaciones internacionales en un contexto global." loading="eager">
-  <figcaption>África y sus relaciones internacionales en un contexto global.</figcaption>
-</figure>
-
 La posición internacional de África está condicionada por una realidad doble: el continente reúne intereses nacionales diversos y, al mismo tiempo, afronta desafíos que requieren cooperación. La negociación sobre comercio, deuda, clima, tecnología, seguridad alimentaria y reforma de instituciones multilaterales afecta a todos los países, aunque sus prioridades y capacidades no sean idénticas.
 
 Hablar de una voz africana común no significa eliminar diferencias ni imponer uniformidad. Significa identificar intereses compartidos, preparar posiciones con suficiente antelación y coordinar la acción diplomática allí donde la escala continental aporte mayor capacidad de negociación. La unidad resulta más sólida cuando nace de consultas entre Estados y de una comprensión clara de los costes y beneficios de cada propuesta.
