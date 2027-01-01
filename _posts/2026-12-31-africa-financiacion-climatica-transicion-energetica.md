@@ -40,3 +40,22 @@ La cooperación regional puede reducir costes y mejorar resultados. Interconexio
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## La brecha entre necesidades y financiación disponible
+
+La discusión sobre financiación climática debe distinguir entre compromisos anunciados, recursos aprobados y desembolsos efectivos. Un análisis publicado en septiembre de 2025 por el Global Center on Adaptation y Climate Policy Initiative estimó que la financiación para adaptación en África había aumentado desde 6.300 millones de dólares en 2017 hasta 14.800 millones en 2023. Sin embargo, las necesidades anuales estimadas a partir de las contribuciones climáticas nacionales rondaban los 70.000 millones de dólares. El aumento de los flujos no ha eliminado, por tanto, una brecha considerable.
+
+El Banco Africano de Desarrollo ha señalado que los contextos frágiles reciben una proporción especialmente baja de financiación de adaptación. En su análisis divulgado en 2026, estimó que esos contextos recibieron alrededor de 10 dólares por persona y año entre 2014 y 2021, frente a unos 161 dólares en otros contextos. La cifra muestra que la vulnerabilidad climática y la fragilidad institucional pueden reforzarse mutuamente.
+
+## Qué tipo de financiación necesita la transición
+
+Los países deben combinar subvenciones, préstamos concesionales, garantías, financiación privada y recursos nacionales según el tipo de proyecto y su capacidad de generar ingresos. Las infraestructuras de adaptación —drenaje, protección costera, gestión del agua o sistemas de alerta— pueden producir beneficios sociales elevados sin generar flujos comerciales suficientes para pagar deuda a condiciones de mercado. En esos casos, financiar exclusivamente con préstamos puede trasladar costes excesivos al presupuesto público.
+
+La evaluación de proyectos debe incluir resiliencia, mantenimiento, impacto social, riesgos de deuda y distribución territorial de beneficios. También debe publicar condiciones financieras, criterios de selección y resultados. La financiación climática no es eficaz si aumenta vulnerabilidad fiscal o desplaza a las comunidades que pretende proteger.
+
+**Fuentes documentales**
+
+- Global Center on Adaptation y Climate Policy Initiative, [Adaptation Finance Flows to Africa – State and Future Trends](https://gca.org/news/new-cpi-gca-analysis-warns-africas-adaptation-finance-is-rising-but-still-a-fraction-of-whats-needed-as-oda-declines-and-debt-risks-mount/), 10 de septiembre de 2025.
+- Banco Africano de Desarrollo, [Climate finance that promotes peace](https://www.afdb.org/en/news-and-events/cop31-new-african-development-bank-report-calls-98926), 2026.
+- Banco Africano de Desarrollo, [African Green Banks Initiative](https://www.afdb.org/en/topics-and-sectors/initiatives-and-partnerships/african-green-banks-initiative).
