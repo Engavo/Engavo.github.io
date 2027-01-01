@@ -148,7 +148,7 @@ exclude:
 # 15. HOJA DE ESTILOS EDITORIAL GLOBAL
 
 site-css:
-  - "/assets/css/custom-styles.css?v=20270101-10"
+  - "/assets/css/custom-styles.css?v=20270101-11"
 
 # 16. COMPLEMENTOS JEKYLL
 
