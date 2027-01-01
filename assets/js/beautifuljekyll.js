@@ -6,7 +6,11 @@ let BeautifulJekyllJS = {
   numImgs : null,
 
   init : function() {
-    setTimeout(BeautifulJekyllJS.initNavbar, 10);
+    // Editorial masthead/navigation are fully styled by custom CSS.
+    // Skip theme navbar class mutations to prevent post-paint layout changes.
+    if (!$("body").hasClass("news-site-body")) {
+      setTimeout(BeautifulJekyllJS.initNavbar, 10);
+    }
 
     // The editorial site uses a static, shared masthead and navigation.
     // Do not let the theme's scroll listener mutate its navbar classes after
