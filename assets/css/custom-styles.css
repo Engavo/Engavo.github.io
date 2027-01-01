@@ -2193,3 +2193,30 @@ body.newsletter-page-body .newsletter-rss {
     padding: 20px 16px !important;
   }
 }
+
+
+/* Keep the editorial masthead and navigation geometrically stable after first paint. */
+body.news-site-body .news-home-masthead,
+body.news-site-body nav.navbar-custom.news-global-navbar {
+  position: relative !important;
+  inset: auto !important;
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+body.news-site-body nav.navbar-custom.news-global-navbar,
+body.news-site-body nav.navbar-custom.news-global-navbar.top-nav-short,
+body.news-site-body nav.navbar-custom.news-global-navbar.top-nav-regular,
+body.news-site-body nav.navbar-custom.news-global-navbar.top-nav-short-permanent {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  min-height: 42px;
+}
+@media (max-width: 650px) {
+  body.news-site-body nav.navbar-custom.news-global-navbar,
+  body.news-site-body nav.navbar-custom.news-global-navbar.top-nav-short,
+  body.news-site-body nav.navbar-custom.news-global-navbar.top-nav-regular,
+  body.news-site-body nav.navbar-custom.news-global-navbar.top-nav-short-permanent {
+    min-height: 44px;
+  }
+}
