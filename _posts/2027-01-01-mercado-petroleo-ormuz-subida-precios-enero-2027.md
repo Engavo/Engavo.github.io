@@ -8,9 +8,9 @@ section: "internacional-energia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
-image: "/assets/img/CIENCIA,%20TECNOLOGÍA%20E%20INNOVACIÓN.png"
-image_alt: "Imagen temática sobre energía, tecnología y transformación internacional"
-image_caption: "Imagen temática de energía y tecnología; no representa una fotografía del estrecho de Ormuz ni de las instalaciones petroleras mencionadas."
+image: "https://upload.wikimedia.org/wikipedia/commons/a/aa/STS004-37-716_-_Strait_of_Hormuz.jpg"
+image_alt: "Vista satelital del estrecho de Ormuz entre Irán, Omán y los Emiratos Árabes Unidos"
+image_caption: 'Imagen: NASA / Wikimedia Commons. Dominio público en Estados Unidos. Fotografía espacial tomada durante la misión STS-4 en 1982; se utiliza como referencia geográfica, no como imagen actual del tráfico marítimo. <a href="https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg" target="_blank" rel="noopener">Ver ficha y procedencia</a>.'
 ---
 
 <div class="article-heading">
