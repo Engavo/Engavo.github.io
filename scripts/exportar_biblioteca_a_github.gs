@@ -429,7 +429,7 @@ function iniciarAuditoriaContenidoPDFDrive() {
     "drive_id", "titulo_en_inventario", "drive_url", "fila_origen",
     "estado", "titulo_detectado_candidato", "autor_detectado_candidato",
     "editorial_detectada_candidata", "anio_detectado_candidato", "isbn_detectado",
-    "paginas_aprox_texto", "huella_md5", "posible_duplicado_contenido",
+    "caracteres_extraidos", "huella_md5", "posible_duplicado_contenido",
     "observaciones", "texto_extraido_para_revision", "fecha_auditoria"
   ]]);
   output.setFrozenRows(1);
@@ -575,11 +575,26 @@ function bib_pdf_auditOne_(item) {
 }
 
 function bib_pdf_resultRow_(item, status, title, author, publisher, year, isbn, hash, notes, extractedText, date) {
-  const approxPages = extractedText ? Math.max(1, Math.ceil(extractedText.length / 2500)) : "";
+  const extractedChars = extractedText ? extractedText.length : 0;
   return [
     item.id, item.title, item.url, item.sourceRow, status, title, author,
-    publisher, year, isbn, approxPages, hash, "", notes, extractedText, date
+    publisher, year, isbn, extractedChars, hash, "", notes, extractedText, date
   ];
+}
+
+/** Espera la disponibilidad del documento convertido/OCR antes de leerlo. */
+function bib_pdf_readConvertedDocText_(documentId) {
+  let lastError = null;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    try {
+      return DocumentApp.openById(documentId).getBody().getText();
+    } catch (err) {
+      lastError = err;
+      Utilities.sleep(1500);
+    }
+  }
+  throw new Error("La conversión/OCR no estuvo disponible tras cinco intentos: " +
+    String(lastError && lastError.message ? lastError.message : lastError));
 }
 
 /** Detección heurística: los campos deben cotejarse con la portada y créditos. */
