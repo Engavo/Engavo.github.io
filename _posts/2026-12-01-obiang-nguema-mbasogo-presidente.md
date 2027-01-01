@@ -37,6 +37,8 @@ catalog_record_note: "La fecha de este registro no equivale a la fecha de public
 | Sinopsis editorial | Pendiente de fuente primaria |
 | Enlace individual de consulta o compra | Pendiente de verificación |
 
+**Resultado del cotejo con el inventario digital:** no se ha localizado un archivo en español con el título de esta ficha. El inventario contiene archivos titulados *OBIANG NGUEMA MBASOGO ENG* y *OBIANG NGUEMA MBASOGO - GERMAN*, pero su equivalencia con esta obra y sus ediciones lingüísticas debe comprobarse antes de asociarlos. No se ofrece un enlace como si fuera la edición española.
+
 ## Nota de catalogación
 
 Esta página es un registro de identificación, no una ficha editorial completa. No se atribuyen ISBN, editorial, año, número de páginas, sinopsis ni disponibilidad sin una fuente que los confirme. La fecha técnica del registro en el repositorio no debe interpretarse como fecha de publicación.
