@@ -12,11 +12,6 @@ image_alt: "Economía, inversión y gestión de recursos para el desarrollo."
 permalink: /2026/12/31/contratacion-publica-integridad-eficiencia-valor-publico/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/ECONOMÍA Y DESARROLLO.png' | relative_url }}" alt="Economía, inversión y gestión de recursos para el desarrollo." loading="eager">
-  <figcaption>Economía, inversión y gestión de recursos para el desarrollo.</figcaption>
-</figure>
-
 La contratación pública convierte una parte importante del presupuesto en infraestructuras, bienes y servicios. Su calidad influye en el coste de las obras, la disponibilidad de suministros, la prestación de servicios y la confianza en las instituciones. Por ello, no debe tratarse como un procedimiento meramente administrativo: es una función estratégica que requiere planificación, competencia, integridad y supervisión.
 
 Los problemas de contratación suelen comenzar antes de publicar una licitación. Una necesidad mal definida, un presupuesto sin estudios suficientes o unas especificaciones diseñadas alrededor de un proveedor concreto pueden limitar la competencia y generar modificaciones posteriores. La planificación debe justificar qué se necesita, por qué, con qué alcance, en qué plazo y con qué coste estimado.
