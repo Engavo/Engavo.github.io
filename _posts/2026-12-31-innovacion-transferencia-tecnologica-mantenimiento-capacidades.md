@@ -56,3 +56,21 @@ Los acuerdos deben especificar entregables, documentación, formación, derechos
 La evaluación debe considerar no solo el cumplimiento contractual, sino también el uso efectivo, la reducción de incidencias, la disponibilidad del sistema y el grado de capacidad interna alcanzado.
 
 La innovación sostenible aparece cuando una organización puede operar y mejorar la solución adquirida. Transferir tecnología significa transferir también conocimiento, procedimientos y capacidad de decisión. Sin esos elementos, la compra puede resolver una necesidad inmediata, pero difícilmente construirá autonomía tecnológica.
+
+
+## Transferencia tecnológica: más que importar equipos
+
+La Estrategia de Ciencia, Tecnología e Innovación para África 2034 (STISA 2034) vincula el desarrollo tecnológico con investigación, competencias, colaboración empresarial y capacidad industrial. Este enfoque permite distinguir entre adquisición y transferencia. Comprar un equipo o contratar una plataforma incorpora una tecnología, pero no garantiza que la organización pueda operarla, repararla, adaptarla o desarrollar mejoras.
+
+La transferencia efectiva requiere documentación técnica, formación inicial y continua, acceso a repuestos, licencias claras, soporte durante la puesta en marcha y un plan para reducir la dependencia del proveedor. En proyectos complejos, conviene incorporar a técnicos locales desde el diseño y la instalación, y exigir procedimientos de entrega de conocimiento como parte del contrato.
+
+## Condiciones contractuales y métricas
+
+Los contratos deberían especificar disponibilidad del sistema, tiempos de respuesta, repuestos críticos, formación, documentación, transferencia de código o datos cuando corresponda, propiedad intelectual, garantías y costes de mantenimiento. Los indicadores deben medir disponibilidad, tiempo medio de reparación, proporción de tareas realizadas por personal local, número de técnicos certificados y coste total del ciclo de vida.
+
+En Guinea Ecuatorial, estas condiciones son relevantes en infraestructura energética, telecomunicaciones, sistemas digitales, equipos sanitarios, instalaciones industriales y servicios públicos. La decisión de compra debe comparar coste inicial con costes de operación, mantenimiento, actualización y eventual sustitución.
+
+**Fuentes documentales**
+
+- Unión Africana, [STISA 2034: strategic priorities](https://stisa.africa/strategic-priorities/).
+- Banco Mundial, [Technology Transfer and Development: training, know-how and operational capacity](https://documents1.worldbank.org/curated/en/446461468173928768/pdf/UNN334000Techn0ance0and0development.pdf).
