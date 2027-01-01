@@ -84,3 +84,23 @@ Por eso se necesitan reglas claras sobre clasificación, acceso, anonimización,
 La transparencia es una infraestructura de la vida institucional. Permite conocer qué se decide, quién responde por cada actuación y qué resultados se obtienen.
 
 Una política de información pública bien diseñada puede fortalecer la confianza y mejorar la gestión. Su eficacia depende de la calidad de los datos, la claridad de las competencias y la disposición de las instituciones a explicar y corregir su actuación.
+
+
+## Compromisos y mecanismos para hacer efectiva la transparencia
+
+La Convención de la Unión Africana para Prevenir y Combatir la Corrupción y la Carta Africana sobre Democracia, Elecciones y Gobernanza establecen compromisos relacionados con integridad pública, transparencia, rendición de cuentas y participación. La Convención de Naciones Unidas contra la Corrupción también contempla medidas de transparencia en la administración pública, contratación y gestión de las finanzas públicas.
+
+En Guinea Ecuatorial, el FMI informó en diciembre de 2025 de la aprobación parlamentaria de una nueva ley de contratación pública y de la implantación del sistema integrado CONTFIN en las oficinas ministeriales de Bioko. En 2026, el Banco Mundial recomendó poner en funcionamiento GE Compras y fortalecer la ONCCP. La publicación de contratos, presupuestos, adjudicaciones y ejecución permitiría comprobar si esas reformas mejoran la competencia y el control del gasto.
+
+## La información debe ser accesible y corregible
+
+Una política de transparencia necesita plazos de respuesta, formatos reutilizables, responsables identificables y mecanismos para corregir datos erróneos. También debe proteger información personal, datos comerciales legítimamente confidenciales y documentos cuya divulgación pueda causar un daño concreto previsto por la ley. Las restricciones deben ser motivadas y revisables.
+
+La rendición de cuentas se fortalece cuando las instituciones publican no solo decisiones, sino también sus fundamentos, presupuestos, resultados, auditorías y medidas correctoras. La transparencia no es una campaña de comunicación: es una práctica permanente de gestión y control.
+
+**Fuentes documentales**
+
+- Unión Africana, [African Union Convention on Preventing and Combating Corruption](https://au.int/en/treaties/african-union-convention-preventing-and-combating-corruption).
+- Naciones Unidas, [United Nations Convention against Corruption](https://www.unodc.org/unodc/en/corruption/uncac.html).
+- Fondo Monetario Internacional, [Third Review under the Staff-Monitored Program – Equatorial Guinea](https://www.imf.org/-/media/files/publications/cr/2026/english/1gnqea2026001-source-pdf.pdf), diciembre de 2025.
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth).
