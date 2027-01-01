@@ -38,6 +38,7 @@ permalink: /biblioteca/libros/
       <p><strong>Archivos registrados:</strong> {{ total_libros }}.</p>
       <p><strong>Portadas asociadas:</strong> {{ inventario.total_portadas | default: 0 }}.</p>
       <p><strong>Archivos sin portada:</strong> {{ inventario.total_sin_portada | default: total_libros }}.</p>
+      <p><strong>Grupos con posible duplicado:</strong> {{ inventario.possible_duplicate_groups | default: 0 }}.</p>
       {% if inventario.actualizado %}
         <p><small>Última sincronización: {{ inventario.actualizado | date: "%d/%m/%Y %H:%M" }} UTC.</small></p>
             <p><small>La clasificación del tipo documental se infiere provisionalmente del título del archivo y debe confirmarse mediante revisión del PDF. Los registros con nombres coincidentes se conservan y se señalan para cotejo; no se eliminan automáticamente.</small></p>
