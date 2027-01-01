@@ -40,3 +40,26 @@ Un sistema financiero desarrollado no es simplemente uno que presta más. Es uno
 ---
 
 *Noticias de Guinea Ecuatorial™ · Información, análisis, investigación y documentación sobre Guinea Ecuatorial, África y el mundo.*
+
+
+## El sistema financiero de Guinea Ecuatorial: intermediación débil
+
+El diagnóstico del Banco Mundial sobre Guinea Ecuatorial señala que el crédito al sector privado equivalía al 5,9% del PIB en 2023, uno de los niveles más bajos de la región. El informe también indica que los préstamos morosos representaban alrededor del 32% de la cartera a mediados de 2025, lo que afecta la capacidad de los bancos para conceder nuevo crédito. El acceso a financiación es la principal restricción declarada por el 43,6% de las empresas encuestadas en el país.
+
+Estas cifras muestran que la inclusión financiera no puede medirse únicamente por el número de cuentas abiertas o de aplicaciones disponibles. El desafío es que hogares y empresas puedan ahorrar, realizar pagos, obtener crédito adecuado y resolver incidencias a un coste razonable, dentro de un sistema prudente y supervisado.
+
+## Crédito productivo y garantías
+
+Las pymes necesitan instrumentos ajustados a sus ciclos de ingresos: crédito de capital circulante, financiación de equipos, factoring, garantías parciales y financiación comercial. Los mecanismos de garantía pueden compartir parte del riesgo con las entidades financieras, pero deben publicar criterios de elegibilidad, límites, tasas de impago y costes fiscales.
+
+La expansión del crédito requiere mejorar la información financiera de las empresas, registros de garantías, evaluación de riesgos, protección de consumidores y mecanismos de resolución de deudas. La concesión irresponsable de crédito puede aumentar la morosidad y deteriorar la estabilidad del sistema.
+
+## Inclusión y protección del usuario
+
+El diagnóstico de economía digital del Banco Mundial de 2024 identificó una oferta limitada de servicios financieros digitales y la necesidad de fortalecer educación financiera y redes de agentes. Los servicios deben informar con claridad sobre comisiones, tipos de cambio, límites, privacidad y reclamaciones. La digitalización puede ampliar cobertura, pero no debe excluir a quienes carecen de conectividad o habilidades digitales.
+
+**Fuentes documentales**
+
+- Banco Mundial, [Equatorial Guinea Economic Update 2026](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-economic-update-2026-creating-jobs-for-diversified-and-inclusive-growth).
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099051724134540301), 2024.
+- Banco Mundial, [Equatorial Guinea Country Economic Memorandum 2025](https://www.worldbank.org/en/country/equatorialguinea/publication/equatorial-guinea-country-economic-memorandum-2025-building-the-foundations-for-renewed-more-diversified-and-inclusive-growth).
