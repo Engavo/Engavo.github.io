@@ -5,19 +5,42 @@ permalink: /biblioteca/libros/un-pais-con-muchas-posibilidades/
 section: "biblioteca-libros"
 content_type: "LIBRO"
 author: "Javier Clemente Engonga Avomo"
-catalog_status: "Ficha bibliográfica inicial"
+catalog_status: "Registro provisional: título y autoría consignados; datos editoriales pendientes de cotejo"
 date: 2026-12-01 08:00:00 +0100
 catalog_source: "https://www.noticiasdeguineaecuatorial.com/guinea-ecuatorial-hoy/ver-m%C3%A1s-libros-y-publicaciones"
+catalog_metadata: "incompleto"
+catalog_record_note: "La fecha de este registro no equivale a la fecha de publicación de la obra."
 ---
 
 # UN PAÍS CON MUCHAS POSIBILIDADES
 
-**Autor:** Javier Clemente Engonga Avomo
+**Autoría:** Javier Clemente Engonga Avomo
 
-**Estado de catalogación:** ficha bibliográfica inicial.
+**Tipo de publicación:** Libro.
 
-Esta obra figura en el listado de libros y publicaciones de Javier Clemente Engonga Avomo publicado en el catálogo externo de Noticias de Guinea Ecuatorial. Esta ficha registra su título y autoría; la descripción editorial, la portada correspondiente, los datos de edición y el enlace individual al ejemplar de Google Drive quedan pendientes de cotejo documental.
+**Estado del registro:** provisional. La fuente de catálogo consultada permite consignar el título y la autoría, pero no aporta en esta ficha datos editoriales suficientes para completar una descripción bibliográfica.
 
-[Consultar el catálogo externo de libros y publicaciones](https://www.noticiasdeguineaecuatorial.com/guinea-ecuatorial-hoy/ver-m%C3%A1s-libros-y-publicaciones).
+## Datos bibliográficos
+
+| Campo | Estado |
+|---|---|
+| Título | Registrado según el catálogo externo |
+| Autoría | Registrada según el catálogo externo |
+| Editorial | No verificada |
+| Año de publicación | No verificado |
+| Número de edición | No verificado |
+| ISBN | No verificado |
+| Idioma | No verificado |
+| Número de páginas | No verificado |
+| Formato y soporte | No verificados |
+| Portada oficial | Pendiente de cotejo |
+| Sinopsis editorial | Pendiente de fuente primaria |
+| Enlace individual de consulta o compra | Pendiente de verificación |
+
+## Nota de catalogación
+
+Esta página es un registro de identificación, no una ficha editorial completa. No se atribuyen ISBN, editorial, año, número de páginas, sinopsis ni disponibilidad sin una fuente que los confirme. La fecha técnica del registro en el repositorio no debe interpretarse como fecha de publicación.
+
+**Fuente de identificación:** [Catálogo externo de libros y publicaciones](https://www.noticiasdeguineaecuatorial.com/guinea-ecuatorial-hoy/ver-m%C3%A1s-libros-y-publicaciones).
 
 [Volver al catálogo de la Biblioteca Digital](/biblioteca/libros/)
