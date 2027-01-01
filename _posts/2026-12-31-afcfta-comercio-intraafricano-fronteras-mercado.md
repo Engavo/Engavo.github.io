@@ -12,11 +12,6 @@ image_alt: "Integración regional y cooperación entre países africanos."
 permalink: /2026/12/31/afcfta-comercio-intraafricano-fronteras-mercado/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/INTEGRACIÓN CONTINENTAL.png' | relative_url }}" alt="Integración regional y cooperación entre países africanos." loading="eager">
-  <figcaption>Integración regional y cooperación entre países africanos.</figcaption>
-</figure>
-
 La integración comercial africana se ha convertido en una de las grandes apuestas estratégicas del continente. La Zona de Libre Comercio Continental Africana ofrece la posibilidad de ampliar mercados, favorecer economías de escala y estimular nuevas cadenas regionales de producción. Sin embargo, la firma de acuerdos no garantiza por sí misma que aumenten los intercambios. El verdadero examen ocurre en los puertos, pasos fronterizos, aduanas, carreteras, bancos y empresas.
 
 Para una pequeña empresa, comerciar con un país vecino puede seguir siendo complejo si debe afrontar procedimientos duplicados, documentación poco armonizada, incertidumbre sobre los aranceles aplicables o costes logísticos imprevisibles. Las barreras no arancelarias —requisitos técnicos desproporcionados, controles repetidos, demoras y prácticas administrativas inconsistentes— pueden neutralizar parte de las ventajas de una reducción arancelaria.
