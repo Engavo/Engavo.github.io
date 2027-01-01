@@ -60,3 +60,22 @@ Los proyectos deben avanzar mediante etapas, con pruebas, evaluación y criterio
 La transformación digital puede mejorar la relación entre instituciones y ciudadanía cuando simplifica procesos y hace más previsible la prestación de servicios. Para Guinea Ecuatorial, el reto es construir capacidades institucionales duraderas, evitar sistemas aislados y asegurar que la modernización beneficie a todo el territorio.
 
 El Estado digital no es una colección de aplicaciones. Es una administración capaz de coordinarse, proteger información, explicar sus decisiones y resolver necesidades con eficacia. La tecnología aporta instrumentos; la calidad institucional determina su valor.
+
+
+## Interoperabilidad: la diferencia entre una plataforma y un Estado digital
+
+La OCDE, en su *Digital Government Outlook 2026*, señala que los sistemas de intercambio de datos están disponibles en 30 de 36 países miembros, pero que solo el 63% de las instituciones públicas está conectado a ellos, en promedio. El informe advierte que las plataformas no generan beneficios si los organismos no adoptan estándares comunes, no comparten datos de forma segura o no mantienen los sistemas a lo largo del tiempo.
+
+El diagnóstico de economía digital del Banco Mundial para Guinea Ecuatorial de 2024 identifica desafíos en plataformas públicas, conectividad, ciberseguridad, coordinación y capacidades digitales. Por tanto, una hoja de ruta nacional debería empezar por procesos prioritarios —registro de empresas, pagos, permisos, contratación y servicios ciudadanos— y establecer qué instituciones deben intercambiar datos, con qué base legal y bajo qué controles.
+
+## Principios para una implementación segura
+
+La interoperabilidad debe basarse en identificadores fiables, estándares de datos, registros maestros, trazabilidad de accesos, protección de datos personales y planes de continuidad. Los usuarios deben poder corregir errores y acceder a canales presenciales cuando la conectividad o la accesibilidad digital sean limitadas.
+
+Los indicadores deben medir trámites completados de principio a fin, reducción de documentos solicitados, tiempos de respuesta, disponibilidad, incidentes de seguridad, reutilización de datos y satisfacción de usuarios. La digitalización debe demostrar que simplifica servicios y no solo cambia el formato de los formularios.
+
+**Fuentes documentales**
+
+- OCDE, [Digital Government Outlook 2026](https://www.oecd.org/en/publications/digital-government-outlook_0496b2bc-en/full-report/strengthening-digital-public-infrastructure-and-data-governance_2c7323c7.html).
+- Banco Mundial, [Digital Economy Diagnostic – Equatorial Guinea](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099051724134540301), 2024.
+- Unión Africana, [AU Data Policy Framework](https://au.int/en/documents/20220728/au-data-policy-framework), 2022.
