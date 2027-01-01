@@ -23,14 +23,6 @@ image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/instituciones-publicas.jpg' | relative_url }}"
-       alt="Edificio institucional que representa la Administración pública y los servicios del Estado"
-       loading="eager"
-       fetchpriority="high">
-  <figcaption>La profesionalización administrativa como condición para mejorar los servicios públicos. Imagen editorial.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">GUINEA ECUATORIAL · ADMINISTRACION PUBLICA</div>
   <h1>Profesionalizar la Administración pública: mérito, formación y responsabilidad por los resultados</h1>
