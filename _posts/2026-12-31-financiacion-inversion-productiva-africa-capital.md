@@ -12,11 +12,6 @@ image_alt: "Recursos económicos y soberanía productiva en África."
 permalink: /2026/12/31/financiacion-inversion-productiva-africa-capital/
 ---
 
-<figure class="article-cover">
-  <img src="{{ '/assets/img/RECURSOS NATURALES Y SOBERANÍA ECONÓMICA.png' | relative_url }}" alt="Recursos económicos y soberanía productiva en África." loading="eager">
-  <figcaption>Recursos económicos y soberanía productiva en África.</figcaption>
-</figure>
-
 La financiación del desarrollo africano suele debatirse en términos de volumen: cuánto capital falta y cuánto dinero puede movilizarse. Sin embargo, la cuestión decisiva es también institucional y productiva: qué proyectos pueden absorber financiación, generar retornos económicos y sociales, y devolver los recursos sin trasladar riesgos desproporcionados a la ciudadanía.
 
 La inversión productiva necesita horizontes largos. Una empresa que instala una planta de transformación, desarrolla una red logística o incorpora tecnología no recupera necesariamente su inversión en pocos meses. Cuando el crédito disponible es caro, de corto plazo o difícil de obtener, los empresarios reducen sus proyectos, retrasan la modernización o dependen de financiación informal. La consecuencia es una estructura empresarial con dificultades para crecer y competir.
