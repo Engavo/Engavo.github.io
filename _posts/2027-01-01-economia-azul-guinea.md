@@ -22,11 +22,6 @@ tags:
   - pobreza
 ---
 
-<figure class="article-cover">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Mercado_Central%2C_Malabo_City%2C_Equatorial_Guinea.jpg" alt="Mercado Central de Malabo, con el Pico Basilé al fondo." loading="eager" fetchpriority="high">
-  <figcaption>Mercado Central de Malabo, con el Pico Basilé al fondo. Fotografía de archivo tomada el 16 de octubre de 2011; no constituye una medición de la actividad comercial actual. Autor: Sascha Grabow, Wikimedia Commons, licencia CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Mercado_Central,_Malabo_City,_Equatorial_Guinea.jpg" target="_blank" rel="noopener noreferrer">Fuente y licencia</a>.</figcaption>
-</figure>
-
 <div class="article-heading">
   <div class="article-kicker">INVESTIGACIÓN · ECONOMÍA · EMPLEO Y RIQUEZA</div>
   <h1>Economía ecuatoguineana: ¿dónde se genera la riqueza y qué resultados obtiene la población?</h1>
