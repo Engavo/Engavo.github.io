@@ -117,12 +117,20 @@ permalink: /biblioteca/
         <label for="biblioteca-search-input" style="display:block;font-weight:700;margin-bottom:.45rem;">Buscar en las publicaciones</label>
         <input id="biblioteca-search-input" type="search" placeholder="Escribe un título, tema, idioma o tipo de documento…" autocomplete="off"
                style="display:block;width:100%;max-width:100%;padding:.8rem .9rem;border:1px solid #9aa9b7;border-radius:6px;background:#fff;color:#172b3a;font:inherit;">
+        <div id="biblioteca-catalog-filters" class="biblioteca-catalog-filters" role="group" aria-label="Filtrar publicaciones por tipo documental">
+          <button type="button" class="biblioteca-filter-btn is-active" data-document-filter="ALL" aria-pressed="true">Todos</button>
+          <button type="button" class="biblioteca-filter-btn" data-document-filter="LIBRO" aria-pressed="false">Libros</button>
+          <button type="button" class="biblioteca-filter-btn" data-document-filter="INFORME" aria-pressed="false">Informes</button>
+          <button type="button" class="biblioteca-filter-btn" data-document-filter="MANUAL" aria-pressed="false">Manuales / guías</button>
+          <button type="button" class="biblioteca-filter-btn" data-document-filter="REVISTA" aria-pressed="false">Revistas</button>
+          <button type="button" class="biblioteca-filter-btn" data-document-filter="DOSSIER" aria-pressed="false">Dossiers</button>
+        </div>
         <p id="biblioteca-search-count" aria-live="polite" style="margin:.6rem 0 0;font-size:.9rem;color:#52616f;">Mostrando {{ total_libros }} publicaciones.</p>
       </div>
-      <p id="biblioteca-search-empty" hidden style="padding:1rem;text-align:center;color:#52616f;">No se encontraron publicaciones con ese criterio.</p>
+      <p id="biblioteca-search-empty" hidden style="display:none;padding:1rem;text-align:center;color:#52616f;">No se encontraron publicaciones con ese criterio.</p>
       <div class="news-grid" id="biblioteca-catalogo-resultados">
         {% for libro in registros_libros %}
-          <article class="news-card" data-biblioteca-card data-search-text="{{ libro.display_title | default: libro.title | escape }} {{ libro.document_type | default: 'PUBLICACIÓN' | escape }}">
+          <article class="news-card" data-biblioteca-card data-document-type="{{ libro.document_type | default: 'PUBLICACIÓN' | escape }}" data-search-text="{{ libro.display_title | default: libro.title | escape }} {{ libro.document_type | default: 'PUBLICACIÓN' | escape }}">
             <div class="news-card-image-link"
                  style="aspect-ratio:3/4;overflow:hidden;background:#eef1f4;display:flex;align-items:center;justify-content:center;">
               {% if libro.cover_url and libro.cover_url != "" %}
@@ -194,25 +202,52 @@ permalink: /biblioteca/
     if (!input || !grid || !count || !empty) return;
 
     var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-biblioteca-card]'));
+    var filterButtons = Array.prototype.slice.call(document.querySelectorAll('[data-document-filter]'));
     var total = cards.length;
+    var activeType = 'ALL';
     function normalize(value) {
       return String(value || '').toLocaleLowerCase('es')
         .normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    }
+    function updateFilterLabels() {
+      var labels = {
+        ALL: 'Todos', LIBRO: 'Libros', INFORME: 'Informes',
+        MANUAL: 'Manuales / guías', REVISTA: 'Revistas', DOSSIER: 'Dossiers'
+      };
+      filterButtons.forEach(function (button) {
+        var type = button.getAttribute('data-document-filter');
+        var amount = type === 'ALL' ? total : cards.filter(function (card) {
+          return (card.getAttribute('data-document-type') || '').toUpperCase() === type;
+        }).length;
+        button.textContent = labels[type] + ' (' + amount + ')';
+      });
     }
     function filter() {
       var query = normalize(input.value);
       var visible = 0;
       cards.forEach(function (card) {
         var text = normalize(card.getAttribute('data-search-text') || card.textContent);
-        var matches = !query || text.indexOf(query) !== -1;
+        var type = (card.getAttribute('data-document-type') || '').toUpperCase();
+        var matches = (!query || text.indexOf(query) !== -1) &&
+          (activeType === 'ALL' || type === activeType);
         card.style.display = matches ? '' : 'none';
         if (matches) visible++;
       });
-      count.textContent = query
-        ? 'Mostrando ' + visible + ' de ' + total + ' publicaciones.'
-        : 'Mostrando ' + total + ' publicaciones.';
+      count.textContent = 'Mostrando ' + visible + ' de ' + total + ' publicaciones.';
       empty.hidden = visible !== 0;
     }
+    filterButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        activeType = button.getAttribute('data-document-filter') || 'ALL';
+        filterButtons.forEach(function (item) {
+          var selected = item === button;
+          item.classList.toggle('is-active', selected);
+          item.setAttribute('aria-pressed', selected ? 'true' : 'false');
+        });
+        filter();
+      });
+    });
+    updateFilterLabels();
     input.addEventListener('input', filter);
     filter();
   }
