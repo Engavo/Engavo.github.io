@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "HABLEMOS DE GUINEA: LA REVISTA Nº. 7"
+seo_title: "HABLEMOS DE GUINEA: LA REVISTA Nº. 7"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «HABLEMOS DE GUINEA: LA REVISTA Nº. 7». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales…"
 permalink: /biblioteca/libros/hablemos-de-guinea-revista-7/
 section: "biblioteca-libros"
 content_type: "REVISTA"
@@ -12,7 +15,7 @@ catalog_metadata: "incompleto"
 catalog_record_note: "La fecha de este registro no equivale a la fecha de publicación de la obra."
 ---
 
-# HABLEMOS DE GUINEA: LA REVISTA Nº. 7
+<h2 class="h1">HABLEMOS DE GUINEA: LA REVISTA Nº. 7</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
