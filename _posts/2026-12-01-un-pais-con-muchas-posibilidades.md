@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "UN PAÍS CON MUCHAS POSIBILIDADES"
+seo_title: "UN PAÍS CON MUCHAS POSIBILIDADES"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «UN PAÍS CON MUCHAS POSIBILIDADES». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/un-pais-con-muchas-posibilidades/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1jwbk6KiEGQqYj2Qp_7sQhIjz_nzcp7jB/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# UN PAÍS CON MUCHAS POSIBILIDADES
+<h2 class="h1">UN PAÍS CON MUCHAS POSIBILIDADES</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
