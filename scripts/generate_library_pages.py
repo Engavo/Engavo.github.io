@@ -6,18 +6,6 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-metadata_title_counts = {}
-metadata_description_counts = {}
-for record in records:
-    record_title = (record.get("display_title") or record.get("title") or "").strip()
-    record_kind = (record.get("document_type") or "PUBLICACIÓN").strip()
-    base_title = clip_text(record_title, 60)
-    base_description = clip_text(
-        f"Ficha de catálogo de {record_title}. Tipo documental: {record_kind}. Biblioteca Digital de Guinea Ecuatorial.",
-        155
-    )
-    metadata_title_counts[base_title] = metadata_title_counts.get(base_title, 0) + 1
-    metadata_description_counts[base_description] = metadata_description_counts.get(base_description, 0) + 1
 
 SOURCE = ROOT / "_data" / "biblioteca_libros.json"
 DEST = ROOT / "biblioteca" / "catalogo"
@@ -41,6 +29,20 @@ data = json.loads(SOURCE.read_text(encoding="utf-8"))
 records = data.get("registros", [])
 if not isinstance(records, list) or len(records) != int(data.get("total", -1)):
     raise SystemExit("El inventario no supera la validación de integridad; no se generan fichas.")
+
+metadata_title_counts = {}
+metadata_description_counts = {}
+for record in records:
+    record_title = (record.get("display_title") or record.get("title") or "").strip()
+    record_kind = (record.get("document_type") or "PUBLICACIÓN").strip()
+    base_title = clip_text(record_title, 60)
+    base_description = clip_text(
+        f"Ficha de catálogo de {record_title}. Tipo documental: {record_kind}. Biblioteca Digital de Guinea Ecuatorial.",
+        155
+    )
+    metadata_title_counts[base_title] = metadata_title_counts.get(base_title, 0) + 1
+    metadata_description_counts[base_description] = metadata_description_counts.get(base_description, 0) + 1
+
 
 DEST.mkdir(parents=True, exist_ok=True)
 created = 0
