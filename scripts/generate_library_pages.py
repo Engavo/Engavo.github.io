@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Generate one crawlable HTML landing page for every digital library record."""
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "_data" / "biblioteca_libros.json"
+DEST = ROOT / "biblioteca" / "catalogo"
+
+def esc(value):
+    return html.escape(str(value or ""), quote=True)
+
+def js(value):
+    return json.dumps(value, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+data = json.loads(SOURCE.read_text(encoding="utf-8"))
+records = data.get("registros", [])
+if not isinstance(records, list) or len(records) != int(data.get("total", -1)):
+    raise SystemExit("El inventario no supera la validación de integridad; no se generan fichas.")
+
+DEST.mkdir(parents=True, exist_ok=True)
+created = 0
+for item in records:
+    title = (item.get("display_title") or item.get("title") or "").strip()
+    drive_id = (item.get("drive_id") or "").strip()
+    if not title or not drive_id:
+        continue
+    slug = drive_id
+    target = DEST / slug / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    kind = (item.get("document_type") or "PUBLICACIÓN").strip()
+    cover = (item.get("cover_url") or "").strip()
+    drive = (item.get("drive_url") or "").strip()
+    schema_type = "Book" if kind.upper() == "LIBRO" else "DigitalDocument"
+    canonical = "https://www.noticiasdeguineaecuatorial.com/biblioteca/catalogo/" + slug + "/"
+    schema = {
+        "@context": "https://schema.org",
+        "@type": schema_type,
+        "name": title,
+        "url": canonical,
+        "inLanguage": "und",
+        "isPartOf": {
+            "@type": "Collection",
+            "name": "Biblioteca Digital de Guinea Ecuatorial",
+            "url": "https://www.noticiasdeguineaecuatorial.com/biblioteca/"
+        }
+    }
+    # Language is not reliably recorded in the source inventory; omit it rather than publish a guess.
+    schema.pop("inLanguage", None)
+    if cover:
+        schema["image"] = cover
+    if drive:
+        schema["sameAs"] = drive
+    front = (
+        "---\n"
+        "layout: page\n"
+        f"title: {js(title)}\n"
+        f"permalink: /biblioteca/catalogo/{slug}/\n"
+        f"seo_title: {js(title + ' | Biblioteca Digital')}\n"
+        f"seo_description: {js('Ficha de catálogo de ' + title + '. Tipo documental: ' + kind + '. Consulta el registro y el archivo original cuando esté disponible.')}\n"
+        "---\n"
+    )
+    body = [
+        '<article class="news-container">',
+        '<section class="news-section">',
+        '<div class="news-section-heading"><h1>' + esc(title) + '</h1></div>',
+        '<p><strong>Tipo documental:</strong> ' + esc(kind) + '.</p>',
+        '<p>Registro individual del catálogo de la Biblioteca Digital de Guinea Ecuatorial. Los datos editoriales adicionales se publicarán cuando hayan sido verificados documentalmente.</p>',
+    ]
+    if cover:
+        body.append('<figure><img src="' + esc(cover) + '" alt="Portada de ' + esc(title) + '" loading="lazy" style="max-width:100%;height:auto;"></figure>')
+    if drive:
+        body.append('<p><a class="news-card-link" href="' + esc(drive) + '" target="_blank" rel="noopener noreferrer">Consultar archivo original en Google Drive →</a></p>')
+    else:
+        body.append('<p>El inventario no contiene actualmente un enlace de consulta para este registro.</p>')
+    body.extend([
+        '<p><a href="/biblioteca/libros/">Volver al catálogo de publicaciones</a></p>',
+        '</section></article>',
+        '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c") + '</script>'
+    ])
+    target.write_text(front + "\n".join(body) + "\n", encoding="utf-8")
+    created += 1
+
+if created == 0:
+    raise SystemExit("No se generó ninguna ficha; se cancela la compilación.")
+print(f"Fichas bibliográficas generadas: {created}")
