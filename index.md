@@ -110,21 +110,23 @@ full-width: true
 
 
 
-  <section class="home-block">
-    <div class="home-section-heading"><h2>Últimas noticias</h2></div>
+  <section class="home-block home-analysis-grid-section">
+    <div class="home-section-heading"><h2>Análisis y documentos destacados</h2><span class="home-section-note">CONTENIDO DE FONDO · SELECCIÓN EDITORIAL</span></div>
     <div class="home-latest-grid">
-      {% for post in site.posts %}
-      {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}
-      <article class="home-latest-card">
+      {% assign analysis_paths = "/2027/01/01/control-parlamentario-rendicion/|/2026/12/31/contratacion-publica-integridad-eficiencia-valor-publico/|/2026/12/31/evaluacion-servicios-publicos-indicadores-resultados/|/2026/12/31/presupuesto-publico-prioridades-equidad-resultados/|/2026/12/31/transparencia-informacion-publica-rendicion-cuentas/" | split: "|" %}
+      {% for target_path in analysis_paths %}
+      {% assign post = site.posts | where: "permalink", target_path | first %}
+      {% if post %}
+      <article class="home-latest-card home-analysis-card">
         <a class="home-latest-image" href="{{ post.url | relative_url }}">
           <img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
         </a>
         <div class="home-latest-copy">
-          <span class="home-kicker">{% if post.section contains "internacional" %}INTERNACIONAL{% elsif post.section contains "guinea" %}ACTUALIDAD NACIONAL{% elsif post.section contains "africa" %}ÁFRICA{% elsif post.section contains "economia" %}ECONOMÍA{% elsif post.section contains "tecnologia" %}TECNOLOGÍA{% else %}ANÁLISIS{% endif %}</span>
+          <span class="home-kicker">ANÁLISIS · DOCUMENTACIÓN</span>
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
           <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-          <p>{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 125 | escape }}</p>
-          <a class="home-read-more" href="{{ post.url | relative_url }}">LEER MÁS →</a>
+          <p>{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 145 | escape }}</p>
+          <a class="home-read-more" href="{{ post.url | relative_url }}">LEER EL ANÁLISIS →</a>
         </div>
       </article>
       {% endif %}
