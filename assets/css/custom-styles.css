@@ -2484,3 +2484,8 @@ footer a:hover, footer a:focus { color: #FFFFFF !important; }
     transition-duration:.01ms !important;
   }
 }
+
+
+/* El título, la entradilla y la fecha ya se presentan en la cabecera editorial.
+   Evita repetir el mismo bloque cuando el artículo conserva su encabezado interno. */
+.blog-post > .article-heading { display:none !important; }
