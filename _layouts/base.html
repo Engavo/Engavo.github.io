@@ -20,16 +20,20 @@ common-js:
 ---
 
 <!DOCTYPE html>
-<html lang="{{ page.language | default: site.language | default: 'en' }}">
+<html lang="{{ page.language | default: site.lang | default: site.language | default: 'es' }}">
 <!-- Beautiful Jekyll 6.0.1 | Copyright Dean Attali 2023 -->
 {% include head.html %}
 
 <body class="news-site-body {% if page.url == "/" %}news-home-body{% endif %} {% if page.url == "/boletin/" %}newsletter-page-body{% endif %}">
   {% include gtm_body.html %}
 
+  <a class="news-skip-link" href="#main-content">Saltar al contenido principal</a>
+
   {% include nav.html %}
 
-  {{ content }}
+  <div id="main-content" tabindex="-1">
+    {{ content }}
+  </div>
 
   {% include footer.html %}
 
