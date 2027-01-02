@@ -1483,13 +1483,13 @@ blockquote a {
 
 
 /* ==========================================================
-   COLORES NACIONALES: CABECERA ROJA Y PIE VERDE
+   IDENTIDAD EDITORIAL: AZUL MARINO Y DORADO
    Aplicación global en todas las páginas
    ========================================================== */
 
 :root {
-  --news-flag-red: #E32118;
-  --news-flag-green: #3E9A00;
+  --news-flag-red: #102A43;
+  --news-flag-green: #102A43;
 }
 
 nav.navbar-custom,
@@ -1576,8 +1576,8 @@ footer a:focus {
 .navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button,
 .navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:link,
 .navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:visited {
-  background: #0073CE !important;
-  background-color: #0073CE !important;
+  background: #102A43 !important;
+  background-color: #102A43 !important;
   background-image: none !important;
   color: #FFFFFF !important;
   border: 2px solid #FFFFFF !important;
@@ -1585,8 +1585,8 @@ footer a:focus {
 .navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:hover,
 .navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:focus,
 .navbar-custom .navbar-nav > .nav-item.nav-item-archive > a.archive-nav-button:active {
-  background: #005AA3 !important;
-  background-color: #005AA3 !important;
+  background: #183A52 !important;
+  background-color: #183A52 !important;
   background-image: none !important;
   color: #FFFFFF !important;
   border-color: #FFFFFF !important;
@@ -2400,4 +2400,87 @@ body.newsletter-page-body .newsletter-form-frame {
 }
 @media (prefers-reduced-motion: reduce) {
   .home-news-slide { transition: none; }
+}
+
+
+/* ==========================================================
+   CONSOLIDACIÓN DE CALIDAD: ACCESIBILIDAD, LECTURA Y MÓVIL
+   ========================================================== */
+:root {
+  color-scheme: light;
+  --news-focus: #B58125;
+}
+.news-skip-link {
+  position: absolute;
+  z-index: 10000;
+  top: 8px;
+  left: 8px;
+  padding: 10px 14px;
+  transform: translateY(-160%);
+  background: #102A43;
+  color: #FFFFFF !important;
+  border: 2px solid #D2AD65;
+  border-radius: 3px;
+  font-weight: 700;
+}
+.news-skip-link:focus {
+  transform: translateY(0);
+}
+:where(a, button, input, select, textarea, iframe):focus-visible {
+  outline: 3px solid var(--news-focus) !important;
+  outline-offset: 3px;
+}
+html { scroll-padding-top: 88px; }
+img { max-width: 100%; }
+.news-site-body { overflow-wrap: break-word; }
+.news-global-navbar,
+.navbar-custom { background-color: #102A43 !important; }
+.navbar-custom { border-bottom: 3px solid #D2AD65 !important; }
+.navbar-custom .navbar-brand,
+.navbar-custom .navbar-nav .nav-link,
+.navbar-custom .navbar-toggler { color: #FFFFFF !important; }
+.navbar-custom .navbar-nav .nav-link:hover,
+.navbar-custom .navbar-nav .nav-link:focus { color: #F0D79E !important; }
+footer,
+footer.beautiful-jekyll-footer {
+  background: #102A43 !important;
+  border-top: 3px solid #D2AD65;
+  color: #FFFFFF !important;
+}
+footer a, footer a:visited { color: #F0D79E !important; }
+footer a:hover, footer a:focus { color: #FFFFFF !important; }
+.news-article-read-link,
+.news-card-link,
+.home-read-more { text-underline-offset: 3px; }
+.article-cover { margin: 0 0 1.5rem; }
+.article-cover img { display:block; width:100%; height:auto; }
+.article-cover figcaption {
+  margin-top: .45rem;
+  color: #667580;
+  font-size: .82rem;
+  line-height: 1.45;
+}
+.blog-post { max-width: 780px; margin-inline:auto; }
+.blog-post p { line-height: 1.78; }
+.blog-post h2, .blog-post h3 { scroll-margin-top: 90px; }
+.news-grid > *, .home-latest-grid > * { min-width:0; }
+.news-card-image, .home-latest-image img { background:#EEF1F4; }
+@media (max-width: 767px) {
+  .news-container { width: min(100% - 28px, var(--news-width)); }
+  .news-section-heading { align-items:flex-start; flex-wrap:wrap; }
+  .news-section-heading::after { display:none; }
+  .news-grid, .home-latest-grid { grid-template-columns:1fr !important; }
+  .news-feature { grid-template-columns:1fr !important; gap:18px; }
+  .home-lead { grid-template-columns:1fr !important; }
+  .home-lead-image img { aspect-ratio:16/9; }
+  .blog-post { width:100%; }
+  .blog-post img { height:auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior:auto !important;
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+  }
 }
