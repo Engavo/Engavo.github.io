@@ -9,7 +9,7 @@ subsection: "tecnologia"
 content_type: "investigacion"
 featured: false
 author: "Noticias de Guinea Ecuatorial™"
-image: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Datacenter-telecom_edit2.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Datacenter-telecom_edit2.jpg/960px-Datacenter-telecom_edit2.jpg"
 image_alt: "Equipos de telecomunicaciones y cableado en un centro de datos; fotografía ilustrativa, no corresponde a una instalación de Guinea Ecuatorial."
 image_caption: "Infraestructura de telecomunicaciones en un centro de datos. Fotografía ilustrativa; no identifica una instalación nacional."
 image_credit: "Gregory Maxwell; edición de mixpix · Wikimedia Commons · GFDL 1.2"

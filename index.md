@@ -17,7 +17,7 @@ full-width: true
         <article class="home-news-slide{% if carousel_index == 0 %} is-active{% endif %}" data-news-slide="{{ carousel_index }}" aria-hidden="{% if carousel_index == 0 %}false{% else %}true{% endif %}">
           <a class="home-news-slide-link" href="{{ post.url | relative_url }}" tabindex="{% if carousel_index == 0 %}0{% else %}-1{% endif %}">
             {% if post.image and post.image != "" %}
-            <img class="home-news-slide-image" src="{% if post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" {% if carousel_index == 0 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+            <img class="home-news-slide-image" src="{% if post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" decoding="async" sizes="100vw" {% if carousel_index == 0 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
             {% endif %}
             <span class="home-news-slide-shade"></span>
             <span class="home-news-slide-copy">
@@ -55,7 +55,7 @@ full-width: true
       <iframe
         src="https://www.youtube-nocookie.com/embed/fIUgTSGo4Cs?autoplay=1&amp;mute=1&amp;playsinline=1&amp;rel=0"
         title="Conoce al Fundador — Noticias de Guinea Ecuatorial"
-        loading="eager"
+        loading="lazy"
         allow="autoplay; encrypted-media; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen></iframe>
@@ -109,7 +109,7 @@ full-width: true
   {% if featured_post %}
   <section class="home-lead" aria-label="Noticia principal">
     <a class="home-lead-image" href="{{ featured_post.url | relative_url }}">
-      <img src="{% if featured_post.image contains "https://" %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}" alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" fetchpriority="high">
+      <img src="{% if featured_post.image contains "https://" %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}" alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" decoding="async" sizes="(max-width: 700px) 100vw, 50vw" fetchpriority="high">
     </a>
     <div class="home-lead-copy">
       <div class="home-kicker">ACTUALIDAD EDITORIAL · ANÁLISIS</div>
@@ -136,7 +136,7 @@ full-width: true
           {% assign card_image = "/assets/img/instituciones-publicas.jpg" %}
         {% endif %}
         {% if card_image and card_image != "" %}
-        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if card_image contains "https://" %}{{ card_image }}{% else %}{{ card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
+        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if card_image contains "https://" %}{{ card_image }}{% else %}{{ card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" decoding="async" loading="lazy"></a>
         {% endif %}
         <div class="home-latest-copy">
           <span class="home-kicker">{{ post.section | default: "ACTUALIDAD" | replace: "-", " " | upcase }}</span>
@@ -162,10 +162,10 @@ full-width: true
       <article class="home-latest-card">
         {% assign international_card_image = post.image %}
         {% if post.permalink == "/2027/01/01/venezuela-uso-fuerza-carta-onu/" %}
-          {% assign international_card_image = "https://upload.wikimedia.org/wikipedia/commons/0/06/Palacio_de_Miraflores..jpg" %}
+          {% assign international_card_image = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Palacio_de_Miraflores..jpg/960px-Palacio_de_Miraflores..jpg" %}
         {% endif %}
         {% if international_card_image and international_card_image != "" %}
-        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if international_card_image contains "https://" %}{{ international_card_image }}{% else %}{{ international_card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
+        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if international_card_image contains "https://" %}{{ international_card_image }}{% else %}{{ international_card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" decoding="async" loading="lazy"></a>
         {% endif %}
         <div class="home-latest-copy">
           <span class="home-kicker">INTERNACIONAL</span>
@@ -208,13 +208,13 @@ full-width: true
   <section class="home-block">
     <div class="home-section-heading"><h2>Áreas de cobertura</h2></div>
     <div class="home-coverage-grid">
-      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/guinea-ecuatorial/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Malabo_waterfront.jpg/1280px-Malabo_waterfront.jpg" alt="Guinea Ecuatorial" loading="lazy"></a><div><h3><a href="{{ '/guinea-ecuatorial/' | relative_url }}">Guinea Ecuatorial</a></h3><p>Actualidad nacional, instituciones, sociedad y administración pública.</p><a href="{{ '/guinea-ecuatorial/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
-      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/africa/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Johannesburg_skyline%2C_2006.jpg/1280px-Johannesburg_skyline%2C_2006.jpg" alt="África" loading="lazy"></a><div><h3><a href="{{ '/africa/' | relative_url }}">África</a></h3><p>Política africana, integración continental, desarrollo y cooperación.</p><a href="{{ '/africa/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
-      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/economia/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_container_terminal_at_the_Port_of_Djibouti.jpg/1280px-The_container_terminal_at_the_Port_of_Djibouti.jpg" alt="Economía y negocios" loading="lazy"></a><div><h3><a href="{{ '/economia/' | relative_url }}">Economía y negocios</a></h3><p>Comercio, inversiones, finanzas y oportunidades de desarrollo.</p><a href="{{ '/economia/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
-      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/internacional/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/UNflags.jpg/1280px-UNflags.jpg" alt="Relaciones internacionales y asuntos mundiales" loading="lazy"></a><div><h3><a href="{{ '/internacional/' | relative_url }}">Internacional</a></h3><p>Geopolítica, diplomacia, economía mundial, energía y transformación tecnológica.</p><a href="{{ '/internacional/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
-      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/analisis/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Parliamentbuilding.jpg/1280px-Parliamentbuilding.jpg" alt="Política y gestión pública" loading="lazy"></a><div><h3><a href="{{ '/analisis/' | relative_url }}">Política y gestión pública</a></h3><p>Instituciones, políticas públicas y evaluación de resultados.</p><a href="{{ '/analisis/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
-      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/investigacion/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/PRAAD_Archives_repository.jpg/960px-PRAAD_Archives_repository.jpg" alt="Investigación y documentación" loading="lazy"></a><div><h3><a href="{{ '/investigacion/' | relative_url }}">Investigación y documentación</a></h3><p>Investigaciones, informes y materiales de consulta sobre Guinea Ecuatorial.</p><a href="{{ '/investigacion/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
-      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/tecnologia/' | relative_url }}"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Dcentre_racks.jpg" alt="Tecnología y transformación digital" loading="lazy"></a><div><h3><a href="{{ '/tecnologia/' | relative_url }}">Tecnología y transformación digital</a></h3><p>Innovación, inteligencia artificial y economía digital.</p><a href="{{ '/tecnologia/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
+      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/guinea-ecuatorial/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Malabo_waterfront.jpg/640px-Malabo_waterfront.jpg" alt="Guinea Ecuatorial" loading="lazy"></a><div><h3><a href="{{ '/guinea-ecuatorial/' | relative_url }}">Guinea Ecuatorial</a></h3><p>Actualidad nacional, instituciones, sociedad y administración pública.</p><a href="{{ '/guinea-ecuatorial/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
+      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/africa/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Johannesburg_skyline%2C_2006.jpg/640px-Johannesburg_skyline%2C_2006.jpg" alt="África" loading="lazy"></a><div><h3><a href="{{ '/africa/' | relative_url }}">África</a></h3><p>Política africana, integración continental, desarrollo y cooperación.</p><a href="{{ '/africa/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
+      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/economia/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_container_terminal_at_the_Port_of_Djibouti.jpg/640px-The_container_terminal_at_the_Port_of_Djibouti.jpg" alt="Economía y negocios" loading="lazy"></a><div><h3><a href="{{ '/economia/' | relative_url }}">Economía y negocios</a></h3><p>Comercio, inversiones, finanzas y oportunidades de desarrollo.</p><a href="{{ '/economia/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
+      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/internacional/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/UNflags.jpg/640px-UNflags.jpg" alt="Relaciones internacionales y asuntos mundiales" loading="lazy"></a><div><h3><a href="{{ '/internacional/' | relative_url }}">Internacional</a></h3><p>Geopolítica, diplomacia, economía mundial, energía y transformación tecnológica.</p><a href="{{ '/internacional/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
+      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/analisis/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Parliamentbuilding.jpg/640px-Parliamentbuilding.jpg" alt="Política y gestión pública" loading="lazy"></a><div><h3><a href="{{ '/analisis/' | relative_url }}">Política y gestión pública</a></h3><p>Instituciones, políticas públicas y evaluación de resultados.</p><a href="{{ '/analisis/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
+      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/investigacion/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/PRAAD_Archives_repository.jpg/640px-PRAAD_Archives_repository.jpg" alt="Investigación y documentación" loading="lazy"></a><div><h3><a href="{{ '/investigacion/' | relative_url }}">Investigación y documentación</a></h3><p>Investigaciones, informes y materiales de consulta sobre Guinea Ecuatorial.</p><a href="{{ '/investigacion/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
+      <article class="home-coverage-card"><a class="home-coverage-image" href="{{ '/tecnologia/' | relative_url }}"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Dcentre_racks.jpg/640px-Dcentre_racks.jpg" alt="Tecnología y transformación digital" loading="lazy"></a><div><h3><a href="{{ '/tecnologia/' | relative_url }}">Tecnología y transformación digital</a></h3><p>Innovación, inteligencia artificial y economía digital.</p><a href="{{ '/tecnologia/' | relative_url }}">ACCEDER A LA SECCIÓN →</a></div></article>
     </div>
   </section>
 
@@ -222,7 +222,7 @@ full-width: true
     <article class="home-library">
       <h2>Biblioteca</h2>
       <div class="home-library-content">
-        <a href="{{ '/biblioteca/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Library_bookshelves.jpg/1280px-Library_bookshelves.jpg" alt="Biblioteca y publicaciones" loading="lazy"></a>
+        <a href="{{ '/biblioteca/' | relative_url }}"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Library_bookshelves.jpg/640px-Library_bookshelves.jpg" alt="Biblioteca y publicaciones" loading="lazy"></a>
         <div><p>Libros, ensayos, documentos y materiales de consulta para el conocimiento y la investigación.</p><a class="home-gold-button" href="{{ '/biblioteca/' | relative_url }}">ACCEDER A LA BIBLIOTECA →</a></div>
       </div>
     </article>

@@ -6,11 +6,21 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
 SOURCE = ROOT / "_data" / "biblioteca_libros.json"
 DEST = ROOT / "biblioteca" / "catalogo"
 
 def esc(value):
     return html.escape(str(value or ""), quote=True)
+
+def clip_text(value, limit):
+    value = re.sub(r"\s+", " ", str(value or "")).strip()
+    if len(value) <= limit:
+        return value
+    clipped = value[:limit - 1]
+    if " " in clipped:
+        clipped = clipped.rsplit(" ", 1)[0]
+    return clipped.rstrip(" ,;:–—-") + "…"
 
 def js(value):
     return json.dumps(value, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
@@ -19,6 +29,20 @@ data = json.loads(SOURCE.read_text(encoding="utf-8"))
 records = data.get("registros", [])
 if not isinstance(records, list) or len(records) != int(data.get("total", -1)):
     raise SystemExit("El inventario no supera la validación de integridad; no se generan fichas.")
+
+metadata_title_counts = {}
+metadata_description_counts = {}
+for record in records:
+    record_title = (record.get("display_title") or record.get("title") or "").strip()
+    record_kind = (record.get("document_type") or "PUBLICACIÓN").strip()
+    base_title = clip_text(record_title, 60)
+    base_description = clip_text(
+        f"Ficha de catálogo de {record_title}. Tipo documental: {record_kind}. Biblioteca Digital de Guinea Ecuatorial.",
+        155
+    )
+    metadata_title_counts[base_title] = metadata_title_counts.get(base_title, 0) + 1
+    metadata_description_counts[base_description] = metadata_description_counts.get(base_description, 0) + 1
+
 
 DEST.mkdir(parents=True, exist_ok=True)
 created = 0
@@ -34,6 +58,20 @@ for item in records:
     cover = (item.get("cover_url") or "").strip()
     drive = (item.get("drive_url") or "").strip()
     schema_type = "Book" if kind.upper() == "LIBRO" else "DigitalDocument"
+    seo_title = clip_text(title, 60)
+    if metadata_title_counts.get(seo_title, 0) > 1:
+        title_suffix = " · " + slug[-6:]
+        seo_title = clip_text(title, 60 - len(title_suffix)) + title_suffix
+    seo_description = clip_text(
+        f"Ficha de catálogo de {title}. Tipo documental: {kind}. Biblioteca Digital de Guinea Ecuatorial.",
+        155
+    )
+    if metadata_description_counts.get(seo_description, 0) > 1:
+        description_suffix = " Ref. " + slug[-6:] + "."
+        seo_description = clip_text(
+            f"Ficha de catálogo de {title}. Tipo documental: {kind}. Biblioteca Digital de Guinea Ecuatorial.",
+            155 - len(description_suffix)
+        ) + description_suffix
     canonical = "https://www.noticiasdeguineaecuatorial.com/biblioteca/catalogo/" + slug + "/"
     schema = {
         "@context": "https://schema.org",
@@ -58,14 +96,15 @@ for item in records:
         "layout: page\n"
         f"title: {js(title)}\n"
         f"permalink: /biblioteca/catalogo/{slug}/\n"
-        f"seo_title: {js(title + ' | Biblioteca Digital')}\n"
-        f"seo_description: {js('Ficha de catálogo de ' + title + '. Tipo documental: ' + kind + '. Consulta el registro y el archivo original cuando esté disponible.')}\n"
+        f"seo_title: {js(seo_title)}\n"
+        f"seo_description: {js(seo_description)}\n"
+        "seo_title_exact: true\n"
         "---\n"
     )
     body = [
         '<article class="news-container">',
         '<section class="news-section">',
-        '<div class="news-section-heading"><h1>' + esc(title) + '</h1></div>',
+        '<div class="news-section-heading"><h2>' + esc(title) + '</h2></div>',
         '<p><strong>Tipo documental:</strong> ' + esc(kind) + '.</p>',
         '<p>Registro individual del catálogo de la Biblioteca Digital de Guinea Ecuatorial. Los datos editoriales adicionales se publicarán cuando hayan sido verificados documentalmente.</p>',
     ]

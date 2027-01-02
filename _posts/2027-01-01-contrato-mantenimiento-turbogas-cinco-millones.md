@@ -9,7 +9,7 @@ subsection: investigacion-documentacion
 content_type: investigacion
 featured: true
 author: "Noticias de Guinea Ecuatorial™"
-image: "https://upload.wikimedia.org/wikipedia/commons/9/93/Gas_Turbine_1.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Gas_Turbine_1.jpg/960px-Gas_Turbine_1.jpg"
 image_alt: "Sección de compresor de una turbina de gas LM6000 durante trabajos de mantenimiento en Al-Mussaib, Irak; imagen ilustrativa, no corresponde a la central de Malabo."
 image_caption: "Mantenimiento de una turbina LM6000 en Al-Mussaib, Irak. Imagen ilustrativa: no es la turbina de Turbogas de Malabo."
 image_credit: "Pro-Per Energy Services / Wikimedia Commons · CC BY-SA 4.0"

@@ -8,7 +8,7 @@ section: "internacional-economia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
-image: "https://upload.wikimedia.org/wikipedia/commons/0/03/GM_Oshawa.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/GM_Oshawa.jpg/960px-GM_Oshawa.jpg"
 image_alt: "Vista aérea de la planta automotriz de General Motors en Oshawa, Ontario, Canadá"
 image_caption: "Fotografía de P199 / Wikimedia Commons. Licencia Creative Commons Atribución-CompartirIgual 4.0 (CC BY-SA 4.0). La imagen muestra la planta de Oshawa y no documenta la decisión arancelaria."
 image_credit_url: "https://commons.wikimedia.org/wiki/File:GM_Oshawa.jpg"

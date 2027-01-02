@@ -8,7 +8,7 @@ section: "internacional-diplomacia"
 subsection: "internacional"
 content_type: "noticia"
 featured: true
-image: "https://upload.wikimedia.org/wikipedia/commons/d/da/UNflags.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/UNflags.jpg/960px-UNflags.jpg"
 image_alt: "Banderas de los Estados miembros frente a la sede de las Naciones Unidas en Nueva York"
 image_caption: "Fotografía de Valarie / Wikimedia Commons. Licencia Creative Commons Atribución 3.0 (CC BY 3.0)."
 image_credit_url: "https://commons.wikimedia.org/wiki/File:UNflags.jpg"
