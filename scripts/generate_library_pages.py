@@ -27,7 +27,7 @@ for item in records:
     drive_id = (item.get("drive_id") or "").strip()
     if not title or not drive_id:
         continue
-    slug = drive_id
+    slug = (item.get("catalog_slug") or drive_id).strip()
     target = DEST / slug / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     kind = (item.get("document_type") or "PUBLICACIÓN").strip()
