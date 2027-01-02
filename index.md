@@ -114,8 +114,14 @@ full-width: true
       {% if post.permalink != featured_post.permalink and latest_count < 6 %}
       {% unless post.section contains "internacional" %}
       <article class="home-latest-card">
-        {% if post.image and post.image != "" %}
-        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
+        {% assign card_image = post.image %}
+        {% if post.permalink == "/2027/01/01/seguros-gestion-riesgos/" %}
+          {% assign card_image = "/assets/img/economia-comercio.jpg" %}
+        {% elsif post.permalink == "/2027/01/01/regulacion-evaluacion-impacto/" %}
+          {% assign card_image = "/assets/img/instituciones-publicas.jpg" %}
+        {% endif %}
+        {% if card_image and card_image != "" %}
+        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if card_image contains "https://" %}{{ card_image }}{% else %}{{ card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
         {% endif %}
         <div class="home-latest-copy">
           <span class="home-kicker">{{ post.section | default: "ACTUALIDAD" | replace: "-", " " | upcase }}</span>
