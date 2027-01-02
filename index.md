@@ -7,22 +7,6 @@ full-width: true
 
 
 <div class="news-homepage">
-  {% assign featured_post = site.posts | where: "featured", true | first %}
-  {% if featured_post %}
-  <section class="home-lead" aria-label="Noticia principal">
-    <a class="home-lead-image" href="{{ featured_post.url | relative_url }}">
-      <img src="{% if featured_post.image contains "https://" %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}" alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" fetchpriority="high">
-    </a>
-    <div class="home-lead-copy">
-      <div class="home-kicker">ACTUALIDAD EDITORIAL · ANÁLISIS</div>
-      <time datetime="{{ featured_post.date | date_to_xmlschema }}">{{ featured_post.date | date: "%d/%m/%Y" }}</time>
-      <h1><a href="{{ featured_post.url | relative_url }}">{{ featured_post.title | escape }}</a></h1>
-      <p>{{ featured_post.subtitle | default: featured_post.excerpt | strip_html | normalize_whitespace | truncate: 230 | escape }}</p>
-      <a class="home-button" href="{{ featured_post.url | relative_url }}">LEER LA PUBLICACIÓN COMPLETA →</a>
-    </div>
-  </section>
-  {% endif %}
-
   <section class="home-block home-news-carousel-section" aria-label="Últimas noticias">
     <div class="home-section-heading"><h2>Últimas noticias</h2><span class="home-carousel-timing">ACTUALIZACIÓN VISUAL · CADA 3 SEGUNDOS</span></div>
     <div class="home-news-carousel" data-news-carousel aria-roledescription="carrusel">
@@ -105,6 +89,48 @@ full-width: true
     document.querySelectorAll("[data-news-carousel]").forEach(initNewsCarousel);
   })();
   </script>
+
+  {% assign featured_post = site.posts | where: "featured", true | first %}
+  {% if featured_post %}
+  <section class="home-lead" aria-label="Noticia principal">
+    <a class="home-lead-image" href="{{ featured_post.url | relative_url }}">
+      <img src="{% if featured_post.image contains "https://" %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}" alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" fetchpriority="high">
+    </a>
+    <div class="home-lead-copy">
+      <div class="home-kicker">ACTUALIDAD EDITORIAL · ANÁLISIS</div>
+      <time datetime="{{ featured_post.date | date_to_xmlschema }}">{{ featured_post.date | date: "%d/%m/%Y" }}</time>
+      <h1><a href="{{ featured_post.url | relative_url }}">{{ featured_post.title | escape }}</a></h1>
+      <p>{{ featured_post.subtitle | default: featured_post.excerpt | strip_html | normalize_whitespace | truncate: 230 | escape }}</p>
+      <a class="home-button" href="{{ featured_post.url | relative_url }}">LEER LA PUBLICACIÓN COMPLETA →</a>
+    </div>
+  </section>
+  {% endif %}
+
+
+
+
+
+  <section class="home-block">
+    <div class="home-section-heading"><h2>Últimas noticias</h2></div>
+    <div class="home-latest-grid">
+      {% for post in site.posts %}
+      {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}
+      <article class="home-latest-card">
+        <a class="home-latest-image" href="{{ post.url | relative_url }}">
+          <img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
+        </a>
+        <div class="home-latest-copy">
+          <span class="home-kicker">{% if post.section contains "internacional" %}INTERNACIONAL{% elsif post.section contains "guinea" %}ACTUALIDAD NACIONAL{% elsif post.section contains "africa" %}ÁFRICA{% elsif post.section contains "economia" %}ECONOMÍA{% elsif post.section contains "tecnologia" %}TECNOLOGÍA{% else %}ANÁLISIS{% endif %}</span>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+          <p>{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 125 | escape }}</p>
+          <a class="home-read-more" href="{{ post.url | relative_url }}">LEER MÁS →</a>
+        </div>
+      </article>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </section>
 
   <section class="home-block">
     <div class="home-section-heading"><h2>Áreas de cobertura</h2></div>
