@@ -1,0 +1,29 @@
+---
+layout: null
+permalink: /news-sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+{% assign now_epoch = site.time | date: "%s" | plus: 0 %}
+{% assign cutoff_epoch = now_epoch | minus: 172800 %}
+{% assign recent_posts = site.posts | sort: "date" | reverse %}
+{% assign news_count = 0 %}
+{% for post in recent_posts %}
+  {% assign post_epoch = post.date | date: "%s" | plus: 0 %}
+  {% if post_epoch >= cutoff_epoch and news_count < 1000 %}
+  <url>
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+    <news:news>
+      <news:publication>
+        <news:name>{{ site.title | xml_escape }}</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>{{ post.date | date_to_xmlschema }}</news:publication_date>
+      <news:title>{{ post.title | strip_html | xml_escape }}</news:title>
+    </news:news>
+  </url>
+  {% assign news_count = news_count | plus: 1 %}
+  {% endif %}
+{% endfor %}
+</urlset>
