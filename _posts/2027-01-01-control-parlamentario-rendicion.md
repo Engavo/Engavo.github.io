@@ -8,6 +8,11 @@ section: "analisis-politica-instituciones"
 subsection: "analisis"
 content_type: "analisis"
 featured: false
+image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Camara_de_Diputados_Ciudad_de_la_Paz%2C_Guinea_Ecuatorial_2026_jpg_%282%29.jpg"
+image_alt: "Edificio de la Cámara de los Diputados de Guinea Ecuatorial en Ciudad de la Paz"
+image_caption: "Cámara de los Diputados, Ciudad de la Paz, Guinea Ecuatorial. Fotografía de Juan Pedro Ndong Ondo, 1 de septiembre de 2026."
+image_credit: "Juan Pedro Ndong Ondo · Wikimedia Commons · CC0 1.0 (dominio público)"
+image_credit_url: "https://commons.wikimedia.org/wiki/File:Camara_de_Diputados_Ciudad_de_la_Paz,_Guinea_Ecuatorial_2026_jpg_(2).jpg"
 ---
 
 <div class="article-heading"><div class="article-kicker">NOTICIAS DE GUINEA ECUATORIAL · ANÁLISIS</div><h1>Control parlamentario y rendición institucional: fortalecer la supervisión democrática</h1><p class="article-subtitle">La Ley Fundamental reconoce mecanismos de interpelación e investigación; su eficacia depende de información, seguimiento y publicidad institucional.</p></div>
