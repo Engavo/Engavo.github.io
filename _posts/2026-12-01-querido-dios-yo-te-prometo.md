@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "QUERIDO DIOS, YO TE PROMETO"
+seo_title: "QUERIDO DIOS, YO TE PROMETO"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «QUERIDO DIOS, YO TE PROMETO». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/querido-dios-yo-te-prometo/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1o1Q4fkGfdofbue0eZZMzw57agrZ5bC4a/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# QUERIDO DIOS, YO TE PROMETO
+<h2 class="h1">QUERIDO DIOS, YO TE PROMETO</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
