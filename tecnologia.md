@@ -78,7 +78,7 @@ permalink: /tecnologia/
             {% endif %}
 
             <div class="news-card-content">
-              <span class="news-card-type">{{ post.content_type | default: "TECNOLOGÍA" }}</span>
+              <span class="news-card-type">{{ post.content_type | default: "TECNOLOGÍA" | replace: "-", " " | upcase }}</span>
               <h3 class="news-card-title">
                 <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
               </h3>
@@ -353,15 +353,6 @@ permalink: /tecnologia/
       El objetivo es contribuir a una comprensión rigurosa de los cambios tecnológicos y de las oportunidades que pueden generar para Guinea Ecuatorial, África y el mundo.
     </p>
   </section>
-
-  <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
-  <section class="news-section">
-    <div class="news-section-heading"><h2>Artículos de cada apartado</h2></div>
-  </section>
-  {% include section-articles.html section="tecnologia-economia-digital" title="Economía digital" %}
-  {% include section-articles.html section="tecnologia-innovacion" title="Innovación" %}
-  {% include section-articles.html section="tecnologia-inteligencia-artificial" title="Inteligencia artificial" %}
-  {% include section-articles.html section="tecnologia-transformacion-institucional" title="Transformación institucional" %}
 
   <!-- 11. CIERRE EDITORIAL -->
 
