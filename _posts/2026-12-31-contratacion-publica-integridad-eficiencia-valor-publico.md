@@ -7,8 +7,11 @@ section: gestion-publica
 content_type: "analisis"
 featured: false
 author: "Noticias de Guinea Ecuatorial™"
-image: "/assets/img/ECONOMÍA Y DESARROLLO.png"
-image_alt: "Economía, inversión y gestión de recursos para el desarrollo."
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Michel_Kafando_%26_Federica_Mogherini_%282015%29.jpg"
+image_alt: "Firma de un acuerdo de apoyo presupuestario entre representantes de Burkina Faso y la Unión Europea."
+image_caption: "Firma de un acuerdo de apoyo presupuestario entre Burkina Faso y la Unión Europea, 12 de junio de 2015. Fotografía de Etienne Ansotte / Comisión Europea, licencia CC BY 4.0. Imagen ilustrativa sobre contratación y gestión de recursos públicos; no documenta una licitación de Guinea Ecuatorial."
+image_credit: "Etienne Ansotte / European Union, 2015 / EC - Audiovisual Service · CC BY 4.0"
+image_credit_url: "https://commons.wikimedia.org/wiki/File:Michel_Kafando_%26_Federica_Mogherini_(2015).jpg"
 permalink: /2026/12/31/contratacion-publica-integridad-eficiencia-valor-publico/
 ---
 
