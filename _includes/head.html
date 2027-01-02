@@ -1,10 +1,13 @@
 <head>
+  {% assign seo_meta = site.data.seo_metadata[page.url] %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
   {% capture pagetitle %}
     {%- if page.seo_title -%}
       {{ page.seo_title | strip_html | xml_escape }}
+    {%- elsif seo_meta.title -%}
+      {{ seo_meta.title | strip_html | xml_escape }}
     {%- elsif page.share-title -%}
       {{ page.share-title | strip_html | xml_escape }}
     {%- elsif page.title -%}
@@ -25,6 +28,8 @@
   {% capture description %}
     {%- if page.seo_description -%}
       {{ page.seo_description | strip_html | xml_escape }}
+    {%- elsif seo_meta.description -%}
+      {{ seo_meta.description | strip_html | xml_escape }}
     {%- elsif page.description -%}
       {{ page.description | strip_html | xml_escape }}
     {%- elsif page.share-description -%}
@@ -204,7 +209,7 @@
       "@type": "WebPage",
       "@id": {{ canonical_url | strip | jsonify }}
     },
-    "headline": {{ page.seo_title | default: page.title | strip_html | jsonify }},
+    "headline": {{ seo_meta.title | default: page.seo_title | default: page.title | strip_html | jsonify }},
     "description": {{ description | strip | jsonify }},
     {% if img != "" %}"image": [{{ img | absolute_url | jsonify }}],{% endif %}
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
@@ -266,7 +271,7 @@
       {
         "@type": "WebPage",
         "@id": {{ canonical_url | strip | jsonify }},
-        "name": {{ page.seo_title | default: page.title | default: site.title | jsonify }},
+        "name": {{ seo_meta.title | default: page.seo_title | default: page.title | default: site.title | jsonify }},
         "url": {{ canonical_url | strip | jsonify }},
         "description": {{ description | strip | jsonify }},
         "inLanguage": "es",
