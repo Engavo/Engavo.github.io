@@ -17,7 +17,8 @@ full-width: true
         <article class="home-news-slide{% if carousel_index == 0 %} is-active{% endif %}" data-news-slide="{{ carousel_index }}" aria-hidden="{% if carousel_index == 0 %}false{% else %}true{% endif %}">
           <a class="home-news-slide-link" href="{{ post.url | relative_url }}" tabindex="{% if carousel_index == 0 %}0{% else %}-1{% endif %}">
             {% if post.image and post.image != "" %}
-            <img class="home-news-slide-image" src="{% if post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" decoding="async" sizes="100vw" {% if carousel_index == 0 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+            {% assign post_mobile_image = post.image | replace: '960px-', '640px-' %}
+            <img class="home-news-slide-image" src="{% if post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" {% if post.image contains '960px-' %}srcset="{{ post_mobile_image }} 640w, {{ post.image }} 960w"{% endif %} alt="{{ post.image_alt | default: post.title | escape }}" decoding="async" sizes="100vw" {% if carousel_index == 0 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
             {% endif %}
             <span class="home-news-slide-shade"></span>
             <span class="home-news-slide-copy">
@@ -109,7 +110,8 @@ full-width: true
   {% if featured_post %}
   <section class="home-lead" aria-label="Noticia principal">
     <a class="home-lead-image" href="{{ featured_post.url | relative_url }}">
-      <img src="{% if featured_post.image contains "https://" %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}" alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" decoding="async" sizes="(max-width: 700px) 100vw, 50vw" fetchpriority="high">
+      {% assign featured_mobile_image = featured_post.image | replace: '960px-', '640px-' %}
+      <img src="{% if featured_post.image contains "https://" %}{{ featured_post.image }}{% else %}{{ featured_post.image | relative_url }}{% endif %}" {% if featured_post.image contains '960px-' %}srcset="{{ featured_mobile_image }} 640w, {{ featured_post.image }} 960w"{% endif %} alt="{{ featured_post.image_alt | default: featured_post.title | escape }}" decoding="async" sizes="(max-width: 700px) 100vw, 50vw" loading="lazy">
     </a>
     <div class="home-lead-copy">
       <div class="home-kicker">ACTUALIDAD EDITORIAL · ANÁLISIS</div>
