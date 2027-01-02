@@ -16,8 +16,8 @@ tags:
   - desarrollo
   - instituciones
   - análisis
-image: "/assets/img/ECONOMÍA Y DESARROLLO.png"
-image_alt: "Economía y desarrollo territorial mediante infraestructuras y conectividad"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Camion_sur_la_route_nationale_Guin%C3%A9e.jpg?width=1280"
+image_alt: "Camión circulando por una carretera nacional de Guinea; fotografía ilustrativa de conectividad terrestre."
 image_caption: "La conectividad facilita el acceso a servicios, mercados y oportunidades productivas."
 image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
 author: "Noticias de Guinea Ecuatorial™"

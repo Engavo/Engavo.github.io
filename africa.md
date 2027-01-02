@@ -368,7 +368,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="{{ '/africa/relaciones-internacionales/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/UNflags.jpg?width=1280' | relative_url }}"
+            src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/2010-12-14_Morocco_Agadir_fishing_port_shipyard_1.jpg?width=1280' | relative_url }}"
             alt="Puerto comercial y conexiones internacionales. Imagen ilustrativa."
             loading="lazy">
         </a>
