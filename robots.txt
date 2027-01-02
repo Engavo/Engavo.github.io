@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.noticiasdeguineaecuatorial.com/sitemap.xml
+Sitemap: https://www.noticiasdeguineaecuatorial.com/news-sitemap.xml
