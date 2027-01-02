@@ -111,6 +111,8 @@
       {%- else -%}
         {{ page.cover-img }}
       {%- endif -%}
+    {%- elsif page.image -%}
+      {{ page.image }}
     {%- elsif page.thumbnail-img -%}
       {{ page.thumbnail-img }}
     {%- elsif site.avatar -%}
@@ -124,6 +126,7 @@
 
   {% if img != "" %}
   <meta property="og:image" content="{{ img | absolute_url }}">
+  <meta property="og:image:alt" content="{{ page.image_alt | default: page.title | strip_html | xml_escape }}">
   {% endif %}
 
   {% if page.id %}
@@ -145,14 +148,53 @@
   {% else %}
   <meta name="twitter:card" content="summary">
   {% endif %}
+  {% if site.social-network-links.twitter %}
   <meta name="twitter:site" content="@{{ site.social-network-links.twitter }}">
-  <meta name="twitter:creator" content="@{{ site.social-network-links.twitter }}">
+  {% endif %}
 
   <meta property="twitter:title" content="{{ title }}">
   <meta property="twitter:description" content="{{ description }}">
 
   {% if img != "" %}
   <meta name="twitter:image" content="{{ img | absolute_url }}">
+  {% endif %}
+
+  {% if page.id %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": {{ page.url | absolute_url | jsonify }}
+    },
+    "headline": {{ page.title | strip_html | jsonify }},
+    "description": {{ description | strip | jsonify }},
+    {% if img != "" %}"image": [{{ img | absolute_url | jsonify }}],{% endif %}
+    "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ page.last-updated | default: page.date | date_to_xmlschema | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": "Javier Clemente Engonga Avomo"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Noticias de Guinea Ecuatorial",
+      "url": {{ site.url | jsonify }}
+    }
+  }
+  </script>
+  {% else %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": {{ site.title | jsonify }},
+    "url": {{ site.url | jsonify }},
+    "description": {{ site.description | jsonify }},
+    "inLanguage": "es"
+  }
+  </script>
   {% endif %}
 
   {% include matomo.html %}
