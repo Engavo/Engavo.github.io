@@ -5,9 +5,10 @@ subtitle: "La crisis de enero de 2026 reabrió el debate sobre soberanía, prohi
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/venezuela-uso-fuerza-carta-onu/
 section: "internacional-geopolitica"
-image: "/assets/img/instituciones-publicas.jpg"
-image_alt: "Edificio institucional que representa el debate sobre soberanía y orden internacional"
-image_caption: "Imagen ilustrativa de un edificio institucional; no representa un lugar ni un acontecimiento concreto de la crisis venezolana."
+image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Palacio_de_Miraflores..jpg"
+image_alt: "Palacio de Miraflores, sede del poder ejecutivo de Venezuela, en Caracas"
+image_caption: "Palacio de Miraflores, Caracas. Fotografía de Milvic (17 de abril de 2014), Wikimedia Commons, licencia CC BY-SA 3.0. Imagen de contexto institucional; no es una fotografía del operativo de enero de 2026."
+image_credit_url: "https://commons.wikimedia.org/wiki/File:Palacio_de_Miraflores..jpg"
 subsection: "internacional"
 content_type: "noticia"
 featured: false
