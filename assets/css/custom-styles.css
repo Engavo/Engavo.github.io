@@ -1832,8 +1832,8 @@ body.news-site-body .news-home-masthead-brand p {
   font-size:clamp(.78rem,1.35vw,1.02rem);font-style:italic;line-height:1.25;
 }
 body.news-site-body .news-masthead-tools {display:flex;align-items:center;gap:14px;}
-body.news-site-body .news-home-masthead-globe {width:82px;height:82px;flex:0 0 auto;}
-body.news-site-body .news-home-masthead-globe svg {display:block;width:100%;height:100%;filter:drop-shadow(0 3px 4px #0003);}
+body.news-site-body .news-home-masthead-globe {width:108px;height:72px;flex:0 0 108px;display:flex;align-items:center;justify-content:center;}
+body.news-site-body .news-home-masthead-globe img {display:block;width:100%;height:100%;object-fit:contain;object-position:center;}
 body.news-site-body .news-masthead-actions {display:flex;flex-direction:column;gap:8px;align-items:stretch;}
 body.news-site-body .news-top-button,
 body.news-site-body .news-top-button:visited {
@@ -1883,7 +1883,7 @@ body.news-site-body footer .theme-by {color:#fff !important;}
 body.news-site-body footer .social-buttons a {color:#e3b54e !important;}
 @media(max-width:1000px) {
   body.news-site-body .news-home-masthead {grid-template-columns:90px minmax(0,1fr) auto;gap:14px;min-height:90px;padding:10px 16px;}
-  body.news-site-body .news-home-masthead-globe {width:62px;height:62px;}
+  body.news-site-body .news-home-masthead-globe {width:90px;height:60px;flex-basis:90px;}
   body.news-site-body .news-top-button {min-width:126px;padding:8px 9px;font-size:.66rem;}
   body.news-site-body .news-global-navbar {padding:0 10px;}
   body.news-site-body .news-global-navbar .navbar-nav .nav-link {padding:10px 8px !important;font-size:.76rem;}
@@ -1896,7 +1896,7 @@ body.news-site-body footer .social-buttons a {color:#e3b54e !important;}
   body.news-site-body .news-home-masthead-brand>a {font-size:clamp(1.05rem,4.5vw,1.5rem);letter-spacing:-.025em;}
   body.news-site-body .news-home-masthead-brand p {margin-top:3px;font-size:.62rem;line-height:1.2;}
   body.news-site-body .news-masthead-tools {gap:6px;flex-direction:column-reverse;}
-  body.news-site-body .news-home-masthead-globe {width:34px;height:34px;}
+  body.news-site-body .news-home-masthead-globe {width:52px;height:35px;flex-basis:52px;}
   body.news-site-body .news-masthead-actions {gap:4px;}
   body.news-site-body .news-top-button,
   body.news-site-body .news-top-button:visited {min-width:0;padding:5px 6px;font-size:.54rem;letter-spacing:0;}
