@@ -71,6 +71,28 @@ Esta página identifica las fotografías externas incorporadas a publicaciones d
 
 29. **Banderas frente a la sede de Naciones Unidas en Nueva York** — fotografía de Valarie. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UNflags.jpg). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
+## Imágenes de tecnología y transformación digital
+
+30. **Laboratorio informático en Botsuana** — Shoodho, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Working_at_the_computer_lab.jpg). Licencia CC BY-SA 4.0.
+
+31. **Profesional camerunés trabajando con un ordenador portátil** — Minette Lontsie, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_in_a_office_with_a_laptop.jpg). Licencia CC BY-SA 4.0.
+
+32. **Punto de servicios de dinero móvil en Ghana** — Fanti Salms, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ghanaian_Mobile_Money_Kiosk.jpg). Licencia CC BY-SA 4.0.
+
+33. **Torre de comunicaciones en un entorno africano** — Nuh tash huh, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Communication_tower.jpg). Licencia CC BY-SA 4.0.
+
+34. **Jóvenes reparando equipos informáticos en Lilongüe, Malawi.** — Kristungati, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Computer_Repairing_Lilongwe_Malawi.jpg). Licencia CC BY-SA 4.0.
+
+35. **Programadores nigerianos trabajando en equipo.** — Dcyclone, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nigerian_Programmers_at_Work.jpg). Licencia CC BY-SA 4.0.
+
+36. **Participante en una formación de datos en Accra, Ghana.** — Kwameghana (Bright Kwame Ayisi), Wikimedia Commons, CC0 1.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wiki_Data_Training_in_Accra_1.jpg). Dominio público, CC0 1.0.
+
+37. **Centro de monitorización de seguridad electrónica.** — SMCKLCC, Wikimedia Commons, CC0 1.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Security_Monitoring_Centre.jpg). Dominio público, CC0 1.0.
+
+38. **Presentación de un aula digital en una escuela de Nigeria.** — Advancedsolver, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Introducing_digital_classroom.jpg). Licencia CC BY-SA 4.0.
+
+39. **Profesional de una empresa tecnológica nigeriana en su puesto de trabajo.** — Nene Obichie, Wikimedia Commons, CC BY-SA 4.0. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Women_in_Tech.jpg). Licencia CC BY-SA 4.0.
+
 ## Criterios de atribución
 
 - Se identifica autoría y fuente cuando la licencia lo exige o cuando los datos están disponibles.

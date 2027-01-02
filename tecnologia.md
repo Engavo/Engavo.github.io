@@ -109,6 +109,9 @@ permalink: /tecnologia/
     <div class="news-grid">
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Working_at_the_computer_lab.jpg?width=1280' | relative_url }}" alt="Laboratorio informático en Botsuana; imagen ilustrativa de investigación y aplicaciones de inteligencia artificial." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">INTELIGENCIA ARTIFICIAL</span>
           <h3 class="news-card-title">Inteligencia artificial</h3>
@@ -119,6 +122,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/African_in_a_office_with_a_laptop.jpg?width=1280' | relative_url }}" alt="Profesional camerunés trabajando con un ordenador portátil; imagen ilustrativa de transformación digital." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">TRANSFORMACIÓN DIGITAL</span>
           <h3 class="news-card-title">Transformación digital</h3>
@@ -129,6 +135,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Ghanaian_Mobile_Money_Kiosk.jpg?width=1280' | relative_url }}" alt="Punto de servicios de dinero móvil en Ghana; imagen ilustrativa de economía digital." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">ECONOMÍA DIGITAL</span>
           <h3 class="news-card-title">Economía digital</h3>
@@ -139,6 +148,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Communication_tower.jpg?width=1280' | relative_url }}" alt="Torre de comunicaciones en un entorno africano; imagen ilustrativa de infraestructura tecnológica." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">INFRAESTRUCTURAS</span>
           <h3 class="news-card-title">Infraestructuras tecnológicas</h3>
@@ -149,6 +161,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Computer_Repairing_Lilongwe_Malawi.jpg?width=1280' | relative_url }}" alt="Jóvenes reparando equipos informáticos en Lilongüe, Malawi." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">CIENCIA E INVESTIGACIÓN</span>
           <h3 class="news-card-title">Ciencia e investigación</h3>
@@ -159,6 +174,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Nigerian_Programmers_at_Work.jpg?width=1280' | relative_url }}" alt="Programadores nigerianos trabajando en equipo." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">INNOVACIÓN EMPRESARIAL</span>
           <h3 class="news-card-title">Tecnología empresarial</h3>
@@ -169,6 +187,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Wiki_Data_Training_in_Accra_1.jpg?width=1280' | relative_url }}" alt="Participante en una formación de datos en Accra, Ghana." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">INSTITUCIONES DIGITALES</span>
           <h3 class="news-card-title">Gobierno digital</h3>
@@ -179,6 +200,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Security_Monitoring_Centre.jpg?width=1280' | relative_url }}" alt="Centro de monitorización de seguridad electrónica." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">SEGURIDAD DIGITAL</span>
           <h3 class="news-card-title">Ciberseguridad y protección de datos</h3>
@@ -189,6 +213,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Introducing_digital_classroom.jpg?width=1280' | relative_url }}" alt="Presentación de un aula digital en una escuela de Nigeria." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">FORMACIÓN Y CAPACIDADES</span>
           <h3 class="news-card-title">Educación y capacidades digitales</h3>
@@ -199,6 +226,9 @@ permalink: /tecnologia/
       </article>
 
       <article class="news-card">
+        <div class="news-card-image-link">
+          <img class="news-card-image" src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Women_in_Tech.jpg?width=1280' | relative_url }}" alt="Profesional de una empresa tecnológica nigeriana en su puesto de trabajo." loading="lazy">
+        </div>
         <div class="news-card-content">
           <span class="news-card-type">ECOSISTEMA CONTINENTAL</span>
           <h3 class="news-card-title">Tecnología en África</h3>
@@ -291,6 +321,11 @@ permalink: /tecnologia/
       <div class="news-grid">
         {% for post in tecnologia_analisis limit: 3 %}
           <article class="news-card">
+            {% if post.image and post.image != "" %}
+              <a class="news-card-image-link" href="{{ post.url | relative_url }}">
+                <img class="news-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
+              </a>
+            {% endif %}
             <div class="news-card-content">
               <span class="news-card-type">ANÁLISIS</span>
               <h3 class="news-card-title">
