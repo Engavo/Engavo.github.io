@@ -3,7 +3,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
   {% capture pagetitle %}
-    {%- if page.share-title -%}
+    {%- if page.seo_title -%}
+      {{ page.seo_title | strip_html | xml_escape }}
+    {%- elsif page.share-title -%}
       {{ page.share-title | strip_html | xml_escape }}
     {%- elsif page.title -%}
       {{ page.title | strip_html | xml_escape  }}
@@ -21,7 +23,11 @@
   {% endcapture %}
 
   {% capture description %}
-    {%- if page.share-description -%}
+    {%- if page.seo_description -%}
+      {{ page.seo_description | strip_html | xml_escape }}
+    {%- elsif page.description -%}
+      {{ page.description | strip_html | xml_escape }}
+    {%- elsif page.share-description -%}
       {{ page.share-description | strip_html | xml_escape }}
     {%- elsif page.subtitle -%}
       {{ page.subtitle | strip_html | xml_escape }}
@@ -35,9 +41,9 @@
 
   {% capture author %}
     {%- if page.author -%}
-      {{  page.author | strip_html }}
-    {%- elsif site.author -%}
-      {{ site.author }}
+      {{ page.author | strip_html }}
+    {%- else -%}
+      Redacción de Noticias de Guinea Ecuatorial™
     {%- endif -%}
   {% endcapture %}
   {% if author != "" %}
@@ -46,7 +52,7 @@
 
   <meta name="description" content="{{ description }}">
   <meta property="og:locale" content="es_GQ">
-  {% if page.url == "/404.html" %}<meta name="robots" content="noindex,follow">{% endif %}
+  {% if page.url == "/404.html" or page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
 
   {% if site.mobile-theme-col %}
   <meta name="theme-color" content="{{ site.mobile-theme-col }}">
@@ -131,18 +137,19 @@
   <meta property="og:image:alt" content="{{ page.image_alt | default: page.title | strip_html | xml_escape }}">
   {% endif %}
 
+  {% capture canonical_url %}{{ page.canonical_url | default: page.url | absolute_url }}{% endcapture %}
   {% if page.id %}
   <meta property="og:type" content="article">
   {% if author != "" %}
   <meta property="og:article:author" content="{{ author }}">
   {% endif %}
   <meta property="og:article:published_time" content="{{ page.date | date_to_xmlschema }}">
-  <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:url" content="{{ canonical_url | strip }}">
+  <link rel="canonical" href="{{ canonical_url | strip }}">
   {% else %}
   <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ page.url | absolute_url | strip_index }}">
-  <link rel="canonical" href="{{ page.url | absolute_url | strip_index }}">
+  <meta property="og:url" content="{{ canonical_url | strip_index | strip }}">
+  <link rel="canonical" href="{{ canonical_url | strip_index | strip }}">
   {% endif %}
 
   {% if img != "" and img != site.avatar %}
@@ -165,12 +172,12 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "NewsArticle",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": {{ page.url | absolute_url | jsonify }}
+      "@id": {{ canonical_url | strip | jsonify }}
     },
-    "headline": {{ page.title | strip_html | jsonify }},
+    "headline": {{ page.seo_title | default: page.title | strip_html | jsonify }},
     "description": {{ description | strip | jsonify }},
     {% if img != "" %}"image": [{{ img | absolute_url | jsonify }}],{% endif %}
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
@@ -179,13 +186,21 @@
     "articleSection": {{ page.section | default: page.content_type | jsonify }},
     "keywords": {{ page.tags | join: ", " | jsonify }},
     "author": {
+      "@type": "{% if page.author contains 'Noticias de Guinea Ecuatorial' or page.author contains 'Redacción' or page.author == nil %}Organization{% else %}Person{% endif %}",
+      "name": {{ author | strip | jsonify }}
+    }{% if page.editor %},
+    "editor": {
       "@type": "Person",
-      "name": "Javier Clemente Engonga Avomo"
-    },
+      "name": {{ page.editor | strip_html | jsonify }}
+    }{% endif %},
     "publisher": {
       "@type": "NewsMediaOrganization",
-      "name": "Noticias de Guinea Ecuatorial",
-      "url": {{ site.url | jsonify }}
+      "name": {{ site.author | default: site.title | jsonify }},
+      "url": {{ site.url | jsonify }},
+      "brand": {
+        "@type": "Brand",
+        "name": {{ site.title | jsonify }}
+      }
     }
   }
   </script>
@@ -194,8 +209,8 @@
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": {{ page.title | default: site.title | jsonify }},
-    "url": {{ page.url | absolute_url | jsonify }},
+    "name": {{ page.seo_title | default: page.title | default: site.title | jsonify }},
+    "url": {{ canonical_url | strip | jsonify }},
     "description": {{ description | strip | jsonify }},
     "inLanguage": "es",
     "isPartOf": {
@@ -205,7 +220,7 @@
     },
     "publisher": {
       "@type": "NewsMediaOrganization",
-      "name": {{ site.title | jsonify }},
+      "name": {{ site.author | default: site.title | jsonify }},
       "url": {{ site.url | jsonify }}
     }
   }
