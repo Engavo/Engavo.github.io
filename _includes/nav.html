@@ -18,7 +18,7 @@
     </div>
   </div>
 </div>
-<nav class="navbar navbar-expand-xl navbar-light navbar-custom news-global-navbar {% if page.url == "/" %}home-navbar{% endif %} {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
+<nav aria-label="Navegación principal" class="navbar navbar-expand-xl navbar-light navbar-custom news-global-navbar {% if page.url == "/" %}home-navbar{% endif %} {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
 
   {%- if site.title-img -%}
     <a class="navbar-brand navbar-brand-logo" href="{{ '/' | absolute_url }}"><img alt="{{ site.title }} Logo" src="{{ site.title-img | relative_url}}"/></a>
