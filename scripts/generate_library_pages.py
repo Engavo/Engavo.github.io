@@ -6,6 +6,19 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+metadata_title_counts = {}
+metadata_description_counts = {}
+for record in records:
+    record_title = (record.get("display_title") or record.get("title") or "").strip()
+    record_kind = (record.get("document_type") or "PUBLICACIÓN").strip()
+    base_title = clip_text(record_title, 60)
+    base_description = clip_text(
+        f"Ficha de catálogo de {record_title}. Tipo documental: {record_kind}. Biblioteca Digital de Guinea Ecuatorial.",
+        155
+    )
+    metadata_title_counts[base_title] = metadata_title_counts.get(base_title, 0) + 1
+    metadata_description_counts[base_description] = metadata_description_counts.get(base_description, 0) + 1
+
 SOURCE = ROOT / "_data" / "biblioteca_libros.json"
 DEST = ROOT / "biblioteca" / "catalogo"
 
@@ -44,10 +57,19 @@ for item in records:
     drive = (item.get("drive_url") or "").strip()
     schema_type = "Book" if kind.upper() == "LIBRO" else "DigitalDocument"
     seo_title = clip_text(title, 60)
+    if metadata_title_counts.get(seo_title, 0) > 1:
+        title_suffix = " · " + slug[-6:]
+        seo_title = clip_text(title, 60 - len(title_suffix)) + title_suffix
     seo_description = clip_text(
         f"Ficha de catálogo de {title}. Tipo documental: {kind}. Biblioteca Digital de Guinea Ecuatorial.",
         155
     )
+    if metadata_description_counts.get(seo_description, 0) > 1:
+        description_suffix = " Ref. " + slug[-6:] + "."
+        seo_description = clip_text(
+            f"Ficha de catálogo de {title}. Tipo documental: {kind}. Biblioteca Digital de Guinea Ecuatorial.",
+            155 - len(description_suffix)
+        ) + description_suffix
     canonical = "https://www.noticiasdeguineaecuatorial.com/biblioteca/catalogo/" + slug + "/"
     schema = {
         "@context": "https://schema.org",
