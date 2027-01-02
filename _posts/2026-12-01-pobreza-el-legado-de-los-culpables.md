@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "POBREZA, EL LEGADO DE LOS CULPABLES"
+seo_title: "POBREZA, EL LEGADO DE LOS CULPABLES"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «POBREZA, EL LEGADO DE LOS CULPABLES». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes…"
 permalink: /biblioteca/libros/pobreza-el-legado-de-los-culpables/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1fGio2C2EomjbykjGw1IbvregSAS0nGqa/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# POBREZA, EL LEGADO DE LOS CULPABLES
+<h2 class="h1">POBREZA, EL LEGADO DE LOS CULPABLES</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
