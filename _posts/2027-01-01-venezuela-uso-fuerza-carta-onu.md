@@ -7,8 +7,7 @@ permalink: /2027/01/01/venezuela-uso-fuerza-carta-onu/
 section: "internacional-geopolitica"
 image: "/assets/img/instituciones-publicas.jpg"
 image_alt: "Edificio institucional que representa el debate sobre soberanía y orden internacional"
-image_caption: "Imagen de referencia sobre rutas marítimas y seguridad internacional. Fotografía: SCPO Amanda Dunford / U.S. Central Command, vía DVIDS; dominio público. Tomada el 25 de octubre de 2026."
-image_credit_url: "https://www.dvidshub.net/image/10047127/centcom-commander-visits-strait-hormuz-during-milestone-week"
+image_caption: "Imagen ilustrativa de un edificio institucional; no representa un lugar ni un acontecimiento concreto de la crisis venezolana."
 subsection: "internacional"
 content_type: "noticia"
 featured: false
