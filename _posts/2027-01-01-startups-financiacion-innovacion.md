@@ -4,6 +4,8 @@ title: "Startups y financiación de la innovación: construir empresas alrededor
 subtitle: "El ecosistema emprendedor necesita clientes, financiación por etapas, capacidades de gestión y reglas que permitan crecer."
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/startups-financiacion-innovacion/
+image: "/assets/img/tecnologia-innovacion.jpg"
+image_alt: "Tecnología, innovación y emprendimiento"
 section: "tecnologia-innovacion"
 subsection: "tecnologia"
 content_type: "analisis"
