@@ -15,7 +15,6 @@ drive_url: "https://drive.google.com/file/d/1gSjLUQ6t3irYiAnrzlCNVRJ0-hTlSAys/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# CUADERNO DE ORACIONES: MATANDO A SATANÁS
 
 **Autoría:** Javier Clemente Engonga Avomo
 
