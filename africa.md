@@ -111,7 +111,7 @@ permalink: /africa/
 
     {% if africa_regular_posts.size > 0 %}
       <div class="news-grid">
-        {% for post in africa_regular_posts limit:6 %}
+        {% for post in africa_regular_posts limit:5 %}
           <article class="news-card">
             <a class="news-card-image-link" href="{{ post.url | relative_url }}">
               {% if post.image and post.image != "" %}
