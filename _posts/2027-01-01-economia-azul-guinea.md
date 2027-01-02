@@ -9,7 +9,7 @@ subsection: "guinea-ecuatorial"
 content_type: "investigacion"
 featured: false
 author: "Noticias de Guinea Ecuatorial™"
-image: "https://upload.wikimedia.org/wikipedia/commons/5/55/Mercado_Central%2C_Malabo_City%2C_Equatorial_Guinea.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Mercado_Central%2C_Malabo_City%2C_Equatorial_Guinea.jpg/960px-Mercado_Central%2C_Malabo_City%2C_Equatorial_Guinea.jpg"
 image_alt: "Mercado Central de Malabo, con el Pico Basilé al fondo."
 image_caption: "Mercado Central de Malabo. Fotografía de archivo tomada en 2011; ilustra la actividad comercial cotidiana, no mide por sí sola su volumen económico actual."
 image_credit: "Sascha Grabow · Wikimedia Commons · CC BY-SA 4.0"
