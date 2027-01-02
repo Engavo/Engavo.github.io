@@ -7,7 +7,7 @@ permalink: /2027/01/01/acuicultura-diversificacion/
 section: "economia-diversificacion"
 subsection: "economia"
 content_type: "analisis"
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gettingfish.jpg?width=1280"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gettingfish.jpg?width=960"
 image_alt: "Comercialización de pescado desembarcado en el puerto de M'bour, Senegal."
 image_caption: "Descarga y comercialización de pescado en el puerto de M'bour, Senegal. Imagen ilustrativa de la actividad pesquera."
 image_credit: "Wikimedia Commons, Gettingfish.jpg."
