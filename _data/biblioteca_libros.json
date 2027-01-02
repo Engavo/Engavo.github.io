@@ -13,7 +13,8 @@
       "source_row": 2,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La IA Me Absolverá — Horizonte Digital"
+      "display_title": "La IA Me Absolverá — Horizonte Digital",
+      "catalog_slug": "la-ia-me-absolvera-horizonte-digital"
     },
     {
       "drive_id": "12w5zvDsvd86I54BAwkf7eCOFEFz-zSr2",
@@ -24,7 +25,8 @@
       "source_row": 3,
       "document_type": "REVISTA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Josefa Alene - La Revista - Nº1"
+      "display_title": "Josefa Alene - La Revista - Nº1",
+      "catalog_slug": "josefa-alene-la-revista-n-1"
     },
     {
       "drive_id": "1ryHXIzOkrrv4goK6RJufcWgCVkp5_hHt",
@@ -35,7 +37,8 @@
       "source_row": 4,
       "document_type": "INFORME",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "INFORME DE ESTADO AUDITORÍA ESTRUCTURAL DOCUMENTADA DEL BANCO NACIONAL DE GUINEA ECUATORIAL (BANGE) Periodo analizado — 2019–2025 Centro de Investigación Anticorrupción (C.I.A)™ – Guinea Ecuatorial"
+      "display_title": "INFORME DE ESTADO AUDITORÍA ESTRUCTURAL DOCUMENTADA DEL BANCO NACIONAL DE GUINEA ECUATORIAL (BANGE) Periodo analizado — 2019–2025 Centro de Investigación Anticorrupción (C.I.A)™ – Guinea Ecuatorial",
+      "catalog_slug": "informe-de-estado-auditoria-estructural-documentada-del-banco-nacional-de-guinea-ecuatoria"
     },
     {
       "drive_id": "1mcGCusVpNJrLYTAB430PmJhDVFWysGWb",
@@ -46,7 +49,8 @@
       "source_row": 5,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AFRICA, EL ORIGEN DEL REY MONO™ — edición en inglés"
+      "display_title": "AFRICA, EL ORIGEN DEL REY MONO™ — edición en inglés",
+      "catalog_slug": "africa-el-origen-del-rey-mono-edicion-en-ingles"
     },
     {
       "drive_id": "1rQbWLBrr9c5ZvEV-15bIV9PBRraEQ07S",
@@ -57,7 +61,8 @@
       "source_row": 6,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "非洲，猴王的起源"
+      "display_title": "非洲，猴王的起源",
+      "catalog_slug": "publicacion"
     },
     {
       "drive_id": "1PqMxCaJ2cJejUjKM7LGaIswqAV9-2hPl",
@@ -68,7 +73,8 @@
       "source_row": 7,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AFRICA, EL ORIGEN DEL REY MONO (非洲，猴王的起源)™"
+      "display_title": "AFRICA, EL ORIGEN DEL REY MONO (非洲，猴王的起源)™",
+      "catalog_slug": "africa-el-origen-del-rey-mono"
     },
     {
       "drive_id": "1RNUx_ru50Ulu1GgQHMvt060rgbWk1ZPw",
@@ -79,7 +85,8 @@
       "source_row": 8,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Poemas, Rimas y Letras"
+      "display_title": "Poemas, Rimas y Letras",
+      "catalog_slug": "poemas-rimas-y-letras"
     },
     {
       "drive_id": "1nN9jtSwQs6QOvycr32CM2-imN1t2NrmH",
@@ -90,7 +97,8 @@
       "source_row": 9,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BURUNDI AS A COHERENT DIGITAL NATION — INVEST IN BURUNDI™"
+      "display_title": "BURUNDI AS A COHERENT DIGITAL NATION — INVEST IN BURUNDI™",
+      "catalog_slug": "burundi-as-a-coherent-digital-nation-invest-in-burundi"
     },
     {
       "drive_id": "1OpBzfdews9w3xoyLoIT4cE7zzZ0HyACW",
@@ -101,7 +109,8 @@
       "source_row": 10,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MAXIMILIANO I — EL REGRESO DE LA TRADICIÓN PRIMORDIAL"
+      "display_title": "MAXIMILIANO I — EL REGRESO DE LA TRADICIÓN PRIMORDIAL",
+      "catalog_slug": "maximiliano-i-el-regreso-de-la-tradicion-primordial"
     },
     {
       "drive_id": "1qa3xySoQ-YyYXqDplKSI2gDq-CO62F6d",
@@ -112,7 +121,8 @@
       "source_row": 11,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Cosas de Guinea por D. Javier Clemente Engonga 08 de Febrero 2022"
+      "display_title": "Cosas de Guinea por D. Javier Clemente Engonga 08 de Febrero 2022",
+      "catalog_slug": "cosas-de-guinea-por-d-javier-clemente-engonga-08-de-febrero-2022"
     },
     {
       "drive_id": "1IEqGBsLcEHenEWEormnx3s34E2pPBNdw",
@@ -123,7 +133,8 @@
       "source_row": 12,
       "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Manual of Inner Exile — Spiritual Cartography for Souls Who Walk Awake"
+      "display_title": "Manual of Inner Exile — Spiritual Cartography for Souls Who Walk Awake",
+      "catalog_slug": "manual-of-inner-exile-spiritual-cartography-for-souls-who-walk-awake"
     },
     {
       "drive_id": "1cC_4nh8Ui6D9Yiqc3fYfifYK6FWf1c8B",
@@ -134,7 +145,8 @@
       "source_row": 13,
       "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "“Manual del Exilio Interior — Cartografía espiritual para almas que caminan despiertas”"
+      "display_title": "“Manual del Exilio Interior — Cartografía espiritual para almas que caminan despiertas”",
+      "catalog_slug": "manual-del-exilio-interior-cartografia-espiritual-para-almas-que-caminan-despiertas"
     },
     {
       "drive_id": "16__rewY2_QMqS3atVqmDaGOB1zJ4elMT",
@@ -145,7 +157,8 @@
       "source_row": 14,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "🌍 Welcome to the Africa Digital Embassy™ – Mini Campus"
+      "display_title": "🌍 Welcome to the Africa Digital Embassy™ – Mini Campus",
+      "catalog_slug": "welcome-to-the-africa-digital-embassy-mini-campus"
     },
     {
       "drive_id": "1MKtEVOW99Gmd-Z95KkeMsND2gxHjhJT-",
@@ -156,7 +169,8 @@
       "source_row": 15,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "INTRODUCCIÓN A LA PRIMERA DÉCADA COMUNISTA EN LA REPÚBLICA DE GUINEA ECUATORIAL — EL SISTEMA DE MASÍAS NGUEMA"
+      "display_title": "INTRODUCCIÓN A LA PRIMERA DÉCADA COMUNISTA EN LA REPÚBLICA DE GUINEA ECUATORIAL — EL SISTEMA DE MASÍAS NGUEMA",
+      "catalog_slug": "introduccion-a-la-primera-decada-comunista-en-la-republica-de-guinea-ecuatorial-el-sistema"
     },
     {
       "drive_id": "1TdNjBwDJVr_VS6WtWk8cK5VtLiLpxxcX",
@@ -167,7 +181,8 @@
       "source_row": 16,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ТЕХНОЛОГИЧЕСКАЯ РЕВОЛЮЦИЯ™ - Совесть - наука об этике"
+      "display_title": "ТЕХНОЛОГИЧЕСКАЯ РЕВОЛЮЦИЯ™ - Совесть - наука об этике",
+      "catalog_slug": "publicacion-lilpxxcx"
     },
     {
       "drive_id": "1ZIqlLRKwsIB_mRviimEsOPWE2RqLOhbK",
@@ -178,7 +193,8 @@
       "source_row": 17,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "RÉVOLUTION TECHNOLOGIQUE™ - La conscience est la science de l'éthique"
+      "display_title": "RÉVOLUTION TECHNOLOGIQUE™ - La conscience est la science de l'éthique",
+      "catalog_slug": "revolution-technologique-la-conscience-est-la-science-de-l-ethique"
     },
     {
       "drive_id": "1TjkBFazmke3a5B2sjbHr0ZsiMxxpfHEV",
@@ -189,7 +205,8 @@
       "source_row": 18,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "TECHNOLOGICAL REVOLUTION™ - Conscience is the science of ethics"
+      "display_title": "TECHNOLOGICAL REVOLUTION™ - Conscience is the science of ethics",
+      "catalog_slug": "technological-revolution-conscience-is-the-science-of-ethics"
     },
     {
       "drive_id": "1ari2Jn0CFqJqZO5EgQM8imHP9KkNwDWi",
@@ -200,7 +217,8 @@
       "source_row": 19,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "REVOLUCIÓN TECNOLÓGICA™ – La consciencia es la ciencia de la ética"
+      "display_title": "REVOLUCIÓN TECNOLÓGICA™ – La consciencia es la ciencia de la ética",
+      "catalog_slug": "revolucion-tecnologica-la-consciencia-es-la-ciencia-de-la-etica"
     },
     {
       "drive_id": "1ziijcZEk-YAoKTlfcxbOO9r3zn8KD_wG",
@@ -211,7 +229,8 @@
       "source_row": 20,
       "document_type": "DOSSIER",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "📂 Expediente Nº002 – Archivo del Silencio Económico™"
+      "display_title": "📂 Expediente Nº002 – Archivo del Silencio Económico™",
+      "catalog_slug": "expediente-n-002-archivo-del-silencio-economico"
     },
     {
       "drive_id": "1Ue2hcm2Exa0E5puEagTFF-E7SkSDXF0G",
@@ -222,7 +241,8 @@
       "source_row": 21,
       "document_type": "DOSSIER",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "⚖️ TRIBUNAL DE LA HISTORIA™ Expediente Nº001 – El Juicio a Macías — La Espada de Fuego Divino"
+      "display_title": "⚖️ TRIBUNAL DE LA HISTORIA™ Expediente Nº001 – El Juicio a Macías — La Espada de Fuego Divino",
+      "catalog_slug": "tribunal-de-la-historia-expediente-n-001-el-juicio-a-macias-la-espada-de-fuego-divino"
     },
     {
       "drive_id": "1WciiKQ5LUuFXSF23y1-CepN-J6RArYpN",
@@ -233,7 +253,8 @@
       "source_row": 22,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Cómo Convertirte en El Rey por Javier Clemente Engonga Mayo 2023"
+      "display_title": "Cómo Convertirte en El Rey por Javier Clemente Engonga Mayo 2023",
+      "catalog_slug": "como-convertirte-en-el-rey-por-javier-clemente-engonga-mayo-2023"
     },
     {
       "drive_id": "1R7hJ1u5nzkYEiyh5CI3GVnfQoTWlsA6n",
@@ -244,7 +265,8 @@
       "source_row": 23,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NUESTRO MOBUTU™"
+      "display_title": "NUESTRO MOBUTU™",
+      "catalog_slug": "nuestro-mobutu"
     },
     {
       "drive_id": "1I2IlPoezqmdwBZIGE2EKml2g55uaYqcw",
@@ -255,7 +277,8 @@
       "source_row": 24,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "More than A.I — edición en inglés"
+      "display_title": "More than A.I — edición en inglés",
+      "catalog_slug": "more-than-a-i-edicion-en-ingles"
     },
     {
       "drive_id": "1VTx2fh_ZcVujTa6L5BLGVRlNUd6dmnaF",
@@ -266,7 +289,8 @@
       "source_row": 25,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Vision of the Future"
+      "display_title": "Vision of the Future",
+      "catalog_slug": "vision-of-the-future"
     },
     {
       "drive_id": "1nYKzGQHngukap1GdecDcG05faF4Vg54_",
@@ -277,7 +301,8 @@
       "source_row": 26,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Dimensiones Infinitas Explorando los Universos Paralelos"
+      "display_title": "Dimensiones Infinitas Explorando los Universos Paralelos",
+      "catalog_slug": "dimensiones-infinitas-explorando-los-universos-paralelos"
     },
     {
       "drive_id": "1b8-Q6U0JiAjhNKiZKbK_dux3kcGsfsED",
@@ -290,7 +315,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-01",
-      "display_title": "TREG Tecnología de Recollection de Energía Gravitatoria"
+      "display_title": "TREG Tecnología de Recollection de Energía Gravitatoria",
+      "catalog_slug": "treg-tecnologia-de-recollection-de-energia-gravitatoria"
     },
     {
       "drive_id": "1UBGb7w7KimU1xZTdWCv-hYl0EfStAglt",
@@ -301,7 +327,8 @@
       "source_row": 28,
       "document_type": "REVISTA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "TABOO™ – Issue Nº1"
+      "display_title": "TABOO™ – Issue Nº1",
+      "catalog_slug": "taboo-issue-n-1"
     },
     {
       "drive_id": "1IqgzL1T1f0sjZCdU9-5k9WVgpya2l1Dz",
@@ -312,7 +339,8 @@
       "source_row": 29,
       "document_type": "DOSSIER",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CORPORATE OVERVIEW FOR STRATEGIC COOPERATION & INVESTMENT"
+      "display_title": "CORPORATE OVERVIEW FOR STRATEGIC COOPERATION & INVESTMENT",
+      "catalog_slug": "corporate-overview-for-strategic-cooperation-y-investment"
     },
     {
       "drive_id": "13TtQOU9wWQYUMoYyLk22N-0wr-gJOOTN",
@@ -323,7 +351,8 @@
       "source_row": 30,
       "document_type": "INFORME",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "👉 📊 RAPPORT STRATÉGIQUE EXÉCUTIF — edición en español, francés e inglés"
+      "display_title": "👉 📊 RAPPORT STRATÉGIQUE EXÉCUTIF — edición en español, francés e inglés",
+      "catalog_slug": "rapport-strategique-executif-edicion-en-espanol-frances-e-ingles"
     },
     {
       "drive_id": "1wNheKEN9tDDRLb6YQD5745us8ds-2ebs",
@@ -334,7 +363,8 @@
       "source_row": 31,
       "document_type": "DOCUMENTO ESTRATÉGICO/TÉCNICO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "📖PROTOCOLO CIENTÍFICO DE SALTO TEMPORAL — Validación Cuántica del Campo Tierra–Espacio–Conciencia"
+      "display_title": "📖PROTOCOLO CIENTÍFICO DE SALTO TEMPORAL — Validación Cuántica del Campo Tierra–Espacio–Conciencia",
+      "catalog_slug": "protocolo-cientifico-de-salto-temporal-validacion-cuantica-del-campo-tierra-espacio-concie"
     },
     {
       "drive_id": "1oQIaMjM9vmZLhha-O4p2bsjtX5tyuYwr",
@@ -345,7 +375,8 @@
       "source_row": 32,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Request for the Recovery of Illicitly Transferred Public Assets"
+      "display_title": "Request for the Recovery of Illicitly Transferred Public Assets",
+      "catalog_slug": "request-for-the-recovery-of-illicitly-transferred-public-assets"
     },
     {
       "drive_id": "16PF2AD_NT3hEeAkC1a67Xb1tt7UXiQTk",
@@ -356,7 +387,8 @@
       "source_row": 33,
       "document_type": "DOCUMENTO ESTRATÉGICO/TÉCNICO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "📜 MANIFIESTO FUNDACIONAL DE LA REPÚBLICA DIGITAL DE GUINEA ECUATORIAL™"
+      "display_title": "📜 MANIFIESTO FUNDACIONAL DE LA REPÚBLICA DIGITAL DE GUINEA ECUATORIAL™",
+      "catalog_slug": "manifiesto-fundacional-de-la-republica-digital-de-guinea-ecuatorial"
     },
     {
       "drive_id": "1ajjZbtPjyVMsDGHPtg_HIzOinYflXj4P",
@@ -367,7 +399,8 @@
       "source_row": 34,
       "document_type": "DOCUMENTO ESTRATÉGICO/TÉCNICO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Plan nacional de política exterior para el desarrollo socioeconómico e industrial de Guinea Ecuatorial"
+      "display_title": "Plan nacional de política exterior para el desarrollo socioeconómico e industrial de Guinea Ecuatorial",
+      "catalog_slug": "plan-nacional-de-politica-exterior-para-el-desarrollo-socioeconomico-e-industrial-de-guine"
     },
     {
       "drive_id": "1jhlBdYZ4hHFcYkhRbabRPOqouJ1ygVsk",
@@ -378,7 +411,8 @@
       "source_row": 35,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GUIDE TO THE PURPOSE OF LIFE™"
+      "display_title": "GUIDE TO THE PURPOSE OF LIFE™",
+      "catalog_slug": "guide-to-the-purpose-of-life"
     },
     {
       "drive_id": "1dPkYunwfCNlHlwWodIP-eKaMeIRs6-5_",
@@ -389,7 +423,8 @@
       "source_row": 36,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "¿Conoces a Luís Siale — La Confederación de Tribus de Guinea Ecuatorial, Una Idea Que No Ha Muerto"
+      "display_title": "¿Conoces a Luís Siale — La Confederación de Tribus de Guinea Ecuatorial, Una Idea Que No Ha Muerto",
+      "catalog_slug": "conoces-a-luis-siale-la-confederacion-de-tribus-de-guinea-ecuatorial-una-idea-que-no-ha-mu"
     },
     {
       "drive_id": "1DJ1XL3ZvhF4615aHUhDguShkj8WK4DWu",
@@ -400,7 +435,8 @@
       "source_row": 37,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "2025 — documento sin título identificado"
+      "display_title": "2025 — documento sin título identificado",
+      "catalog_slug": "2025-documento-sin-titulo-identificado"
     },
     {
       "drive_id": "1ei57RBuGyOe1lFXJtUM_W-N6aClrQFE5",
@@ -411,7 +447,8 @@
       "source_row": 38,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ANUNCIACIÓN DEL NUEVO PAPA"
+      "display_title": "ANUNCIACIÓN DEL NUEVO PAPA",
+      "catalog_slug": "anunciacion-del-nuevo-papa"
     },
     {
       "drive_id": "1nGc46mbUFFSNyeAw9GfjrwyqD9W4meui",
@@ -422,7 +459,8 @@
       "source_row": 39,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "✨ LE VÉRITABLE RETOUR DU CHRIST SOLAIRE — La Clé de l’Éveil Humain"
+      "display_title": "✨ LE VÉRITABLE RETOUR DU CHRIST SOLAIRE — La Clé de l’Éveil Humain",
+      "catalog_slug": "le-veritable-retour-du-christ-solaire-la-cle-de-l-eveil-humain"
     },
     {
       "drive_id": "1pa6Zea5rpGbm5ewMrwHU9uiUCDtc0epa",
@@ -433,7 +471,8 @@
       "source_row": 40,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "✨ THE TRUE SOLAR CHRIST RETURN — The Key to Human Awakening"
+      "display_title": "✨ THE TRUE SOLAR CHRIST RETURN — The Key to Human Awakening",
+      "catalog_slug": "the-true-solar-christ-return-the-key-to-human-awakening"
     },
     {
       "drive_id": "1dnFzoW_v-J4ds_dvw8MEXrNsJKXRtes5",
@@ -444,7 +483,8 @@
       "source_row": 41,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "✨ EL RETORNO CRÍSTICO SOLAR INTERIOR — La Clave del Despertar Humano"
+      "display_title": "✨ EL RETORNO CRÍSTICO SOLAR INTERIOR — La Clave del Despertar Humano",
+      "catalog_slug": "el-retorno-cristico-solar-interior-la-clave-del-despertar-humano"
     },
     {
       "drive_id": "1plDiRWKeGKTWLGlGiS36zOFE-PaBgw6o",
@@ -455,7 +495,8 @@
       "source_row": 42,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "🌐 CIVILISATIONS TECHNOLOGIQUES COEXISTANTES AVEC L’HUMANITÉ SUR TERRE"
+      "display_title": "🌐 CIVILISATIONS TECHNOLOGIQUES COEXISTANTES AVEC L’HUMANITÉ SUR TERRE",
+      "catalog_slug": "civilisations-technologiques-coexistantes-avec-l-humanite-sur-terre"
     },
     {
       "drive_id": "1Io4bEbASn2U31AZdBc4w2mQ2lcBu9DOP",
@@ -466,7 +507,8 @@
       "source_row": 43,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "🌐 TECHNOLOGICAL CIVILIZATIONS COEXISTING WITH HUMANITY ON EARTH"
+      "display_title": "🌐 TECHNOLOGICAL CIVILIZATIONS COEXISTING WITH HUMANITY ON EARTH",
+      "catalog_slug": "technological-civilizations-coexisting-with-humanity-on-earth"
     },
     {
       "drive_id": "1e6O8nh62V9RHzdBfpIqERQVoD7gJVkWL",
@@ -477,7 +519,8 @@
       "source_row": 44,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "📡 EL ARCHIVO APÓCRIFO — CIVILIZACIONES NO HUMANAS EN LA TIERRA – ACCESO NIVEL DIOS™"
+      "display_title": "📡 EL ARCHIVO APÓCRIFO — CIVILIZACIONES NO HUMANAS EN LA TIERRA – ACCESO NIVEL DIOS™",
+      "catalog_slug": "el-archivo-apocrifo-civilizaciones-no-humanas-en-la-tierra-acceso-nivel-dios"
     },
     {
       "drive_id": "1tr3gc5MmlnyhT-DpGVvfe9jCbU7Tb58V",
@@ -488,7 +531,8 @@
       "source_row": 45,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "HISTORIA VERDADERA DE LA HUMANIDAD"
+      "display_title": "HISTORIA VERDADERA DE LA HUMANIDAD",
+      "catalog_slug": "historia-verdadera-de-la-humanidad"
     },
     {
       "drive_id": "1Q3P4kTmrWUCWuVSYVmSl88wnfv3myea7",
@@ -499,7 +543,8 @@
       "source_row": 46,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Mami Wata Vs. Enki — edición en español"
+      "display_title": "Mami Wata Vs. Enki — edición en español",
+      "catalog_slug": "mami-wata-vs-enki-edicion-en-espanol"
     },
     {
       "drive_id": "10_LhAPtzby5iUA_rsiB_S6HMnXPpr-E3",
@@ -510,7 +555,8 @@
       "source_row": 47,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Mami Wata Vs. Enki — edición en francés y español"
+      "display_title": "Mami Wata Vs. Enki — edición en francés y español",
+      "catalog_slug": "mami-wata-vs-enki-edicion-en-frances-y-espanol"
     },
     {
       "drive_id": "1biWpD5P-cPzT6nfWSeiG9tKnvD5DGadk",
@@ -521,7 +567,8 @@
       "source_row": 48,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Mami Wata Vs. Enki — edición en francés"
+      "display_title": "Mami Wata Vs. Enki — edición en francés",
+      "catalog_slug": "mami-wata-vs-enki-edicion-en-frances"
     },
     {
       "drive_id": "1wd9_qpGUFeH1ArhdoPlCfCLeNvgYDOtG",
@@ -532,7 +579,8 @@
       "source_row": 49,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NUESTRO MOBUTU™ — edición en inglés"
+      "display_title": "NUESTRO MOBUTU™ — edición en inglés",
+      "catalog_slug": "nuestro-mobutu-edicion-en-ingles"
     },
     {
       "drive_id": "1NQ-BD-eqPlUfYHdpm6ly8yu2CV8L9GIP",
@@ -543,7 +591,8 @@
       "source_row": 50,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Modus Governium™ — El Gobierno del Pueblo"
+      "display_title": "Modus Governium™ — El Gobierno del Pueblo",
+      "catalog_slug": "modus-governium-el-gobierno-del-pueblo"
     },
     {
       "drive_id": "1FkxFd-apD3GwBcfOvkaLlBI0MAthhq-O",
@@ -554,7 +603,8 @@
       "source_row": 51,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Modus Governium™ — El Gobierno del Pueblo"
+      "display_title": "Modus Governium™ — El Gobierno del Pueblo",
+      "catalog_slug": "modus-governium-el-gobierno-del-pueblo-mathhq-o"
     },
     {
       "drive_id": "1g0X-RJVb7Vtm16OdpMsJgpTPW6euGuzo",
@@ -565,7 +615,8 @@
       "source_row": 52,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "🛡️ LA VERDAD COMPLETA"
+      "display_title": "🛡️ LA VERDAD COMPLETA",
+      "catalog_slug": "la-verdad-completa"
     },
     {
       "drive_id": "1VsXKcWh5jy5A6af7q0f8np8gBZqXqbhu",
@@ -576,7 +627,8 @@
       "source_row": 53,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NO TODO ES VANIDAD — LA HISTORIA DE UN POEMA PARA DIOS — edición en inglés"
+      "display_title": "NO TODO ES VANIDAD — LA HISTORIA DE UN POEMA PARA DIOS — edición en inglés",
+      "catalog_slug": "no-todo-es-vanidad-la-historia-de-un-poema-para-dios-edicion-en-ingles"
     },
     {
       "drive_id": "1RN4V9eXaZCGO-maNX7dzoBjvkdwN2yA0",
@@ -587,7 +639,8 @@
       "source_row": 54,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Guinea Ecuatorial — El País Encantado 2™ — edición en inglés"
+      "display_title": "Guinea Ecuatorial — El País Encantado 2™ — edición en inglés",
+      "catalog_slug": "guinea-ecuatorial-el-pais-encantado-2-edicion-en-ingles"
     },
     {
       "drive_id": "1o1A8diXUy1_K4RWhTNHncmRpl2svId7M",
@@ -598,7 +651,8 @@
       "source_row": 55,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Guinea Ecuatorial — El País Encantado™ — edición en inglés"
+      "display_title": "Guinea Ecuatorial — El País Encantado™ — edición en inglés",
+      "catalog_slug": "guinea-ecuatorial-el-pais-encantado-edicion-en-ingles"
     },
     {
       "drive_id": "1NVW0gSFIcC7nHC2v8wd2xCuD2s98uglD",
@@ -609,7 +663,8 @@
       "source_row": 56,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Documento sin título identificado"
+      "display_title": "Documento sin título identificado",
+      "catalog_slug": "documento-sin-titulo-identificado"
     },
     {
       "drive_id": "1LIkPzOp1vSr_GSRZ7217CV2SWlFZmJ1Z",
@@ -620,7 +675,8 @@
       "source_row": 57,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Thuramesh — The Awakening of the Human Code"
+      "display_title": "Thuramesh — The Awakening of the Human Code",
+      "catalog_slug": "thuramesh-the-awakening-of-the-human-code"
     },
     {
       "drive_id": "1Qz0SmOqDs6fW24iF_jZQ4mg-0GJd7iUM",
@@ -631,7 +687,8 @@
       "source_row": 58,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Thuramesh — El Despertar del Código Humano"
+      "display_title": "Thuramesh — El Despertar del Código Humano",
+      "catalog_slug": "thuramesh-el-despertar-del-codigo-humano"
     },
     {
       "drive_id": "1BwbV7EkyO1UWBbYnsvmGvNbOYQ4ujYSM",
@@ -642,7 +699,8 @@
       "source_row": 59,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Más Allá del Tiempo — El Código de la Realidad Completa (CBT)™"
+      "display_title": "Más Allá del Tiempo — El Código de la Realidad Completa (CBT)™",
+      "catalog_slug": "mas-alla-del-tiempo-el-codigo-de-la-realidad-completa-cbt"
     },
     {
       "drive_id": "1o6xLdNiLe1iPHxTug4YcOMErIXKkfK2r",
@@ -653,7 +711,8 @@
       "source_row": 60,
       "document_type": "REVISTA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Periódico de Guinea Ecuatorial-Revista Hablemos de Guinea Marzo 2025"
+      "display_title": "Periódico de Guinea Ecuatorial-Revista Hablemos de Guinea Marzo 2025",
+      "catalog_slug": "periodico-de-guinea-ecuatorial-revista-hablemos-de-guinea-marzo-2025"
     },
     {
       "drive_id": "1CpAYpU_i3Cc0lX3bC9kB_3yPL-x2F-UJ",
@@ -664,7 +723,8 @@
       "source_row": 61,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Revolutionary Council The United States of Africa™"
+      "display_title": "Revolutionary Council The United States of Africa™",
+      "catalog_slug": "revolutionary-council-the-united-states-of-africa"
     },
     {
       "drive_id": "1tv0gzuJFigV9CkxrxXedWFS66GwCDYC2",
@@ -675,7 +735,8 @@
       "source_row": 62,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Chispas del Multiverso"
+      "display_title": "Chispas del Multiverso",
+      "catalog_slug": "chispas-del-multiverso"
     },
     {
       "drive_id": "12Ag9p4gP4_IrVCrkdpCdRRziyH_KAxze",
@@ -686,7 +747,8 @@
       "source_row": 63,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La Batalla Cósmica — El Libro Prohibido"
+      "display_title": "La Batalla Cósmica — El Libro Prohibido",
+      "catalog_slug": "la-batalla-cosmica-el-libro-prohibido"
     },
     {
       "drive_id": "1TiLajzr8uvgEkN10pOmsnbFM8-f9pQuL",
@@ -697,7 +759,8 @@
       "source_row": 64,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE UNITED STATES OF AFRICA"
+      "display_title": "THE UNITED STATES OF AFRICA",
+      "catalog_slug": "the-united-states-of-africa"
     },
     {
       "drive_id": "1YMViq2f3COtHkcQGz8AUagw6zzsYxTk-",
@@ -708,7 +771,8 @@
       "source_row": 65,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Los Rostros del Origen — Conexiones entre África y las Primeras Civilizaciones de Asia"
+      "display_title": "Los Rostros del Origen — Conexiones entre África y las Primeras Civilizaciones de Asia",
+      "catalog_slug": "los-rostros-del-origen-conexiones-entre-africa-y-las-primeras-civilizaciones-de-asia"
     },
     {
       "drive_id": "1W1bdAwJ3YEG-4kEndT3BdL187qKVs0qQ",
@@ -719,7 +783,8 @@
       "source_row": 66,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Homo Africanus,The Truth About the First Human and the Origin of Humanity"
+      "display_title": "Homo Africanus,The Truth About the First Human and the Origin of Humanity",
+      "catalog_slug": "homo-africanus-the-truth-about-the-first-human-and-the-origin-of-humanity"
     },
     {
       "drive_id": "1ybgRi4ljbIhtaPb8442avE4MoQ7YGeSr",
@@ -730,7 +795,8 @@
       "source_row": 67,
       "document_type": "REVISTA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Hablemos de Guinea la Revista Nº2 Diciembre 2024"
+      "display_title": "Hablemos de Guinea la Revista Nº2 Diciembre 2024",
+      "catalog_slug": "hablemos-de-guinea-la-revista-n-2-diciembre-2024"
     },
     {
       "drive_id": "1aUGeURA0T9pvfakH3hwpdPIyjDO_W0VF",
@@ -741,7 +807,8 @@
       "source_row": 68,
       "document_type": "REVISTA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "África Money La Revista Nº1 Edicion 2 Noviembre 2024 por Javier Clemente Engonga"
+      "display_title": "África Money La Revista Nº1 Edicion 2 Noviembre 2024 por Javier Clemente Engonga",
+      "catalog_slug": "africa-money-la-revista-n-1-edicion-2-noviembre-2024-por-javier-clemente-engonga"
     },
     {
       "drive_id": "1tIEe6p8uwXvsJCrD8__SDdlizaxqT1lR",
@@ -752,7 +819,8 @@
       "source_row": 69,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Ghostfather — edición en alemán"
+      "display_title": "Ghostfather — edición en alemán",
+      "catalog_slug": "ghostfather-edicion-en-aleman"
     },
     {
       "drive_id": "1ufGgl_DyYdrN5DPeVdrWiiNGJcizWA8-",
@@ -763,7 +831,8 @@
       "source_row": 70,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Ghostfather — edición en español"
+      "display_title": "Ghostfather — edición en español",
+      "catalog_slug": "ghostfather-edicion-en-espanol"
     },
     {
       "drive_id": "1Jy9JlQoDMNFJ-wSPKm9Ohpcy38v4Ib5G",
@@ -774,7 +843,8 @@
       "source_row": 71,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Ghostfather — edición en inglés"
+      "display_title": "Ghostfather — edición en inglés",
+      "catalog_slug": "ghostfather-edicion-en-ingles"
     },
     {
       "drive_id": "1XIAqStuz5l59RtSmiTODUo1uAGD1cRhU",
@@ -785,7 +855,8 @@
       "source_row": 72,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Blanco, el Alzamiento de los Elegidos"
+      "display_title": "Blanco, el Alzamiento de los Elegidos",
+      "catalog_slug": "blanco-el-alzamiento-de-los-elegidos"
     },
     {
       "drive_id": "1XloSylPqLQ76iGLtX-APxyRmIhtmdPwY",
@@ -796,7 +867,8 @@
       "source_row": 73,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Money Does Not Exist by Javier Clemente Engonga Avomo (Engavo)"
+      "display_title": "Money Does Not Exist by Javier Clemente Engonga Avomo (Engavo)",
+      "catalog_slug": "money-does-not-exist-by-javier-clemente-engonga-avomo-engavo"
     },
     {
       "drive_id": "1f_NQc11kKNkZuU93eJRLxkk5iLMKUd8P",
@@ -807,7 +879,8 @@
       "source_row": 75,
       "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Manual de Geopolítica 2024"
+      "display_title": "Manual de Geopolítica 2024",
+      "catalog_slug": "manual-de-geopolitica-2024"
     },
     {
       "drive_id": "1ZYFs02T9W4zQXlQ-rGKuMNDfSYerX877",
@@ -818,7 +891,8 @@
       "source_row": 76,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "TREG Tecnología de Recolección de Energía Gravitatoria"
+      "display_title": "TREG Tecnología de Recolección de Energía Gravitatoria",
+      "catalog_slug": "treg-tecnologia-de-recoleccion-de-energia-gravitatoria"
     },
     {
       "drive_id": "1ngRkOW56a96WJ7UA8u0XFUFqZ8XcUJyY",
@@ -829,7 +903,8 @@
       "source_row": 77,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "More Than A.I"
+      "display_title": "More Than A.I",
+      "catalog_slug": "more-than-a-i"
     },
     {
       "drive_id": "1hMQPsYhxKQm99egpqx_X8-aEFCH0VwCr",
@@ -840,7 +915,8 @@
       "source_row": 78,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Copy of USA"
+      "display_title": "Copy of USA",
+      "catalog_slug": "copy-of-usa"
     },
     {
       "drive_id": "1v2qUtkYlf65_didEdxwJYyfhgbQGVPH5",
@@ -851,7 +927,8 @@
       "source_row": 79,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "USA"
+      "display_title": "USA",
+      "catalog_slug": "usa"
     },
     {
       "drive_id": "11F7_NFluzoDnCtfMoIGb48ImrdsS3Lrl",
@@ -862,7 +939,8 @@
       "source_row": 81,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "The True Gospel of the Messiah"
+      "display_title": "The True Gospel of the Messiah",
+      "catalog_slug": "the-true-gospel-of-the-messiah"
     },
     {
       "drive_id": "1AJrOom76uD-h9a6HXBGHop2JaCFumodA",
@@ -873,7 +951,8 @@
       "source_row": 82,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "El Verdadero Evangelio del Mesías Principio y Final de los Últimos Días"
+      "display_title": "El Verdadero Evangelio del Mesías Principio y Final de los Últimos Días",
+      "catalog_slug": "el-verdadero-evangelio-del-mesias-principio-y-final-de-los-ultimos-dias"
     },
     {
       "drive_id": "1jTDmZ4c5OSe3pHDeeMIQ_bJJ_uJDetj2",
@@ -884,7 +963,8 @@
       "source_row": 85,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Bantu Hieroglyphs A Journey Through Time"
+      "display_title": "Bantu Hieroglyphs A Journey Through Time",
+      "catalog_slug": "bantu-hieroglyphs-a-journey-through-time"
     },
     {
       "drive_id": "1hw5HYDPPFYc6oGnqgSWQHNAGG6ZdSscX",
@@ -895,7 +975,8 @@
       "source_row": 86,
       "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Manual General del Vocabulario Escrito y Simbología de las Culturas Bantu"
+      "display_title": "Manual General del Vocabulario Escrito y Simbología de las Culturas Bantu",
+      "catalog_slug": "manual-general-del-vocabulario-escrito-y-simbologia-de-las-culturas-bantu"
     },
     {
       "drive_id": "18-gGJ-jXSaRttCgWsTjCOdYPIIk4ZnK1",
@@ -906,7 +987,8 @@
       "source_row": 92,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Ceroh El Otro Lado"
+      "display_title": "Ceroh El Otro Lado",
+      "catalog_slug": "ceroh-el-otro-lado"
     },
     {
       "drive_id": "1lPysc_ecbKor0Io8i_gImfjO8IWV6pts",
@@ -917,7 +999,8 @@
       "source_row": 94,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Research into Paranormal Ability to Breakthrough Spatial Barriers"
+      "display_title": "Research into Paranormal Ability to Breakthrough Spatial Barriers",
+      "catalog_slug": "research-into-paranormal-ability-to-breakthrough-spatial-barriers"
     },
     {
       "drive_id": "1lk3co2zuxQpGGwp2dGWZdubCPAJocxVN",
@@ -928,7 +1011,8 @@
       "source_row": 95,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Super-Human The Story of Zhang Baosheng"
+      "display_title": "Super-Human The Story of Zhang Baosheng",
+      "catalog_slug": "super-human-the-story-of-zhang-baosheng"
     },
     {
       "drive_id": "1CfpR-j8EoBYaChod6hIcyPSeXTih0yPH",
@@ -939,7 +1023,8 @@
       "source_row": 96,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La Historia de los Ekang-Fang en Etiopía"
+      "display_title": "La Historia de los Ekang-Fang en Etiopía",
+      "catalog_slug": "la-historia-de-los-ekang-fang-en-etiopia"
     },
     {
       "drive_id": "1SlPoV0nDVPBta5AOA-pe9uJ3s7_mqPKu",
@@ -950,7 +1035,8 @@
       "source_row": 97,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CEROH (Ojo de Dragón, 龙眼)"
+      "display_title": "CEROH (Ojo de Dragón, 龙眼)",
+      "catalog_slug": "ceroh-ojo-de-dragon"
     },
     {
       "drive_id": "1MWT5UKCxtt4tJgSelduNEHQNGeBwb50A",
@@ -961,7 +1047,8 @@
       "source_row": 98,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Gouvernement Panafricain À la Pointe du Front Numérique et Technologique"
+      "display_title": "Gouvernement Panafricain À la Pointe du Front Numérique et Technologique",
+      "catalog_slug": "gouvernement-panafricain-a-la-pointe-du-front-numerique-et-technologique"
     },
     {
       "drive_id": "1Zloq_dc-RMZ5ja_20IrcBPeI2pHyfo9w",
@@ -972,7 +1059,8 @@
       "source_row": 99,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Gobierno Panafricano Liderando la Frontera Digital y Tecnológica — edición en español"
+      "display_title": "Gobierno Panafricano Liderando la Frontera Digital y Tecnológica — edición en español",
+      "catalog_slug": "gobierno-panafricano-liderando-la-frontera-digital-y-tecnologica-edicion-en-espanol"
     },
     {
       "drive_id": "16oFPfgF8dlqfPhQV_vEjD9EPtWDzF9-o",
@@ -983,7 +1071,8 @@
       "source_row": 100,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Pan-African Government Leading the Digital and Technological Frontier"
+      "display_title": "Pan-African Government Leading the Digital and Technological Frontier",
+      "catalog_slug": "pan-african-government-leading-the-digital-and-technological-frontier"
     },
     {
       "drive_id": "1Ft3sBfk7b8o8fAr7Bu8Eq2Jq3nK7Zvt_",
@@ -994,7 +1083,8 @@
       "source_row": 102,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Technology of the Future"
+      "display_title": "Technology of the Future",
+      "catalog_slug": "technology-of-the-future"
     },
     {
       "drive_id": "19mOg8NygEPJAvKsD9kiDxTPyDLCjbAvw",
@@ -1005,7 +1095,8 @@
       "source_row": 103,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Bajo la Sombra del Poder"
+      "display_title": "Bajo la Sombra del Poder",
+      "catalog_slug": "bajo-la-sombra-del-poder"
     },
     {
       "drive_id": "1gYSXhdMExyQJGfAzkg3oppNWlC2ZpwMx",
@@ -1016,7 +1107,8 @@
       "source_row": 104,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "¡Marchemos, Compañeros!"
+      "display_title": "¡Marchemos, Compañeros!",
+      "catalog_slug": "marchemos-companeros"
     },
     {
       "drive_id": "1LshNrumNx3GMlQvawSDApb_LnMhvfxKY",
@@ -1027,7 +1119,8 @@
       "source_row": 106,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Carta a Chicky G"
+      "display_title": "Carta a Chicky G",
+      "catalog_slug": "carta-a-chicky-g"
     },
     {
       "drive_id": "1YDa0HcEHAu5PKhVXyWzLFTtsjvi7X2_9",
@@ -1038,7 +1131,8 @@
       "source_row": 108,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Financial Valuation for YourFlyingCar and NoWheels"
+      "display_title": "Financial Valuation for YourFlyingCar and NoWheels",
+      "catalog_slug": "financial-valuation-for-yourflyingcar-and-nowheels"
     },
     {
       "drive_id": "1XzE4gOXI3Uts9RnZudDxI7zSEkYLPdRe",
@@ -1049,7 +1143,8 @@
       "source_row": 109,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "The Political and Government System of the New Africa"
+      "display_title": "The Political and Government System of the New Africa",
+      "catalog_slug": "the-political-and-government-system-of-the-new-africa"
     },
     {
       "drive_id": "1wG9_wRpgxjybi3UWmzI1M-uPAS-UXVli",
@@ -1060,7 +1155,8 @@
       "source_row": 111,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Sistema Político y de Gobierno de la Nueva África"
+      "display_title": "Sistema Político y de Gobierno de la Nueva África",
+      "catalog_slug": "sistema-politico-y-de-gobierno-de-la-nueva-africa"
     },
     {
       "drive_id": "1J6dNZTna4Q-jfNAtgZBOUm90UTam8IP3",
@@ -1071,7 +1167,8 @@
       "source_row": 112,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Système politique et gouvernemental de la Nouvelle Afrique"
+      "display_title": "Système politique et gouvernemental de la Nouvelle Afrique",
+      "catalog_slug": "systeme-politique-et-gouvernemental-de-la-nouvelle-afrique"
     },
     {
       "drive_id": "1mysHSL26aeKB3nFMcaWewreujZsGAwhs",
@@ -1082,7 +1179,8 @@
       "source_row": 115,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LISTA COMPLETA DE OBRAS LITERARIAS Y PUBLICACIONES DE JAVIER CLEMENTE ENGONGA AVOMO CON SUS RESPECTIVOS ASIN"
+      "display_title": "LISTA COMPLETA DE OBRAS LITERARIAS Y PUBLICACIONES DE JAVIER CLEMENTE ENGONGA AVOMO CON SUS RESPECTIVOS ASIN",
+      "catalog_slug": "lista-completa-de-obras-literarias-y-publicaciones-de-javier-clemente-engonga-avomo-con-su"
     },
     {
       "drive_id": "1iB_onh5mH_dLTYJoe82OZdUmK536ecMk",
@@ -1093,7 +1191,8 @@
       "source_row": 117,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Le Début de la Fin pour le Président Ruto"
+      "display_title": "Le Début de la Fin pour le Président Ruto",
+      "catalog_slug": "le-debut-de-la-fin-pour-le-president-ruto"
     },
     {
       "drive_id": "1UU2rmEE-neiMAjgAwyHRsxJrbKrmzeUM",
@@ -1104,7 +1203,8 @@
       "source_row": 118,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "The Beginning of the End for President Ruto"
+      "display_title": "The Beginning of the End for President Ruto",
+      "catalog_slug": "the-beginning-of-the-end-for-president-ruto"
     },
     {
       "drive_id": "198l2Kue8mkI9XSWx7-afIJL3CBsKWRZp",
@@ -1115,7 +1215,8 @@
       "source_row": 119,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "El Principio del Final del Presidente Ruto"
+      "display_title": "El Principio del Final del Presidente Ruto",
+      "catalog_slug": "el-principio-del-final-del-presidente-ruto"
     },
     {
       "drive_id": "1iNZon_b_o1pk22QFAK_di7i7SRXJh_QV",
@@ -1128,7 +1229,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-02",
-      "display_title": "Mvet 2 Guía Para los Nuevos Iniciados La Iniciación Ekang-Fang y el Reino de Engong"
+      "display_title": "Mvet 2 Guía Para los Nuevos Iniciados La Iniciación Ekang-Fang y el Reino de Engong",
+      "catalog_slug": "mvet-2-guia-para-los-nuevos-iniciados-la-iniciacion-ekang-fang-y-el-reino-de-engong"
     },
     {
       "drive_id": "1S9IlNbbX3lSVWkTsvdrYiV9kr9b7ySIo",
@@ -1139,7 +1241,8 @@
       "source_row": 123,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "The Vision for Africa's Future"
+      "display_title": "The Vision for Africa's Future",
+      "catalog_slug": "the-vision-for-africa-s-future"
     },
     {
       "drive_id": "1D7bUTiu_0mbne_Qq96OK2YivemeldPwQ",
@@ -1150,7 +1253,8 @@
       "source_row": 125,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La Visión del Futuro de África"
+      "display_title": "La Visión del Futuro de África",
+      "catalog_slug": "la-vision-del-futuro-de-africa"
     },
     {
       "drive_id": "1uIBUKvX-65UjgxhxwH9hsEd9OiFXyvsG",
@@ -1161,7 +1265,8 @@
       "source_row": 126,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La Saga de Mbo Oba El Guerrero de la Luz"
+      "display_title": "La Saga de Mbo Oba El Guerrero de la Luz",
+      "catalog_slug": "la-saga-de-mbo-oba-el-guerrero-de-la-luz"
     },
     {
       "drive_id": "1pZocIHVB7Mi50Nf2nbkOt9BieCED7jNG",
@@ -1174,7 +1279,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-02",
-      "display_title": "Mvet 2 Guía Para los Nuevos Iniciados La Iniciación Ekang-Fang y el Reino de Engong"
+      "display_title": "Mvet 2 Guía Para los Nuevos Iniciados La Iniciación Ekang-Fang y el Reino de Engong",
+      "catalog_slug": "mvet-2-guia-para-los-nuevos-iniciados-la-iniciacion-ekang-fang-y-el-reino-de-engong-eced7jng"
     },
     {
       "drive_id": "1gfegSsoZp5wBYU0HGGNjBQ_oqEtrh9up",
@@ -1185,7 +1291,8 @@
       "source_row": 129,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "El Libro Perdido Visiones del Reino de los Ancestros (Engong)"
+      "display_title": "El Libro Perdido Visiones del Reino de los Ancestros (Engong)",
+      "catalog_slug": "el-libro-perdido-visiones-del-reino-de-los-ancestros-engong"
     },
     {
       "drive_id": "1T_vwqP65rfgg9xhYZrIRaLMM_6u312eY",
@@ -1196,7 +1303,8 @@
       "source_row": 131,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Eva y Adán La Verdadera Historia Biogenética, Científica y Antropológica"
+      "display_title": "Eva y Adán La Verdadera Historia Biogenética, Científica y Antropológica",
+      "catalog_slug": "eva-y-adan-la-verdadera-historia-biogenetica-cientifica-y-antropologica"
     },
     {
       "drive_id": "1uIy2crRFM6A98DYohfNqAm8ABuTlshOr",
@@ -1207,7 +1315,8 @@
       "source_row": 133,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Unidad de la Humanidad"
+      "display_title": "Unidad de la Humanidad",
+      "catalog_slug": "unidad-de-la-humanidad"
     },
     {
       "drive_id": "1NF0uYkZmJbDwPA6zQWXRVobWAjJh99G9",
@@ -1218,7 +1327,8 @@
       "source_row": 135,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La Historia del Reino de los Ekang-Fang de África Central"
+      "display_title": "La Historia del Reino de los Ekang-Fang de África Central",
+      "catalog_slug": "la-historia-del-reino-de-los-ekang-fang-de-africa-central"
     },
     {
       "drive_id": "1x_CygwmhGZEI-GBbpgwyVge6r3UJquwL",
@@ -1229,7 +1339,8 @@
       "source_row": 137,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Los Ecos Ancestrales de los Fang"
+      "display_title": "Los Ecos Ancestrales de los Fang",
+      "catalog_slug": "los-ecos-ancestrales-de-los-fang"
     },
     {
       "drive_id": "1Lcu7UHFcvHFH3lZeS5hsk2dfhEsm3OkE",
@@ -1240,7 +1351,8 @@
       "source_row": 139,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MVET Oyeng"
+      "display_title": "MVET Oyeng",
+      "catalog_slug": "mvet-oyeng"
     },
     {
       "drive_id": "17AASV-6E4sgVd7KDEtw1tEDU7OQN8K47",
@@ -1251,7 +1363,8 @@
       "source_row": 141,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CARTAS A ENGONG, EL LIBRO DE LOS ANCESTROS"
+      "display_title": "CARTAS A ENGONG, EL LIBRO DE LOS ANCESTROS",
+      "catalog_slug": "cartas-a-engong-el-libro-de-los-ancestros"
     },
     {
       "drive_id": "1bZQwptVKQD3WF7ZdvbuI8Cr1CJQu02xr",
@@ -1262,7 +1375,8 @@
       "source_row": 143,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "HISTORIA DEL REINO DE LUBA"
+      "display_title": "HISTORIA DEL REINO DE LUBA",
+      "catalog_slug": "historia-del-reino-de-luba"
     },
     {
       "drive_id": "1de_U0Dy1AJEPVYitVqfX0Pl7HGWnArDt",
@@ -1273,7 +1387,8 @@
       "source_row": 145,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FASES DEL PROCESO DE RE-EDUCACIÓN COLECTIVA PANAFRICANA"
+      "display_title": "FASES DEL PROCESO DE RE-EDUCACIÓN COLECTIVA PANAFRICANA",
+      "catalog_slug": "fases-del-proceso-de-re-educacion-colectiva-panafricana"
     },
     {
       "drive_id": "1Ydx_X7xTRBSHYBOCl8ZT7qHcJM3UDq4B",
@@ -1284,7 +1399,8 @@
       "source_row": 148,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "HISTORIA DE LOS PUEBLOS DE GUINEA ECUATORIAL"
+      "display_title": "HISTORIA DE LOS PUEBLOS DE GUINEA ECUATORIAL",
+      "catalog_slug": "historia-de-los-pueblos-de-guinea-ecuatorial"
     },
     {
       "drive_id": "150zOOIY1UolGKc5NOLbMAUO2eIfVjeYU",
@@ -1295,7 +1411,8 @@
       "source_row": 149,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL LIBRO DE LA VERDAD CÓSMICA"
+      "display_title": "EL LIBRO DE LA VERDAD CÓSMICA",
+      "catalog_slug": "el-libro-de-la-verdad-cosmica"
     },
     {
       "drive_id": "1BUrjw3xadOA5h52fLa0T5RORKgFRCY9x",
@@ -1306,7 +1423,8 @@
       "source_row": 151,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Analizando El Pasado, Presente y Futuro de Guinea Ecuatorial por D. Javier Clemente Engonga Avomo 27 de Mayo 2024 Libro Gratuito"
+      "display_title": "Analizando El Pasado, Presente y Futuro de Guinea Ecuatorial por D. Javier Clemente Engonga Avomo 27 de Mayo 2024 Libro Gratuito",
+      "catalog_slug": "analizando-el-pasado-presente-y-futuro-de-guinea-ecuatorial-por-d-javier-clemente-engonga-"
     },
     {
       "drive_id": "1MYpyL3jLvV5A9CiM_V3Q2862acQ9jt_5",
@@ -1317,7 +1435,8 @@
       "source_row": 152,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Kongo y Ndongo — edición en español"
+      "display_title": "Kongo y Ndongo — edición en español",
+      "catalog_slug": "kongo-y-ndongo-edicion-en-espanol"
     },
     {
       "drive_id": "1gSjLUQ6t3irYiAnrzlCNVRJ0-hTlSAys",
@@ -1328,7 +1447,8 @@
       "source_row": 153,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Matando a Satanas, Cuaderno de Oraciones por Javier Clemente Engonga 30 de Julio de 2023"
+      "display_title": "Matando a Satanas, Cuaderno de Oraciones por Javier Clemente Engonga 30 de Julio de 2023",
+      "catalog_slug": "matando-a-satanas-cuaderno-de-oraciones-por-javier-clemente-engonga-30-de-julio-de-2023"
     },
     {
       "drive_id": "1oSt34cFzAPLqBlc2PS1x8EM_uQaoAoik",
@@ -1339,7 +1459,8 @@
       "source_row": 154,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Evangelio del Mesías por Don Javier Clemente Engonga Avomo 19 de Julio 2023"
+      "display_title": "Evangelio del Mesías por Don Javier Clemente Engonga Avomo 19 de Julio 2023",
+      "catalog_slug": "evangelio-del-mesias-por-don-javier-clemente-engonga-avomo-19-de-julio-2023"
     },
     {
       "drive_id": "1nBN1oCqswhjdIN_lI-gm4TisyoyA5JOc",
@@ -1350,7 +1471,8 @@
       "source_row": 155,
       "document_type": "DOSSIER",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Hablemos de Guinea Ficha Para Partners, Clientes y Usuarios 07 de Junio de 2023 (2)"
+      "display_title": "Hablemos de Guinea Ficha Para Partners, Clientes y Usuarios 07 de Junio de 2023 (2)",
+      "catalog_slug": "hablemos-de-guinea-ficha-para-partners-clientes-y-usuarios-07-de-junio-de-2023-2"
     },
     {
       "drive_id": "1JL74z0Q_BdP6jjvQNIYtliEl1MeUUB6n",
@@ -1363,7 +1485,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-03",
-      "display_title": "Quiero Tocar El Cielo por Don Javier Clemente Engonga 18.05.2023"
+      "display_title": "Quiero Tocar El Cielo por Don Javier Clemente Engonga 18.05.2023",
+      "catalog_slug": "quiero-tocar-el-cielo-por-don-javier-clemente-engonga-18-05-2023"
     },
     {
       "drive_id": "1fMW6D3Ill3oy8gASu9x3Nj7zHorm75YT",
@@ -1376,7 +1499,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-03",
-      "display_title": "Quiero Tocar El Cielo por Don Javier Clemente Engonga 18.05.2023"
+      "display_title": "Quiero Tocar El Cielo por Don Javier Clemente Engonga 18.05.2023",
+      "catalog_slug": "quiero-tocar-el-cielo-por-don-javier-clemente-engonga-18-05-2023-horm75yt"
     },
     {
       "drive_id": "1hMAX0Oprp7aJc6_rDoKMjYp7cLKfN1Qi",
@@ -1387,7 +1511,8 @@
       "source_row": 158,
       "document_type": "ESTUDIO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Zona de Libre Comercio Estudio de Factibilidad"
+      "display_title": "Zona de Libre Comercio Estudio de Factibilidad",
+      "catalog_slug": "zona-de-libre-comercio-estudio-de-factibilidad"
     },
     {
       "drive_id": "1Gu_U0eqsJvrPeQGZpISsthe5WT50yw8l",
@@ -1398,7 +1523,8 @@
       "source_row": 159,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CÓMO GANAR SIEMPRE"
+      "display_title": "CÓMO GANAR SIEMPRE",
+      "catalog_slug": "como-ganar-siempre"
     },
     {
       "drive_id": "1wKf8iafofwyqtJ4t6J6oPOT7gLMO0Z1V",
@@ -1409,7 +1535,8 @@
       "source_row": 160,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Blanco,el Alzamiento de los Elegidos JP"
+      "display_title": "Blanco,el Alzamiento de los Elegidos JP",
+      "catalog_slug": "blanco-el-alzamiento-de-los-elegidos-jp"
     },
     {
       "drive_id": "14_3VNB2juMkqw2z6uPOXlVChbifpvA0z",
@@ -1420,7 +1547,8 @@
       "source_row": 161,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Blanco,el Alzamiento de los Elegidos — edición en portugués"
+      "display_title": "Blanco,el Alzamiento de los Elegidos — edición en portugués",
+      "catalog_slug": "blanco-el-alzamiento-de-los-elegidos-edicion-en-portugues"
     },
     {
       "drive_id": "1bN8UcRfT_kgwgjvSbHF1Mq5oKMWOPCBs",
@@ -1433,7 +1561,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-04",
-      "display_title": "PESCANDO ALMAS"
+      "display_title": "PESCANDO ALMAS",
+      "catalog_slug": "pescando-almas"
     },
     {
       "drive_id": "1FxbuTNMxARemfpl9VaMQi3QshiSY5EfL",
@@ -1444,7 +1573,8 @@
       "source_row": 163,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FISHING FOR SOULS"
+      "display_title": "FISHING FOR SOULS",
+      "catalog_slug": "fishing-for-souls"
     },
     {
       "drive_id": "1om2QeVWGNaV7iHAz-wnpOxrOI7CNBhML",
@@ -1455,7 +1585,8 @@
       "source_row": 164,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "PORQUÉ CHINA ESTÁ EN ÁFRICA"
+      "display_title": "PORQUÉ CHINA ESTÁ EN ÁFRICA",
+      "catalog_slug": "porque-china-esta-en-africa"
     },
     {
       "drive_id": "1_h76nnyZMBhEPTv5hmbA2TfoN1azQwHY",
@@ -1466,7 +1597,8 @@
       "source_row": 166,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Casa de la Palabra"
+      "display_title": "Casa de la Palabra",
+      "catalog_slug": "casa-de-la-palabra"
     },
     {
       "drive_id": "1dNGvd1qGO0JolSYk5Gh8lOum28V2C74v",
@@ -1477,7 +1609,8 @@
       "source_row": 167,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "WHY IS CHINA IN AFRICA"
+      "display_title": "WHY IS CHINA IN AFRICA",
+      "catalog_slug": "why-is-china-in-africa"
     },
     {
       "drive_id": "1xD64ZQaj0YTgPvBvD57w8YLUl6-aHt4l",
@@ -1488,7 +1621,8 @@
       "source_row": 168,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CARTA A LOS FUTUROS PRESIDENTES DE GUINEA ECUATORIAL"
+      "display_title": "CARTA A LOS FUTUROS PRESIDENTES DE GUINEA ECUATORIAL",
+      "catalog_slug": "carta-a-los-futuros-presidentes-de-guinea-ecuatorial"
     },
     {
       "drive_id": "1pn77M_KmUrmytHqqj48KCkdh18GhgimK",
@@ -1499,7 +1633,8 @@
       "source_row": 169,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CARTAS A LA JUVENTUD Y A LA LIBERTAD"
+      "display_title": "CARTAS A LA JUVENTUD Y A LA LIBERTAD",
+      "catalog_slug": "cartas-a-la-juventud-y-a-la-libertad"
     },
     {
       "drive_id": "1c6jMEq9Xqs2UX175B043tWM1aCR8KRLp",
@@ -1510,7 +1645,8 @@
       "source_row": 170,
       "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Guinea Ecuatorial Manual de Inversiones y Negocios 2023-2033"
+      "display_title": "Guinea Ecuatorial Manual de Inversiones y Negocios 2023-2033",
+      "catalog_slug": "guinea-ecuatorial-manual-de-inversiones-y-negocios-2023-2033"
     },
     {
       "drive_id": "18O0qkHWsRXXYJHmlaVelNOxijy2ycFfN",
@@ -1521,7 +1657,8 @@
       "source_row": 171,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ALTERNATIVES FINANZSYSTEM"
+      "display_title": "ALTERNATIVES FINANZSYSTEM",
+      "catalog_slug": "alternatives-finanzsystem"
     },
     {
       "drive_id": "12ikJV5F6QQ19nbIQzqI510Soh8nf6wNM",
@@ -1532,7 +1669,8 @@
       "source_row": 172,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ALTERNATIVE FINANCIAL SYSTEM"
+      "display_title": "ALTERNATIVE FINANCIAL SYSTEM",
+      "catalog_slug": "alternative-financial-system"
     },
     {
       "drive_id": "1zZpaaORYaDfIYFoJQcpBxdnLsNyWvUxU",
@@ -1543,7 +1681,8 @@
       "source_row": 173,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "SÍNTESIS DEL LEGADO Y PENSAMIENTO DE OBIANG NGUEMA MBASOGO"
+      "display_title": "SÍNTESIS DEL LEGADO Y PENSAMIENTO DE OBIANG NGUEMA MBASOGO",
+      "catalog_slug": "sintesis-del-legado-y-pensamiento-de-obiang-nguema-mbasogo"
     },
     {
       "drive_id": "1wPg9IUo_GlTElYTPQ73yrIfnQQc7s4ED",
@@ -1554,7 +1693,8 @@
       "source_row": 174,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "The Girl Who Searched for God"
+      "display_title": "The Girl Who Searched for God",
+      "catalog_slug": "the-girl-who-searched-for-god"
     },
     {
       "drive_id": "11F6pFYCcWs-xB0HCA8SuwLG4razI0359",
@@ -1565,7 +1705,8 @@
       "source_row": 175,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LIEBER GOTT"
+      "display_title": "LIEBER GOTT",
+      "catalog_slug": "lieber-gott"
     },
     {
       "drive_id": "1F4y2O5sPel4JBJez1mwnLqocoxjeje6T",
@@ -1576,7 +1717,8 @@
       "source_row": 176,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DEAR GOD, I PROMISE YOU"
+      "display_title": "DEAR GOD, I PROMISE YOU",
+      "catalog_slug": "dear-god-i-promise-you"
     },
     {
       "drive_id": "1o1Q4fkGfdofbue0eZZMzw57agrZ5bC4a",
@@ -1587,7 +1729,8 @@
       "source_row": 177,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "QUERIDO DIOS, YO TE PROMETO"
+      "display_title": "QUERIDO DIOS, YO TE PROMETO",
+      "catalog_slug": "querido-dios-yo-te-prometo"
     },
     {
       "drive_id": "1ASkdWsEWIP2Ax78KCgXPP9Yer6YGPIBT",
@@ -1598,7 +1741,8 @@
       "source_row": 178,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE UNIVERSE IN A RHYME PART 1"
+      "display_title": "THE UNIVERSE IN A RHYME PART 1",
+      "catalog_slug": "the-universe-in-a-rhyme-part-1"
     },
     {
       "drive_id": "1XbWkwZJs59_ZVXJeNjX4EjKRToYBcv2j",
@@ -1609,7 +1753,8 @@
       "source_row": 179,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE NOVEL OF MY LIFE"
+      "display_title": "THE NOVEL OF MY LIFE",
+      "catalog_slug": "the-novel-of-my-life"
     },
     {
       "drive_id": "1-oWMgU-sxNRTs8Yl6hchkQ0e37UwEDle",
@@ -1620,7 +1765,8 @@
       "source_row": 180,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA NOVELA DE MI VIDA"
+      "display_title": "LA NOVELA DE MI VIDA",
+      "catalog_slug": "la-novela-de-mi-vida"
     },
     {
       "drive_id": "1LA-p1IKTqeBw6idMmBIifz8rIGinpQJ0",
@@ -1631,7 +1777,8 @@
       "source_row": 181,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BLACK REVOLUTION´S HANDBOOK"
+      "display_title": "BLACK REVOLUTION´S HANDBOOK",
+      "catalog_slug": "black-revolution-s-handbook"
     },
     {
       "drive_id": "1QLJWyzineSPqW3an1rHUF2xZMgvqnQ0f",
@@ -1642,7 +1789,8 @@
       "source_row": 182,
       "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MANUAL DE LA REVOLUCIÓN NEGRA"
+      "display_title": "MANUAL DE LA REVOLUCIÓN NEGRA",
+      "catalog_slug": "manual-de-la-revolucion-negra"
     },
     {
       "drive_id": "1fSWYGGdCBRvEgtIAx8mrqDRBXt5QObJ0",
@@ -1653,7 +1801,8 @@
       "source_row": 183,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "REY DE MEXICO"
+      "display_title": "REY DE MEXICO",
+      "catalog_slug": "rey-de-mexico"
     },
     {
       "drive_id": "1jW_1W8TRrg5hiX2hKDNLiEYL2wokMCsj",
@@ -1664,7 +1813,8 @@
       "source_row": 184,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "J,SANTO"
+      "display_title": "J,SANTO",
+      "catalog_slug": "j-santo"
     },
     {
       "drive_id": "1zBFcoLNQYnssgo-54W7u-_xf6HKKhB0n",
@@ -1675,7 +1825,8 @@
       "source_row": 185,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BLACK REVOLUTION — edición en alemán"
+      "display_title": "BLACK REVOLUTION — edición en alemán",
+      "catalog_slug": "black-revolution-edicion-en-aleman"
     },
     {
       "drive_id": "17XkQGfQJF9In6HIGGzFczdJmHYF3XH6y",
@@ -1686,7 +1837,8 @@
       "source_row": 186,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BLACK REVOLUTION"
+      "display_title": "BLACK REVOLUTION",
+      "catalog_slug": "black-revolution"
     },
     {
       "drive_id": "1Irp0Up7XYaHED8-FbveEUpByLnC2m38i",
@@ -1697,7 +1849,8 @@
       "source_row": 187,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "REVOLUCIÓN NEGRA"
+      "display_title": "REVOLUCIÓN NEGRA",
+      "catalog_slug": "revolucion-negra"
     },
     {
       "drive_id": "1FKRQ1K5zds0pPwseFF17FPuQcb7u4qLz",
@@ -1708,7 +1861,8 @@
       "source_row": 188,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "VOLCÁN"
+      "display_title": "VOLCÁN",
+      "catalog_slug": "volcan"
     },
     {
       "drive_id": "1shWbxmAii5HkGzAKZk3jDCqxZpJu0dSy",
@@ -1719,7 +1873,8 @@
       "source_row": 189,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DAS UNIVERSUM IN EINEM REIM"
+      "display_title": "DAS UNIVERSUM IN EINEM REIM",
+      "catalog_slug": "das-universum-in-einem-reim"
     },
     {
       "drive_id": "1-b7dDnUnnRtj0w_kX4wnHWesIL2hZ8KQ",
@@ -1730,7 +1885,8 @@
       "source_row": 190,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ANGEL BOY PART 1"
+      "display_title": "ANGEL BOY PART 1",
+      "catalog_slug": "angel-boy-part-1"
     },
     {
       "drive_id": "1BVSU-SQx1lhl7Pre_8wZJZkgDK7pvZhV",
@@ -1741,7 +1897,8 @@
       "source_row": 191,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "SUPREME LEADER"
+      "display_title": "SUPREME LEADER",
+      "catalog_slug": "supreme-leader"
     },
     {
       "drive_id": "13Tlb8b5X3Vb6reNi4aQKT4oFI0WD2vW0",
@@ -1752,7 +1909,8 @@
       "source_row": 192,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LIDER SUPREMO"
+      "display_title": "LIDER SUPREMO",
+      "catalog_slug": "lider-supremo"
     },
     {
       "drive_id": "1FGckSU0gqZsy2aiiFyCrrpMXPy2ZR1PB",
@@ -1763,7 +1921,8 @@
       "source_row": 193,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BLACK MARIACHI — edición en alemán"
+      "display_title": "BLACK MARIACHI — edición en alemán",
+      "catalog_slug": "black-mariachi-edicion-en-aleman"
     },
     {
       "drive_id": "113Gcbo2zYCE5au2DupXXBoIAtStynzRj",
@@ -1774,7 +1933,8 @@
       "source_row": 194,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BLACK MARIACHI"
+      "display_title": "BLACK MARIACHI",
+      "catalog_slug": "black-mariachi"
     },
     {
       "drive_id": "1pupvFVKe2LR91SeiiJqxtMEJUfU2Emdx",
@@ -1785,7 +1945,8 @@
       "source_row": 195,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ANGEL BOY"
+      "display_title": "ANGEL BOY",
+      "catalog_slug": "angel-boy"
     },
     {
       "drive_id": "1yEyXz51imdzzdi5iYwkurrS3QgKiisL9",
@@ -1796,7 +1957,8 @@
       "source_row": 196,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ESSAYS TO DEMOCRACY IN EQUATORIAL GUINEA"
+      "display_title": "ESSAYS TO DEMOCRACY IN EQUATORIAL GUINEA",
+      "catalog_slug": "essays-to-democracy-in-equatorial-guinea"
     },
     {
       "drive_id": "11aI2cejBVjPA6xWH0Cn3eqaNjRjh3n4D",
@@ -1807,7 +1969,8 @@
       "source_row": 197,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "El Corazón de Dios"
+      "display_title": "El Corazón de Dios",
+      "catalog_slug": "el-corazon-de-dios"
     },
     {
       "drive_id": "1Zxiwls3YHLbKxExegBp5Hc3pyH9P0qQy",
@@ -1818,7 +1981,8 @@
       "source_row": 198,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MARIACHI NEGRO"
+      "display_title": "MARIACHI NEGRO",
+      "catalog_slug": "mariachi-negro"
     },
     {
       "drive_id": "17Nx0zlKyKLf24Ib9BcdHRYNnuVMGeRa3",
@@ -1829,7 +1993,8 @@
       "source_row": 199,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La Niña Que Buscaba a Dios"
+      "display_title": "La Niña Que Buscaba a Dios",
+      "catalog_slug": "la-nina-que-buscaba-a-dios"
     },
     {
       "drive_id": "1eWXj_Ghr1tEuTmB9_PvgK_t9Z5eKys46",
@@ -1840,7 +2005,8 @@
       "source_row": 200,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL CHINO DE LOS ÁNGELES 2"
+      "display_title": "EL CHINO DE LOS ÁNGELES 2",
+      "catalog_slug": "el-chino-de-los-angeles-2"
     },
     {
       "drive_id": "1Hh3qjN-gfy1TtBunQ-E9QxBii-6pU9NR",
@@ -1851,7 +2017,8 @@
       "source_row": 201,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AFRICA ES EL PARAISO PARA ALGUNOS"
+      "display_title": "AFRICA ES EL PARAISO PARA ALGUNOS",
+      "catalog_slug": "africa-es-el-paraiso-para-algunos"
     },
     {
       "drive_id": "1a9nka5RFXC06m7L1rkaPZGjtqnbxgPaB",
@@ -1862,7 +2029,8 @@
       "source_row": 202,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL UNIVERSO EN UNA RIMA"
+      "display_title": "EL UNIVERSO EN UNA RIMA",
+      "catalog_slug": "el-universo-en-una-rima"
     },
     {
       "drive_id": "1fdAax5L5T6kf06S_j3Oe9-CVCSqesQ0L",
@@ -1873,7 +2041,8 @@
       "source_row": 203,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "El Chico de Los Ángeles"
+      "display_title": "El Chico de Los Ángeles",
+      "catalog_slug": "el-chico-de-los-angeles"
     },
     {
       "drive_id": "1aPVqnwiBPkagCtDSUkHYtcV-mm1zJ2_I",
@@ -1884,7 +2053,8 @@
       "source_row": 204,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "La Historia de la Eternidad"
+      "display_title": "La Historia de la Eternidad",
+      "catalog_slug": "la-historia-de-la-eternidad"
     },
     {
       "drive_id": "1DMYA9sAnd2D4-Uq8K_mMe6O4cT84XWn_",
@@ -1895,7 +2065,8 @@
       "source_row": 205,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ENSAYOS DE DEMOCRACIA PARA GUINEA ECUATORIAL"
+      "display_title": "ENSAYOS DE DEMOCRACIA PARA GUINEA ECUATORIAL",
+      "catalog_slug": "ensayos-de-democracia-para-guinea-ecuatorial"
     },
     {
       "drive_id": "1PhjU2krCxgB7JutYpOMS1RE9q5brNqAP",
@@ -1906,7 +2077,8 @@
       "source_row": 206,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE GOSPEL OF GOD, PART 1"
+      "display_title": "THE GOSPEL OF GOD, PART 1",
+      "catalog_slug": "the-gospel-of-god-part-1"
     },
     {
       "drive_id": "17qLZKTGuDwA-sgRd5BcRNVNJcljMelVQ",
@@ -1917,7 +2089,8 @@
       "source_row": 207,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EEE, UNLIMITED ENERGY — edición en alemán"
+      "display_title": "EEE, UNLIMITED ENERGY — edición en alemán",
+      "catalog_slug": "eee-unlimited-energy-edicion-en-aleman"
     },
     {
       "drive_id": "1Edz1jddxDZqEx8W-1PzF3UVbkqknIF-U",
@@ -1928,7 +2101,8 @@
       "source_row": 208,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EEE, UNLIMITED ENERGY"
+      "display_title": "EEE, UNLIMITED ENERGY",
+      "catalog_slug": "eee-unlimited-energy"
     },
     {
       "drive_id": "12fTDqTzqk7wUOpNUZQKxN5DLYt_CSNLW",
@@ -1939,7 +2113,8 @@
       "source_row": 209,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EEE, ENERGÍA ILIMITADA - PRINCIPIOS FUNDAMENTALES DE LA MATERIA VIBRATORIA"
+      "display_title": "EEE, ENERGÍA ILIMITADA - PRINCIPIOS FUNDAMENTALES DE LA MATERIA VIBRATORIA",
+      "catalog_slug": "eee-energia-ilimitada-principios-fundamentales-de-la-materia-vibratoria"
     },
     {
       "drive_id": "133fe1QXc6qiSGfPMsIKNw-YpsGSR8odu",
@@ -1950,7 +2125,8 @@
       "source_row": 210,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EVANGELIO DE DIOS, 1ª PARTE"
+      "display_title": "EVANGELIO DE DIOS, 1ª PARTE",
+      "catalog_slug": "evangelio-de-dios-1-parte"
     },
     {
       "drive_id": "1xdjzpIu80xMkEJj70sX1WR0Vqsl60cNJ",
@@ -1961,7 +2137,8 @@
       "source_row": 211,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Lieber Joe Biden"
+      "display_title": "Lieber Joe Biden",
+      "catalog_slug": "lieber-joe-biden"
     },
     {
       "drive_id": "1cTEzU0WdJ4ueSnAmdv5K1JJUm3vF7PpS",
@@ -1972,7 +2149,8 @@
       "source_row": 212,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Dear Joe Biden"
+      "display_title": "Dear Joe Biden",
+      "catalog_slug": "dear-joe-biden"
     },
     {
       "drive_id": "12jAL3TzNxG-KQTghR1fvvxd6N8cE07D4",
@@ -1983,7 +2161,8 @@
       "source_row": 213,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Querido Joe Biden"
+      "display_title": "Querido Joe Biden",
+      "catalog_slug": "querido-joe-biden"
     },
     {
       "drive_id": "1sCYcZItuAnoustYfhdw0F5R5k_tC8Dw9",
@@ -1994,7 +2173,8 @@
       "source_row": 214,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "POUR GAGNER DE L´ARGENT"
+      "display_title": "POUR GAGNER DE L´ARGENT",
+      "catalog_slug": "pour-gagner-de-l-argent"
     },
     {
       "drive_id": "14llLbtLu9wC6eIRLkemLgj_YSLB9oKSF",
@@ -2005,7 +2185,8 @@
       "source_row": 215,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GEL VERDIENEN"
+      "display_title": "GEL VERDIENEN",
+      "catalog_slug": "gel-verdienen"
     },
     {
       "drive_id": "1GQzgH36ktrA3MKWPVMNUveXBxN-PHcjZ",
@@ -2016,7 +2197,8 @@
       "source_row": 216,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "YOU DON´T NEED MONEY TO EARN MONEY"
+      "display_title": "YOU DON´T NEED MONEY TO EARN MONEY",
+      "catalog_slug": "you-don-t-need-money-to-earn-money"
     },
     {
       "drive_id": "1SSyWLohKDxrCvuMZHP_aRbSB2OTGNAfr",
@@ -2027,7 +2209,8 @@
       "source_row": 217,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "COISAS DA GUINE"
+      "display_title": "COISAS DA GUINE",
+      "catalog_slug": "coisas-da-guine"
     },
     {
       "drive_id": "1aqMTKaxFKRG_zRfy-FJpWNKdzW2FUWjj",
@@ -2038,7 +2221,8 @@
       "source_row": 218,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CHOSES DE LA GUINEE"
+      "display_title": "CHOSES DE LA GUINEE",
+      "catalog_slug": "choses-de-la-guinee"
     },
     {
       "drive_id": "1v1i0XGS2NPr5TrQAPtLBj5ys8WYBHHol",
@@ -2049,7 +2233,8 @@
       "source_row": 219,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LETTER TO THE WEAPONS POINTED AT THE PEOPLE"
+      "display_title": "LETTER TO THE WEAPONS POINTED AT THE PEOPLE",
+      "catalog_slug": "letter-to-the-weapons-pointed-at-the-people"
     },
     {
       "drive_id": "1bwWth2uvTw_BWu3m29ji4aSbmSyiH3U5",
@@ -2060,7 +2245,8 @@
       "source_row": 220,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "JETZT"
+      "display_title": "JETZT",
+      "catalog_slug": "jetzt"
     },
     {
       "drive_id": "1vug_rPI_ZS_NZuCGtQxBN8y4PtpM1r9V",
@@ -2071,7 +2257,8 @@
       "source_row": 221,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NOW, THE ROAD TO BECOME YOUR TRUE SELF"
+      "display_title": "NOW, THE ROAD TO BECOME YOUR TRUE SELF",
+      "catalog_slug": "now-the-road-to-become-your-true-self"
     },
     {
       "drive_id": "1oKH24KOQQag6mZZD_6wuPRK_tIE6pj4b",
@@ -2082,7 +2269,8 @@
       "source_row": 222,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AHORA,EL CAMINO PARA SER TU MISM@"
+      "display_title": "AHORA,EL CAMINO PARA SER TU MISM@",
+      "catalog_slug": "ahora-el-camino-para-ser-tu-mism"
     },
     {
       "drive_id": "1pJh-R4u9VI-ra-ZYRu2YGpqjG6T4swDa",
@@ -2093,7 +2281,8 @@
       "source_row": 223,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MVET — edición en inglés"
+      "display_title": "MVET — edición en inglés",
+      "catalog_slug": "mvet-edicion-en-ingles"
     },
     {
       "drive_id": "1ZLteeLkgZY-MW8VVHHYi0VOccssa_Opf",
@@ -2104,7 +2293,8 @@
       "source_row": 224,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL LEÓN Y EL TAXISTA — edición en inglés"
+      "display_title": "EL LEÓN Y EL TAXISTA — edición en inglés",
+      "catalog_slug": "el-leon-y-el-taxista-edicion-en-ingles"
     },
     {
       "drive_id": "1DBtx6fte9vCrqXvvIdC8FX9Uv5bTndYc",
@@ -2115,7 +2305,8 @@
       "source_row": 225,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "RASSISMUS"
+      "display_title": "RASSISMUS",
+      "catalog_slug": "rassismus"
     },
     {
       "drive_id": "1-znjDL35KilPuG2W91QKS6lbjGKQ4lLK",
@@ -2126,7 +2317,8 @@
       "source_row": 226,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE RULE BOOK"
+      "display_title": "THE RULE BOOK",
+      "catalog_slug": "the-rule-book"
     },
     {
       "drive_id": "12DZfXej0vW4PhB1UyW_KtPaSKWwzdtOl",
@@ -2137,7 +2329,8 @@
       "source_row": 227,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "OFF THE CHARS"
+      "display_title": "OFF THE CHARS",
+      "catalog_slug": "off-the-chars"
     },
     {
       "drive_id": "1P4xZy-lRF7Z8rNano5RDYbIwczL6p8G5",
@@ -2148,7 +2341,8 @@
       "source_row": 228,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DONATO,PRESIDENTE EN EL EXILIO"
+      "display_title": "DONATO,PRESIDENTE EN EL EXILIO",
+      "catalog_slug": "donato-presidente-en-el-exilio"
     },
     {
       "drive_id": "1pm0sJzpvCH_dDMa2rIrS762kkJ4LpM8a",
@@ -2159,7 +2353,8 @@
       "source_row": 229,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE DREAM OF ABRAHAM LINCOM - — edición en alemán"
+      "display_title": "THE DREAM OF ABRAHAM LINCOM - — edición en alemán",
+      "catalog_slug": "the-dream-of-abraham-lincom-edicion-en-aleman"
     },
     {
       "drive_id": "1BAliGYNVzMWPyNQnUjbXe5QjcJcAy9I0",
@@ -2170,7 +2365,8 @@
       "source_row": 230,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE DREAM OF ABRAHAM LINCON"
+      "display_title": "THE DREAM OF ABRAHAM LINCON",
+      "catalog_slug": "the-dream-of-abraham-lincon"
     },
     {
       "drive_id": "16Ve-MvhWpnKtJq2dcTSwFBtJVew1PD-1",
@@ -2181,7 +2377,8 @@
       "source_row": 231,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GOD, YOU´RE MY STRENGTH"
+      "display_title": "GOD, YOU´RE MY STRENGTH",
+      "catalog_slug": "god-you-re-my-strength"
     },
     {
       "drive_id": "1CPqJxCf0VkLkgOfa8X7cw2zgo6WW2_gl",
@@ -2192,7 +2389,8 @@
       "source_row": 232,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DONATO, PRESIDENT IN EXILE - — edición en alemán"
+      "display_title": "DONATO, PRESIDENT IN EXILE - — edición en alemán",
+      "catalog_slug": "donato-president-in-exile-edicion-en-aleman"
     },
     {
       "drive_id": "1C0kXcRxGEcTHvCDNPNYdSlSCdlWa_-YU",
@@ -2203,7 +2401,8 @@
       "source_row": 233,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL INOCENTE"
+      "display_title": "EL INOCENTE",
+      "catalog_slug": "el-inocente"
     },
     {
       "drive_id": "1t2MsVOXdY51fMJE4REG1IAzXTt5CJQVD",
@@ -2214,7 +2413,8 @@
       "source_row": 234,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MAGNATES SIN PETROLEO"
+      "display_title": "MAGNATES SIN PETROLEO",
+      "catalog_slug": "magnates-sin-petroleo"
     },
     {
       "drive_id": "1kpenNQpgEBAdS_0rmgeHuwUp0pRxNFs7",
@@ -2225,7 +2425,8 @@
       "source_row": 235,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA ENCÍCLICA DEL ALMA - EL RETORNO"
+      "display_title": "LA ENCÍCLICA DEL ALMA - EL RETORNO",
+      "catalog_slug": "la-enciclica-del-alma-el-retorno"
     },
     {
       "drive_id": "1GVIcshu7sxOk_73Y9GGe4j007Fx5dscs",
@@ -2236,7 +2437,8 @@
       "source_row": 236,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE FUTURE OF THE LIBERALIZATION OF THE TECHNOLOGICAL AND FINANCIAL ECONOMY IN AFRICA GERM"
+      "display_title": "THE FUTURE OF THE LIBERALIZATION OF THE TECHNOLOGICAL AND FINANCIAL ECONOMY IN AFRICA GERM",
+      "catalog_slug": "the-future-of-the-liberalization-of-the-technological-and-financial-economy-in-africa-germ"
     },
     {
       "drive_id": "1zNMPnk6aXZ9Wl2ZOdrFXnHoe0Gmh_mV2",
@@ -2247,7 +2449,8 @@
       "source_row": 237,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE FUTURE OF THE LIBERALIZATION OF THE TECHNOLOGICAL AND FINANCIAL ECONOMY IN AFRICA"
+      "display_title": "THE FUTURE OF THE LIBERALIZATION OF THE TECHNOLOGICAL AND FINANCIAL ECONOMY IN AFRICA",
+      "catalog_slug": "the-future-of-the-liberalization-of-the-technological-and-financial-economy-in-africa"
     },
     {
       "drive_id": "1Ne7FuZLRRN3lt0Wk83if_5nA8wu70O9L",
@@ -2258,7 +2461,8 @@
       "source_row": 238,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BUSINESS OF AFRICA 2022 — edición en inglés"
+      "display_title": "BUSINESS OF AFRICA 2022 — edición en inglés",
+      "catalog_slug": "business-of-africa-2022-edicion-en-ingles"
     },
     {
       "drive_id": "1-vSAAbCNnuBsWvlg62GEPPPbHS9kXjiq",
@@ -2269,7 +2473,8 @@
       "source_row": 239,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DESTINO — edición en inglés"
+      "display_title": "DESTINO — edición en inglés",
+      "catalog_slug": "destino-edicion-en-ingles"
     },
     {
       "drive_id": "1HOxNppPkB3v8UP8su4W71Pk_SBgZPAXn",
@@ -2280,7 +2485,8 @@
       "source_row": 240,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BORN TO REIGN 2"
+      "display_title": "BORN TO REIGN 2",
+      "catalog_slug": "born-to-reign-2"
     },
     {
       "drive_id": "1aJh-8IN78FjpXL5bxZGFjDUD3SdMnmKw",
@@ -2291,7 +2497,8 @@
       "source_row": 241,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NACIDO PARA REINAR 2"
+      "display_title": "NACIDO PARA REINAR 2",
+      "catalog_slug": "nacido-para-reinar-2"
     },
     {
       "drive_id": "10klu9BCf5w9p_DZ93uVCyUJxY0wytnCJ",
@@ -2302,7 +2509,8 @@
       "source_row": 242,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DESTINO"
+      "display_title": "DESTINO",
+      "catalog_slug": "destino"
     },
     {
       "drive_id": "14lck42rNxvSFQwd5adRREMn7NO6XXfAA",
@@ -2313,7 +2521,8 @@
       "source_row": 243,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE STAR OF A NATION - — edición en alemán"
+      "display_title": "THE STAR OF A NATION - — edición en alemán",
+      "catalog_slug": "the-star-of-a-nation-edicion-en-aleman"
     },
     {
       "drive_id": "1gUPiBI1YmUXdsapi-c_dsnTMPRXVm6-1",
@@ -2324,7 +2533,8 @@
       "source_row": 244,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE STAR OF A NATION"
+      "display_title": "THE STAR OF A NATION",
+      "catalog_slug": "the-star-of-a-nation"
     },
     {
       "drive_id": "195j4wZJ-s10WQBTfewmobQzp14gsC-2K",
@@ -2335,7 +2545,8 @@
       "source_row": 245,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA ESTRELLA DE UNA NACIÓN"
+      "display_title": "LA ESTRELLA DE UNA NACIÓN",
+      "catalog_slug": "la-estrella-de-una-nacion"
     },
     {
       "drive_id": "1oNy9N-_OhRtzqcaZ7Bv6B5eQgw5lPUCa",
@@ -2346,7 +2557,8 @@
       "source_row": 246,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "UNO DE LOS MALOS"
+      "display_title": "UNO DE LOS MALOS",
+      "catalog_slug": "uno-de-los-malos"
     },
     {
       "drive_id": "1gPjykG1fsE99PetruIJ3JfAXfJBN0Xpx",
@@ -2357,7 +2569,8 @@
       "source_row": 247,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "UNO DE LOS MALOS — edición en francés"
+      "display_title": "UNO DE LOS MALOS — edición en francés",
+      "catalog_slug": "uno-de-los-malos-edicion-en-frances"
     },
     {
       "drive_id": "1Mz6EKl1Rk52TSe_D82AfZdEG_ArUBDkb",
@@ -2368,7 +2581,8 @@
       "source_row": 248,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DENG XIAO PING - — edición en alemán"
+      "display_title": "DENG XIAO PING - — edición en alemán",
+      "catalog_slug": "deng-xiao-ping-edicion-en-aleman"
     },
     {
       "drive_id": "1Glf8vpFKCoi0whexRhbCcA7Y18i2Aefe",
@@ -2379,7 +2593,8 @@
       "source_row": 249,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ONE OF THE GOOD GUYS, DENG XIAO PING"
+      "display_title": "ONE OF THE GOOD GUYS, DENG XIAO PING",
+      "catalog_slug": "one-of-the-good-guys-deng-xiao-ping"
     },
     {
       "drive_id": "1_NlUcb1_-IX-c5vp54mwfiX7s7GIoTQa",
@@ -2390,7 +2605,8 @@
       "source_row": 250,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "UNO DE LOS BUENOS, DENG XIAO PING"
+      "display_title": "UNO DE LOS BUENOS, DENG XIAO PING",
+      "catalog_slug": "uno-de-los-buenos-deng-xiao-ping"
     },
     {
       "drive_id": "1mSud8_mnSKse5Kn3wK46JYP1B1tmNL6h",
@@ -2401,7 +2617,8 @@
       "source_row": 251,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "UNO DE LOS MALOS, LA CAIDA DEL ALPHA"
+      "display_title": "UNO DE LOS MALOS, LA CAIDA DEL ALPHA",
+      "catalog_slug": "uno-de-los-malos-la-caida-del-alpha"
     },
     {
       "drive_id": "17gJ3TbIJNIfcevnEu2SuClGjw4pN5dme",
@@ -2412,7 +2629,8 @@
       "source_row": 252,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE ECONOMY OF AFRICA — edición en alemán"
+      "display_title": "THE ECONOMY OF AFRICA — edición en alemán",
+      "catalog_slug": "the-economy-of-africa-edicion-en-aleman"
     },
     {
       "drive_id": "1DTeA67KFCGDNChN9cxQJer3R-wAkMChe",
@@ -2423,7 +2641,8 @@
       "source_row": 253,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE ECONOMY OF AFRICA 2"
+      "display_title": "THE ECONOMY OF AFRICA 2",
+      "catalog_slug": "the-economy-of-africa-2"
     },
     {
       "drive_id": "1bedu9IfE5VJ-rtS-MijQmDBXKElj2N3Q",
@@ -2434,7 +2653,8 @@
       "source_row": 254,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CIENCIA LITERARIA — edición en portugués"
+      "display_title": "CIENCIA LITERARIA — edición en portugués",
+      "catalog_slug": "ciencia-literaria-edicion-en-portugues"
     },
     {
       "drive_id": "1ieMQojvhaUgZi8gLpTxVi1VCc2qOHCe3",
@@ -2445,7 +2665,8 @@
       "source_row": 255,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CIENCIA LITERARIA, PEOMAS PARA NO MORIR"
+      "display_title": "CIENCIA LITERARIA, PEOMAS PARA NO MORIR",
+      "catalog_slug": "ciencia-literaria-peomas-para-no-morir"
     },
     {
       "drive_id": "1RmJvZHtXc89eXV0PALzoxlm-Xh_bxLaH",
@@ -2456,7 +2677,8 @@
       "source_row": 256,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE FAITH OF ALL RELIGIONS — edición en alemán"
+      "display_title": "THE FAITH OF ALL RELIGIONS — edición en alemán",
+      "catalog_slug": "the-faith-of-all-religions-edicion-en-aleman"
     },
     {
       "drive_id": "1brZdpxD0hjdVoxIc8WFyPvIy0chBIrcY",
@@ -2467,7 +2689,8 @@
       "source_row": 257,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE ECONOMY OF AFRICA — edición en portugués"
+      "display_title": "THE ECONOMY OF AFRICA — edición en portugués",
+      "catalog_slug": "the-economy-of-africa-edicion-en-portugues"
     },
     {
       "drive_id": "1wch8c8ct85csIjUFhLhv81BCbzzZBJu5",
@@ -2478,7 +2701,8 @@
       "source_row": 258,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA ENCÍCLICA DEL ALMA — edición en italiano"
+      "display_title": "LA ENCÍCLICA DEL ALMA — edición en italiano",
+      "catalog_slug": "la-enciclica-del-alma-edicion-en-italiano"
     },
     {
       "drive_id": "1a95bbjC6NrXt9I0obWlaStQhwc_3NWMI",
@@ -2489,7 +2713,8 @@
       "source_row": 259,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA ECONOMÍA DE GUINEA ECUATORIAL 2"
+      "display_title": "LA ECONOMÍA DE GUINEA ECUATORIAL 2",
+      "catalog_slug": "la-economia-de-guinea-ecuatorial-2"
     },
     {
       "drive_id": "1wmfkB3YwUEu0nRkaYD1UH8sZAQzTpAEH",
@@ -2500,7 +2725,8 @@
       "source_row": 260,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ENCÍCLICA DEL ALMA — edición en portugués"
+      "display_title": "ENCÍCLICA DEL ALMA — edición en portugués",
+      "catalog_slug": "enciclica-del-alma-edicion-en-portugues"
     },
     {
       "drive_id": "1c35jY-tpSr9gJrd6pFh2VJ7-ynyckQE2",
@@ -2511,7 +2737,8 @@
       "source_row": 261,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA ENCÍCLICA DEL ALMA — edición en francés"
+      "display_title": "LA ENCÍCLICA DEL ALMA — edición en francés",
+      "catalog_slug": "la-enciclica-del-alma-edicion-en-frances"
     },
     {
       "drive_id": "1ENQRgVtNQriLQigso2PI_Q35mNfo0PlZ",
@@ -2522,7 +2749,8 @@
       "source_row": 262,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE FAITH OF ALL RELIGIONS"
+      "display_title": "THE FAITH OF ALL RELIGIONS",
+      "catalog_slug": "the-faith-of-all-religions"
     },
     {
       "drive_id": "1QBvWcWMInsP0ahgstX9g4FEMdeSmDxb5",
@@ -2533,7 +2761,8 @@
       "source_row": 263,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL DESTINO DE TODAS LAS RELIGIONES"
+      "display_title": "EL DESTINO DE TODAS LAS RELIGIONES",
+      "catalog_slug": "el-destino-de-todas-las-religiones"
     },
     {
       "drive_id": "1qjOPCKgx8vRf1rBKLsmHd7cWkBzkwa8m",
@@ -2544,7 +2773,8 @@
       "source_row": 264,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE ECONOMY OF AFRICA - — edición en alemán"
+      "display_title": "THE ECONOMY OF AFRICA - — edición en alemán",
+      "catalog_slug": "the-economy-of-africa-edicion-en-aleman-kbzkwa8m"
     },
     {
       "drive_id": "1Bk8XdYJdlvDKUatMbdlIFxTq8Xz1cJGZ",
@@ -2555,7 +2785,8 @@
       "source_row": 265,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE ECONOMY OF AFRICA"
+      "display_title": "THE ECONOMY OF AFRICA",
+      "catalog_slug": "the-economy-of-africa"
     },
     {
       "drive_id": "1CF0g17w05Ysbk7hsDOSbs9yZFQ48yjNm",
@@ -2566,7 +2797,8 @@
       "source_row": 266,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA ECONOMÍA DE ÁFRICA"
+      "display_title": "LA ECONOMÍA DE ÁFRICA",
+      "catalog_slug": "la-economia-de-africa"
     },
     {
       "drive_id": "16jDTIoGLRjgv4NDjhD3M41EEkjeYT6bv",
@@ -2577,7 +2809,8 @@
       "source_row": 267,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL LEÓN Y EL TAXISTA — edición en alemán"
+      "display_title": "EL LEÓN Y EL TAXISTA — edición en alemán",
+      "catalog_slug": "el-leon-y-el-taxista-edicion-en-aleman"
     },
     {
       "drive_id": "1OLyN-1m51SLIgor0-jlSSOkHMxkXZ1c8",
@@ -2588,7 +2821,8 @@
       "source_row": 268,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL LEÓN Y EL TAXISTA"
+      "display_title": "EL LEÓN Y EL TAXISTA",
+      "catalog_slug": "el-leon-y-el-taxista"
     },
     {
       "drive_id": "1IscM10ekJZ2eoeia2x1Lhue9Cdcad3MO",
@@ -2599,7 +2833,8 @@
       "source_row": 269,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GOD´S PLAN GERM"
+      "display_title": "GOD´S PLAN GERM",
+      "catalog_slug": "god-s-plan-germ"
     },
     {
       "drive_id": "1tHYQubVW2ety2P447sEWoZoqV0ga1Ubw",
@@ -2610,7 +2845,8 @@
       "source_row": 270,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GOD´S PLAN — edición en inglés"
+      "display_title": "GOD´S PLAN — edición en inglés",
+      "catalog_slug": "god-s-plan-edicion-en-ingles"
     },
     {
       "drive_id": "1U_0MmJCmt_JeNKjNBx-EpUdp-FSCDvOe",
@@ -2621,7 +2857,8 @@
       "source_row": 271,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "SCIENCE OF HEAVEN"
+      "display_title": "SCIENCE OF HEAVEN",
+      "catalog_slug": "science-of-heaven"
     },
     {
       "drive_id": "1Bz7utY2OJXbE7n8exKCLrpAjCaa9GLe6",
@@ -2632,7 +2869,8 @@
       "source_row": 272,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CIENCIA DEL CIELO"
+      "display_title": "CIENCIA DEL CIELO",
+      "catalog_slug": "ciencia-del-cielo"
     },
     {
       "drive_id": "1jwbk6KiEGQqYj2Qp_7sQhIjz_nzcp7jB",
@@ -2643,7 +2881,8 @@
       "source_row": 273,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "UN PAÍS CON MUCHAS POSIBILIDADES"
+      "display_title": "UN PAÍS CON MUCHAS POSIBILIDADES",
+      "catalog_slug": "un-pais-con-muchas-posibilidades"
     },
     {
       "drive_id": "1H4SMqcRNaO3shEejl6Nihtz0rRtyvBe0",
@@ -2654,7 +2893,8 @@
       "source_row": 274,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE REVOLUTION, THE FIRST WAR AGAINST CHINA - — edición en alemán"
+      "display_title": "THE REVOLUTION, THE FIRST WAR AGAINST CHINA - — edición en alemán",
+      "catalog_slug": "the-revolution-the-first-war-against-china-edicion-en-aleman"
     },
     {
       "drive_id": "1v02fPk-wZ9-daueeNAfdrB8Eouu5qV8G",
@@ -2665,7 +2905,8 @@
       "source_row": 275,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE REVOLUTION, THE FIRST WAR AGAINST CHINA"
+      "display_title": "THE REVOLUTION, THE FIRST WAR AGAINST CHINA",
+      "catalog_slug": "the-revolution-the-first-war-against-china"
     },
     {
       "drive_id": "1OoSeIIg7Uhy_R0QNg5SlqytgV4iM-BNB",
@@ -2676,7 +2917,8 @@
       "source_row": 276,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA REVOLUCIÓN, LA PRIMERA GUIERRA CONTRA CHINA"
+      "display_title": "LA REVOLUCIÓN, LA PRIMERA GUIERRA CONTRA CHINA",
+      "catalog_slug": "la-revolucion-la-primera-guierra-contra-china"
     },
     {
       "drive_id": "1B5VwGC_5Eg2hRjZxXKZSwo2H0E5x_J3u",
@@ -2687,7 +2929,8 @@
       "source_row": 277,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ARMUT"
+      "display_title": "ARMUT",
+      "catalog_slug": "armut"
     },
     {
       "drive_id": "1pznIKSryODjP8IqK7uI8Z43Df3IUmri9",
@@ -2698,7 +2941,8 @@
       "source_row": 278,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "POVERTY, THE LEGACY OF THE GUILTY"
+      "display_title": "POVERTY, THE LEGACY OF THE GUILTY",
+      "catalog_slug": "poverty-the-legacy-of-the-guilty"
     },
     {
       "drive_id": "1fGio2C2EomjbykjGw1IbvregSAS0nGqa",
@@ -2709,7 +2953,8 @@
       "source_row": 279,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "POBREZA, EL LEGADO DE LOS CULPABLES"
+      "display_title": "POBREZA, EL LEGADO DE LOS CULPABLES",
+      "catalog_slug": "pobreza-el-legado-de-los-culpables"
     },
     {
       "drive_id": "1KGsbJo_WOEhv-5irA_S-A_4bLX52-fRv",
@@ -2720,7 +2965,8 @@
       "source_row": 280,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "OLYMPISCHER RASSISMUS"
+      "display_title": "OLYMPISCHER RASSISMUS",
+      "catalog_slug": "olympischer-rassismus"
     },
     {
       "drive_id": "1AdGwCDMRfAwuW26NWpxGa78CHb3b_llA",
@@ -2731,7 +2977,8 @@
       "source_row": 281,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "OLYMPIC RACISM"
+      "display_title": "OLYMPIC RACISM",
+      "catalog_slug": "olympic-racism"
     },
     {
       "drive_id": "1-5UXycogMwgi65J5OuOQSAW-28Jai9lo",
@@ -2742,7 +2989,8 @@
       "source_row": 282,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "RACISMO OLÍMPICO"
+      "display_title": "RACISMO OLÍMPICO",
+      "catalog_slug": "racismo-olimpico"
     },
     {
       "drive_id": "1jygrRN701obhCZm-cpdWYMANzFAwyLJH",
@@ -2753,7 +3001,8 @@
       "source_row": 283,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AMAZON´S ALGORITHM OF GREED"
+      "display_title": "AMAZON´S ALGORITHM OF GREED",
+      "catalog_slug": "amazon-s-algorithm-of-greed"
     },
     {
       "drive_id": "1ZR-QXOSXpwoQwxET6PGV55y1XxrDa470",
@@ -2764,7 +3013,8 @@
       "source_row": 284,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL ALGORITMO DE LA AVARICIA"
+      "display_title": "EL ALGORITMO DE LA AVARICIA",
+      "catalog_slug": "el-algoritmo-de-la-avaricia"
     },
     {
       "drive_id": "1IKyy7R-vxoWuN-If7xhb3yZkbRdk6jIR",
@@ -2775,7 +3025,8 @@
       "source_row": 285,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CANTINFLAS, VON MEXICO BIS AFRICA"
+      "display_title": "CANTINFLAS, VON MEXICO BIS AFRICA",
+      "catalog_slug": "cantinflas-von-mexico-bis-africa"
     },
     {
       "drive_id": "1xQ9WSR1--ihvQfJfYFbZP8lWZmjfAu71",
@@ -2786,7 +3037,8 @@
       "source_row": 286,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CANTINFLAS, MÉXICO DESDE ÁFRICA"
+      "display_title": "CANTINFLAS, MÉXICO DESDE ÁFRICA",
+      "catalog_slug": "cantinflas-mexico-desde-africa"
     },
     {
       "drive_id": "10TL0mw19y6Sb-wJ4_U5O8jPPx_vkM7ls",
@@ -2797,7 +3049,8 @@
       "source_row": 287,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CANTINFLAS, FROM MEXICO TU AFRICA"
+      "display_title": "CANTINFLAS, FROM MEXICO TU AFRICA",
+      "catalog_slug": "cantinflas-from-mexico-tu-africa"
     },
     {
       "drive_id": "1k4CabLgxZj-LUuVNsLux1CR5sJFUIdwJ",
@@ -2808,7 +3061,8 @@
       "source_row": 288,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "INTEGRITAT"
+      "display_title": "INTEGRITAT",
+      "catalog_slug": "integritat"
     },
     {
       "drive_id": "1Bh69waTK2Pw9IkQznlx9oV45QjbAYhgn",
@@ -2819,7 +3073,8 @@
       "source_row": 289,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "INTEGRITY"
+      "display_title": "INTEGRITY",
+      "catalog_slug": "integrity"
     },
     {
       "drive_id": "18QomMhmH-NS6sJCGfMuDtyrdzvo5iLvn",
@@ -2830,7 +3085,8 @@
       "source_row": 290,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "INTEGRIDAD"
+      "display_title": "INTEGRIDAD",
+      "catalog_slug": "integridad"
     },
     {
       "drive_id": "1anqcYk7Cn4d-Oc5AF5TXkt9wfe3P56cm",
@@ -2841,7 +3097,8 @@
       "source_row": 291,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FEUERPROBE"
+      "display_title": "FEUERPROBE",
+      "catalog_slug": "feuerprobe"
     },
     {
       "drive_id": "11yjTkqldh5FdSz0oHWQD6NnBf4AjXl_z",
@@ -2852,7 +3109,8 @@
       "source_row": 292,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "TRIAL BY FIRE"
+      "display_title": "TRIAL BY FIRE",
+      "catalog_slug": "trial-by-fire"
     },
     {
       "drive_id": "1ioSaPJX2r9qaMx-7-FpCHCE-4JjK3XmY",
@@ -2863,7 +3121,8 @@
       "source_row": 293,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "PRUEBA DE FUEGO"
+      "display_title": "PRUEBA DE FUEGO",
+      "catalog_slug": "prueba-de-fuego"
     },
     {
       "drive_id": "1EEX8uWjlHCaD_lGY_HYb3XoBn1JiNAwF",
@@ -2874,7 +3133,8 @@
       "source_row": 294,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FIDEL NO HA MUERTO — edición en alemán"
+      "display_title": "FIDEL NO HA MUERTO — edición en alemán",
+      "catalog_slug": "fidel-no-ha-muerto-edicion-en-aleman"
     },
     {
       "drive_id": "1d91Emqk3eUW5Pqa128Cl-iu6kD26pwJm",
@@ -2885,7 +3145,8 @@
       "source_row": 295,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FIDEL IS NOT DEAD"
+      "display_title": "FIDEL IS NOT DEAD",
+      "catalog_slug": "fidel-is-not-dead"
     },
     {
       "drive_id": "16VNSQXuP4e2B6ZK5aEy845j6cgqSyaFD",
@@ -2896,7 +3157,8 @@
       "source_row": 296,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CONSEJOS DE NEGOCIOS PARA EMPRENDEDORES NEGROS"
+      "display_title": "CONSEJOS DE NEGOCIOS PARA EMPRENDEDORES NEGROS",
+      "catalog_slug": "consejos-de-negocios-para-emprendedores-negros"
     },
     {
       "drive_id": "1K9NYngwWPeD17k7MmVad6iige9Nni8Je",
@@ -2907,7 +3169,8 @@
       "source_row": 297,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BUSINESS TIPS FOR BLACK ENTREPRENEURS"
+      "display_title": "BUSINESS TIPS FOR BLACK ENTREPRENEURS",
+      "catalog_slug": "business-tips-for-black-entrepreneurs"
     },
     {
       "drive_id": "1DR-bTVgMs6rVNY7KQkBMgcrgNJT80d0v",
@@ -2918,7 +3181,8 @@
       "source_row": 298,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FIDEL NO HA MUERTO"
+      "display_title": "FIDEL NO HA MUERTO",
+      "catalog_slug": "fidel-no-ha-muerto"
     },
     {
       "drive_id": "1N9tbAuavDkqa0mptu7cxjynmK8pqxRMo",
@@ -2929,7 +3193,8 @@
       "source_row": 299,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DIOS, TÚ ERES MI FUERZA — edición en alemán"
+      "display_title": "DIOS, TÚ ERES MI FUERZA — edición en alemán",
+      "catalog_slug": "dios-tu-eres-mi-fuerza-edicion-en-aleman"
     },
     {
       "drive_id": "1rfyXCJTUKlP6Dqv4k9LPRVAqW7jil8IS",
@@ -2940,7 +3205,8 @@
       "source_row": 300,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DIOS, TÚ ERES MI FUERZA"
+      "display_title": "DIOS, TÚ ERES MI FUERZA",
+      "catalog_slug": "dios-tu-eres-mi-fuerza"
     },
     {
       "drive_id": "1O4qe7dk1QbgCPD77h6DX1UsxhBwnRWJb",
@@ -2951,7 +3217,8 @@
       "source_row": 301,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BUSINESS TPS FOR BLACK ENTREPRENEURS — edición en alemán"
+      "display_title": "BUSINESS TPS FOR BLACK ENTREPRENEURS — edición en alemán",
+      "catalog_slug": "business-tps-for-black-entrepreneurs-edicion-en-aleman"
     },
     {
       "drive_id": "1pbgA_H0h4khPUnLCv3hU97TqTmxXif2u",
@@ -2962,7 +3229,8 @@
       "source_row": 302,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL FUTURO DE LA LIBERALIZACIÓN DE LA ECONOMÍA TECNOLÓGICA Y FINANCIERA DE ÁFRICA"
+      "display_title": "EL FUTURO DE LA LIBERALIZACIÓN DE LA ECONOMÍA TECNOLÓGICA Y FINANCIERA DE ÁFRICA",
+      "catalog_slug": "el-futuro-de-la-liberalizacion-de-la-economia-tecnologica-y-financiera-de-africa"
     },
     {
       "drive_id": "1AzLTEoBl9snmpKGdI_e82_AnIrG5OwKk",
@@ -2973,7 +3241,8 @@
       "source_row": 303,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "THE INOCENT"
+      "display_title": "THE INOCENT",
+      "catalog_slug": "the-inocent"
     },
     {
       "drive_id": "11R45vTJwCjqoWO4oU8cNBJA9r6zbxmPD",
@@ -2984,7 +3253,8 @@
       "source_row": 304,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DEMOKRATIE IN AFRIKA"
+      "display_title": "DEMOKRATIE IN AFRIKA",
+      "catalog_slug": "demokratie-in-afrika"
     },
     {
       "drive_id": "1wZVtMPk6HL5Pua0PzsCCmAq7Eb-htcJ2",
@@ -2995,7 +3265,8 @@
       "source_row": 305,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DEMOCRACY IN AFRICA"
+      "display_title": "DEMOCRACY IN AFRICA",
+      "catalog_slug": "democracy-in-africa"
     },
     {
       "drive_id": "1xtnZvHy2xL0NbWLks4-GKgg21nHMj5Bl",
@@ -3006,7 +3277,8 @@
       "source_row": 306,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA DEMOCRACIA EN ÁFRICA"
+      "display_title": "LA DEMOCRACIA EN ÁFRICA",
+      "catalog_slug": "la-democracia-en-africa"
     },
     {
       "drive_id": "1qDFupUUf99zjQHXY4Wx9_hNygsAjxXMk",
@@ -3017,7 +3289,8 @@
       "source_row": 307,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL SUEÑO DE ABRAHAM LINCON"
+      "display_title": "EL SUEÑO DE ABRAHAM LINCON",
+      "catalog_slug": "el-sueno-de-abraham-lincon"
     },
     {
       "drive_id": "11yJ5AM3GTEPAFEA1EJxy3Y2p0NC-aHdH",
@@ -3028,7 +3301,8 @@
       "source_row": 308,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "HOW TO HACK AMAZON — edición en alemán"
+      "display_title": "HOW TO HACK AMAZON — edición en alemán",
+      "catalog_slug": "how-to-hack-amazon-edicion-en-aleman"
     },
     {
       "drive_id": "1I7XGN18VCcheVFCfFoJwxKHA3mdTJP7V",
@@ -3039,7 +3313,8 @@
       "source_row": 309,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "HOW TO HACK AMAZON"
+      "display_title": "HOW TO HACK AMAZON",
+      "catalog_slug": "how-to-hack-amazon"
     },
     {
       "drive_id": "1YtZxbLH-d4nSaoekD2UhJqIuLp34uDde",
@@ -3050,7 +3325,8 @@
       "source_row": 310,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CÓMO HACKEAR AMAZON"
+      "display_title": "CÓMO HACKEAR AMAZON",
+      "catalog_slug": "como-hackear-amazon"
     },
     {
       "drive_id": "1MIJqkyQto6ASGsFpLPX4Pr4RyDXuqqjt",
@@ -3061,7 +3337,8 @@
       "source_row": 311,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MAGNATES WITHOUT OIL 2021"
+      "display_title": "MAGNATES WITHOUT OIL 2021",
+      "catalog_slug": "magnates-without-oil-2021"
     },
     {
       "drive_id": "1UdMzgvuBHdwEII8NmZxyiyhwk8T8i6_V",
@@ -3072,7 +3349,8 @@
       "source_row": 312,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MAGNATES WITHOUT OIL - — edición en alemán"
+      "display_title": "MAGNATES WITHOUT OIL - — edición en alemán",
+      "catalog_slug": "magnates-without-oil-edicion-en-aleman"
     },
     {
       "drive_id": "1KuOaSUyDnYlE9PqMkHSa-GmbS177Dv4I",
@@ -3083,7 +3361,8 @@
       "source_row": 313,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BUSINESS DE AFRICA 2022 — edición en francés"
+      "display_title": "BUSINESS DE AFRICA 2022 — edición en francés",
+      "catalog_slug": "business-de-africa-2022-edicion-en-frances"
     },
     {
       "drive_id": "1f7GmhyJI02Fh5Ns3rGHMDZuTvfqiPlNf",
@@ -3094,7 +3373,8 @@
       "source_row": 314,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GESCHAFT MIT AFRICA 2022 GERM"
+      "display_title": "GESCHAFT MIT AFRICA 2022 GERM",
+      "catalog_slug": "geschaft-mit-africa-2022-germ"
     },
     {
       "drive_id": "1cs9Mp2J9Ph6Y_r5oZTKKe-VgK8sEJL9B",
@@ -3105,7 +3385,8 @@
       "source_row": 315,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AFARRI IN AFRICA 2022 — edición en italiano"
+      "display_title": "AFARRI IN AFRICA 2022 — edición en italiano",
+      "catalog_slug": "afarri-in-africa-2022-edicion-en-italiano"
     },
     {
       "drive_id": "1CPf-i4AwZkJy0nir6s2DvYvLhqsKxcrZ",
@@ -3116,7 +3397,8 @@
       "source_row": 316,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "BUSINESS OF AFRICA 2022 — edición en español"
+      "display_title": "BUSINESS OF AFRICA 2022 — edición en español",
+      "catalog_slug": "business-of-africa-2022-edicion-en-espanol"
     },
     {
       "drive_id": "1BbFEWFJm4_2EIQzhNFQrixsOWkOQ6ikU",
@@ -3127,7 +3409,8 @@
       "source_row": 317,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DAS REGELWERK"
+      "display_title": "DAS REGELWERK",
+      "catalog_slug": "das-regelwerk"
     },
     {
       "drive_id": "1utPzBreLze5I6KQBWfb78RvF-ZYzDJrh",
@@ -3138,7 +3421,8 @@
       "source_row": 318,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL LIBRO DE LAS REGLAS"
+      "display_title": "EL LIBRO DE LAS REGLAS",
+      "catalog_slug": "el-libro-de-las-reglas"
     },
     {
       "drive_id": "1Zr8tlrsEUCWRvmWMYFJK_xM3JYcR9O3L",
@@ -3149,7 +3433,8 @@
       "source_row": 319,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GIGANTEM"
+      "display_title": "GIGANTEM",
+      "catalog_slug": "gigantem"
     },
     {
       "drive_id": "1mlpFrdoQ5FCnSnlvrSAibCiGq_DJqvbE",
@@ -3160,7 +3445,8 @@
       "source_row": 320,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GIANTS, HOW TO KILL RACISM"
+      "display_title": "GIANTS, HOW TO KILL RACISM",
+      "catalog_slug": "giants-how-to-kill-racism"
     },
     {
       "drive_id": "17L4aY4-CoaLaMTFq-Zx7xs9wAwDokoD6",
@@ -3171,7 +3457,8 @@
       "source_row": 321,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GIGANTES - COMO MATAR O RACISMO"
+      "display_title": "GIGANTES - COMO MATAR O RACISMO",
+      "catalog_slug": "gigantes-como-matar-o-racismo"
     },
     {
       "drive_id": "1fabYpXig8-KosEIW9RrFi2nOykdLbY_n",
@@ -3182,7 +3469,8 @@
       "source_row": 322,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GIGANTES, CÓMO MATAR AL RACISMO"
+      "display_title": "GIGANTES, CÓMO MATAR AL RACISMO",
+      "catalog_slug": "gigantes-como-matar-al-racismo"
     },
     {
       "drive_id": "1wxZAOVoSZ1ySV45zzuIksW212b_nCXfu",
@@ -3193,7 +3481,8 @@
       "source_row": 323,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CHINESE LOVE"
+      "display_title": "CHINESE LOVE",
+      "catalog_slug": "chinese-love"
     },
     {
       "drive_id": "1oGv64NaLHOsXevHyJUP3cIHJOImLeEqX",
@@ -3204,7 +3493,8 @@
       "source_row": 324,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AMOR CHINO"
+      "display_title": "AMOR CHINO",
+      "catalog_slug": "amor-chino"
     },
     {
       "drive_id": "1lWVVmWE5DPXwRVly-UGYeTpxz-LtIwnc",
@@ -3215,7 +3505,8 @@
       "source_row": 325,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "A DIFFERENT COUNTRY -CN"
+      "display_title": "A DIFFERENT COUNTRY -CN",
+      "catalog_slug": "a-different-country-cn"
     },
     {
       "drive_id": "1JPDqn06zKszdyvQLfrkCupENYHwVFhU7",
@@ -3226,7 +3517,8 @@
       "source_row": 326,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "UN PAÍS DIFERENTE — edición en portugués"
+      "display_title": "UN PAÍS DIFERENTE — edición en portugués",
+      "catalog_slug": "un-pais-diferente-edicion-en-portugues"
     },
     {
       "drive_id": "1nkTZOr8lFJvAiXE1esql74pLEzW4LnEN",
@@ -3237,7 +3529,8 @@
       "source_row": 327,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "A DIFFERENT COUNTRY - — edición en alemán"
+      "display_title": "A DIFFERENT COUNTRY - — edición en alemán",
+      "catalog_slug": "a-different-country-edicion-en-aleman"
     },
     {
       "drive_id": "1lXrLrALWcQA1UJRyj00X0acTdB0qbV_H",
@@ -3248,7 +3541,8 @@
       "source_row": 328,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "A DIFFERENT COUNTRY"
+      "display_title": "A DIFFERENT COUNTRY",
+      "catalog_slug": "a-different-country"
     },
     {
       "drive_id": "1rSXsESXtXigs8nY-l_RG9F_xZQq9RWYS",
@@ -3259,7 +3553,8 @@
       "source_row": 329,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "UN PAÍS DIFERENTE"
+      "display_title": "UN PAÍS DIFERENTE",
+      "catalog_slug": "un-pais-diferente"
     },
     {
       "drive_id": "1heQXVSo2AYUVkfVjLOsF7yPugyYqzMo2",
@@ -3270,7 +3565,8 @@
       "source_row": 330,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "KALUMNIES"
+      "display_title": "KALUMNIES",
+      "catalog_slug": "kalumnies"
     },
     {
       "drive_id": "1yCcDQ90DevdPFUtAdw3dD6483L-JXBnO",
@@ -3281,7 +3577,8 @@
       "source_row": 331,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CALUMNIES"
+      "display_title": "CALUMNIES",
+      "catalog_slug": "calumnies"
     },
     {
       "drive_id": "1jKE41xC8GeHywTIKZ4La-9gd2yUKBi9q",
@@ -3292,7 +3589,8 @@
       "source_row": 332,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CALUMNIAS"
+      "display_title": "CALUMNIAS",
+      "catalog_slug": "calumnias"
     },
     {
       "drive_id": "1YwwMa14sgowmZCI9aRQrae277FUl5d7m",
@@ -3303,7 +3601,8 @@
       "source_row": 333,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA 2"
+      "display_title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA 2",
+      "catalog_slug": "fundamentos-de-la-consciencia-revolucionaria-2"
     },
     {
       "drive_id": "1t45Iu95YAaVcUdrfy-PaECJuEometxy2",
@@ -3314,7 +3613,8 @@
       "source_row": 334,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AUS DEL CHARTS"
+      "display_title": "AUS DEL CHARTS",
+      "catalog_slug": "aus-del-charts"
     },
     {
       "drive_id": "1E8X-FEkb_RpQ2vN_mWv9dUCnU91bcK6k",
@@ -3325,7 +3625,8 @@
       "source_row": 335,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FUERA DE SERIE"
+      "display_title": "FUERA DE SERIE",
+      "catalog_slug": "fuera-de-serie"
     },
     {
       "drive_id": "1YVIAuUbXNUM1M_zAg4BcNY_68skZg0ZN",
@@ -3336,7 +3637,8 @@
       "source_row": 336,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA 1"
+      "display_title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA 1",
+      "catalog_slug": "fundamentos-de-la-consciencia-revolucionaria-1"
     },
     {
       "drive_id": "1W_gz90Mx-Tv0tEjVNdrV0xrE1Q_lt9ec",
@@ -3347,7 +3649,8 @@
       "source_row": 337,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA"
+      "display_title": "FUNDAMENTOS DE LA CONSCIENCIA REVOLUCIONARIA",
+      "catalog_slug": "fundamentos-de-la-consciencia-revolucionaria"
     },
     {
       "drive_id": "10-TZwAcd-Ezl34z8jp04eypofY-hhvE7",
@@ -3358,7 +3661,8 @@
       "source_row": 338,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MOBUTU SESE SEKO, THE GROOM WEST"
+      "display_title": "MOBUTU SESE SEKO, THE GROOM WEST",
+      "catalog_slug": "mobutu-sese-seko-the-groom-west"
     },
     {
       "drive_id": "15LC-DGItN4o2q0NLL1x7f7DI62YNZskV",
@@ -3369,7 +3673,8 @@
       "source_row": 339,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MOBUTU SESE SEKO, EL NOVIO DE EUROPA"
+      "display_title": "MOBUTU SESE SEKO, EL NOVIO DE EUROPA",
+      "catalog_slug": "mobutu-sese-seko-el-novio-de-europa"
     },
     {
       "drive_id": "1oih70QJIbOcZ9W9IRiRXMREYoNBD1fkX",
@@ -3380,7 +3685,8 @@
       "source_row": 340,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "DONATO,PRESIDENT IN EXILE"
+      "display_title": "DONATO,PRESIDENT IN EXILE",
+      "catalog_slug": "donato-president-in-exile"
     },
     {
       "drive_id": "1slmomBZ3W3Rj5nlAL94YZUcttN-_Dec8",
@@ -3391,7 +3697,8 @@
       "source_row": 341,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "OBIANG NGUEMA MBASOGO - — edición en alemán"
+      "display_title": "OBIANG NGUEMA MBASOGO - — edición en alemán",
+      "catalog_slug": "obiang-nguema-mbasogo-edicion-en-aleman"
     },
     {
       "drive_id": "1kunVPijtPbj_tgei6rnK0ZREfMcYDJzv",
@@ -3402,7 +3709,8 @@
       "source_row": 342,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "OBIANG NGUEMA MBASOGO — edición en inglés"
+      "display_title": "OBIANG NGUEMA MBASOGO — edición en inglés",
+      "catalog_slug": "obiang-nguema-mbasogo-edicion-en-ingles"
     },
     {
       "drive_id": "1bPzgl6YtcfCGemjdFohiExT61cdkrUNY",
@@ -3413,7 +3721,8 @@
       "source_row": 343,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "OBIANG,PRESIDENTE DE G.E"
+      "display_title": "OBIANG,PRESIDENTE DE G.E",
+      "catalog_slug": "obiang-presidente-de-g-e"
     },
     {
       "drive_id": "1aXJGaGz0hXtIuQIJIDLQCibNkispN15n",
@@ -3424,7 +3733,8 @@
       "source_row": 344,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL RACISTA NO PUEDE LUCHAR CONTRA EL RACISMO"
+      "display_title": "EL RACISTA NO PUEDE LUCHAR CONTRA EL RACISMO",
+      "catalog_slug": "el-racista-no-puede-luchar-contra-el-racismo"
     },
     {
       "drive_id": "1LRYALs26L74JNhYJBeSwVG6oIVeFFUEa",
@@ -3435,7 +3745,8 @@
       "source_row": 345,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "RACISM,THE LAST WORLD WAR"
+      "display_title": "RACISM,THE LAST WORLD WAR",
+      "catalog_slug": "racism-the-last-world-war"
     },
     {
       "drive_id": "1ylePGAOfALnKjlpmW8rOnQBol0kA6JLQ",
@@ -3446,7 +3757,8 @@
       "source_row": 346,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "RACISMO, LA ÚLTIMA GUERRA MUNDIAL"
+      "display_title": "RACISMO, LA ÚLTIMA GUERRA MUNDIAL",
+      "catalog_slug": "racismo-la-ultima-guerra-mundial"
     },
     {
       "drive_id": "1rvvycbJ47GZLtmoR7heiAZMKnGza8pR7",
@@ -3457,7 +3769,8 @@
       "source_row": 347,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AUTOPCY OF ALL SADAM HUSEIN - — edición en alemán"
+      "display_title": "AUTOPCY OF ALL SADAM HUSEIN - — edición en alemán",
+      "catalog_slug": "autopcy-of-all-sadam-husein-edicion-en-aleman"
     },
     {
       "drive_id": "1r4v5KKqJwr8Eg580Fq_FY0GVkMIHLqZQ",
@@ -3468,7 +3781,8 @@
       "source_row": 348,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AUTOPCY OF ALL SADAM HUSEIN"
+      "display_title": "AUTOPCY OF ALL SADAM HUSEIN",
+      "catalog_slug": "autopcy-of-all-sadam-husein"
     },
     {
       "drive_id": "1sOzeN4JzIo484j4qR-zkdwZgExF5zkpM",
@@ -3479,7 +3793,8 @@
       "source_row": 349,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "AUTOPCIA DE TODOS LOS SADAM HUSEIN"
+      "display_title": "AUTOPCIA DE TODOS LOS SADAM HUSEIN",
+      "catalog_slug": "autopcia-de-todos-los-sadam-husein"
     },
     {
       "drive_id": "1iNItrBlvuk56Uo3e-ObZYnW7iYV9gFF-",
@@ -3490,7 +3805,8 @@
       "source_row": 350,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MVET"
+      "display_title": "MVET",
+      "catalog_slug": "mvet"
     },
     {
       "drive_id": "1PvD2M6nWcJCd-RFDKemmiJjlvDjjB3Jn",
@@ -3501,7 +3817,8 @@
       "source_row": 351,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NUEVO PAPA"
+      "display_title": "NUEVO PAPA",
+      "catalog_slug": "nuevo-papa"
     },
     {
       "drive_id": "1nyXuJc59z0yzNe3AWqKqacH7KcKR8pov",
@@ -3512,7 +3829,8 @@
       "source_row": 352,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NUEVO PAPA — edición en italiano"
+      "display_title": "NUEVO PAPA — edición en italiano",
+      "catalog_slug": "nuevo-papa-edicion-en-italiano"
     },
     {
       "drive_id": "17hHYrVFaD1dDT5C4FStnS41ZvK5n5n7J",
@@ -3523,7 +3841,8 @@
       "source_row": 353,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NUEVO PAPA — edición en alemán"
+      "display_title": "NUEVO PAPA — edición en alemán",
+      "catalog_slug": "nuevo-papa-edicion-en-aleman"
     },
     {
       "drive_id": "1R-0bXuCK4Jj8UDD_cCcgh9itKXlMYwcD",
@@ -3534,7 +3853,8 @@
       "source_row": 354,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NUEVO PAPA — edición en inglés"
+      "display_title": "NUEVO PAPA — edición en inglés",
+      "catalog_slug": "nuevo-papa-edicion-en-ingles"
     },
     {
       "drive_id": "1I-UZeWHozQEHAK2ynLZLvAhfItQ3KNYn",
@@ -3545,7 +3865,8 @@
       "source_row": 355,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "NUEVO PAPA"
+      "display_title": "NUEVO PAPA",
+      "catalog_slug": "nuevo-papa-itq3knyn"
     },
     {
       "drive_id": "1ozXEwBL_DgKMiroKnqDMuVPL8lMbVZyF",
@@ -3556,7 +3877,8 @@
       "source_row": 356,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL ARTE DE LA EXCELENCIA EMPRESARIAL SP"
+      "display_title": "EL ARTE DE LA EXCELENCIA EMPRESARIAL SP",
+      "catalog_slug": "el-arte-de-la-excelencia-empresarial-sp"
     },
     {
       "drive_id": "0B4sx8IM_LcgQb1I0UEFkN1o5cE0",
@@ -3567,7 +3889,8 @@
       "source_row": 357,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "GLOBAL TRADE REPUBLIC intro"
+      "display_title": "GLOBAL TRADE REPUBLIC intro",
+      "catalog_slug": "global-trade-republic-intro"
     },
     {
       "drive_id": "1DLm4QhwDiqIStfCBpD_47EurljKYQCm1",
@@ -3578,7 +3901,8 @@
       "source_row": 358,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ESTRUCTURA FUNDAMENTAL DE LA EXISTENCIA™"
+      "display_title": "ESTRUCTURA FUNDAMENTAL DE LA EXISTENCIA™",
+      "catalog_slug": "estructura-fundamental-de-la-existencia"
     },
     {
       "drive_id": "19CUs7cQB5qiHz0srhJHxj0ttXPlKjqga",
@@ -3589,7 +3913,8 @@
       "source_row": 359,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "LA ARQUITECTURA OCULTA DE LA REALIDAD Volumen II D.I.O.S.™ y G.O.D.™ La Hipótesis del Observador Interdimensional™"
+      "display_title": "LA ARQUITECTURA OCULTA DE LA REALIDAD Volumen II D.I.O.S.™ y G.O.D.™ La Hipótesis del Observador Interdimensional™",
+      "catalog_slug": "la-arquitectura-oculta-de-la-realidad-volumen-ii-d-i-o-s-y-g-o-d-la-hipotesis-del-observad"
     },
     {
       "drive_id": "1B4Lst46ayNjeXBOdRQIXMmayczwbduaU",
@@ -3600,7 +3925,8 @@
       "source_row": 360,
       "document_type": "INFORME",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EL ECOSISTEMA INVISIBLE — Informe sobre la Arquitectura Multinivel de la Inteligencia en el Universo™"
+      "display_title": "EL ECOSISTEMA INVISIBLE — Informe sobre la Arquitectura Multinivel de la Inteligencia en el Universo™",
+      "catalog_slug": "el-ecosistema-invisible-informe-sobre-la-arquitectura-multinivel-de-la-inteligencia-en-el-"
     },
     {
       "drive_id": "1j6YNedkKB2A5q3LJZnzRRoUko8NWl5sJ",
@@ -3611,7 +3937,8 @@
       "source_row": 361,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "CIRO, EL DEDO DE DIOS — Historia del hombre que cambió el destino del mundo™"
+      "display_title": "CIRO, EL DEDO DE DIOS — Historia del hombre que cambió el destino del mundo™",
+      "catalog_slug": "ciro-el-dedo-de-dios-historia-del-hombre-que-cambio-el-destino-del-mundo"
     },
     {
       "drive_id": "1jl1z9awwcYPQv7kwamInzPheKmIv4oOC",
@@ -3622,7 +3949,8 @@
       "source_row": 362,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Volumen IV La Ecuación del Universo Informacional™"
+      "display_title": "Volumen IV La Ecuación del Universo Informacional™",
+      "catalog_slug": "volumen-iv-la-ecuacion-del-universo-informacional"
     },
     {
       "drive_id": "1LqTGmZR2dI_Ci9RoQqLSb88y7gz5r_2j",
@@ -3633,7 +3961,8 @@
       "source_row": 363,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Volumen III, La Teoría de los Universos Individuales™"
+      "display_title": "Volumen III, La Teoría de los Universos Individuales™",
+      "catalog_slug": "volumen-iii-la-teoria-de-los-universos-individuales"
     },
     {
       "drive_id": "1uGB45g-g06pRKsAszJY-pagSjYZHBG_S",
@@ -3646,7 +3975,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-04",
-      "display_title": "PESCANDO ALMAS"
+      "display_title": "PESCANDO ALMAS",
+      "catalog_slug": "pescando-almas-jyzhbg_s"
     },
     {
       "drive_id": "1NjG7ht-qHqQs06FJ8e1oCJDWFw2GQ4RF",
@@ -3657,7 +3987,8 @@
       "source_row": 365,
       "document_type": "MANUAL / GUÍA",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "MANUAL PARA EL REY NEGRO™"
+      "display_title": "MANUAL PARA EL REY NEGRO™",
+      "catalog_slug": "manual-para-el-rey-negro"
     },
     {
       "drive_id": "1jsfrQo_8BHK8KBzQb0kiYPSq7SXCAY-B",
@@ -3668,7 +3999,8 @@
       "source_row": 366,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "EEE, ENERGÍA ILIMITADA - PRINCIPIOS FUNDAMENTALES DE LA MATERIA VIBRATORIA (2)"
+      "display_title": "EEE, ENERGÍA ILIMITADA - PRINCIPIOS FUNDAMENTALES DE LA MATERIA VIBRATORIA (2)",
+      "catalog_slug": "eee-energia-ilimitada-principios-fundamentales-de-la-materia-vibratoria-2"
     },
     {
       "drive_id": "1tDhohJwRh06DjthILnQllEJciY1l73LR",
@@ -3681,7 +4013,8 @@
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
       "possible_duplicate": true,
       "possible_duplicate_group": "DUP-01",
-      "display_title": "TREG Tecnología de Recollection de Energía Gravitatoria"
+      "display_title": "TREG Tecnología de Recollection de Energía Gravitatoria",
+      "catalog_slug": "treg-tecnologia-de-recollection-de-energia-gravitatoria-iy1l73lr"
     },
     {
       "drive_id": "1J1AInTzZuPTuo7QkvAbOKtpjAKhTMW3y",
@@ -3692,7 +4025,8 @@
       "source_row": 368,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Élite Intelectual™ Nº2-Marzo 2026"
+      "display_title": "Élite Intelectual™ Nº2-Marzo 2026",
+      "catalog_slug": "elite-intelectual-n-2-marzo-2026"
     },
     {
       "drive_id": "1CfcP3UYpMnlZbaGlva5KBzqq42JIVWmw",
@@ -3703,7 +4037,8 @@
       "source_row": 369,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ELITE INTELECTUAL™ Número 2 Edición Especial MISS GUINEANA DIGITAL™"
+      "display_title": "ELITE INTELECTUAL™ Número 2 Edición Especial MISS GUINEANA DIGITAL™",
+      "catalog_slug": "elite-intelectual-numero-2-edicion-especial-miss-guineana-digital"
     },
     {
       "drive_id": "1QuoAuqr9cLPtGZIni11Oxb3sYh_NZF9F",
@@ -3714,7 +4049,8 @@
       "source_row": 370,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Élite Intelectual™ Nº1-Enero 2026 — edición en inglés"
+      "display_title": "Élite Intelectual™ Nº1-Enero 2026 — edición en inglés",
+      "catalog_slug": "elite-intelectual-n-1-enero-2026-edicion-en-ingles"
     },
     {
       "drive_id": "1EOJDOfe6VC5kaqlg-84A4OiXzYRdBTUH",
@@ -3725,7 +4061,8 @@
       "source_row": 371,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "Élite Intelectual™ Nº1-Enero 2026"
+      "display_title": "Élite Intelectual™ Nº1-Enero 2026",
+      "catalog_slug": "elite-intelectual-n-1-enero-2026"
     },
     {
       "drive_id": "1b068BKQ4y45dRTtPSTieOxP0GYBqhHTE",
@@ -3736,7 +4073,8 @@
       "source_row": 372,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "ANEXO OPERATIVO ÚNICO BASE DE SUJETOS DE INTERÉS (BSI) – CONSOLIDADA"
+      "display_title": "ANEXO OPERATIVO ÚNICO BASE DE SUJETOS DE INTERÉS (BSI) – CONSOLIDADA",
+      "catalog_slug": "anexo-operativo-unico-base-de-sujetos-de-interes-bsi-consolidada"
     },
     {
       "drive_id": "1sndDMM6nmNNUzshmzGNzxwWjMrfKUfYW",
@@ -3747,7 +4085,8 @@
       "source_row": 373,
       "document_type": "LIBRO",
       "document_type_basis": "Clasificación provisional basada en el título del archivo; pendiente de cotejo del PDF",
-      "display_title": "📘 THE A.D.A.E 2.0™ MASTERBOOK (Strategic Blueprint for the Rebirth of African Continental Sovereignty)"
+      "display_title": "📘 THE A.D.A.E 2.0™ MASTERBOOK (Strategic Blueprint for the Rebirth of African Continental Sovereignty)",
+      "catalog_slug": "the-a-d-a-e-2-0-masterbook-strategic-blueprint-for-the-rebirth-of-african-continental-sove"
     }
   ],
   "possible_duplicate_groups": 4,
