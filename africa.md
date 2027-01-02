@@ -322,7 +322,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="{{ '/africa/integracion/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ 'https://static.dw.com/image/63541370_605.jpeg' | relative_url }}"
+            src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/00-African-union-conference-center.JPG?width=1280' | relative_url }}"
             alt="Cooperación e integración entre países africanos. Imagen ilustrativa."
             loading="lazy">
         </a>

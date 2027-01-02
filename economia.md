@@ -483,14 +483,6 @@ permalink: /economia/
                   alt="{{ post.image_alt | default: post.title }}"
                   loading="lazy">
 
-              {% else %}
-
-                <img
-                  class="news-card-image"
-                  src="{{ '/assets/img/economia-comercio.jpg' | relative_url }}"
-                  alt="Economía y actividad productiva"
-                  loading="lazy">
-
               {% endif %}
 
             </a>

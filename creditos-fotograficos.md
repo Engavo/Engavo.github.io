@@ -29,6 +29,48 @@ Esta página identifica las fotografías externas incorporadas a publicaciones d
 
 10. **Sede del Ministerio de Asuntos Exteriores y Cooperación en Malabo 2** — fotografía publicada por el Ministerio de Asuntos Exteriores y Cooperación; autoría fotográfica atribuida a Oscar Cerrudo. Fuente: [Wikimedia Commons, Sede del Ministerio en Malabo 2.jpg](https://commons.wikimedia.org/wiki/File:Sede_del_Ministerio_en_Malabo_2.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Utilizada en la investigación sobre gestión pública. La fotografía identifica el edificio y no constituye evidencia de una actuación administrativa concreta.
 
+
+
+## Nuevas imágenes incorporadas en esta actualización
+
+11. **Bomba comunitaria de agua en Ruanda** — fotografía de Rwejo. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Water_pump_in_Village_from_Rwanda.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Imagen ilustrativa en el artículo sobre agua y saneamiento.
+
+12. **Edificio parlamentario de Lilongüe, Malawi** — fotografía de Timon Zingg. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parliamentbuilding.jpg). Licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Imagen ilustrativa en el artículo sobre participación ciudadana y en la cobertura africana.
+
+13. **Embarcaciones pesqueras en un puerto de Ruanda** — fotografía de Julius Dehne. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fishingboats_in_the_harbour.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Imagen ilustrativa de economía azul.
+
+14. **Fábrica de goma arábiga en Kano, Nigeria** — fotografía de Hussain73. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arabic_Gum_Handpick_Factory.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Imagen ilustrativa de transformación productiva.
+
+15. **Explotación de manganeso en Nsuta, Ghana** — fotografía de Asamoah Daniel Kwame Oware. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Open_pit_operation_of_manganese_at_Nsuta.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+16. **Servicios de dinero móvil en Camerún** — fotografía de Minette Lontsie. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mobile_Money_au_Cameroun.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+17. **Actividad profesional en Sudáfrica** — fotografía de Silver Cord. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:African_Executive_at_Work.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+18. **Fabricación de materiales en Camerún** — fotografía de Minette Lontsie. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Macon_fabriquant_de_briques.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+19. **Agente de dinero móvil en Uganda** — fotografía de Emolot. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mobile_money_agent.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+20. **Sala de reuniones empresarial** — fotografía de Iboota. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Boardroom.png). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+21. **Riego agrícola en Nigeria** — fotografía de Mijesty. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmer_handling_a_water_pump.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+22. **Descarga de pescado en el puerto de M'bour, Senegal** — fotografía de KVDP. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gettingfish.jpg). Dominio público, según la declaración del autor.
+
+23. **Monitores de un centro de operaciones de seguridad** — fotografía de UMD-Eskin. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SOC_Security_Monitors.jpg). Dominio público, según la declaración del autor.
+
+24. **Equipo de diseño de una empresa tecnológica en Nigeria** — fotografía de Nene Obichie. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_day_at_the_office.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+25. **Camión en una carretera nacional de Guinea** — fotografía de Aboubacarkhoraa. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camion_sur_la_route_nationale_Guin%C3%A9e.jpg). Licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+26. **Puerto pesquero y astillero de Agadir, Marruecos** — fotografía de Sir James. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2010-12-14_Morocco_Agadir_fishing_port_shipyard_1.jpg). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+27. **Centro de Conferencias de la Unión Africana en Adís Abeba** — fotografía de Elmschrat. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:00-African-union-conference-center.JPG). Licencias [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) y GFDL 1.2.
+
+28. **Puerto de Yibuti** — fotografía de Kao Akana. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Port_of_Djibouti.jpg). Licencia [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+
+29. **Banderas frente a la sede de Naciones Unidas en Nueva York** — fotografía de Valarie. Fuente: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UNflags.jpg). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 ## Criterios de atribución
 
 - Se identifica autoría y fuente cuando la licencia lo exige o cuando los datos están disponibles.
@@ -36,4 +78,4 @@ Esta página identifica las fotografías externas incorporadas a publicaciones d
 - Las imágenes con licencia Creative Commons se reutilizan respetando sus condiciones, incluida la atribución y, cuando corresponda, la cláusula de compartir igual.
 - El archivo visual histórico del periódico contiene también ilustraciones editoriales y fotografías incorporadas con anterioridad. Su inventario de autoría y licencia continuará ampliándose y verificándose antes de nuevas reutilizaciones.
 
-**Última actualización:** 1 de enero de 2027.
+**Última actualización:** 2 de enero de 2027.
