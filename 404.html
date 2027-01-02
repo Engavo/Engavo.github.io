@@ -1,13 +1,14 @@
 ---
-layout: default
-title: 404 - Page not found
+layout: page
+title: "Página no encontrada"
+subtitle: "El enlace puede haber cambiado o la página ya no está disponible."
 permalink: /404.html
 ---
 
-<div class="text-center">
-  <h1>Whoops, this page doesn't exist.</h1>
-  <h1>Move along. (404 error)</h1>
-  <br/>
-
-  <img src="{{ 'assets/img/404-southpark.jpg' | relative_url }}" alt="Not found" />
+<div class="news-container" style="max-width:820px;margin:48px auto 72px;text-align:center;">
+  <p class="home-kicker">ERROR 404 · DIRECCIÓN NO DISPONIBLE</p>
+  <h2 style="color:#102A43;font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;">No hemos encontrado esta página.</h2>
+  <p style="font-size:1.08rem;line-height:1.7;">Comprueba la dirección o vuelve a la portada para continuar leyendo las noticias, investigaciones y análisis.</p>
+  <p style="margin-top:28px;"><a class="home-button" href="{{ '/' | relative_url }}">VOLVER A LA PORTADA →</a></p>
+  <p style="margin-top:24px;"><a href="{{ '/actualidad/' | relative_url }}">Consultar las últimas publicaciones</a></p>
 </div>
