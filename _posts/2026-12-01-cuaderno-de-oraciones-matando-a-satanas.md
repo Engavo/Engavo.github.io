@@ -15,13 +15,14 @@ drive_url: "https://drive.google.com/file/d/1gSjLUQ6t3irYiAnrzlCNVRJ0-hTlSAys/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# CUADERNO DE ORACIONES: MATANDO A SATANÁS
 
 **Autoría:** Javier Clemente Engonga Avomo
 
 **Tipo de publicación:** Libro.
 
 **Estado del registro:** provisional. La fuente de catálogo consultada permite consignar el título y la autoría, pero no aporta en esta ficha datos editoriales suficientes para completar una descripción bibliográfica.
+
+<div class="h1">CUADERNO DE ORACIONES: MATANDO A SATANÁS</div>
 
 ## Datos bibliográficos
 

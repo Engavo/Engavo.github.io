@@ -1,0 +1,107 @@
+# Metadatos SEO editoriales: no alteran los titulares visibles ni las URL.
+# Se aplican por URL para mantener intactos los front matter de cada artículo.
+"/2027/01/01/acuicultura-diversificacion/":
+  title: "Pesca y acuicultura"
+"/2027/01/01/administracion-estandares-servicio/":
+  title: "Servicios públicos"
+"/2027/01/01/agua-saneamiento-servicios-locales/":
+  title: "Agua y saneamiento"
+  description: "Acceso al agua y saneamiento en Guinea Ecuatorial: brechas territoriales, servicios locales e indicadores para evaluar los resultados."
+"/2027/01/01/cartas-servicio-calidad-publica/":
+  title: "Cartas de servicio público"
+"/2027/01/01/ciberresiliencia-servicios-publicos/":
+  title: "Ciberseguridad pública"
+"/2027/01/01/comercio-global-bienes-habilitadores-ia/":
+  title: "Comercio global e IA"
+"/2027/01/01/consejo-seguridad-divisiones-crisis/":
+  title: "Consejo de Seguridad ONU"
+"/2027/01/01/consulta-publica-participacion/":
+  title: "Participación ciudadana"
+"/2027/01/01/contrato-mantenimiento-turbogas-cinco-millones/":
+  title: "CMEC y Turbogas Malabo"
+  description: "El contrato de 14 millones de CMEC y la reparación de Turbogas: alcance, repuestos y justificación del presupuesto adicional de cinco millones."
+"/2027/01/01/control-parlamentario-rendicion/":
+  title: "Control parlamentario"
+"/2027/01/01/cop30-adaptacion-financiacion-proyectos/":
+  title: "COP30 y adaptación"
+"/2027/01/01/cop30-belem-financiacion-climatica-2035/":
+  title: "Financiación climática"
+"/2027/01/01/deuda-soberana-espacio-fiscal-coste-capital/":
+  title: "Deuda y espacio fiscal"
+"/2027/01/01/economia-azul-africa/":
+  title: "Economía azul africana"
+"/2027/01/01/economia-azul-guinea/":
+  title: "Economía ecuatoguineana"
+"/2027/01/01/educacion-competencias-empleo/":
+  title: "Educación y empleo"
+"/2027/01/01/especializacion-productiva-africa/":
+  title: "Industria africana"
+"/2027/01/01/estabilidad-macroeconomica-amortiguadores/":
+  title: "Estabilidad macroeconómica"
+"/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/":
+  title: "Aranceles de EE. UU."
+"/2027/01/01/estandares-certificacion-comercio/":
+  title: "Certificación comercial"
+"/2027/01/01/fintech-proteccion-consumidor/":
+  title: "Fintech y consumidores"
+"/2027/01/01/fmi-crecimiento-mundial-proyeccion-2026/":
+  title: "FMI y crecimiento mundial"
+"/2027/01/01/geopolitica-golfo-guinea/":
+  title: "Golfo de Guinea"
+"/2027/01/01/gobierno-corporativo-continuidad-empresarial/":
+  title: "Gobierno corporativo"
+"/2027/01/01/habilidades-tecnicas-desarrollo-humano/":
+  title: "Formación técnica y empleo"
+"/2027/01/01/ia-logistica-energia-productividad/":
+  title: "Tecnología y productividad"
+"/2027/01/01/iea-seguridad-energetica-world-energy-outlook-2025/":
+  title: "Seguridad energética"
+"/2027/01/01/implementacion-politicas-entrega/":
+  title: "Gestión pública"
+"/2027/01/01/infraestructuras-maritimas-competencia-estrategica/":
+  title: "Infraestructuras marítimas"
+  description: "Puertos, terminales energéticas y rutas marítimas: cómo las infraestructuras estratégicas influyen en el comercio y la seguridad."
+"/2027/01/01/inicio-capacidades-desarrollo/":
+  title: "Recursos y desarrollo"
+"/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/":
+  title: "Irán, EE. UU. y energía"
+"/2027/01/01/ley-ia-ue-aplicacion-transparencia-2026/":
+  title: "Ley de IA europea"
+"/2027/01/01/mar-rojo-bab-el-mandeb-cadenas-suministro/":
+  title: "Mar Rojo y comercio"
+  description: "La tensión en el Mar Rojo y Bab el-Mandeb afecta rutas comerciales, costes logísticos y cadenas internacionales de suministro."
+"/2027/01/01/mercado-petroleo-ormuz-subida-precios-enero-2027/":
+  title: "Petróleo y Ormuz"
+"/2027/01/01/minerales-criticos-alianzas-africa/":
+  title: "Minerales críticos"
+"/2027/01/01/minerales-criticos-refinado-cadenas-suministro/":
+  title: "Refinado de minerales"
+"/2027/01/01/omc-reforma-comercio-mundial-tres-billones/":
+  title: "OMC y comercio mundial"
+"/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/":
+  title: "ONU: dirección y miembros"
+  description: "La transición en la Secretaría General de la ONU y la incorporación de nuevos miembros al Consejo de Seguridad en 2027."
+"/2027/01/01/onu-transicion-liderazgo-financiacion-2027/":
+  title: "ONU: liderazgo"
+"/2027/01/01/pagos-digitales-integracion-africana/":
+  title: "Pagos digitales en África"
+"/2027/01/01/prevencion-conflictos-africa/":
+  title: "Prevención de conflictos"
+  description: "Los mecanismos africanos de alerta temprana y mediación afrontan el reto de convertir información en prevención efectiva de conflictos."
+"/2027/01/01/prospectiva-estrategica-escenarios/":
+  title: "Prospectiva estratégica"
+"/2027/01/01/regulacion-evaluacion-impacto/":
+  title: "Evaluación regulatoria"
+"/2027/01/01/resolucion-2788-mediacion-prevencion-conflictos/":
+  title: "Resolución 2788"
+"/2027/01/01/seguros-gestion-riesgos/":
+  title: "Seguros y riesgos"
+"/2027/01/01/startups-financiacion-innovacion/":
+  title: "Startups e innovación"
+"/2027/01/01/union-africana-onu-coordinacion-paz/":
+  title: "Unión Africana y ONU"
+"/2027/01/01/venezuela-uso-fuerza-carta-onu/":
+  title: "Venezuela y la Carta ONU"
+"/biblioteca/libros/cuaderno-de-oraciones-matando-a-satanas/":
+  title: "Cuaderno de oraciones"
+  description: "Ficha de catálogo del libro Cuaderno de oraciones: Matando a Satanás, de Javier Clemente Engonga Avomo."
