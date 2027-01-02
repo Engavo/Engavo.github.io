@@ -107,7 +107,7 @@ permalink: /africa/
       <h2>Actualidad africana</h2>
     </div>
 
-    {% assign africa_regular_posts = africa_posts | where_exp: "post", "post.featured != true" %}
+    {% assign africa_regular_posts = africa_posts | where_exp: "post", "post.featured != true" | where_exp: "post", "post.url != africa_lead.url" %}
 
     {% if africa_regular_posts.size > 0 %}
       <div class="news-grid">
@@ -119,12 +119,6 @@ permalink: /africa/
                   class="news-card-image"
                   src="{{ post.image | relative_url }}"
                   alt="{{ post.image_alt | default: post.title }}"
-                  loading="lazy">
-              {% else %}
-                <img
-                  class="news-card-image"
-                  src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
-                  alt="Imagen ilustrativa de África."
                   loading="lazy">
               {% endif %}
             </a>
@@ -305,7 +299,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="{{ '/africa/politica/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}"
+            src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Parliamentbuilding.jpg?width=1280' | relative_url }}"
             alt="Arquitectura institucional africana. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -328,7 +322,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="{{ '/africa/integracion/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/INTEGRACI%C3%93N%20CONTINENTAL.png' | relative_url }}"
+            src="{{ 'https://static.dw.com/image/63541370_605.jpeg' | relative_url }}"
             alt="Cooperación e integración entre países africanos. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -351,7 +345,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="{{ '/africa/economia-desarrollo/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}"
+            src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/Port_of_Djibouti.jpg?width=1280' | relative_url }}"
             alt="Infraestructuras y actividad económica africana. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -374,7 +368,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="{{ '/africa/relaciones-internacionales/' | relative_url }}">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/COMERCIO%20Y%20RELACIONES%20INTERNACIONALES.png' | relative_url }}"
+            src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/UNflags.jpg?width=1280' | relative_url }}"
             alt="Puerto comercial y conexiones internacionales. Imagen ilustrativa."
             loading="lazy">
         </a>
@@ -489,7 +483,7 @@ permalink: /africa/
         <a class="news-card-image-link" href="#africa-y-el-mundo">
           <img
             class="news-card-image"
-            src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}"
+            src="{{ 'https://commons.wikimedia.org/wiki/Special:FilePath/UNflags.jpg?width=1280' | relative_url }}"
             alt="África y sus relaciones internacionales. Imagen ilustrativa."
             loading="lazy">
         </a>
