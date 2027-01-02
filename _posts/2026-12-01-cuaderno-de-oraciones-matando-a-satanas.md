@@ -22,6 +22,8 @@ drive_match_status: "Coincidencia de título en el inventario; cotejo del conten
 
 **Estado del registro:** provisional. La fuente de catálogo consultada permite consignar el título y la autoría, pero no aporta en esta ficha datos editoriales suficientes para completar una descripción bibliográfica.
 
+<div class="h1">CUADERNO DE ORACIONES: MATANDO A SATANÁS</div>
+
 ## Datos bibliográficos
 
 | Campo | Estado |
