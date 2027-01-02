@@ -7,6 +7,10 @@ permalink: /2027/01/01/consulta-publica-participacion/
 section: "guinea-politica-instituciones"
 subsection: "guinea-ecuatorial"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Parliamentbuilding.jpg?width=1280"
+image_alt: "Edificio parlamentario de Lilongüe, Malawi; imagen ilustrativa."
+image_caption: "Edificio del Parlamento en Lilongüe, Malawi. Imagen ilustrativa."
+image_credit: "Timon Zingg, Wikimedia Commons, CC BY-SA 3.0."
 featured: false
 ---
 

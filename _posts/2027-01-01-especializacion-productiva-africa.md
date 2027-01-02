@@ -7,6 +7,10 @@ permalink: /2027/01/01/especializacion-productiva-africa/
 section: "analisis-africa-transformacion-continental"
 subsection: "analisis"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Arabic_Gum_Handpick_Factory.jpg?width=1280"
+image_alt: "Trabajadoras en una fábrica de procesamiento de goma arábiga en Kano, Nigeria."
+image_caption: "Actividad de procesamiento en una fábrica de goma arábiga en Nigeria."
+image_credit: "Hussain73, Wikimedia Commons, CC BY-SA 4.0."
 featured: false
 ---
 

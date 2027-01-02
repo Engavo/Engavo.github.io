@@ -7,6 +7,10 @@ permalink: /2027/01/01/agua-saneamiento-servicios-locales/
 section: "guinea-territorio-desarrollo"
 subsection: "guinea-ecuatorial"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Water_pump_in_Village_from_Rwanda.jpg?width=1280"
+image_alt: "Bomba comunitaria de agua en una localidad rural de Ruanda; imagen ilustrativa."
+image_caption: "Sistema comunitario de abastecimiento de agua en Ruanda. Imagen ilustrativa, no corresponde a Guinea Ecuatorial."
+image_credit: "Rwejo, Wikimedia Commons, CC BY-SA 4.0."
 featured: false
 ---
 

@@ -7,6 +7,10 @@ permalink: /2027/01/01/administracion-estandares-servicio/
 section: "guinea-administracion-publica"
 subsection: "guinea-ecuatorial"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sede_del_Ministerio_en_Malabo_2.jpg?width=1280"
+image_alt: "Sede ministerial en Malabo, Guinea Ecuatorial."
+image_caption: "Edificio ministerial en Malabo. Fotografía institucional."
+image_credit: "Ministerio de Asuntos Exteriores y Cooperación de Guinea Ecuatorial, Wikimedia Commons."
 featured: false
 ---
 

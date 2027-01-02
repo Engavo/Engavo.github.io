@@ -7,6 +7,10 @@ permalink: /2027/01/01/economia-azul-africa/
 section: "africa-economia"
 subsection: "africa"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Fishingboats_in_the_harbour.jpg?width=1280"
+image_alt: "Embarcaciones pesqueras en un puerto africano."
+image_caption: "Embarcaciones pesqueras en un puerto de Ruanda. Imagen ilustrativa de la economía azul."
+image_credit: "Julius Dehne, Wikimedia Commons, CC BY-SA."
 featured: false
 ---
 
