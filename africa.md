@@ -662,8 +662,8 @@ permalink: /africa/
 
   <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
   <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
-  {% include section-articles.html section="africa-economia" title="Economía y desarrollo" %}
-  {% include section-articles.html section="africa-integracion" title="Integración continental" %}
-  {% include section-articles.html section="africa-politica" title="Política e instituciones" %}
-  {% include section-articles.html section="africa-relaciones-internacionales" title="Comercio y relaciones internacionales" %}
+  {% include section-articles.html section="africa-economia" title="Economía y desarrollo" hide_images=true %}
+  {% include section-articles.html section="africa-integracion" title="Integración continental" hide_images=true %}
+  {% include section-articles.html section="africa-politica" title="Política e instituciones" hide_images=true %}
+  {% include section-articles.html section="africa-relaciones-internacionales" title="Comercio y relaciones internacionales" hide_images=true %}
 </div>

@@ -624,10 +624,10 @@ permalink: /economia/
   <section class="news-section">
     <div class="news-section-heading"><h2>Artículos de cada apartado</h2></div>
   </section>
-  {% include section-articles.html section="economia-comercio" title="Comercio" %}
-  {% include section-articles.html section="economia-diversificacion" title="Diversificación económica" %}
-  {% include section-articles.html section="economia-empresas-inversiones" title="Empresas e inversiones" %}
-  {% include section-articles.html section="economia-finanzas-mercados" title="Finanzas y mercados" %}
+  {% include section-articles.html section="economia-comercio" title="Comercio" hide_images=true %}
+  {% include section-articles.html section="economia-diversificacion" title="Diversificación económica" hide_images=true %}
+  {% include section-articles.html section="economia-empresas-inversiones" title="Empresas e inversiones" hide_images=true %}
+  {% include section-articles.html section="economia-finanzas-mercados" title="Finanzas y mercados" hide_images=true %}
 
   <!-- 11. CIERRE EDITORIAL -->
 

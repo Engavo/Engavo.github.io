@@ -347,7 +347,7 @@ permalink: /guinea-ecuatorial/
 
       <div class="news-grid">
 
-        {% for post in analisis_nacional limit:3 %}
+        {% for post in analisis_nacional offset:3 limit:3 %}
 
           <article class="news-card">
 
@@ -475,9 +475,9 @@ permalink: /guinea-ecuatorial/
 
   <!-- ARTÍCULOS PUBLICADOS, ORGANIZADOS POR APARTADO -->
   <section class="news-section"><div class="news-section-heading"><h2>Artículos de cada apartado</h2></div></section>
-  {% include section-articles.html section="guinea-administracion-publica" title="Administración pública" %}
-  {% include section-articles.html section="guinea-economia" title="Economía nacional" %}
-  {% include section-articles.html section="guinea-politica-instituciones" title="Política e instituciones" %}
-  {% include section-articles.html section="guinea-sociedad-cultura" title="Sociedad y cultura" %}
-  {% include section-articles.html section="guinea-territorio-desarrollo" title="Territorio y desarrollo" %}
+  {% include section-articles.html section="guinea-administracion-publica" title="Administración pública" hide_images=true %}
+  {% include section-articles.html section="guinea-economia" title="Economía nacional" hide_images=true %}
+  {% include section-articles.html section="guinea-politica-instituciones" title="Política e instituciones" hide_images=true %}
+  {% include section-articles.html section="guinea-sociedad-cultura" title="Sociedad y cultura" hide_images=true %}
+  {% include section-articles.html section="guinea-territorio-desarrollo" title="Territorio y desarrollo" hide_images=true %}
 </div>
