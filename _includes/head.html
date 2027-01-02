@@ -176,7 +176,6 @@
     "name": {{ page.seo_title | default: page.title | strip_html | jsonify }},
     "url": {{ canonical_url | strip | jsonify }},
     "description": {{ description | strip | jsonify }},
-    "inLanguage": {{ page.language | default: "es" | jsonify }},
     "publisher": {
       "@type": "Organization",
       "@id": {{ site.url | append: "/#publisher" | jsonify }},
@@ -189,7 +188,9 @@
     }{% if page.author %},
     "author": {
       "@type": "Person",
-      "name": {{ page.author | strip_html | jsonify }}
+      "name": {{ page.author | strip_html | jsonify }},
+      "url": "https://javierclementeengonga.org/",
+      "sameAs": ["https://javierclementeengonga.org/"]
     }{% endif %}{% if img != "" %},
     "image": {{ img | absolute_url | jsonify }}{% endif %}
   }
