@@ -113,9 +113,16 @@ permalink: /biblioteca/
             <p><small>La clasificación del tipo documental se infiere provisionalmente del título del archivo y debe confirmarse mediante revisión del PDF. Los registros con nombres coincidentes se conservan y se señalan para cotejo; no se eliminan automáticamente.</small></p>
 {% endif %}
 
-      <div class="news-grid">
+      <div class="biblioteca-search" style="margin:1.25rem 0 1.5rem;padding:1rem;border:1px solid #d9e1e8;border-radius:8px;background:#f7f9fb;">
+        <label for="biblioteca-search-input" style="display:block;font-weight:700;margin-bottom:.45rem;">Buscar en las publicaciones</label>
+        <input id="biblioteca-search-input" type="search" placeholder="Escribe un título, tema, idioma o tipo de documento…" autocomplete="off"
+               style="display:block;width:100%;max-width:100%;padding:.8rem .9rem;border:1px solid #9aa9b7;border-radius:6px;background:#fff;color:#172b3a;font:inherit;">
+        <p id="biblioteca-search-count" aria-live="polite" style="margin:.6rem 0 0;font-size:.9rem;color:#52616f;">Mostrando {{ total_libros }} publicaciones.</p>
+      </div>
+      <p id="biblioteca-search-empty" hidden style="padding:1rem;text-align:center;color:#52616f;">No se encontraron publicaciones con ese criterio.</p>
+      <div class="news-grid" id="biblioteca-catalogo-resultados">
         {% for libro in registros_libros %}
-          <article class="news-card">
+          <article class="news-card" data-biblioteca-card data-search-text="{{ libro.display_title | default: libro.title | escape }} {{ libro.document_type | default: 'PUBLICACIÓN' | escape }}">
             <div class="news-card-image-link"
                  style="aspect-ratio:3/4;overflow:hidden;background:#eef1f4;display:flex;align-items:center;justify-content:center;">
               {% if libro.cover_url and libro.cover_url != "" %}
@@ -176,5 +183,45 @@ permalink: /biblioteca/
     <p>Fondo bibliográfico de Javier Clemente Engonga Avomo</p>
     <p>Conocimiento. Memoria. Pensamiento. Creación.</p>
   </footer>
+
+<script>
+(function () {
+  function initBibliotecaSearch() {
+    var input = document.getElementById('biblioteca-search-input');
+    var grid = document.getElementById('biblioteca-catalogo-resultados');
+    var count = document.getElementById('biblioteca-search-count');
+    var empty = document.getElementById('biblioteca-search-empty');
+    if (!input || !grid || !count || !empty) return;
+
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-biblioteca-card]'));
+    var total = cards.length;
+    function normalize(value) {
+      return String(value || '').toLocaleLowerCase('es')
+        .normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').trim();
+    }
+    function filter() {
+      var query = normalize(input.value);
+      var visible = 0;
+      cards.forEach(function (card) {
+        var text = normalize(card.getAttribute('data-search-text') || card.textContent);
+        var matches = !query || text.indexOf(query) !== -1;
+        card.style.display = matches ? '' : 'none';
+        if (matches) visible++;
+      });
+      count.textContent = query
+        ? 'Mostrando ' + visible + ' de ' + total + ' publicaciones.'
+        : 'Mostrando ' + total + ' publicaciones.';
+      empty.hidden = visible !== 0;
+    }
+    input.addEventListener('input', filter);
+    filter();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initBibliotecaSearch);
+  } else {
+    initBibliotecaSearch();
+  }
+})();
+</script>
 
 </div>
