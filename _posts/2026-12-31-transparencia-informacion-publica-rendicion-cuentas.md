@@ -16,10 +16,11 @@ tags:
   - desarrollo
   - instituciones
   - análisis
-image: "/assets/img/POLÍTICA E INSTITUCIONES.png"
-image_alt: "Instituciones políticas y vida pública de Guinea Ecuatorial"
-image_caption: "La transparencia institucional conecta decisiones, responsabilidades y evaluación pública."
-image_credit: "Noticias de Guinea Ecuatorial™ · Imagen editorial"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Staff_member_retrieves_files_from_The_National_Archives.jpg"
+image_alt: "Un trabajador consulta expedientes archivados en The National Archives, Kew, Reino Unido."
+image_caption: "Un trabajador recupera expedientes en el archivo de The National Archives, Kew, Reino Unido, 30 de agosto de 2007. Fotografía de The National Archives (Reino Unido), licencia CC BY 3.0. Imagen ilustrativa sobre acceso, conservación y consulta de información pública."
+image_credit: "The National Archives (Reino Unido) · Wikimedia Commons · CC BY 3.0"
+image_credit_url: "https://commons.wikimedia.org/wiki/File:Staff_member_retrieves_files_from_The_National_Archives.jpg"
 author: "Noticias de Guinea Ecuatorial™"
 ---
 
