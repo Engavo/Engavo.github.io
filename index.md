@@ -7,8 +7,8 @@ full-width: true
 
 
 <div class="news-homepage">
-  <section class="home-block home-news-carousel-section" aria-label="Últimas noticias">
-    <div class="home-section-heading"><h2>Últimas noticias</h2><span class="home-carousel-timing">ACTUALIZACIÓN VISUAL · CADA 3 SEGUNDOS</span></div>
+  <section class="home-block home-news-carousel-section" aria-label="Carrusel de noticias">
+    <div class="home-section-heading"><h2>En portada</h2><span class="home-carousel-timing">ACTUALIZACIÓN VISUAL · CADA 3 SEGUNDOS</span></div>
     <div class="home-news-carousel" data-news-carousel aria-roledescription="carrusel">
       <div class="home-news-carousel-track">
         {% assign carousel_index = 0 %}
@@ -90,7 +90,7 @@ full-width: true
   })();
   </script>
 
-  {% assign featured_post = site.posts | where: "featured", true | first %}
+  {% assign featured_post = site.posts | where: "permalink", "/2027/01/01/contrato-mantenimiento-turbogas-cinco-millones/" | first %}
   {% if featured_post %}
   <section class="home-lead" aria-label="Noticia principal">
     <a class="home-lead-image" href="{{ featured_post.url | relative_url }}">
@@ -106,9 +106,53 @@ full-width: true
   </section>
   {% endif %}
 
+  <section class="home-block home-latest-news-section">
+    <div class="home-section-heading"><h2>Últimas noticias</h2></div>
+    <div class="home-latest-grid">
+      {% assign latest_count = 0 %}
+      {% for post in site.posts %}
+      {% if post.permalink != featured_post.permalink and post.section contains "internacional" == false and latest_count < 4 %}
+      <article class="home-latest-card">
+        {% if post.image and post.image != "" %}
+        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
+        {% endif %}
+        <div class="home-latest-copy">
+          <span class="home-kicker">{{ post.section | default: "ACTUALIDAD" | replace: "-", " " | upcase }}</span>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+          <p>{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 145 | escape }}</p>
+          <a class="home-read-more" href="{{ post.url | relative_url }}">LEER LA NOTICIA →</a>
+        </div>
+      </article>
+      {% assign latest_count = latest_count | plus: 1 %}
+      {% endif %}
+      {% endfor %}
+    </div>
+  </section>
 
-
-
+  <section class="home-block home-international-latest-section">
+    <div class="home-section-heading"><h2>Últimas noticias internacionales</h2></div>
+    <div class="home-latest-grid">
+      {% assign international_count = 0 %}
+      {% for post in site.posts %}
+      {% if post.section contains "internacional" and international_count < 4 %}
+      <article class="home-latest-card">
+        {% if post.image and post.image != "" %}
+        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
+        {% endif %}
+        <div class="home-latest-copy">
+          <span class="home-kicker">INTERNACIONAL</span>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+          <p>{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 145 | escape }}</p>
+          <a class="home-read-more" href="{{ post.url | relative_url }}">LEER LA NOTICIA →</a>
+        </div>
+      </article>
+      {% assign international_count = international_count | plus: 1 %}
+      {% endif %}
+      {% endfor %}
+    </div>
+  </section>
 
   <section class="home-block home-analysis-grid-section">
     <div class="home-section-heading"><h2>Análisis y documentos destacados</h2><span class="home-section-note">CONTENIDO DE FONDO · SELECCIÓN EDITORIAL</span></div>
