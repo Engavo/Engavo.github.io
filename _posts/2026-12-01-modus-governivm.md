@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "MODUS GOVERNIVM, EL GOBIERNO DEL PUEBLO"
+seo_title: "MODUS GOVERNIVM, EL GOBIERNO DEL PUEBLO"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «MODUS GOVERNIVM, EL GOBIERNO DEL PUEBLO». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales…"
 permalink: /biblioteca/libros/modus-governivm/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ candidate_drive_url: "https://drive.google.com/file/d/1FkxFd-apD3GwBcfOvkaLlBI0M
 drive_match_status: "Candidato por título o variante; equivalencia de contenido no verificada"
 ---
 
-# MODUS GOVERNIVM, EL GOBIERNO DEL PUEBLO
+<h2 class="h1">MODUS GOVERNIVM, EL GOBIERNO DEL PUEBLO</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
