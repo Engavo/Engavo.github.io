@@ -7,8 +7,11 @@ section: investigacion-informes-especiales
 content_type: "analisis"
 featured: false
 author: "Noticias de Guinea Ecuatorial™"
-image: "/assets/img/ANÁLISIS E INVESTIGACIÓN.png"
-image_alt: "Análisis e investigación de servicios públicos"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/University_Health_Centre.jpg"
+image_alt: "Sala de atención clínica del University Health Centre, Nigeria."
+image_caption: "Instalaciones de atención clínica en el University Health Centre, Redeemer's University, Nigeria. Fotografía de Fembells (2011), dedicada al dominio público mediante CC0 1.0. Imagen ilustrativa sobre evaluación de servicios sanitarios; no corresponde a un centro de Guinea Ecuatorial."
+image_credit: "Fembells · Wikimedia Commons · CC0 1.0"
+image_credit_url: "https://commons.wikimedia.org/wiki/File:University_Health_Centre.jpg"
 permalink: /2026/12/31/evaluacion-servicios-publicos-indicadores-resultados/
 ---
 
