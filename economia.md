@@ -66,11 +66,11 @@ permalink: /economia/
           {{ economia_destacada.date | date: "%d/%m/%Y" }}
         </div>
 
-        <h1 class="news-feature-title">
+        <h2 class="news-feature-title">
           <a href="{{ economia_destacada.url | relative_url }}">
             {{ economia_destacada.title }}
           </a>
-        </h1>
+        </h2>
 
         {% if economia_destacada.subtitle %}
 
