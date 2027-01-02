@@ -48,7 +48,9 @@
               {% endif %}
 
               {% if include.type == "post" %}
-                <div class="news-unified-byline"><strong>Javier Clemente Engonga Avomo</strong><span>Noticias de Guinea Ecuatorial</span></div>
+                {% assign displayed_author = page.author | default: "Redacción de Noticias de Guinea Ecuatorial™" %}
+                {% if displayed_author == site.title %}{% assign displayed_author = "Redacción de Noticias de Guinea Ecuatorial™" %}{% endif %}
+                <div class="news-unified-byline"><strong>{{ displayed_author | escape }}</strong><span>{{ site.title | escape }}</span></div>
                 <span class="post-meta">Publicado el {{ page.date | date: date_format }}</span>
                 {% if page.last-updated %}
                   <span class="post-meta">
