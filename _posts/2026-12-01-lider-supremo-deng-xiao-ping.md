@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "LÍDER SUPREMO: DENG XIAO PING"
+seo_title: "LÍDER SUPREMO: DENG XIAO PING"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «LÍDER SUPREMO: DENG XIAO PING». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/lider-supremo-deng-xiao-ping/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ candidate_drive_url: "https://drive.google.com/file/d/13Tlb8b5X3Vb6reNi4aQKT4oFI
 drive_match_status: "Candidato por título o variante; equivalencia de contenido no verificada"
 ---
 
-# LÍDER SUPREMO: DENG XIAO PING
+<h2 class="h1">LÍDER SUPREMO: DENG XIAO PING</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
