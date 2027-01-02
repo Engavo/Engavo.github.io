@@ -23,27 +23,86 @@ full-width: true
   </section>
   {% endif %}
 
-  <section class="home-block">
-    <div class="home-section-heading"><h2>Últimas publicaciones</h2></div>
-    <div class="home-latest-grid">
-      {% for post in site.posts %}
-      {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}
-      <article class="home-latest-card">
-        <a class="home-latest-image" href="{{ post.url | relative_url }}">
-          <img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
-        </a>
-        <div class="home-latest-copy">
-          <span class="home-kicker">{% if post.section contains "internacional" %}INTERNACIONAL{% elsif post.section contains "guinea" %}ACTUALIDAD NACIONAL{% elsif post.section contains "africa" %}ÁFRICA{% elsif post.section contains "economia" %}ECONOMÍA{% elsif post.section contains "tecnologia" %}TECNOLOGÍA{% else %}ANÁLISIS{% endif %}</span>
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
-          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-          <p>{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 125 | escape }}</p>
-          <a class="home-read-more" href="{{ post.url | relative_url }}">LEER MÁS →</a>
+  <section class="home-block home-news-carousel-section" aria-label="Últimas noticias">
+    <div class="home-section-heading"><h2>Últimas noticias</h2><span class="home-carousel-timing">ACTUALIZACIÓN VISUAL · CADA 3 SEGUNDOS</span></div>
+    <div class="home-news-carousel" data-news-carousel aria-roledescription="carrusel">
+      <div class="home-news-carousel-track">
+        {% assign carousel_index = 0 %}
+        {% for post in site.posts %}
+        {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}
+        <article class="home-news-slide{% if carousel_index == 0 %} is-active{% endif %}" data-news-slide="{{ carousel_index }}" aria-hidden="{% if carousel_index == 0 %}false{% else %}true{% endif %}">
+          <a class="home-news-slide-link" href="{{ post.url | relative_url }}" tabindex="{% if carousel_index == 0 %}0{% else %}-1{% endif %}">
+            {% if post.image and post.image != "" %}
+            <img class="home-news-slide-image" src="{% if post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" {% if carousel_index == 0 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+            {% endif %}
+            <span class="home-news-slide-shade"></span>
+            <span class="home-news-slide-copy">
+              <span class="home-kicker">{% if post.section contains "internacional" %}INTERNACIONAL{% elsif post.section contains "guinea" %}ACTUALIDAD NACIONAL{% elsif post.section contains "africa" %}ÁFRICA{% elsif post.section contains "economia" %}ECONOMÍA{% elsif post.section contains "tecnologia" %}TECNOLOGÍA{% else %}ANÁLISIS{% endif %} · {{ post.date | date: "%d/%m/%Y" }}</span>
+              <strong>{{ post.title | escape }}</strong>
+              <span class="home-news-slide-cta">LEER LA NOTICIA →</span>
+            </span>
+          </a>
+        </article>
+        {% assign carousel_index = carousel_index | plus: 1 %}
+        {% endif %}
+        {% endfor %}
+      </div>
+      <div class="home-news-carousel-controls">
+        <button class="home-carousel-arrow" type="button" data-carousel-prev aria-label="Noticia anterior">‹</button>
+        <div class="home-carousel-dots" aria-label="Seleccionar noticia">
+          {% for post in site.posts %}
+          {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}
+          <button type="button" class="home-carousel-dot{% if forloop.index == 1 %} is-active{% endif %}" data-carousel-go="{{ forloop.index0 | minus: 0 }}" aria-label="Mostrar noticia {{ forloop.index }}"></button>
+          {% endif %}
+          {% endfor %}
         </div>
-      </article>
-      {% endif %}
-      {% endfor %}
+        <button class="home-carousel-arrow" type="button" data-carousel-next aria-label="Noticia siguiente">›</button>
+      </div>
     </div>
   </section>
+  <script>
+  (function () {
+    function initNewsCarousel(root) {
+      if (root.dataset.initialized) return;
+      root.dataset.initialized = "true";
+      var slides = Array.prototype.slice.call(root.querySelectorAll("[data-news-slide]"));
+      var dots = Array.prototype.slice.call(root.querySelectorAll("[data-carousel-go]"));
+      var current = 0, timer = null;
+      if (slides.length < 2) return;
+      function show(index) {
+        current = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, i) {
+          var active = i === current;
+          slide.classList.toggle("is-active", active);
+          slide.setAttribute("aria-hidden", active ? "false" : "true");
+          var link = slide.querySelector("a");
+          if (link) link.tabIndex = active ? 0 : -1;
+        });
+        dots.forEach(function (dot, i) {
+          dot.classList.toggle("is-active", i === current);
+          dot.setAttribute("aria-current", i === current ? "true" : "false");
+        });
+      }
+      function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+      function start() {
+        stop();
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          timer = window.setInterval(function () { show(current + 1); }, 3000);
+        }
+      }
+      root.querySelector("[data-carousel-prev]").addEventListener("click", function () { show(current - 1); start(); });
+      root.querySelector("[data-carousel-next]").addEventListener("click", function () { show(current + 1); start(); });
+      dots.forEach(function (dot) { dot.addEventListener("click", function () { show(Number(dot.getAttribute("data-carousel-go"))); start(); }); });
+      root.addEventListener("mouseenter", stop);
+      root.addEventListener("mouseleave", start);
+      root.addEventListener("focusin", stop);
+      root.addEventListener("focusout", function (event) { if (!root.contains(event.relatedTarget)) start(); });
+      document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
+      start();
+    }
+    document.querySelectorAll("[data-news-carousel]").forEach(initNewsCarousel);
+  })();
+  </script>
 
   <section class="home-block">
     <div class="home-section-heading"><h2>Áreas de cobertura</h2></div>
