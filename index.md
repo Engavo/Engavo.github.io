@@ -17,7 +17,7 @@ full-width: true
         <article class="home-news-slide{% if carousel_index == 0 %} is-active{% endif %}" data-news-slide="{{ carousel_index }}" aria-hidden="{% if carousel_index == 0 %}false{% else %}true{% endif %}">
           <a class="home-news-slide-link" href="{{ post.url | relative_url }}" tabindex="{% if carousel_index == 0 %}0{% else %}-1{% endif %}">
             {% if post.image and post.image != "" %}
-            <img class="home-news-slide-image" src="{% if post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" {% if carousel_index == 0 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+            <img class="home-news-slide-image" src="{% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' %}{{ '/assets/img/CIENCIA,%20TECNOLOG%C3%8DA%20E%20INNOVACI%C3%93N.png' | relative_url }}{% elsif post.permalink == '/2027/01/01/economia-azul-guinea/' %}{{ '/assets/img/ECONOM%C3%8DA%20Y%20DESARROLLO.png' | relative_url }}{% elsif post.permalink == '/2027/01/01/implementacion-politicas-entrega/' %}{{ '/assets/img/POL%C3%8DTICA%20E%20INSTITUCIONES.png' | relative_url }}{% elsif post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' %}{{ '/assets/img/SEGURIDAD,%20PAZ%20Y%20ESTABILIDAD.png' | relative_url }}{% elsif post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' %}{{ '/assets/img/INTEGRACI%C3%93N%20CONTINENTAL.png' | relative_url }}{% elsif post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}{{ '/assets/img/RECURSOS%20NATURALES%20Y%20SOBERAN%C3%8DA%20ECON%C3%93MICA.png' | relative_url }}{% elsif post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" {% if carousel_index == 0 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
             {% endif %}
             <span class="home-news-slide-shade"></span>
             <span class="home-news-slide-copy">
@@ -131,9 +131,9 @@ full-width: true
       <article class="home-latest-card">
         {% assign card_image = post.image %}
         {% if post.permalink == "/2027/01/01/seguros-gestion-riesgos/" %}
-          {% assign card_image = "/assets/img/economia-comercio.jpg" %}
+          {% assign card_image = "/assets/img/guinea-ecuatorial-economia-diversificada-portada.png" %}
         {% elsif post.permalink == "/2027/01/01/regulacion-evaluacion-impacto/" %}
-          {% assign card_image = "/assets/img/instituciones-publicas.jpg" %}
+          {% assign card_image = "/assets/img/guinea-ecuatorial-capacidad-estado-instituciones-portada.png.png" %}
         {% endif %}
         {% if card_image and card_image != "" %}
         <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if card_image contains "https://" %}{{ card_image }}{% else %}{{ card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
@@ -190,7 +190,7 @@ full-width: true
       {% if post %}
       <article class="home-latest-card home-analysis-card">
         <a class="home-latest-image" href="{{ post.url | relative_url }}">
-          <img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
+          <img src="{% if post.permalink == '/2027/01/01/control-parlamentario-rendicion/' %}{{ '/assets/img/AN%C3%81LISIS%20E%20INVESTIGACI%C3%93N.png' | relative_url }}{% elsif post.permalink == '/2026/12/31/contratacion-publica-integridad-eficiencia-valor-publico/' %}{{ '/assets/img/DOCUMENTACI%C3%93N%20Y%20CONOCIMIENTO.png' | relative_url }}{% elsif post.permalink == '/2026/12/31/evaluacion-servicios-publicos-indicadores-resultados/' %}{{ '/assets/img/SOCIEDAD,%20JUVENTUD%20Y%20POBLACI%C3%93N.png' | relative_url }}{% elsif post.permalink == '/2026/12/31/presupuesto-publico-prioridades-equidad-resultados/' %}{{ '/assets/img/%C3%81FRICA%20EN%20IM%C3%81GENES%20Y%20V%C3%8DDEOS.png' | relative_url }}{% elsif post.permalink == '/2026/12/31/transparencia-informacion-publica-rendicion-cuentas/' %}{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}{% elsif post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
         </a>
         <div class="home-latest-copy">
           <span class="home-kicker">ANÁLISIS · DOCUMENTACIÓN</span>
