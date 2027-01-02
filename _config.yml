@@ -150,7 +150,7 @@ exclude:
 # 15. HOJA DE ESTILOS EDITORIAL GLOBAL
 
 site-css:
-  - "/assets/css/custom-styles.css?v=20270102-16"
+  - "/assets/css/custom-styles.css?v=20270102-17"
 
 # 16. COMPLEMENTOS JEKYLL
 
