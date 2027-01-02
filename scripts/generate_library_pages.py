@@ -12,6 +12,15 @@ DEST = ROOT / "biblioteca" / "catalogo"
 def esc(value):
     return html.escape(str(value or ""), quote=True)
 
+def clip_text(value, limit):
+    value = re.sub(r"\s+", " ", str(value or "")).strip()
+    if len(value) <= limit:
+        return value
+    clipped = value[:limit - 1]
+    if " " in clipped:
+        clipped = clipped.rsplit(" ", 1)[0]
+    return clipped.rstrip(" ,;:–—-") + "…"
+
 def js(value):
     return json.dumps(value, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
@@ -34,6 +43,11 @@ for item in records:
     cover = (item.get("cover_url") or "").strip()
     drive = (item.get("drive_url") or "").strip()
     schema_type = "Book" if kind.upper() == "LIBRO" else "DigitalDocument"
+    seo_title = clip_text(title, 60)
+    seo_description = clip_text(
+        f"Ficha de catálogo de {title}. Tipo documental: {kind}. Biblioteca Digital de Guinea Ecuatorial.",
+        155
+    )
     canonical = "https://www.noticiasdeguineaecuatorial.com/biblioteca/catalogo/" + slug + "/"
     schema = {
         "@context": "https://schema.org",
@@ -58,14 +72,15 @@ for item in records:
         "layout: page\n"
         f"title: {js(title)}\n"
         f"permalink: /biblioteca/catalogo/{slug}/\n"
-        f"seo_title: {js(title + ' | Biblioteca Digital')}\n"
-        f"seo_description: {js('Ficha de catálogo de ' + title + '. Tipo documental: ' + kind + '. Consulta el registro y el archivo original cuando esté disponible.')}\n"
+        f"seo_title: {js(seo_title)}\n"
+        f"seo_description: {js(seo_description)}\n"
+        "seo_title_exact: true\n"
         "---\n"
     )
     body = [
         '<article class="news-container">',
         '<section class="news-section">',
-        '<div class="news-section-heading"><h1>' + esc(title) + '</h1></div>',
+        '<div class="news-section-heading"><h2>' + esc(title) + '</h2></div>',
         '<p><strong>Tipo documental:</strong> ' + esc(kind) + '.</p>',
         '<p>Registro individual del catálogo de la Biblioteca Digital de Guinea Ecuatorial. Los datos editoriales adicionales se publicarán cuando hayan sido verificados documentalmente.</p>',
     ]
