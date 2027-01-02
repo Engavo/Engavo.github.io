@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "QUERIDO JOE BIDEN"
+seo_title: "QUERIDO JOE BIDEN"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «QUERIDO JOE BIDEN». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de verificación."
 permalink: /biblioteca/libros/querido-joe-biden/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/12jAL3TzNxG-KQTghR1fvvxd6N8cE07D4/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# QUERIDO JOE BIDEN
+<h2 class="h1">QUERIDO JOE BIDEN</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
