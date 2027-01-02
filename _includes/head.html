@@ -45,6 +45,8 @@
   {% endif %}
 
   <meta name="description" content="{{ description }}">
+  <meta property="og:locale" content="es_GQ">
+  {% if page.url == "/404.html" %}<meta name="robots" content="noindex,follow">{% endif %}
 
   {% if site.mobile-theme-col %}
   <meta name="theme-color" content="{{ site.mobile-theme-col }}">
@@ -173,12 +175,15 @@
     {% if img != "" %}"image": [{{ img | absolute_url | jsonify }}],{% endif %}
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.last-updated | default: page.date | date_to_xmlschema | jsonify }},
+    "inLanguage": "es",
+    "articleSection": {{ page.section | default: page.content_type | jsonify }},
+    "keywords": {{ page.tags | join: ", " | jsonify }},
     "author": {
       "@type": "Person",
       "name": "Javier Clemente Engonga Avomo"
     },
     "publisher": {
-      "@type": "Organization",
+      "@type": "NewsMediaOrganization",
       "name": "Noticias de Guinea Ecuatorial",
       "url": {{ site.url | jsonify }}
     }
@@ -188,11 +193,21 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "NewsMediaOrganization",
-    "name": {{ site.title | jsonify }},
-    "url": {{ site.url | jsonify }},
-    "description": {{ site.description | jsonify }},
-    "inLanguage": "es"
+    "@type": "WebPage",
+    "name": {{ page.title | default: site.title | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "description": {{ description | strip | jsonify }},
+    "inLanguage": "es",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": {{ site.title | jsonify }},
+      "url": {{ site.url | jsonify }}
+    },
+    "publisher": {
+      "@type": "NewsMediaOrganization",
+      "name": {{ site.title | jsonify }},
+      "url": {{ site.url | jsonify }}
+    }
   }
   </script>
   {% endif %}
