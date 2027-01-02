@@ -7,6 +7,10 @@ permalink: /2027/01/01/gobierno-corporativo-continuidad-empresarial/
 section: "economia-empresas-inversiones"
 subsection: "economia"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Boardroom.png?width=1280"
+image_alt: "Sala de reuniones de una empresa, imagen ilustrativa de gobierno corporativo."
+image_caption: "Sala de reuniones para deliberación y supervisión empresarial. Imagen ilustrativa."
+image_credit: "Iboota, Wikimedia Commons, CC BY-SA."
 featured: false
 ---
 

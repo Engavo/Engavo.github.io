@@ -7,8 +7,10 @@ section: economia-diversificacion
 content_type: "analisis"
 featured: false
 author: "Noticias de Guinea Ecuatorial™"
-image: "/assets/img/ECONOMÍA Y DESARROLLO.png"
-image_alt: "Desarrollo económico y ampliación de actividades productivas."
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Farmer_handling_a_water_pump.jpg?width=1280"
+image_alt: "Agricultor utilizando una bomba de agua para regar cultivos en Nigeria."
+image_caption: "Uso de una bomba de agua para riego agrícola en Nigeria. Imagen ilustrativa."
+image_credit: "Mijesty, Wikimedia Commons, CC BY-SA 4.0."
 permalink: /2026/12/31/agroindustria-turismo-servicios-nuevos-motores-crecimiento/
 ---
 

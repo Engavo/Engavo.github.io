@@ -7,6 +7,10 @@ permalink: /2027/01/01/ciberresiliencia-servicios-publicos/
 section: "tecnologia-transformacion-institucional"
 subsection: "tecnologia"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/SOC_Security_Monitors.jpg?width=1280"
+image_alt: "Monitores de un centro de operaciones de seguridad informática."
+image_caption: "Monitores de un centro de operaciones de seguridad. Imagen ilustrativa."
+image_credit: "UMD-Eskin, Wikimedia Commons, dominio público."
 featured: false
 ---
 
