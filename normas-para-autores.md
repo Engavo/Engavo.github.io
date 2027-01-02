@@ -39,7 +39,54 @@ Contenidos elaborados a partir de documentación, observación, testimonios o co
 
 Contribuciones profesionales sobre economía, derecho, tecnología, educación, historia, relaciones internacionales y otras disciplinas.
 
-## 2. Originalidad y autoría
+## 2. Estándares mínimos según el tipo de publicación
+
+La extensión de un texto no determina por sí sola su calidad. Cada género deberá aportar el nivel de evidencia, contexto y explicación que exige su naturaleza.
+
+**Actualidad y noticias**
+- Identificar qué ha ocurrido, cuándo, dónde, quién interviene y por qué tiene relevancia.
+- Atribuir con precisión las declaraciones y distinguirlas de los hechos comprobados.
+- Incorporar el documento, registro o fuente original siempre que esté disponible.
+- Contrastar los datos relevantes y procurar recoger la versión de las partes afectadas cuando corresponda.
+- Explicar qué se conoce, qué no se ha podido confirmar y qué queda pendiente.
+
+**Análisis**
+- Formular una pregunta o tesis central reconocible.
+- Apoyar los argumentos en datos, documentos, antecedentes o comparaciones identificables.
+- Explicar mecanismos, causas, consecuencias y posibles alternativas.
+- Considerar las interpretaciones contrarias relevantes y las limitaciones de la evidencia.
+- Distinguir expresamente el análisis editorial de los hechos y de las declaraciones atribuidas.
+
+**Investigaciones y reportajes**
+- Definir la pregunta de investigación, el alcance y la metodología empleada.
+- Identificar el conjunto documental y la procedencia de las pruebas relevantes.
+- Explicar cómo se contrastaron las afirmaciones y cómo se resolvieron las discrepancias.
+- Dar oportunidad razonable de respuesta a las personas o instituciones directamente afectadas, cuando sea pertinente y posible.
+- Separar los hechos acreditados, los indicios, las inferencias y las cuestiones no resueltas.
+- No presentar una correlación, una sospecha o una ausencia documental como prueba concluyente.
+
+**Opinión y ensayo**
+- Identificar claramente su naturaleza argumentativa.
+- Exponer las premisas y razones que sostienen la posición del autor.
+- No convertir valoraciones o hipótesis en afirmaciones fácticas sin respaldo.
+- Atribuir correctamente las ideas, citas y materiales de terceros.
+
+## 3. Lista de comprobación antes de publicar
+
+Antes de enviar un material a edición, el autor o responsable deberá comprobar:
+
+- [ ] El título y la categoría describen fielmente el contenido.
+- [ ] Las fechas, nombres, cargos, cantidades, unidades y lugares han sido revisados.
+- [ ] Las afirmaciones relevantes tienen fuentes identificables y enlaces funcionales cuando existen.
+- [ ] Las citas reproducen fielmente el original y están atribuidas.
+- [ ] Los datos indican período, unidad, ámbito y limitaciones cuando sea necesario.
+- [ ] Las fotografías incluyen texto alternativo, pie, autoría y licencia cuando corresponda.
+- [ ] Se han declarado los conflictos de interés relevantes.
+- [ ] Se ha considerado el derecho de respuesta y la protección de personas vulnerables.
+- [ ] Las incertidumbres y limitaciones se explican sin ocultarlas.
+- [ ] El texto no contiene referencias, documentos, estadísticas ni testimonios inventados.
+
+## 4. Originalidad y autoría
 
 Los materiales presentados deberán ser originales o contar con los derechos y autorizaciones necesarios para su publicación.
 
@@ -49,7 +96,7 @@ No se admitirán como contribuciones originales textos plagiados, atribuciones f
 
 Cuando exista coautoría, deberán identificarse los participantes y sus respectivas contribuciones.
 
-## 3. Calidad y estructura del texto
+## 5. Calidad y estructura del texto
 
 Los documentos deberán presentar:
 
@@ -62,7 +109,7 @@ Los documentos deberán presentar:
 
 Se valorará especialmente la claridad, la precisión conceptual y la capacidad de aportar información o perspectivas relevantes.
 
-## 4. Fuentes y referencias
+## 6. Fuentes y referencias
 
 Los autores deberán identificar las fuentes utilizadas para respaldar sus afirmaciones.
 
@@ -80,7 +127,7 @@ Las citas textuales deberán distinguirse claramente del resto del contenido y a
 
 Las afirmaciones importantes no deberán apoyarse exclusivamente en rumores, publicaciones anónimas o información imposible de contrastar.
 
-## 5. Datos y afirmaciones
+## 7. Datos y afirmaciones
 
 Los datos estadísticos, económicos y financieros deberán incluir, cuando sea posible, su procedencia, fecha y unidad de medida.
 
@@ -94,7 +141,7 @@ Los autores deberán distinguir entre:
 
 No se presentarán como hechos confirmados las afirmaciones que no cuenten con respaldo suficiente.
 
-## 6. Inteligencia artificial y herramientas digitales
+## 8. Inteligencia artificial y herramientas digitales
 
 El uso de herramientas de inteligencia artificial, traducción automática y asistencia digital deberá realizarse con responsabilidad.
 
@@ -104,7 +151,7 @@ Cuando el uso de estas herramientas haya intervenido de manera sustancial en la 
 
 No se admitirán referencias bibliográficas inventadas, citas inexistentes ni datos generados sin verificación.
 
-## 7. Ética y responsabilidad
+## 9. Ética y responsabilidad
 
 Las contribuciones deberán respetar la dignidad y los derechos de las personas.
 
@@ -112,13 +159,13 @@ No se admitirán contenidos que incorporen deliberadamente acusaciones sin funda
 
 Cuando un trabajo examine actuaciones de personas o instituciones, deberá procurar una presentación rigurosa de los hechos y distinguir las pruebas disponibles de las interpretaciones del autor.
 
-## 8. Conflictos de interés
+## 10. Conflictos de interés
 
 Los autores deberán comunicar cualquier relación económica, profesional, institucional o personal que pueda influir en la interpretación de su trabajo.
 
 La existencia de un conflicto de interés no determina automáticamente el rechazo de una contribución, pero deberá evaluarse su relevancia y la necesidad de informar al lector.
 
-## 9. Formato de presentación
+## 11. Formato de presentación
 
 Se recomienda presentar los documentos en formatos editables o de lectura habitual.
 
@@ -134,7 +181,7 @@ Los materiales deberán incluir:
 
 Las imágenes y documentos adjuntos deberán indicar su procedencia y las condiciones de utilización.
 
-## 10. Evaluación editorial
+## 12. Evaluación editorial
 
 La recepción de un material no garantiza su publicación.
 
@@ -147,7 +194,7 @@ Las contribuciones podrán ser:
 
 La evaluación tendrá en cuenta la pertinencia temática, calidad argumentativa, rigor documental, originalidad y adecuación a la línea editorial.
 
-## 11. Edición y modificaciones
+## 13. Edición y modificaciones
 
 El medio podrá realizar correcciones lingüísticas, ajustes de estructura y modificaciones de presentación para mejorar la claridad del texto.
 
@@ -155,7 +202,7 @@ Los cambios que alteren sustancialmente el sentido de una contribución deberán
 
 La revisión editorial no deberá introducir afirmaciones que el autor no haya formulado ni atribuirle conclusiones distintas de las que sostiene.
 
-## 12. Derechos de publicación
+## 14. Derechos de publicación
 
 Las condiciones relativas a la reproducción, distribución, traducción, archivo y reutilización de los materiales se establecerán conforme a los derechos de sus autores y a los acuerdos aplicables.
 
