@@ -145,8 +145,12 @@ full-width: true
       {% for post in site.posts %}
       {% if post.section contains "internacional" and international_count < 6 %}
       <article class="home-latest-card">
-        {% if post.image and post.image != "" %}
-        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
+        {% assign international_card_image = post.image %}
+        {% if post.permalink == "/2027/01/01/venezuela-uso-fuerza-carta-onu/" %}
+          {% assign international_card_image = "/assets/img/instituciones-publicas.jpg?v=20270102-2" %}
+        {% endif %}
+        {% if international_card_image and international_card_image != "" %}
+        <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if international_card_image contains "https://" %}{{ international_card_image }}{% else %}{{ international_card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
         {% endif %}
         <div class="home-latest-copy">
           <span class="home-kicker">INTERNACIONAL</span>
