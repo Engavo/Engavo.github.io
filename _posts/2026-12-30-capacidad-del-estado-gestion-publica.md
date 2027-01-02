@@ -47,7 +47,7 @@ image_alt: "Capacidad del Estado, instituciones eficaces y gestión pública en 
   text-transform: uppercase;
   margin-bottom: .65rem;
 }
-.article-heading h1 {
+.article-heading h2 {
   color: #102A43;
   line-height: 1.2;
   margin-bottom: .8rem;
@@ -62,7 +62,7 @@ image_alt: "Capacidad del Estado, instituciones eficaces y gestión pública en 
 
 <div class="article-heading">
   <div class="article-kicker">ANÁLISIS · GESTIÓN PÚBLICA</div>
-  <h1>La capacidad del Estado: instituciones eficaces, gestión pública y resultados para la sociedad</h1>
+  <h2>La capacidad del Estado: instituciones eficaces, gestión pública y resultados para la sociedad</h2>
   <p class="article-subtitle">
     La transformación institucional exige pasar de una administración centrada en procedimientos a un Estado capaz de planificar, coordinar, ejecutar y evaluar políticas públicas.
   </p>
