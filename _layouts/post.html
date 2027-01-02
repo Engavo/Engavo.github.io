@@ -54,7 +54,11 @@ layout: base
       {% endif %}
 
       <div class="blog-post">
-        {{ content }}
+        {% assign article_content = content %}
+        {% if content contains 'class="article-heading"' %}
+          {% assign article_content = article_content | replace_first: '<h1>', '<div>' | replace_first: '</h1>', '</div>' %}
+        {% endif %}
+        {{ article_content }}
       </div>
 
       {% if page.tags.size > 0 %}
