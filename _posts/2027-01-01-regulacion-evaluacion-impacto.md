@@ -4,6 +4,8 @@ title: "Calidad regulatoria: evaluar los efectos de las normas antes de aprobarl
 subtitle: "La evaluación de impacto permite comparar alternativas, estimar costes y comprobar si una norma resuelve el problema público que la justifica."
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/regulacion-evaluacion-impacto/
+image: "/assets/img/instituciones-publicas.jpg"
+image_alt: "Instituciones públicas y calidad regulatoria"
 section: "gobernanza"
 subsection: "analisis"
 content_type: "analisis"
