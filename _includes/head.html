@@ -168,7 +168,33 @@
   <meta name="twitter:image" content="{{ img | absolute_url }}">
   {% endif %}
 
-  {% if page.id %}
+  {% if page.id and page.section == "biblioteca-libros" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": {{ page.seo_title | default: page.title | strip_html | jsonify }},
+    "url": {{ canonical_url | strip | jsonify }},
+    "description": {{ description | strip | jsonify }},
+    "inLanguage": {{ page.language | default: "es" | jsonify }},
+    "publisher": {
+      "@type": "Organization",
+      "@id": {{ site.url | append: "/#publisher" | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ site.url | jsonify }},
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ "/assets/img/logo-noticias-web.jpg" | absolute_url | jsonify }}
+      }
+    }{% if page.author %},
+    "author": {
+      "@type": "Person",
+      "name": {{ page.author | strip_html | jsonify }}
+    }{% endif %}{% if img != "" %},
+    "image": {{ img | absolute_url | jsonify }}{% endif %}
+  }
+  </script>
+  {% elsif page.id %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -182,12 +208,20 @@
     {% if img != "" %}"image": [{{ img | absolute_url | jsonify }}],{% endif %}
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.last-updated | default: page.date | date_to_xmlschema | jsonify }},
-    "inLanguage": "es",
+    "inLanguage": {{ page.language | default: "es" | jsonify }},
     "articleSection": {{ page.section | default: page.content_type | jsonify }},
     "keywords": {{ page.tags | join: ", " | jsonify }},
     "author": {
-      "@type": "{% if page.author contains 'Noticias de Guinea Ecuatorial' or page.author contains 'Redacción' or page.author == nil %}Organization{% else %}Person{% endif %}",
-      "name": {{ author | strip | jsonify }}
+      {% if page.author contains "Javier Clemente" %}
+      "@type": "Person",
+      "name": {{ page.author | strip | jsonify }},
+      "url": "https://javierclementeengonga.org/",
+      "sameAs": ["https://javierclementeengonga.org/"]
+      {% else %}
+      "@type": "Organization",
+      "name": {{ author | strip | jsonify }},
+      "url": {{ "/sobre-el-medio/" | absolute_url | jsonify }}
+      {% endif %}
     }{% if page.editor %},
     "editor": {
       "@type": "Person",
@@ -195,11 +229,12 @@
     }{% endif %},
     "publisher": {
       "@type": "NewsMediaOrganization",
-      "name": {{ site.author | default: site.title | jsonify }},
+      "@id": {{ site.url | append: "/#publisher" | jsonify }},
+      "name": {{ site.title | jsonify }},
       "url": {{ site.url | jsonify }},
-      "brand": {
-        "@type": "Brand",
-        "name": {{ site.title | jsonify }}
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ "/assets/img/logo-noticias-web.jpg" | absolute_url | jsonify }}
       }
     }
   }
@@ -208,21 +243,36 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": {{ page.seo_title | default: page.title | default: site.title | jsonify }},
-    "url": {{ canonical_url | strip | jsonify }},
-    "description": {{ description | strip | jsonify }},
-    "inLanguage": "es",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": {{ site.title | jsonify }},
-      "url": {{ site.url | jsonify }}
-    },
-    "publisher": {
-      "@type": "NewsMediaOrganization",
-      "name": {{ site.author | default: site.title | jsonify }},
-      "url": {{ site.url | jsonify }}
-    }
+    "@graph": [
+      {
+        "@type": "NewsMediaOrganization",
+        "@id": {{ site.url | append: "/#publisher" | jsonify }},
+        "name": {{ site.title | jsonify }},
+        "url": {{ site.url | jsonify }},
+        "logo": {
+          "@type": "ImageObject",
+          "url": {{ "/assets/img/logo-noticias-web.jpg" | absolute_url | jsonify }}
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": {{ site.url | append: "/#website" | jsonify }},
+        "name": {{ site.title | jsonify }},
+        "url": {{ site.url | jsonify }},
+        "publisher": {"@id": {{ site.url | append: "/#publisher" | jsonify }}},
+        "inLanguage": "es"
+      },
+      {
+        "@type": "WebPage",
+        "@id": {{ canonical_url | strip | jsonify }},
+        "name": {{ page.seo_title | default: page.title | default: site.title | jsonify }},
+        "url": {{ canonical_url | strip | jsonify }},
+        "description": {{ description | strip | jsonify }},
+        "inLanguage": "es",
+        "isPartOf": {"@id": {{ site.url | append: "/#website" | jsonify }}},
+        "publisher": {"@id": {{ site.url | append: "/#publisher" | jsonify }}}
+      }
+    ]
   }
   </script>
   {% endif %}
