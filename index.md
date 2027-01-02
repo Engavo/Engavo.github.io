@@ -147,7 +147,7 @@ full-width: true
       <article class="home-latest-card">
         {% assign international_card_image = post.image %}
         {% if post.permalink == "/2027/01/01/venezuela-uso-fuerza-carta-onu/" %}
-          {% assign international_card_image = "/assets/img/instituciones-publicas.jpg?v=20270102-2" %}
+          {% assign international_card_image = "https://upload.wikimedia.org/wikipedia/commons/0/06/Palacio_de_Miraflores..jpg" %}
         {% endif %}
         {% if international_card_image and international_card_image != "" %}
         <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if international_card_image contains "https://" %}{{ international_card_image }}{% else %}{{ international_card_image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
