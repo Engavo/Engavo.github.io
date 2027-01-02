@@ -50,9 +50,11 @@ full-width: true
       <div class="home-news-carousel-controls">
         <button class="home-carousel-arrow" type="button" data-carousel-prev aria-label="Noticia anterior">‹</button>
         <div class="home-carousel-dots" aria-label="Seleccionar noticia">
+          {% assign carousel_dot_index = 0 %}
           {% for post in site.posts %}
           {% if post.permalink == '/2027/01/01/ia-logistica-energia-productividad/' or post.permalink == '/2027/01/01/economia-azul-guinea/' or post.permalink == '/2027/01/01/implementacion-politicas-entrega/' or post.permalink == '/2027/01/01/iran-estados-unidos-tension-energetica-diplomacia-enero-2027/' or post.permalink == '/2027/01/01/onu-catherine-pollard-consejo-seguridad-nuevos-miembros-2027/' or post.permalink == '/2027/01/01/estados-unidos-aranceles-35-automoviles-canada-comercio/' %}
-          <button type="button" class="home-carousel-dot{% if forloop.index == 1 %} is-active{% endif %}" data-carousel-go="{{ forloop.index0 | minus: 0 }}" aria-label="Mostrar noticia {{ forloop.index }}"></button>
+          <button type="button" class="home-carousel-dot{% if forloop.index == 1 %} is-active{% endif %}" data-carousel-go="{{ carousel_dot_index }}" aria-label="Mostrar noticia {{ carousel_dot_index | plus: 1 }}"></button>
+          {% assign carousel_dot_index = carousel_dot_index | plus: 1 %}
           {% endif %}
           {% endfor %}
         </div>
