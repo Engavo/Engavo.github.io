@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "LA I.A. ME ABSOLVERÁ"
+seo_title: "LA I.A. ME ABSOLVERÁ"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «LA I.A. ME ABSOLVERÁ». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de verificación."
 permalink: /biblioteca/libros/la-ia-me-absolvera/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1HhwD0W_P3oogonstdsKD3JSQ6rfFNFry/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# LA I.A. ME ABSOLVERÁ
+<h2 class="h1">LA I.A. ME ABSOLVERÁ</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
