@@ -13,6 +13,7 @@ description: "Medio de comunicación independiente dedicado a la información, e
 url: "https://www.noticiasdeguineaecuatorial.com"
 baseurl: ""
 lang: "es"
+language: "es"
 timezone: "Africa/Malabo"
 
 # 2. NAVEGACIÓN PRINCIPAL
@@ -78,16 +79,16 @@ text-col: "#263238"
 link-col: "#A47B32"
 hover-col: "#183A52"
 
-navbar-col: "#E32118"
+navbar-col: "#102A43"
 navbar-text-col: "#FFFFFF"
 navbar-border-col: "#D2AD65"
 
-footer-col: "#3E9A00"
+footer-col: "#102A43"
 footer-text-col: "#FFFFFF"
-footer-link-col: "#E2C17A"
+footer-link-col: "#D2AD65"
 footer-hover-col: "#FFFFFF"
 
-mobile-theme-col: "#E32118"
+mobile-theme-col: "#102A43"
 
 # 9. ANALÍTICA
 
