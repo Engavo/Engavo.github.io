@@ -23,7 +23,21 @@ permalink: /internacional/
     {% assign international_posts = site.posts | where_exp: "post", "post.section contains 'internacional-'" | sort: "date" | reverse %}
     <div class="news-grid">
       {% for post in international_posts limit: 8 %}
-      <article class="news-card"><div class="news-card-content"><div class="news-card-meta"><span class="news-card-type">{{ post.content_type | default: "INTERNACIONAL" | upcase }}</span><time>{{ post.date | date: "%d/%m/%Y" }}</time></div><h3 class="news-card-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p class="news-card-description">{{ post.subtitle }}</p><a class="news-card-link" href="{{ post.url | relative_url }}">LEER PUBLICACIÓN →</a></div></article>
+      <article class="news-card">
+        <a class="news-card-image-link" href="{{ post.url | relative_url }}">
+          {% if post.image %}
+            <img class="news-card-image" src="{% if post.image contains 'https://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
+          {% else %}
+            <img class="news-card-image" src="{{ '/assets/img/%C3%81FRICA%20Y%20EL%20MUNDO.png' | relative_url }}" alt="Imagen temática de actualidad internacional" loading="lazy">
+          {% endif %}
+        </a>
+        <div class="news-card-content">
+          <div class="news-card-meta"><span class="news-card-type">{{ post.content_type | default: "INTERNACIONAL" | replace: "-", " " | upcase }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time></div>
+          <h3 class="news-card-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+          <p class="news-card-description">{{ post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 | escape }}</p>
+          <a class="news-card-link" href="{{ post.url | relative_url }}">LEER PUBLICACIÓN →</a>
+        </div>
+      </article>
       {% endfor %}
     </div>
   </section>
