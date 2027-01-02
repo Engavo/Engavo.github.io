@@ -7,6 +7,10 @@ permalink: /2027/01/01/fintech-proteccion-consumidor/
 section: "tecnologia-economia-digital"
 subsection: "tecnologia"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mobile_money_agent.jpg?width=1280"
+image_alt: "Agente de servicios de dinero móvil en Uganda."
+image_caption: "Agente de dinero móvil en Uganda. Imagen ilustrativa de servicios financieros digitales."
+image_credit: "Emolot, Wikimedia Commons, CC BY-SA 4.0."
 featured: false
 ---
 

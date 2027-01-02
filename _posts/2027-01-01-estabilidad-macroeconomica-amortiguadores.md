@@ -7,6 +7,10 @@ permalink: /2027/01/01/estabilidad-macroeconomica-amortiguadores/
 section: "analisis-economia-politicas-economicas"
 subsection: "analisis"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/African_Executive_at_Work.jpg?width=1280"
+image_alt: "Profesional africano trabajando en un entorno empresarial."
+image_caption: "Entorno profesional y actividad empresarial. Imagen ilustrativa."
+image_credit: "Wikimedia Commons, African Executive at Work."
 featured: false
 ---
 

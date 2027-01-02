@@ -7,6 +7,10 @@ permalink: /2027/01/01/minerales-criticos-alianzas-africa/
 section: "africa-relaciones-internacionales"
 subsection: "africa"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Open_pit_operation_of_manganese_at_Nsuta.jpg?width=1280"
+image_alt: "Explotación minera a cielo abierto de manganeso en Nsuta, Ghana."
+image_caption: "Explotación de manganeso en Nsuta, Ghana. Imagen ilustrativa sobre minerales críticos."
+image_credit: "Asamoah Daniel Kwame Oware, Wikimedia Commons, CC BY-SA 4.0."
 featured: false
 ---
 

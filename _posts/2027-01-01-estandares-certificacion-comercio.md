@@ -7,6 +7,10 @@ permalink: /2027/01/01/estandares-certificacion-comercio/
 section: "economia-comercio"
 subsection: "economia"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Macon_fabriquant_de_briques.jpg?width=1280"
+image_alt: "Trabajador en una actividad de fabricación de materiales en Camerún."
+image_caption: "Actividad manufacturera en Camerún. Imagen ilustrativa sobre estándares de producción."
+image_credit: "Minette Lontsie, Wikimedia Commons, CC BY-SA 4.0."
 featured: false
 ---
 

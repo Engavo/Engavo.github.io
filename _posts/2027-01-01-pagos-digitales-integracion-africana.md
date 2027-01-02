@@ -7,6 +7,10 @@ permalink: /2027/01/01/pagos-digitales-integracion-africana/
 section: "africa-integracion"
 subsection: "africa"
 content_type: "analisis"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mobile_Money_au_Cameroun.jpg?width=1280"
+image_alt: "Servicios de dinero móvil en Camerún."
+image_caption: "Servicios de dinero móvil en Camerún. Imagen ilustrativa de pagos digitales."
+image_credit: "Minette Lontsie, Wikimedia Commons, CC BY-SA."
 featured: false
 ---
 
