@@ -1,4 +1,5 @@
 # Metadatos SEO editoriales: no alteran los titulares visibles ni las URL.
+# Se aplican por URL para mantener intactos los front matter de cada artículo.
 "/2027/01/01/acuicultura-diversificacion/":
   title: "Pesca y acuicultura"
 "/2027/01/01/administracion-estandares-servicio/":
