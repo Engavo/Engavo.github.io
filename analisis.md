@@ -210,9 +210,9 @@ permalink: /analisis/
       <div class="analysis-main-feature-content">
         <span class="analysis-main-feature-kicker">ANÁLISIS EDITORIAL · GESTIÓN PÚBLICA</span>
 
-        <h1 class="analysis-main-feature-title">
+        <h2 class="analysis-main-feature-title">
           La capacidad del Estado: instituciones eficaces, gestión pública y resultados para la sociedad
-        </h1>
+        </h2>
 
         <p class="analysis-main-feature-subtitle">
           La transformación institucional exige pasar de una administración centrada en procedimientos a un Estado capaz de planificar, coordinar, ejecutar y evaluar políticas públicas.
