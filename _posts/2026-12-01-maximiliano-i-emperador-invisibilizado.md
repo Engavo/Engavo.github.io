@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "MAXIMILIANO I Y EL EMPERADOR INVISIBILIZADO: EL REGRESO DE LA TRADICIÓN PRIMORDIAL"
+seo_title: "MAXIMILIANO I Y EL EMPERADOR INVISIBILIZADO: EL REGRESO DE…"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «MAXIMILIANO I Y EL EMPERADOR INVISIBILIZADO: EL REGRESO DE LA TRADICIÓN PRIMORDIAL». Autoría registrada: Javier…"
 permalink: /biblioteca/libros/maximiliano-i-emperador-invisibilizado/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ candidate_drive_url: "https://drive.google.com/file/d/1OpBzfdews9w3xoyLoIT4cE7zz
 drive_match_status: "Candidato por título o variante; equivalencia de contenido no verificada"
 ---
 
-# MAXIMILIANO I Y EL EMPERADOR INVISIBILIZADO: EL REGRESO DE LA TRADICIÓN PRIMORDIAL
+<h2 class="h1">MAXIMILIANO I Y EL EMPERADOR INVISIBILIZADO: EL REGRESO DE LA TRADICIÓN PRIMORDIAL</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
