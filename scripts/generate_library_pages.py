@@ -22,6 +22,12 @@ def clip_text(value, limit):
         clipped = clipped.rsplit(" ", 1)[0]
     return clipped.rstrip(" ,;:–—-") + "…"
 
+def seo_title_for(value):
+    title = clip_text(value, 60)
+    if len(title) < 10:
+        title = clip_text(title + " | Biblioteca Digital", 60)
+    return title
+
 def js(value):
     return json.dumps(value, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
@@ -35,7 +41,7 @@ metadata_description_counts = {}
 for record in records:
     record_title = (record.get("display_title") or record.get("title") or "").strip()
     record_kind = (record.get("document_type") or "PUBLICACIÓN").strip()
-    base_title = clip_text(record_title, 60)
+    base_title = seo_title_for(record_title)
     base_description = clip_text(
         f"Ficha de catálogo de {record_title}. Tipo documental: {record_kind}. Biblioteca Digital de Guinea Ecuatorial.",
         155
@@ -58,7 +64,7 @@ for item in records:
     cover = (item.get("cover_url") or "").strip()
     drive = (item.get("drive_url") or "").strip()
     schema_type = "Book" if kind.upper() == "LIBRO" else "DigitalDocument"
-    seo_title = clip_text(title, 60)
+    seo_title = seo_title_for(title)
     if metadata_title_counts.get(seo_title, 0) > 1:
         title_suffix = " · " + slug[-6:]
         seo_title = clip_text(title, 60 - len(title_suffix)) + title_suffix
