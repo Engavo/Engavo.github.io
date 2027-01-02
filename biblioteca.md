@@ -121,7 +121,7 @@ permalink: /biblioteca/
           <button type="button" class="biblioteca-filter-btn is-active" data-document-filter="ALL" aria-pressed="true">Todos</button>
           <button type="button" class="biblioteca-filter-btn" data-document-filter="LIBRO" aria-pressed="false">Libros</button>
           <button type="button" class="biblioteca-filter-btn" data-document-filter="INFORME" aria-pressed="false">Informes</button>
-          <button type="button" class="biblioteca-filter-btn" data-document-filter="MANUAL" aria-pressed="false">Manuales / guías</button>
+          <button type="button" class="biblioteca-filter-btn" data-document-filter="MANUAL / GUÍA" aria-pressed="false">Manuales / guías</button>
           <button type="button" class="biblioteca-filter-btn" data-document-filter="REVISTA" aria-pressed="false">Revistas</button>
           <button type="button" class="biblioteca-filter-btn" data-document-filter="DOSSIER" aria-pressed="false">Dossiers</button>
         </div>
@@ -212,7 +212,7 @@ permalink: /biblioteca/
     function updateFilterLabels() {
       var labels = {
         ALL: 'Todos', LIBRO: 'Libros', INFORME: 'Informes',
-        MANUAL: 'Manuales / guías', REVISTA: 'Revistas', DOSSIER: 'Dossiers'
+        'MANUAL / GUÍA': 'Manuales / guías', REVISTA: 'Revistas', DOSSIER: 'Dossiers'
       };
       filterButtons.forEach(function (button) {
         var type = button.getAttribute('data-document-filter');
