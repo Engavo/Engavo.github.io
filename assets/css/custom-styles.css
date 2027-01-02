@@ -2491,15 +2491,16 @@ footer a:hover, footer a:focus { color: #FFFFFF !important; }
 .blog-post > .article-heading { display:none !important; }
 
 
-/* Vídeo de presentación del fundador en la portada */
+/* Vídeo del fundador: mismas proporciones y dimensiones visuales que el carrusel */
 .home-founder-video-section {
-  margin-top: 28px;
+  margin-top: 22px;
 }
 .home-founder-video {
   position: relative;
   width: 100%;
   max-width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 7;
+  min-height: 300px;
   overflow: hidden;
   background: #102A43;
 }
@@ -2509,4 +2510,10 @@ footer a:hover, footer a:focus { color: #FFFFFF !important; }
   width: 100%;
   height: 100%;
   border: 0;
+}
+@media (max-width: 700px) {
+  .home-founder-video {
+    aspect-ratio: 4 / 3;
+    min-height: 260px;
+  }
 }
