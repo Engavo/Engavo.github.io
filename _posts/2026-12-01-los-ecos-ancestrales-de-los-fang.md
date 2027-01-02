@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "Los Ecos Ancestrales de los Fang"
+seo_title: "Los Ecos Ancestrales de los Fang"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «Los Ecos Ancestrales de los Fang». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/los-ecos-ancestrales-de-los-fang/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1x_CygwmhGZEI-GBbpgwyVge6r3UJquwL/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# Los Ecos Ancestrales de los Fang
+<h2 class="h1">Los Ecos Ancestrales de los Fang</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
