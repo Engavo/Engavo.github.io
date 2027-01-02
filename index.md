@@ -111,7 +111,7 @@ full-width: true
     <div class="home-latest-grid">
       {% assign latest_count = 0 %}
       {% for post in site.posts %}
-      {% if post.permalink != featured_post.permalink and latest_count < 4 %}
+      {% if post.permalink != featured_post.permalink and latest_count < 6 %}
       {% unless post.section contains "internacional" %}
       <article class="home-latest-card">
         {% if post.image and post.image != "" %}
@@ -137,7 +137,7 @@ full-width: true
     <div class="home-latest-grid">
       {% assign international_count = 0 %}
       {% for post in site.posts %}
-      {% if post.section contains "internacional" and international_count < 4 %}
+      {% if post.section contains "internacional" and international_count < 6 %}
       <article class="home-latest-card">
         {% if post.image and post.image != "" %}
         <a class="home-latest-image" href="{{ post.url | relative_url }}"><img src="{% if post.image contains "https://" %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy"></a>
