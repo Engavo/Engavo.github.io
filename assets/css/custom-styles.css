@@ -1489,7 +1489,7 @@ blockquote a {
 
 :root {
   --news-flag-red: #102A43;
-  --news-flag-green: #102A43;
+  --news-flag-green: #E32118;
 }
 
 nav.navbar-custom,
@@ -1750,7 +1750,7 @@ body.news-home-body main > .row > [class*="col-"] { padding:0; }
 .home-photo-credits a { color:#174f78; text-decoration:underline; }
 body.news-home-body footer,
 body.news-home-body footer.beautiful-jekyll-footer {
-  margin-top:0 !important; padding:22px 0 !important; background:#102a43 !important;
+  margin-top:0 !important; padding:22px 0 !important; background:#E32118 !important;
   border-top:5px solid #b18422 !important; color:#fff !important;
 }
 body.news-home-body footer p,
@@ -1872,7 +1872,7 @@ body.news-site-body main,
 body.news-site-body #main {background:#fff;}
 body.news-site-body footer,
 body.news-site-body footer.beautiful-jekyll-footer {
-  margin-top:0 !important;padding:22px 0 !important;background:#102a43 !important;
+  margin-top:0 !important;padding:22px 0 !important;background:#E32118 !important;
   border-top:5px solid #b18422 !important;color:#fff !important;
 }
 body.news-site-body footer p,
