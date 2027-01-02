@@ -36,9 +36,13 @@
                 </a>
               {% endif %}
 
-              <h1>{% if page.title %}{{ page.title | strip_html }}{% else %}<br/>{% endif %}</h1>
+              {% if include.type == "post" and content contains "<h1" %}
+                <div class="post-heading-spacer" aria-hidden="true"></div>
+              {% else %}
+                <h1>{% if page.title %}{{ page.title | strip_html }}{% else %}<br/>{% endif %}</h1>
+              {% endif %}
 
-              {% if page.subtitle %}
+              {% if page.subtitle and not (include.type == "post" and content contains "<h1") %}
                 {% if include.type == "page" %}
                   <hr class="small">
                   <span class="{{ include.type }}-subheading">{{ page.subtitle | strip_html }}</span>
