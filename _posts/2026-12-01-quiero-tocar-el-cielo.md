@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "QUIERO TOCAR EL CIELO"
+seo_title: "QUIERO TOCAR EL CIELO"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «QUIERO TOCAR EL CIELO». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/quiero-tocar-el-cielo/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -14,7 +17,7 @@ candidate_drive_urls: ["https://drive.google.com/file/d/1JL74z0Q_BdP6jjvQNIYtliE
 drive_match_status: "Dos archivos con el mismo nombre; equivalencia de contenido y edición pendiente de cotejo"
 ---
 
-# QUIERO TOCAR EL CIELO
+<h2 class="h1">QUIERO TOCAR EL CIELO</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
