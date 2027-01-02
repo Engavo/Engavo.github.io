@@ -2542,3 +2542,38 @@ body.news-home-body .navbar-custom.home-navbar .navbar-nav .nav-link:focus,
   background-color: #327D00 !important;
   color: #FFFFFF !important;
 }
+
+
+/* BIBLIOTECA DIGITAL: filtros rápidos del catálogo */
+.biblioteca-catalog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 2px;
+}
+.biblioteca-filter-btn {
+  padding: 8px 12px;
+  border: 1px solid #c5d0d9;
+  border-radius: 3px;
+  background: #fff;
+  color: #263b4b;
+  font: 700 .78rem/1.3 Arial, sans-serif;
+  cursor: pointer;
+}
+.biblioteca-filter-btn:hover,
+.biblioteca-filter-btn:focus-visible {
+  border-color: #3E9A00;
+  color: #286b00;
+}
+.biblioteca-filter-btn.is-active {
+  border-color: #3E9A00;
+  background: #3E9A00;
+  color: #fff;
+}
+#biblioteca-search-empty[hidden] {
+  display: none !important;
+}
+@media (max-width: 600px) {
+  .biblioteca-catalog-filters { gap: 6px; }
+  .biblioteca-filter-btn { padding: 8px 10px; font-size: .74rem; }
+}
