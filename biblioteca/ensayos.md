@@ -2,6 +2,7 @@
 layout: page
 title: Ensayos
 subtitle: Pensamiento, reflexión crítica y desarrollo de ideas
+seo_description: "Explora ensayos de pensamiento y reflexión crítica sobre Guinea Ecuatorial, África, economía, sociedad, historia y transformación contemporánea."
 permalink: /biblioteca/ensayos/
 ---
 
