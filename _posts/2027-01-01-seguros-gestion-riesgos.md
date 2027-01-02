@@ -4,6 +4,8 @@ title: "Seguros y gestión de riesgos: ampliar la protección financiera de hoga
 subtitle: "Un mercado asegurador confiable ayuda a absorber pérdidas, sostener inversiones y proteger la continuidad de la actividad económica."
 date: 2027-01-01 00:00:00 +0100
 permalink: /2027/01/01/seguros-gestion-riesgos/
+image: "/assets/img/economia-comercio.jpg"
+image_alt: "Economía, actividad empresarial y mercados"
 section: "economia-finanzas-mercados"
 subsection: "economia"
 content_type: "analisis"
