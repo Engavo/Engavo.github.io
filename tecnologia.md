@@ -57,11 +57,11 @@ permalink: /tecnologia/
 
   <section class="news-section">
     <div class="news-section-heading">
-      <h2>Actualidad tecnológica</h2>
-      <p>Noticias y novedades sobre ciencia, innovación y transformación digital.</p>
+      <h2>Investigaciones tecnológicas recientes</h2>
+      <p>Trabajos documentales y estudios que examinan inversiones, servicios, capacidades y resultados.</p>
     </div>
 
-    {% assign tecnologia_posts = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | sort: "date" | reverse %}
+    {% assign tecnologia_posts = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | where: "content_type", "investigacion" | sort: "date" | reverse %}
 
     {% if tecnologia_posts.size > 0 %}
       <div class="news-grid">
@@ -273,7 +273,7 @@ permalink: /tecnologia/
 
   <section class="news-section">
     <div class="news-section-heading">
-      <h2>Investigación y análisis tecnológico</h2>
+      <h2>Análisis tecnológico</h2>
       <p>Estudios sobre los efectos y las aplicaciones de la innovación.</p>
     </div>
 
@@ -285,7 +285,7 @@ permalink: /tecnologia/
       Se prestará atención a la relación entre tecnología, productividad, empleo, educación, soberanía de datos, competitividad empresarial y capacidad institucional.
     </p>
 
-    {% assign tecnologia_analisis = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | sort: "date" | reverse %}
+    {% assign tecnologia_analisis = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | where: "content_type", "analisis" | sort: "date" | reverse %}
 
     {% if tecnologia_analisis.size > 0 %}
       <div class="news-grid">
@@ -307,49 +307,18 @@ permalink: /tecnologia/
     {% endif %}
   </section>
 
-  <!-- 08. PUBLICACIONES DE TECNOLOGÍA -->
-
-  <section class="news-section">
+  <!-- 08. ACCESO A SUBSECCIONES ESPECIALIZADAS -->
+  <section class="news-section" id="subsecciones-tecnologia">
     <div class="news-section-heading">
-      <h2>Publicaciones de Tecnología</h2>
-      <p>Noticias, investigaciones, análisis y documentos especializados.</p>
+      <h2>Explorar las áreas especializadas</h2>
+      <p>Acceso directo a las cuatro líneas temáticas de la sección.</p>
     </div>
-
-    {% assign tecnologia_publicaciones = site.posts | where_exp: "post", "post.section contains 'tecnologia-'" | sort: "date" | reverse %}
-
-    {% if tecnologia_publicaciones.size > 0 %}
-      <div class="news-grid">
-        {% for post in tecnologia_publicaciones limit: 9 %}
-          <article class="news-card">
-
-            {% if post.image %}
-              <a class="news-card-image-link" href="{{ post.url | relative_url }}">
-                <img
-                  class="news-card-image"
-                  src="{{ post.image | relative_url }}"
-                  alt="{{ post.image_alt | default: post.title }}">
-              </a>
-            {% endif %}
-
-            <div class="news-card-content">
-              <span class="news-card-type">{{ post.content_type | default: "TECNOLOGÍA" }}</span>
-              <h3 class="news-card-title">
-                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-              </h3>
-              <p class="news-card-description">
-                {{ post.subtitle | default: post.excerpt | strip_html | truncate: 180 }}
-              </p>
-              <a class="news-card-link" href="{{ post.url | relative_url }}">Leer publicación</a>
-            </div>
-
-          </article>
-        {% endfor %}
-      </div>
-    {% else %}
-      <p>
-        En este espacio se reunirán noticias, investigaciones, análisis y documentos sobre innovación, ciencia, inteligencia artificial, economía digital y transformación tecnológica.
-      </p>
-    {% endif %}
+    <div class="news-grid">
+      <article class="news-card"><div class="news-card-content"><span class="news-card-type">01 · ECONOMÍA DIGITAL</span><h3 class="news-card-title"><a href="{{ '/tecnologia/economia-digital/' | relative_url }}">Economía digital</a></h3><p class="news-card-description">Empresas, plataformas, pagos, mercados y creación de valor digital.</p><a class="news-card-link" href="{{ '/tecnologia/economia-digital/' | relative_url }}">EXPLORAR ÁREA →</a></div></article>
+      <article class="news-card"><div class="news-card-content"><span class="news-card-type">02 · INNOVACIÓN</span><h3 class="news-card-title"><a href="{{ '/tecnologia/innovacion/' | relative_url }}">Innovación e investigación</a></h3><p class="news-card-description">Ciencia aplicada, transferencia tecnológica, talento y cooperación.</p><a class="news-card-link" href="{{ '/tecnologia/innovacion/' | relative_url }}">EXPLORAR ÁREA →</a></div></article>
+      <article class="news-card"><div class="news-card-content"><span class="news-card-type">03 · INTELIGENCIA ARTIFICIAL</span><h3 class="news-card-title"><a href="{{ '/tecnologia/inteligencia-artificial/' | relative_url }}">Inteligencia artificial</a></h3><p class="news-card-description">Aplicaciones, gobernanza, riesgos, productividad y supervisión humana.</p><a class="news-card-link" href="{{ '/tecnologia/inteligencia-artificial/' | relative_url }}">EXPLORAR ÁREA →</a></div></article>
+      <article class="news-card"><div class="news-card-content"><span class="news-card-type">04 · TRANSFORMACIÓN INSTITUCIONAL</span><h3 class="news-card-title"><a href="{{ '/tecnologia/transformacion-institucional/' | relative_url }}">Transformación institucional</a></h3><p class="news-card-description">Servicios públicos digitales, interoperabilidad, datos y ciberresiliencia.</p><a class="news-card-link" href="{{ '/tecnologia/transformacion-institucional/' | relative_url }}">EXPLORAR ÁREA →</a></div></article>
+    </div>
   </section>
 
   <!-- 09. ARCHIVO TECNOLÓGICO -->
