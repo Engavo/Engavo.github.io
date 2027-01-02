@@ -40,7 +40,7 @@
   <title>{{ title }}</title>
 
   {% capture author %}
-    {%- if page.author -%}
+    {%- if page.author and page.author != site.title -%}
       {{ page.author | strip_html }}
     {%- else -%}
       Redacción de Noticias de Guinea Ecuatorial™
