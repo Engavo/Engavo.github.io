@@ -7,8 +7,10 @@ section: africa-integracion
 content_type: "analisis"
 featured: false
 author: "Noticias de Guinea Ecuatorial™"
-image: "/assets/img/INTEGRACIÓN CONTINENTAL.png"
-image_alt: "Integración regional y cooperación entre países africanos."
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_container_terminal_at_the_Port_of_Djibouti.jpg/1280px-The_container_terminal_at_the_Port_of_Djibouti.jpg"
+image_alt: "Terminal de contenedores del puerto de Yibuti; imagen ilustrativa del comercio intraafricano."
+image_caption: "Terminal de contenedores del puerto de Yibuti. Imagen ilustrativa de las infraestructuras que facilitan el comercio regional."
+image_credit: "Skilla1st, Wikimedia Commons, CC BY-SA 4.0."
 permalink: /2026/12/31/afcfta-comercio-intraafricano-fronteras-mercado/
 ---
 
