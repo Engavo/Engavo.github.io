@@ -145,7 +145,7 @@ permalink: /biblioteca/
             <div class="news-card-content">
               <span class="news-card-type">{{ libro.document_type | default: 'PUBLICACIÓN' | escape }} · ARCHIVO DIGITAL</span>
               <h3 class="news-card-title">{{ libro.display_title | default: libro.title | escape }}</h3>
-              <a class="news-card-link" href="{{ '/biblioteca/catalogo/' | append: libro.drive_id | append: '/' | relative_url }}">Consultar ficha individual →</a>
+              <a class="news-card-link" href="{{ '/biblioteca/catalogo/' | append: libro.catalog_slug | append: '/' | relative_url }}">Consultar ficha individual →</a>
               {% if libro.drive_url and libro.drive_url != "" %}
                 <a class="news-card-link"
                    href="{{ libro.drive_url | escape }}"
