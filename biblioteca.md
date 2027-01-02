@@ -31,13 +31,13 @@ permalink: /biblioteca/
       <h2>Una biblioteca de pensamiento, investigación y creación</h2>
     </div>
     <p>
-      El fondo bibliográfico refleja una trayectoria de escritura y reflexión desarrollada en distintas etapas y en varios idiomas. Sus publicaciones abordan cuestiones históricas, políticas, económicas, sociales, culturales, filosóficas y tecnológicas, además de asuntos relacionados con la identidad africana, la transformación institucional y los desafíos del desarrollo.
+      Este fondo reúne y preserva la producción intelectual desarrollada por Javier Clemente Engonga Avomo a lo largo de distintas etapas y en varios idiomas. Sus obras exploran la historia, la política, la economía, la sociedad, la cultura, la filosofía y la tecnología, con especial atención a Guinea Ecuatorial, África y sus relaciones con el mundo. En ellas se abordan, desde distintas perspectivas, la identidad y la memoria africanas, la evolución de las instituciones, los modelos de desarrollo y las transformaciones que configuran el presente y el futuro de nuestras sociedades.
     </p>
     <p>
-      La colección no se limita a un único género. Incluye obras de pensamiento y ensayo, análisis de la realidad ecuatoguineana y africana, estudios y documentos de investigación, propuestas estratégicas, textos de divulgación, literatura y creación, así como publicaciones sobre innovación, inteligencia artificial, economía digital y transformación de las sociedades.
+      Su contenido abarca una amplia diversidad de géneros y disciplinas: libros, ensayos, investigaciones, análisis, estudios, informes, documentos estratégicos, textos de divulgación y obras literarias y creativas. La colección incorpora asimismo trabajos dedicados a la innovación, la inteligencia artificial, la economía digital, el comercio, la gobernanza y la transformación social. Esta diversidad permite aproximarse a una obra transversal, construida en torno a preguntas, ideas y propuestas que conectan el pensamiento con los grandes desafíos de nuestro tiempo.
     </p>
     <p>
-      También se conservan versiones lingüísticas, ediciones y materiales complementarios de determinadas obras. Cuando existan varias versiones de un mismo título, cada registro se mantiene sujeto a la revisión bibliográfica correspondiente, para facilitar la identificación de las ediciones y evitar confundir una traducción o una versión digital con una obra independiente.
+      El catálogo conserva también distintas ediciones, traducciones y materiales complementarios. Cuando una obra cuenta con varias versiones, estas se identifican y revisan bibliográficamente para distinguir con claridad las ediciones lingüísticas y los formatos digitales, evitar duplicidades y ofrecer al lector una referencia documental cada vez más precisa. La catalogación se actualiza progresivamente conforme se verifican los datos de cada publicación.
     </p>
   </section>
 
