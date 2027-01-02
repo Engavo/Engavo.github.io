@@ -51,7 +51,7 @@ permalink: /biblioteca/libros/
                  style="aspect-ratio:3/4;overflow:hidden;background:#eef1f4;display:flex;align-items:center;justify-content:center;">
               {% if libro.cover_url and libro.cover_url != "" %}
                 <img src="{{ libro.cover_url | escape }}"
-                     alt="Portada de {{ libro.title | escape }}"
+                     alt="Portada de {{ libro.display_title | default: libro.title | escape }}"
                      loading="lazy"
                      style="display:block;width:100%;height:100%;object-fit:contain;">
               {% else %}
@@ -61,7 +61,7 @@ permalink: /biblioteca/libros/
 
             <div class="news-card-content">
               <span class="news-card-type">{{ libro.document_type | default: 'PUBLICACIÓN' | escape }} · ARCHIVO DIGITAL</span>
-              <h3 class="news-card-title">{{ libro.title | escape }}</h3>
+              <h3 class="news-card-title">{{ libro.display_title | default: libro.title | escape }}</h3>
               {% if libro.drive_url and libro.drive_url != "" %}
                 <a class="news-card-link"
                    href="{{ libro.drive_url | escape }}"
