@@ -197,7 +197,7 @@ permalink: /biblioteca/
     var total = cards.length;
     function normalize(value) {
       return String(value || '').toLocaleLowerCase('es')
-        .normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').trim();
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
     }
     function filter() {
       var query = normalize(input.value);
