@@ -40,8 +40,9 @@ layout: base
       {% endif %}
 
       {% if page.image %}
+        {% assign article_mobile_image = page.image | replace: '960px-', '640px-' | replace: 'width=960', 'width=640' %}
         <figure class="article-cover">
-          <img src="{% if page.image contains "https://" %}{{ page.image }}{% else %}{{ page.image | relative_url }}{% endif %}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high">
+          <img src="{% if page.image contains "https://" %}{{ page.image }}{% else %}{{ page.image | relative_url }}{% endif %}" {% if page.image contains '960px-' or page.image contains 'width=960' %}srcset="{{ article_mobile_image }} 640w, {{ page.image }} 960w"{% endif %} sizes="(max-width: 700px) 100vw, 780px" alt="{{ page.image_alt | default: page.title | escape }}" decoding="async" fetchpriority="high">
           {% assign image_credit_link = page.image_credit_url | default: page.image_source %}
           {% if page.image_caption or page.image_credit or image_credit_link %}
             <figcaption>
