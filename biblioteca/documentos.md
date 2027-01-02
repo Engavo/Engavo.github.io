@@ -2,6 +2,7 @@
 layout: page
 title: Documentos
 subtitle: Fuentes documentales, archivos y referencias institucionales
+seo_description: "Consulta fuentes documentales, archivos y referencias institucionales de Guinea Ecuatorial, África y sus relaciones internacionales en la Biblioteca Digital."
 permalink: /biblioteca/documentos/
 ---
 

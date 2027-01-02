@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "Manual General del Vocabulario Escrito y Simbología de las Culturas Bantu"
+seo_title: "Manual General del Vocabulario Escrito y Simbología de las…"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «Manual General del Vocabulario Escrito y Simbología de las Culturas Bantu». Autoría registrada: Javier Clemente…"
 permalink: /biblioteca/libros/manual-vocabulario-simbologia-culturas-bantu/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1hw5HYDPPFYc6oGnqgSWQHNAGG6ZdSscX/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# Manual General del Vocabulario Escrito y Simbología de las Culturas Bantu
+<h2 class="h1">Manual General del Vocabulario Escrito y Simbología de las Culturas Bantu</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

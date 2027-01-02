@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "REVOLUCIÓN TECNOLÓGICA"
+seo_title: "REVOLUCIÓN TECNOLÓGICA"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «REVOLUCIÓN TECNOLÓGICA». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/revolucion-tecnologica/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ candidate_drive_url: "https://drive.google.com/file/d/1ari2Jn0CFqJqZO5EgQM8imHP9
 drive_match_status: "Candidato por título o variante; equivalencia de contenido no verificada"
 ---
 
-# REVOLUCIÓN TECNOLÓGICA
+<h2 class="h1">REVOLUCIÓN TECNOLÓGICA</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

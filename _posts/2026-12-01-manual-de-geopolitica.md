@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "MANUAL DE GEOPOLÍTICA"
+seo_title: "MANUAL DE GEOPOLÍTICA"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «MANUAL DE GEOPOLÍTICA». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/manual-de-geopolitica/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1f_NQc11kKNkZuU93eJRLxkk5iLMKUd8P/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# MANUAL DE GEOPOLÍTICA
+<h2 class="h1">MANUAL DE GEOPOLÍTICA</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "Los Rostros del Origen: Conexiones entre África y las Primeras Civilizaciones de Asia"
+seo_title: "Los Rostros del Origen: Conexiones entre África y las…"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «Los Rostros del Origen: Conexiones entre África y las Primeras Civilizaciones de Asia». Autoría registrada: Javier…"
 permalink: /biblioteca/libros/los-rostros-del-origen/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1YMViq2f3COtHkcQGz8AUagw6zzsYxTk-/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# Los Rostros del Origen: Conexiones entre África y las Primeras Civilizaciones de Asia
+<h2 class="h1">Los Rostros del Origen: Conexiones entre África y las Primeras Civilizaciones de Asia</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

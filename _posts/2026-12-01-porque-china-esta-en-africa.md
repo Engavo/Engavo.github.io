@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "¿POR QUÉ CHINA ESTÁ EN ÁFRICA?"
+seo_title: "¿POR QUÉ CHINA ESTÁ EN ÁFRICA?"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «¿POR QUÉ CHINA ESTÁ EN ÁFRICA?». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/porque-china-esta-en-africa/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1om2QeVWGNaV7iHAz-wnpOxrOI7CNBhML/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# ¿POR QUÉ CHINA ESTÁ EN ÁFRICA?
+<h2 class="h1">¿POR QUÉ CHINA ESTÁ EN ÁFRICA?</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "OBIANG NGUEMA MBASOGO, PRESIDENTE DE LA REPÚBLICA DE GUINEA ECUATORIAL"
+seo_title: "OBIANG NGUEMA MBASOGO, PRESIDENTE DE LA REPÚBLICA DE…"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «OBIANG NGUEMA MBASOGO, PRESIDENTE DE LA REPÚBLICA DE GUINEA ECUATORIAL». Autoría registrada: Javier Clemente Engonga…"
 permalink: /biblioteca/libros/obiang-nguema-mbasogo-presidente/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -12,7 +15,7 @@ catalog_metadata: "incompleto"
 catalog_record_note: "La fecha de este registro no equivale a la fecha de publicación de la obra."
 ---
 
-# OBIANG NGUEMA MBASOGO, PRESIDENTE DE LA REPÚBLICA DE GUINEA ECUATORIAL
+<h2 class="h1">OBIANG NGUEMA MBASOGO, PRESIDENTE DE LA REPÚBLICA DE GUINEA ECUATORIAL</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

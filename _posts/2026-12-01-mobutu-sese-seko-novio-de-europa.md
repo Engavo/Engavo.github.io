@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "MOBUTU SESE SEKO, EL NOVIO DE EUROPA"
+seo_title: "MOBUTU SESE SEKO, EL NOVIO DE EUROPA"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «MOBUTU SESE SEKO, EL NOVIO DE EUROPA». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales…"
 permalink: /biblioteca/libros/mobutu-sese-seko-novio-de-europa/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/15LC-DGItN4o2q0NLL1x7f7DI62YNZskV/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# MOBUTU SESE SEKO, EL NOVIO DE EUROPA
+<h2 class="h1">MOBUTU SESE SEKO, EL NOVIO DE EUROPA</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

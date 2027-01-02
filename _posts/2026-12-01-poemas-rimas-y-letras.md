@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "POEMAS, RIMAS Y LETRAS"
+seo_title: "POEMAS, RIMAS Y LETRAS"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «POEMAS, RIMAS Y LETRAS». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de…"
 permalink: /biblioteca/libros/poemas-rimas-y-letras/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1RNUx_ru50Ulu1GgQHMvt060rgbWk1ZPw/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# POEMAS, RIMAS Y LETRAS
+<h2 class="h1">POEMAS, RIMAS Y LETRAS</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

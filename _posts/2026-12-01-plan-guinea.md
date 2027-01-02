@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "PLAN GUINEA: PLAN NACIONAL DE POLÍTICA EXTERIOR PARA EL DESARROLLO SOCIOECONÓMICO E INDUSTRIAL DE GUINEA ECUATORIAL"
+seo_title: "PLAN GUINEA: PLAN NACIONAL DE POLÍTICA EXTERIOR PARA EL…"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «PLAN GUINEA: PLAN NACIONAL DE POLÍTICA EXTERIOR PARA EL DESARROLLO SOCIOECONÓMICO E INDUSTRIAL DE GUINEA ECUATORIAL».…"
 permalink: /biblioteca/libros/plan-guinea/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ candidate_drive_url: "https://drive.google.com/file/d/1ajjZbtPjyVMsDGHPtg_HIzOin
 drive_match_status: "Candidato por título o variante; equivalencia de contenido no verificada"
 ---
 
-# PLAN GUINEA: PLAN NACIONAL DE POLÍTICA EXTERIOR PARA EL DESARROLLO SOCIOECONÓMICO E INDUSTRIAL DE GUINEA ECUATORIAL
+<h2 class="h1">PLAN GUINEA: PLAN NACIONAL DE POLÍTICA EXTERIOR PARA EL DESARROLLO SOCIOECONÓMICO E INDUSTRIAL DE GUINEA ECUATORIAL</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 

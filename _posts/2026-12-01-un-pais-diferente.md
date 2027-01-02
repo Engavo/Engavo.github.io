@@ -1,6 +1,9 @@
 ---
 layout: page
 title: "UN PAÍS DIFERENTE"
+seo_title: "UN PAÍS DIFERENTE"
+seo_title_exact: true
+seo_description: "Ficha bibliográfica provisional de «UN PAÍS DIFERENTE». Autoría registrada: Javier Clemente Engonga Avomo. Datos editoriales pendientes de verificación."
 permalink: /biblioteca/libros/un-pais-diferente/
 section: "biblioteca-libros"
 content_type: "LIBRO"
@@ -15,7 +18,7 @@ drive_url: "https://drive.google.com/file/d/1rSXsESXtXigs8nY-l_RG9F_xZQq9RWYS/vi
 drive_match_status: "Coincidencia de título en el inventario; cotejo del contenido y de la edición pendiente"
 ---
 
-# UN PAÍS DIFERENTE
+<h2 class="h1">UN PAÍS DIFERENTE</h2>
 
 **Autoría:** Javier Clemente Engonga Avomo
 
