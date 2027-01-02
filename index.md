@@ -46,6 +46,21 @@ full-width: true
       </div>
     </div>
   </section>
+
+  <section class="home-block home-founder-video-section" aria-labelledby="home-founder-video-title">
+    <div class="home-section-heading">
+      <h2 id="home-founder-video-title">Conoce al Fundador:</h2>
+    </div>
+    <div class="home-founder-video">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/fIUgTSGo4Cs?autoplay=1&amp;mute=1&amp;playsinline=1&amp;rel=0"
+        title="Conoce al Fundador — Noticias de Guinea Ecuatorial"
+        loading="eager"
+        allow="autoplay; encrypted-media; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+  </section>
   <script>
   (function () {
     function initNewsCarousel(root) {
@@ -220,18 +235,4 @@ full-width: true
   </section>
   <p class="home-photo-credits"><a href="{{ '/creditos-fotograficos/' | relative_url }}">Créditos y licencias de fotografías</a></p>
 
-  <section class="home-block home-founder-video-section" aria-labelledby="home-founder-video-title">
-    <div class="home-section-heading">
-      <h2 id="home-founder-video-title">Conoce al Fundador:</h2>
-    </div>
-    <div class="home-founder-video">
-      <iframe
-        src="https://www.youtube-nocookie.com/embed/fIUgTSGo4Cs?autoplay=1&amp;mute=1&amp;playsinline=1&amp;rel=0"
-        title="Conoce al Fundador — Noticias de Guinea Ecuatorial"
-        loading="lazy"
-        allow="autoplay; encrypted-media; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen></iframe>
-    </div>
-  </section>
 </div>
