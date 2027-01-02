@@ -11,7 +11,7 @@ permalink: /news-sitemap.xml
 {% assign news_count = 0 %}
 {% for post in recent_posts %}
   {% assign post_epoch = post.date | date: "%s" | plus: 0 %}
-  {% if post_epoch >= cutoff_epoch and news_count < 1000 %}
+  {% if post_epoch >= cutoff_epoch and post_epoch <= now_epoch and post.section != "biblioteca-libros" and news_count < 1000 %}
   <url>
     <loc>{{ post.url | absolute_url | xml_escape }}</loc>
     <news:news>
