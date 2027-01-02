@@ -7,8 +7,11 @@ section: politicas-publicas
 content_type: "analisis"
 featured: false
 author: "Noticias de Guinea Ecuatorial™"
-image: "/assets/img/ECONOMÍA Y DESARROLLO.png"
-image_alt: "Economía y desarrollo mediante planificación y asignación presupuestaria."
+image: "https://upload.wikimedia.org/wikipedia/commons/7/77/2020-10-08_Abstimmung_%C3%BCber_den_Staatshaushalt_2020.jpg"
+image_alt: "Votación del presupuesto estatal de 2020 en el Parlamento Nacional de Timor-Leste."
+image_caption: "Votación del presupuesto estatal de 2020 en el Parlamento Nacional de Timor-Leste, 8 de octubre de 2020. Fotografía del Gabinete del Primer Ministro de Timor-Leste, publicada en Wikimedia Commons como dominio público conforme a la legislación indicada en su ficha. Imagen ilustrativa; no representa una sesión presupuestaria de Guinea Ecuatorial."
+image_credit: "Gabinete do Primeiro-Ministro de Timor-Leste · Wikimedia Commons · dominio público (según ficha)"
+image_credit_url: "https://commons.wikimedia.org/wiki/File:2020-10-08_Abstimmung_%C3%BCber_den_Staatshaushalt_2020.jpg"
 permalink: /2026/12/31/presupuesto-publico-prioridades-equidad-resultados/
 ---
 
